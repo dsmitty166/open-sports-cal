@@ -19,12 +19,21 @@ All times are in **UTC**. Each game is blocked for **3 hours**.
 
 | Team | Download | | Team | Download |
 |------|----------|-|------|----------|
-| Boston Fleet | [boston-fleet.ics](boston-fleet.ics) | | | PWHL Hamilton | [pwhl-hamilton.ics](pwhl-hamilton.ics) |
-| Minnesota Frost | [minnesota-frost.ics](minnesota-frost.ics) | | | PWHL Las Vegas | [pwhl-las-vegas.ics](pwhl-las-vegas.ics) |
-| Montréal Victoire | [montreal-victoire.ics](montreal-victoire.ics) | | | PWHL San Jose | [pwhl-san-jose.ics](pwhl-san-jose.ics) |
-| New York Sirens | [new-york-sirens.ics](new-york-sirens.ics) | | | Seattle Torrent | [seattle-torrent.ics](seattle-torrent.ics) |
-| Ottawa Charge | [ottawa-charge.ics](ottawa-charge.ics) | | | Toronto Sceptres | [toronto-sceptres.ics](toronto-sceptres.ics) |
-| PWHL Detroit | [pwhl-detroit.ics](pwhl-detroit.ics) | | | Vancouver Goldeneyes | [vancouver-goldeneyes.ics](vancouver-goldeneyes.ics) |
+| Boston Fleet | [boston-fleet.ics](boston-fleet.ics) | | | Ottawa Charge | [ottawa-charge.ics](ottawa-charge.ics) |
+| Detroit Clutch | [detroit-clutch.ics](detroit-clutch.ics) | | | San Jose Sea Lions | [san-jose-sea-lions.ics](san-jose-sea-lions.ics) |
+| Hamilton Havoc | [hamilton-havoc.ics](hamilton-havoc.ics) | | | Seattle Torrent | [seattle-torrent.ics](seattle-torrent.ics) |
+| Minnesota Frost | [minnesota-frost.ics](minnesota-frost.ics) | | | Toronto Sceptres | [toronto-sceptres.ics](toronto-sceptres.ics) |
+| Montréal Victoire | [montreal-victoire.ics](montreal-victoire.ics) | | | Vancouver Goldeneyes | [vancouver-goldeneyes.ics](vancouver-goldeneyes.ics) |
+| New York Sirens | [new-york-sirens.ics](new-york-sirens.ics) | | | Vegas Vanguards | [vegas-vanguards.ics](vegas-vanguards.ics) |
+
+Four expansion teams were renamed after the schedule was first published. Their original files keep updating with the same games, so existing subscriptions need no change:
+
+| Original file | Now |
+|---------------|-----|
+| `pwhl-detroit.ics` | Detroit Clutch |
+| `pwhl-hamilton.ics` | Hamilton Havoc |
+| `pwhl-las-vegas.ics` | Vegas Vanguards |
+| `pwhl-san-jose.ics` | San Jose Sea Lions |
 
 ---
 
@@ -63,7 +72,7 @@ Calendar → **Add calendar** → **Subscribe from web** → paste URL → **Imp
 ## Notes
 
 - Times are in **UTC** — your calendar app converts to local time automatically.
-- 12 teams — the league expanded with Detroit, Hamilton, Las Vegas and San Jose.
+- 12 teams — the league expanded with the Detroit Clutch, Hamilton Havoc, Vegas Vanguards and San Jose Sea Lions.
 - The PWHL releases its schedule in blocks; new games appear automatically as they are announced.
 - Playoff games are added automatically once the PWHL publishes the schedule.
 - Data source: [thepwhl.com](https://www.thepwhl.com/en/schedule)

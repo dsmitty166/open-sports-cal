@@ -7,6 +7,19 @@ from pathlib import Path
 DTSTAMP = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
 
 
+# Teams renamed mid-season: {season folder: {new file stem: original file stem}}.
+# The updater keeps writing the original filename so existing subscriptions
+# still refresh; generate_manifest.py leaves those copies out of the team list.
+RENAMED_TEAMS = {
+    "hockey/pwhl/2026-27": {
+        "detroit-clutch": "pwhl-detroit",
+        "hamilton-havoc": "pwhl-hamilton",
+        "vegas-vanguards": "pwhl-las-vegas",
+        "san-jose-sea-lions": "pwhl-san-jose",
+    },
+}
+
+
 def slug(name: str) -> str:
     return (name.lower()
             .replace(" ", "-").replace(".", "").replace("'", "")

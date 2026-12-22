@@ -63,7 +63,7 @@ def fetch_team_broadcasts(sport, league, year):
     if not teams:
         raise ValueError(f"Empty {league} broadcast roster")
     def schedule(item):
-        return fetch_json(f"{SITE}/{sport}/{league}/teams/{item['team']['id']}/schedule?season={year}")
+        return fetch_json(f"{SITE}/{sport}/{league}/teams/{item['team']['id']}/schedule?season={year}&seasontype=2")
     result = {}
     with ThreadPoolExecutor(max_workers=6) as pool:
         schedules = list(pool.map(schedule, teams))

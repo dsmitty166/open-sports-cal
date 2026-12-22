@@ -195,7 +195,9 @@ def load_league(config):
     ids = sorted({item["$ref"].split("/teams/")[1].split("?")[0] for item in roster["items"]})
 
     def schedule(team_id):
-        return fetch_json(f"{SITE}/{sport}/{league}/teams/{team_id}/schedule?season={year}")
+        # Without seasontype, ESPN returns only the current phase: once bowls
+        # start, teams without a postseason game come back empty.
+        return fetch_json(f"{SITE}/{sport}/{league}/teams/{team_id}/schedule?season={year}&seasontype=2")
 
     with ThreadPoolExecutor(max_workers=8) as pool:
         schedules = list(pool.map(schedule, ids))

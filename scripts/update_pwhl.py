@@ -4,7 +4,9 @@ PWHL 2026-27: full regeneration from HockeyTech API.
 The 2026-27 regular season is released in blocks: season_id=10
 (November opening block) and season_id=11 (December onwards).
 Playoffs arrive in season_id=12 once the league publishes them.
-UIDs are date+team based (stable across reruns).
+UIDs are date+team based (stable across reruns). Teams listed in
+RENAMED_TEAMS keep their original slug in UIDs, and their original
+filename is still written so existing subscriptions keep working.
 """
 import json
 import re
@@ -14,18 +16,19 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from common import slug, fmt_utc, make_vevent, make_calendar, DTSTAMP
+from common import RENAMED_TEAMS, slug, fmt_utc, make_vevent, make_calendar, DTSTAMP
 
 OUT_DIR = Path("hockey/pwhl/2026-27")
+ORIGINAL_SLUGS = RENAMED_TEAMS[OUT_DIR.as_posix()]
 BASE_URL = ("https://lscluster.hockeytech.com/feed/"
             "?feed=modulekit&view=schedule&key=446521baf8c38984&client_code=pwhl&fmt=json")
 
 TEAM_TZ = {
     "Boston Fleet": "America/New_York",
-    "PWHL Detroit": "America/New_York",
-    "PWHL Hamilton": "America/Toronto",
-    "PWHL Las Vegas": "America/Los_Angeles",
-    "PWHL San Jose": "America/Los_Angeles",
+    "Detroit Clutch": "America/New_York",
+    "Hamilton Havoc": "America/Toronto",
+    "Vegas Vanguards": "America/Los_Angeles",
+    "San Jose Sea Lions": "America/Los_Angeles",
     "Minnesota Frost": "America/Chicago",
     "Montréal Victoire": "America/Toronto",
     "New York Sirens": "America/New_York",
@@ -88,7 +91,8 @@ def main():
     for g in all_games:
         dt = g["dt"]
         away_s, home_s = slug(g["away"]), slug(g["home"])
-        uid = f"pwhl-2026-27-{g['game_date']}-{away_s}-vs-{home_s}@open-sports-cal"
+        away_uid, home_uid = (ORIGINAL_SLUGS.get(s, s) for s in (away_s, home_s))
+        uid = f"pwhl-2026-27-{g['game_date']}-{away_uid}-vs-{home_uid}@open-sports-cal"
 
         if uid in seen_uids:
             continue
@@ -121,10 +125,10 @@ def main():
             cal_name_m = re.search(r"X-WR-CALNAME:(.+)", existing)
             if cal_name_m:
                 cal_name = cal_name_m.group(1).strip()
-        team_file.write_text(
-            make_calendar([ve for ve, _ in team_events[ts]], cal_name, "PWHL 2026-27"),
-            encoding="utf-8",
-        )
+        content = make_calendar([ve for ve, _ in team_events[ts]], cal_name, "PWHL 2026-27")
+        team_file.write_text(content, encoding="utf-8")
+        if ts in ORIGINAL_SLUGS:
+            (OUT_DIR / f"{ORIGINAL_SLUGS[ts]}.ics").write_text(content, encoding="utf-8")
     print(f"  Wrote {len(teams)} team files")
     print("PWHL: done.")
 

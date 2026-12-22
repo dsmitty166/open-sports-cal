@@ -87,7 +87,9 @@ DEFAULT_TZ = "America/New_York"
 
 
 def fetch_team_schedule(abbr):
-    url = f"https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/{abbr}/schedule?season=2026"
+    # Without seasontype, ESPN returns only the current phase of the season.
+    url = ("https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/"
+           f"{abbr}/schedule?season=2026&seasontype=2")
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     try:
         with urllib.request.urlopen(req, timeout=30) as r:
@@ -192,6 +194,8 @@ def main():
     print("NFL: fetching schedule from ESPN...")
     games = fetch_all_games()
     print(f"  Fetched {len(games)} regular season games")
+    if not games:
+        raise SystemExit("NFL: no regular season games returned; keeping existing calendars")
 
     events = build_events(games)
     print(f"  Built {len(events)} events")

@@ -14,12 +14,21 @@ site works without a build step — just open docs/index.html.
 
 import json
 import re
+import sys
 from html import escape
 from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).parent
 OUT  = ROOT / "docs" / "data.js"
+
+sys.path.insert(0, str(ROOT / "scripts"))
+from common import RENAMED_TEAMS
+
+# Copies kept under a team's original filename. Subscriptions still use them,
+# but listing them would show the same team twice.
+RENAMED_COPIES = {ROOT / folder / f"{old}.ics"
+                  for folder, names in RENAMED_TEAMS.items() for old in names.values()}
 
 # ── Sport metadata ────────────────────────────────────────────────────────────
 # Keyed by the sport *folder name*.
@@ -172,7 +181,8 @@ for sport_dir in sorted(ROOT.iterdir()):
         )
 
         for season_dir in seasons:
-            ics_files = sorted(f for f in season_dir.glob("*.ics") if not f.is_symlink())
+            ics_files = sorted(f for f in season_dir.glob("*.ics")
+                               if not f.is_symlink() and f not in RENAMED_COPIES)
             if not ics_files:
                 continue
 
@@ -261,7 +271,7 @@ OUT.write_text(
 index_path = ROOT / "docs" / "index.html"
 homepage = index_path.read_text(encoding="utf-8")
 league_count = len({lg["path"].rsplit("/", 1)[0] for lg in leagues})
-calendar_count = sum(1 for _ in ROOT.glob("*/*/*/*.ics"))
+calendar_count = sum(1 for f in ROOT.glob("*/*/*/*.ics") if f not in RENAMED_COPIES)
 sport_count = len({lg["sport"] for lg in leagues})
 for element_id, label in {
     "leagueCount": f"{league_count} leagues",

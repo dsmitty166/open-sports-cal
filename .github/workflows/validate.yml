@@ -8,12 +8,14 @@ on:
       - "validate.py"
       - "docs/calendar*.js"
       - "tests/calendar*.test.cjs"
-      - "tests/test_broadcasts.py"
+      - "tests/test_*.py"
       - "scripts/broadcasts.py"
       - "scripts/common.py"
       - "scripts/update_ncaa.py"
       - "scripts/update_nba.py"
       - "scripts/update_nfl.py"
+      - "scripts/update_pwhl.py"
+      - "generate_manifest.py"
       - ".github/workflows/validate.yml"
   push:
     branches:
@@ -32,7 +34,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: python3 -m unittest discover -s tests -p test_broadcasts.py
+      - run: python3 -m unittest discover -s tests
 
   check-structure:
     name: "Check: VCALENDAR structure & PRODID"
