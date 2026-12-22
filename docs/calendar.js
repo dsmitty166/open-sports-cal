@@ -7,6 +7,7 @@
   const catalog = core.buildCatalog(window.SPORTS_DATA.leagues), byId = new Map(catalog.map(c => [c.id,c]));
   const defaults = [];
   const aliases = {'iowa-football':'ncaa-fbs:iowa-hawkeyes','iowa-men':'ncaa-men:iowa-hawkeyes','iowa-women':'ncaa-women:iowa-hawkeyes'};
+  const resolveIds = ids => core.resolveIds(ids,aliases);
   const params = new URLSearchParams(location.search);
   let saved = {};
   try { saved = JSON.parse(localStorage.getItem('osc-my-calendar') || '{}') || {}; } catch (_) { /* Private browsing can disable storage. */ }
@@ -21,11 +22,11 @@
   try { library = deviceStore.read(localStorage); }
   catch (_) { libraryWritable = false; $('storage-status').textContent = 'Saved calendars could not be read. Existing data is untouched. Import a backup to restore it, or use a share link.'; }
   const requested = params.has('teams') ? params.get('teams').split(',').filter(Boolean) : Array.isArray(saved.teams) ? saved.teams : defaults;
-  let selected = [...new Set(requested.map(id => aliases[id] || id))].filter(id => byId.has(id));
-  let missing = requested.map(id=>aliases[id] || id).filter(id => !byId.has(id));
+  let selected = resolveIds(requested).filter(id => byId.has(id));
+  let missing = resolveIds(requested).filter(id => !byId.has(id));
   let view = (params.get('view') || saved.view) === 'agenda' ? 'agenda' : 'month';
   let activeId = library.some(c=>c.id===saved.activeId) ? saved.activeId : '';
-  if(params.has('teams') && (JSON.stringify(requested.map(id=>aliases[id] || id))!==JSON.stringify(saved.teams) || view!==saved.view)) activeId='';
+  if(params.has('teams') && (JSON.stringify(resolveIds(requested))!==JSON.stringify(resolveIds(Array.isArray(saved.teams)?saved.teams:[])) || view!==saved.view)) activeId='';
   const zone = Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC';
   const today = core.dateKey({start:new Date()}, zone);
   let year = +today.slice(0,4), month = +today.slice(5,7)-1, day = +today.slice(8,10);
@@ -78,7 +79,7 @@
   }
   function useCalendar(record) {
     activeId=record?record.id:'';
-    const ids=record?record.teams:[];
+    const ids=resolveIds(record?record.teams:[]);
     selected=ids.filter(id=>byId.has(id)); missing=ids.filter(id=>!byId.has(id));
     view=record?record.view:'month';
     resetFilters();
@@ -379,11 +380,11 @@
       library=deviceStore.read(libraryStorage);libraryWritable=true;
       let prefs={};try{prefs=JSON.parse(localStorage.getItem(preferenceKey()) || '{}') || {};}catch(_){}
       if(!params.has('teams') || force || changingAccount){
-        const ids=Array.isArray(prefs.teams)?prefs.teams:[];
+        const ids=resolveIds(Array.isArray(prefs.teams)?prefs.teams:[]);
         selected=ids.filter(id=>byId.has(id));missing=ids.filter(id=>!byId.has(id));view=prefs.view==='agenda'?'agenda':'month';
         activeId=library.some(c=>c.id===prefs.activeId)?prefs.activeId:'';
       }else{
-        const ids=requested.map(id=>aliases[id] || id);
+        const ids=resolveIds(requested);
         selected=ids.filter(id=>byId.has(id));missing=ids.filter(id=>!byId.has(id));
         view=params.get('view')==='agenda'?'agenda':'month';
       }

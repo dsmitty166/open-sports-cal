@@ -55,6 +55,16 @@
     }
     return [...merged.values()].sort((a,b) => +a.start - +b.start || a.summary.localeCompare(b.summary));
   }
+  // Teams renamed mid-season. Saved calendars and shared links hold the old ID.
+  const RENAMED_IDS = {
+    'pwhl:pwhl-detroit':'pwhl:detroit-clutch',
+    'pwhl:pwhl-hamilton':'pwhl:hamilton-havoc',
+    'pwhl:pwhl-las-vegas':'pwhl:vegas-vanguards',
+    'pwhl:pwhl-san-jose':'pwhl:san-jose-sea-lions'
+  };
+  function resolveIds(ids, shortcuts={}) {
+    return [...new Set(ids.map(id => shortcuts[id] || RENAMED_IDS[id] || id))];
+  }
   function buildCatalog(leagues) {
     const result = new Map(), seenLeagues = new Set();
     for (const lg of [...leagues].sort((a,b) => b.season.localeCompare(a.season))) {
@@ -93,7 +103,7 @@
     const visible=new Set(ids);
     return events.map(e=>({...e,calendars:e.calendars.filter(id=>visible.has(id))})).filter(e=>e.calendars.length);
   }
-  const api = {parseICS, dateKey, occursOn, mergeEvents, buildCatalog, feedUrl, nextEvent, filterCalendarIds, filterEvents};
+  const api = {parseICS, dateKey, occursOn, mergeEvents, resolveIds, buildCatalog, feedUrl, nextEvent, filterCalendarIds, filterEvents};
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.SportsCalendar = api;
 })(typeof globalThis !== 'undefined' ? globalThis : this);

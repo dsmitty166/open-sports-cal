@@ -50,6 +50,17 @@ python3 validate.py football/premier-league/2025-26   # validate one folder
 
 CI runs the same script on every PR via `.github/workflows/validate.yml`. All calendar files must pass.
 
+The daily auto-update validates each league right after its script runs. A league that fails is restored to its published files and reported at the end of the run; the other leagues are still committed.
+
+### Teams renamed mid-season
+
+A new team name in a feed creates a new filename, which fails the README sync check until it is handled:
+
+1. Add the new and original slugs to `RENAMED_TEAMS` in `scripts/common.py`. The PWHL updater uses it to keep UIDs stable and to keep writing the original file, so existing subscriptions still refresh; other updaters need the same handling added. The manifest leaves these copies out of the team list.
+2. Update team-name lookups in the updater (e.g. `TEAM_TZ`), or home games fall back to the wrong timezone.
+3. Update the season README: new names in the team table, original filenames listed as renamed.
+4. Add the old and new IDs to `RENAMED_IDS` in `docs/calendar-core.js` so saved calendars and shared links keep the team.
+
 ---
 
 ## Adding a New League or Season — Step-by-Step
@@ -398,10 +409,12 @@ Fetch one schedule per team (32 requests), dedupe by event id (every game appear
 
 ```python
 url = ("https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/"
-       f"{abbr}/schedule?season=2026")
+       f"{abbr}/schedule?season=2026&seasontype=2")
 # Each event: date ("2026-09-10T00:20Z"), week.number, competitions[0]
 # .competitors[] (homeAway + team.displayName), venue.fullName, notes
 ```
+
+Always pass `seasontype=2` to ESPN team schedules (NFL, NCAA, NBA broadcasts). Without it ESPN returns only the current phase, so once the postseason starts regular-season games disappear and teams without a postseason game come back empty.
 
 Team abbreviations: `wsh` for Washington, `jax` for Jacksonville, `lv` for Las Vegas.
 
@@ -520,7 +533,7 @@ The root `README.md` maintains:
 `python scripts/update_ncaa.py` updates all four calendars daily via the existing auto-update workflow. ESPN is a broadcaster source, used as for NFL; it is not an official NCAA API.
 
 Roster: `https://sports.core.api.espn.com/v2/sports/{sport}/leagues/{league}/seasons/{year}/types/2/groups/{group}/teams?limit=1000`.
-Schedule: `https://site.api.espn.com/apis/site/v2/sports/{sport}/{league}/teams/{id}/schedule?season={year}`.
+Schedule: `https://site.api.espn.com/apis/site/v2/sports/{sport}/{league}/teams/{id}/schedule?season={year}&seasontype=2`.
 Basketball league codes: `mens-college-basketball`, `womens-college-basketball`; football: `college-football`. Sport is `basketball` or `football` (output folder `american-football` for football).
 
 Follow the group hierarchy through every level: Sun Belt and SWAC teams have an extra conference-division level. Exclude historical entries outside the requested division and unresolved bracket teams. Include only season type 2 (regular season). Division aggregates include interdivision games; only member teams receive individual files. Iowa (ESPN team ID 2294) must be present in FBS and both basketball outputs.
@@ -534,4 +547,4 @@ Fetch and check all four feeds before replacing calendars; a network error, empt
 
 ### Broadcast metadata
 
-`scripts/broadcasts.py` extracts published US TV and streaming listings from ESPN, excluding radio and non-US feeds. NCAA and NFL use their existing schedule responses; NBA retains fixturedownload.com for schedules and enriches with ESPN per-team feeds. Announced networks are stored in escaped `X-BROADCAST` TEXT and in a `Broadcast:` description line; missing listings use `Broadcast not announced`. Broadcast metadata must never change existing event UIDs, dates, opponents, or venues. `make_vevent(..., broadcast=...)` folds metadata-bearing events at 75 UTF-8 octets, except legacy UID lines which stay unbroken for compatibility with the repository validator. The manifest and browser parser expose the field for both schedule views. Run `python -m unittest discover -s tests -p test_broadcasts.py` as well as the calendar JS tests and `validate.py`. Broadcasts are broadcaster names, not stream URLs or local channel numbers, and availability is regional.
+`scripts/broadcasts.py` extracts published US TV and streaming listings from ESPN, excluding radio and non-US feeds. NCAA and NFL use their existing schedule responses; NBA retains fixturedownload.com for schedules and enriches with ESPN per-team feeds. Announced networks are stored in escaped `X-BROADCAST` TEXT and in a `Broadcast:` description line; missing listings use `Broadcast not announced`. Broadcast metadata must never change existing event UIDs, dates, opponents, or venues. `make_vevent(..., broadcast=...)` folds metadata-bearing events at 75 UTF-8 octets, except legacy UID lines which stay unbroken for compatibility with the repository validator. The manifest and browser parser expose the field for both schedule views. Run `python -m unittest discover -s tests` as well as the calendar JS tests and `validate.py`. Broadcasts are broadcaster names, not stream URLs or local channel numbers, and availability is regional.

@@ -81,3 +81,22 @@ test('teams absent from the latest season are not silently restored from archive
  const catalog=cal.buildCatalog([{path:'basketball/nba/2026-27',name:'NBA',season:'2026-27',teams:[{name:'Current',file:'current.ics'}]}, {path:'basketball/nba/2025-26',name:'NBA',season:'2025-26',teams:[{name:'Former',file:'former.ics'}]}]);
  assert.equal(catalog.some(c=>c.name==='Former'),false);
 });
+
+test('renamed teams resolve from old saved IDs without duplicates or losing unknown teams', () => {
+ assert.deepEqual(cal.resolveIds(['pwhl:pwhl-detroit','pwhl:detroit-clutch','nfl:x']),['pwhl:detroit-clutch','nfl:x']);
+ assert.deepEqual(cal.resolveIds(['iowa-men'],{'iowa-men':'ncaa-men:iowa-hawkeyes'}),['ncaa-men:iowa-hawkeyes']);
+ assert.deepEqual(cal.resolveIds([]),[]);
+});
+
+test('every renamed PWHL team is selectable in the published catalog under its new ID only', () => {
+ global.window={};
+ require('../docs/data.js');
+ const ids=new Set(cal.buildCatalog(global.window.SPORTS_DATA.leagues).map(c=>c.id));
+ delete global.window;
+ for(const old of ['pwhl-detroit','pwhl-hamilton','pwhl-las-vegas','pwhl-san-jose']) {
+  const [id]=cal.resolveIds([`pwhl:${old}`]);
+  assert.notEqual(id,`pwhl:${old}`);
+  assert.ok(ids.has(id),id);
+  assert.ok(!ids.has(`pwhl:${old}`),old);
+ }
+});

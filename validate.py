@@ -245,7 +245,7 @@ def run_checks(all_ics: list[Path], selected: str | None, r: Results):
 
 # ── Main ──────────────────────────────────────────────────────────────────────
 
-ROOT = Path(__file__).parent
+ROOT = Path(__file__).resolve().parent
 
 
 def main():
@@ -265,7 +265,7 @@ def main():
         args = [a for i, a in enumerate(args) if i != idx and i != idx + 1]
 
     # Remaining arg is optional folder path
-    target = Path(args[0]) if args else ROOT
+    target = Path(args[0]).resolve() if args else ROOT
     all_ics = [p for p in target.rglob("*.ics") if ".claude" not in p.parts]
 
     if not all_ics:

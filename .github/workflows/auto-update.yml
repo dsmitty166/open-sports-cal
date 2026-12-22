@@ -24,16 +24,27 @@ jobs:
           failed=""
           for league in nba nhl nfl ncaa mlb pwhl epl la_liga bundesliga serie_a ligue_1 f1; do
             echo "::group::Update $league"
-            if ! python3 "scripts/update_${league}.py"; then
-              echo "::warning::update_${league}.py failed — continuing with other leagues"
+            ok=true
+            python3 "scripts/update_${league}.py" || ok=false
+            if $ok; then
+              # Validate only the season folders this league just changed.
+              for folder in $(git ls-files -mo --exclude-standard -- '*.ics' | xargs -r -n1 dirname | sort -u); do
+                python3 validate.py "$folder" || ok=false
+              done
+            fi
+            if $ok; then
+              git add -A
+            else
+              # Go back to the last good state (the index) so that one league's
+              # failure cannot block the others from being published.
+              git checkout -- .
+              git clean -fdq
+              echo "::warning::$league update failed — keeping its existing calendars"
               failed="$failed $league"
             fi
             echo "::endgroup::"
           done
           echo "FAILED_LEAGUES=$failed" >> "$GITHUB_ENV"
-
-      - name: Validate
-        run: python3 validate.py
 
       - name: Regenerate website manifest
         run: python3 generate_manifest.py
@@ -47,8 +58,13 @@ jobs:
           git commit -m "chore: auto-update schedules [skip ci]"
           git push
 
+      # Changed folders were validated above; this reports problems elsewhere
+      # without holding back good updates.
+      - name: Validate all calendars
+        run: python3 validate.py
+
       - name: Fail if any league update failed
-        if: env.FAILED_LEAGUES != ''
+        if: always() && env.FAILED_LEAGUES != ''
         run: |
           echo "::error::League update script(s) failed:${FAILED_LEAGUES}"
           exit 1

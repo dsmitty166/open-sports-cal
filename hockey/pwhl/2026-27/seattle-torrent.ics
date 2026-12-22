@@ -10,24 +10,24 @@ BEGIN:VEVENT
 UID:pwhl-2026-27-2026-11-29-seattle-torrent-vs-pwhl-san-jose@open-sports-cal
 DTSTART:20261129T200000Z
 DTEND:20261129T230000Z
-SUMMARY:Seattle Torrent @ PWHL San Jose
-DESCRIPTION:PWHL 2026-27\nSeattle Torrent @ PWHL San Jose\nTech CU Arena | San Jose, San Jose, CA
+SUMMARY:Seattle Torrent @ San Jose Sea Lions
+DESCRIPTION:PWHL 2026-27\nSeattle Torrent @ San Jose Sea Lions\nTech CU Arena | San Jose, San Jose, CA
 LOCATION:Tech CU Arena | San Jose, San Jose, CA
 CATEGORIES:Hockey,PWHL,PWHL 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T145023Z
+DTSTAMP:20261222T180823Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
 UID:pwhl-2026-27-2026-11-30-pwhl-san-jose-vs-seattle-torrent@open-sports-cal
 DTSTART:20261130T160000Z
 DTEND:20261130T190000Z
-SUMMARY:PWHL San Jose @ Seattle Torrent
-DESCRIPTION:PWHL 2026-27\nPWHL San Jose @ Seattle Torrent\nTech CU Arena | San Jose, San Jose, CA
+SUMMARY:San Jose Sea Lions @ Seattle Torrent
+DESCRIPTION:PWHL 2026-27\nSan Jose Sea Lions @ Seattle Torrent\nTech CU Arena | San Jose, San Jose, CA
 LOCATION:Tech CU Arena | San Jose, San Jose, CA
 CATEGORIES:Hockey,PWHL,PWHL 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T145023Z
+DTSTAMP:20261222T180823Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -39,19 +39,19 @@ DESCRIPTION:PWHL 2026-27\nSeattle Torrent @ Vancouver Goldeneyes\nPacific Colise
 LOCATION:Pacific Coliseum | Vancouver, Vancouver, BC
 CATEGORIES:Hockey,PWHL,PWHL 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T145023Z
+DTSTAMP:20261222T180823Z
 X-TIMEZONE:America/Vancouver
 END:VEVENT
 BEGIN:VEVENT
 UID:pwhl-2026-27-2026-12-09-seattle-torrent-vs-pwhl-san-jose@open-sports-cal
 DTSTART:20261209T220000Z
 DTEND:20261210T010000Z
-SUMMARY:Seattle Torrent @ PWHL San Jose
-DESCRIPTION:PWHL 2026-27\nSeattle Torrent @ PWHL San Jose\nSAP Center | San Jose, San Jose, CA
+SUMMARY:Seattle Torrent @ San Jose Sea Lions
+DESCRIPTION:PWHL 2026-27\nSeattle Torrent @ San Jose Sea Lions\nSAP Center | San Jose, San Jose, CA
 LOCATION:SAP Center | San Jose, San Jose, CA
 CATEGORIES:Hockey,PWHL,PWHL 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T145023Z
+DTSTAMP:20261222T180823Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -63,19 +63,19 @@ DESCRIPTION:PWHL 2026-27\nSeattle Torrent @ Minnesota Frost\nGrand Casino Arena 
 LOCATION:Grand Casino Arena | St. Paul, St. Paul, MN
 CATEGORIES:Hockey,PWHL,PWHL 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T145023Z
+DTSTAMP:20261222T180823Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
 UID:pwhl-2026-27-2026-12-20-pwhl-las-vegas-vs-seattle-torrent@open-sports-cal
 DTSTART:20261220T190000Z
 DTEND:20261220T220000Z
-SUMMARY:PWHL Las Vegas @ Seattle Torrent
-DESCRIPTION:PWHL 2026-27\nPWHL Las Vegas @ Seattle Torrent\nClimate Pledge Arena | Seattle, Seattle, WA
+SUMMARY:Vegas Vanguards @ Seattle Torrent
+DESCRIPTION:PWHL 2026-27\nVegas Vanguards @ Seattle Torrent\nClimate Pledge Arena | Seattle, Seattle, WA
 LOCATION:Climate Pledge Arena | Seattle, Seattle, WA
 CATEGORIES:Hockey,PWHL,PWHL 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T145023Z
+DTSTAMP:20261222T180823Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -87,7 +87,7 @@ DESCRIPTION:PWHL 2026-27\nBoston Fleet @ Seattle Torrent\nClimate Pledge Arena |
 LOCATION:Climate Pledge Arena | Seattle, Seattle, WA
 CATEGORIES:Hockey,PWHL,PWHL 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T145023Z
+DTSTAMP:20261222T180823Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -99,7 +99,7 @@ DESCRIPTION:PWHL 2026-27\nMinnesota Frost @ Seattle Torrent\nClimate Pledge Aren
 LOCATION:Climate Pledge Arena | Seattle, Seattle, WA
 CATEGORIES:Hockey,PWHL,PWHL 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T145023Z
+DTSTAMP:20261222T180823Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -111,7 +111,7 @@ DESCRIPTION:PWHL 2026-27\nNew York Sirens @ Seattle Torrent\nClimate Pledge Aren
 LOCATION:Climate Pledge Arena | Seattle, Seattle, WA
 CATEGORIES:Hockey,PWHL,PWHL 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T145023Z
+DTSTAMP:20261222T180823Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -123,7 +123,7 @@ DESCRIPTION:PWHL 2026-27\nOttawa Charge @ Seattle Torrent\nClimate Pledge Arena 
 LOCATION:Climate Pledge Arena | Seattle, Seattle, WA
 CATEGORIES:Hockey,PWHL,PWHL 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T145023Z
+DTSTAMP:20261222T180823Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -135,55 +135,55 @@ DESCRIPTION:PWHL 2026-27\nMontréal Victoire @ Seattle Torrent\nClimate Pledge A
 LOCATION:Climate Pledge Arena | Seattle, Seattle, WA
 CATEGORIES:Hockey,PWHL,PWHL 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T145023Z
+DTSTAMP:20261222T180823Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
 UID:pwhl-2026-27-2027-01-14-pwhl-hamilton-vs-seattle-torrent@open-sports-cal
 DTSTART:20270114T220000Z
 DTEND:20270115T010000Z
-SUMMARY:PWHL Hamilton @ Seattle Torrent
-DESCRIPTION:PWHL 2026-27\nPWHL Hamilton @ Seattle Torrent\nClimate Pledge Arena | Seattle, Seattle, WA
+SUMMARY:Hamilton Havoc @ Seattle Torrent
+DESCRIPTION:PWHL 2026-27\nHamilton Havoc @ Seattle Torrent\nClimate Pledge Arena | Seattle, Seattle, WA
 LOCATION:Climate Pledge Arena | Seattle, Seattle, WA
 CATEGORIES:Hockey,PWHL,PWHL 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T145023Z
+DTSTAMP:20261222T180823Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
 UID:pwhl-2026-27-2027-01-16-seattle-torrent-vs-pwhl-las-vegas@open-sports-cal
 DTSTART:20270116T150000Z
 DTEND:20270116T180000Z
-SUMMARY:Seattle Torrent @ PWHL Las Vegas
-DESCRIPTION:PWHL 2026-27\nSeattle Torrent @ PWHL Las Vegas\nTBD
-LOCATION:TBD
+SUMMARY:Seattle Torrent @ Vegas Vanguards
+DESCRIPTION:PWHL 2026-27\nSeattle Torrent @ Vegas Vanguards\nBridgestone Arena | Nashville, Nashville, TN
+LOCATION:Bridgestone Arena | Nashville, Nashville, TN
 CATEGORIES:Hockey,PWHL,PWHL 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T145023Z
+DTSTAMP:20261222T180823Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
 UID:pwhl-2026-27-2027-01-24-seattle-torrent-vs-pwhl-san-jose@open-sports-cal
 DTSTART:20270124T140000Z
 DTEND:20270124T170000Z
-SUMMARY:Seattle Torrent @ PWHL San Jose
-DESCRIPTION:PWHL 2026-27\nSeattle Torrent @ PWHL San Jose\nTBD
-LOCATION:TBD
+SUMMARY:Seattle Torrent @ San Jose Sea Lions
+DESCRIPTION:PWHL 2026-27\nSeattle Torrent @ San Jose Sea Lions\nPPG Paints Arena | Pittsburgh, Pittsburgh, PA
+LOCATION:PPG Paints Arena | Pittsburgh, Pittsburgh, PA
 CATEGORIES:Hockey,PWHL,PWHL 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T145023Z
+DTSTAMP:20261222T180823Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
 UID:pwhl-2026-27-2027-01-28-seattle-torrent-vs-pwhl-hamilton@open-sports-cal
 DTSTART:20270128T190000Z
 DTEND:20270128T220000Z
-SUMMARY:Seattle Torrent @ PWHL Hamilton
-DESCRIPTION:PWHL 2026-27\nSeattle Torrent @ PWHL Hamilton\nTD Coliseum | Hamilton, Hamilton, ON
+SUMMARY:Seattle Torrent @ Hamilton Havoc
+DESCRIPTION:PWHL 2026-27\nSeattle Torrent @ Hamilton Havoc\nTD Coliseum | Hamilton, Hamilton, ON
 LOCATION:TD Coliseum | Hamilton, Hamilton, ON
 CATEGORIES:Hockey,PWHL,PWHL 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T145023Z
+DTSTAMP:20261222T180823Z
 X-TIMEZONE:America/Toronto
 END:VEVENT
 BEGIN:VEVENT
@@ -195,7 +195,7 @@ DESCRIPTION:PWHL 2026-27\nVancouver Goldeneyes @ Seattle Torrent\nClimate Pledge
 LOCATION:Climate Pledge Arena | Seattle, Seattle, WA
 CATEGORIES:Hockey,PWHL,PWHL 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T145023Z
+DTSTAMP:20261222T180823Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -203,35 +203,35 @@ UID:pwhl-2026-27-2027-02-07-seattle-torrent-vs-new-york-sirens@open-sports-cal
 DTSTART:20270207T153000Z
 DTEND:20270207T183000Z
 SUMMARY:Seattle Torrent @ New York Sirens
-DESCRIPTION:PWHL 2026-27\nSeattle Torrent @ New York Sirens\nTBD
-LOCATION:TBD
+DESCRIPTION:PWHL 2026-27\nSeattle Torrent @ New York Sirens\nUBS Arena | Elmont, Elmont, NY
+LOCATION:UBS Arena | Elmont, Elmont, NY
 CATEGORIES:Hockey,PWHL,PWHL 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T145023Z
+DTSTAMP:20261222T180823Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:pwhl-2026-27-2027-02-11-seattle-torrent-vs-pwhl-las-vegas@open-sports-cal
 DTSTART:20270211T220000Z
 DTEND:20270212T010000Z
-SUMMARY:Seattle Torrent @ PWHL Las Vegas
-DESCRIPTION:PWHL 2026-27\nSeattle Torrent @ PWHL Las Vegas\nT-Mobile Arena | Las Vegas, Las Vegas, NV
+SUMMARY:Seattle Torrent @ Vegas Vanguards
+DESCRIPTION:PWHL 2026-27\nSeattle Torrent @ Vegas Vanguards\nT-Mobile Arena | Las Vegas, Las Vegas, NV
 LOCATION:T-Mobile Arena | Las Vegas, Las Vegas, NV
 CATEGORIES:Hockey,PWHL,PWHL 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T145023Z
+DTSTAMP:20261222T180823Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
 UID:pwhl-2026-27-2027-02-13-pwhl-detroit-vs-seattle-torrent@open-sports-cal
 DTSTART:20270213T150000Z
 DTEND:20270213T180000Z
-SUMMARY:PWHL Detroit @ Seattle Torrent
-DESCRIPTION:PWHL 2026-27\nPWHL Detroit @ Seattle Torrent\nClimate Pledge Arena | Seattle, Seattle, WA
+SUMMARY:Detroit Clutch @ Seattle Torrent
+DESCRIPTION:PWHL 2026-27\nDetroit Clutch @ Seattle Torrent\nClimate Pledge Arena | Seattle, Seattle, WA
 LOCATION:Climate Pledge Arena | Seattle, Seattle, WA
 CATEGORIES:Hockey,PWHL,PWHL 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T145023Z
+DTSTAMP:20261222T180823Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -243,7 +243,7 @@ DESCRIPTION:PWHL 2026-27\nSeattle Torrent @ Boston Fleet\nAgganis Arena | Boston
 LOCATION:Agganis Arena | Boston, Boston, MA
 CATEGORIES:Hockey,PWHL,PWHL 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T145023Z
+DTSTAMP:20261222T180823Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -255,7 +255,7 @@ DESCRIPTION:PWHL 2026-27\nSeattle Torrent @ Toronto Sceptres\nCoca-Cola Coliseum
 LOCATION:Coca-Cola Coliseum | Toronto, Toronto, ON
 CATEGORIES:Hockey,PWHL,PWHL 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T145023Z
+DTSTAMP:20261222T180823Z
 X-TIMEZONE:America/Toronto
 END:VEVENT
 BEGIN:VEVENT
@@ -267,19 +267,19 @@ DESCRIPTION:PWHL 2026-27\nSeattle Torrent @ Ottawa Charge\nCanadian Tire Centre 
 LOCATION:Canadian Tire Centre | Ottawa, Ottawa, ON
 CATEGORIES:Hockey,PWHL,PWHL 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T145023Z
+DTSTAMP:20261222T180823Z
 X-TIMEZONE:America/Toronto
 END:VEVENT
 BEGIN:VEVENT
 UID:pwhl-2026-27-2027-02-28-pwhl-las-vegas-vs-seattle-torrent@open-sports-cal
 DTSTART:20270228T190000Z
 DTEND:20270228T220000Z
-SUMMARY:PWHL Las Vegas @ Seattle Torrent
-DESCRIPTION:PWHL 2026-27\nPWHL Las Vegas @ Seattle Torrent\nClimate Pledge Arena | Seattle, Seattle, WA
+SUMMARY:Vegas Vanguards @ Seattle Torrent
+DESCRIPTION:PWHL 2026-27\nVegas Vanguards @ Seattle Torrent\nClimate Pledge Arena | Seattle, Seattle, WA
 LOCATION:Climate Pledge Arena | Seattle, Seattle, WA
 CATEGORIES:Hockey,PWHL,PWHL 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T145023Z
+DTSTAMP:20261222T180823Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -291,19 +291,19 @@ DESCRIPTION:PWHL 2026-27\nSeattle Torrent @ Vancouver Goldeneyes\nPacific Colise
 LOCATION:Pacific Coliseum | Vancouver, Vancouver, BC
 CATEGORIES:Hockey,PWHL,PWHL 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T145023Z
+DTSTAMP:20261222T180823Z
 X-TIMEZONE:America/Vancouver
 END:VEVENT
 BEGIN:VEVENT
 UID:pwhl-2026-27-2027-03-13-pwhl-detroit-vs-seattle-torrent@open-sports-cal
 DTSTART:20270313T150000Z
 DTEND:20270313T180000Z
-SUMMARY:PWHL Detroit @ Seattle Torrent
-DESCRIPTION:PWHL 2026-27\nPWHL Detroit @ Seattle Torrent\nTBD
-LOCATION:TBD
+SUMMARY:Detroit Clutch @ Seattle Torrent
+DESCRIPTION:PWHL 2026-27\nDetroit Clutch @ Seattle Torrent\nAmerant Bank Arena | Sunrise, Sunrise, FL
+LOCATION:Amerant Bank Arena | Sunrise, Sunrise, FL
 CATEGORIES:Hockey,PWHL,PWHL 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T145023Z
+DTSTAMP:20261222T180823Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -315,7 +315,7 @@ DESCRIPTION:PWHL 2026-27\nSeattle Torrent @ Montréal Victoire\nPlace Bell | Lav
 LOCATION:Place Bell | Laval, Laval, QC
 CATEGORIES:Hockey,PWHL,PWHL 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T145023Z
+DTSTAMP:20261222T180823Z
 X-TIMEZONE:America/Toronto
 END:VEVENT
 BEGIN:VEVENT
@@ -327,19 +327,19 @@ DESCRIPTION:PWHL 2026-27\nSeattle Torrent @ Minnesota Frost\nGrand Casino Arena 
 LOCATION:Grand Casino Arena | St. Paul, St. Paul, MN
 CATEGORIES:Hockey,PWHL,PWHL 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T145023Z
+DTSTAMP:20261222T180823Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
 UID:pwhl-2026-27-2027-03-28-seattle-torrent-vs-pwhl-detroit@open-sports-cal
 DTSTART:20270328T140000Z
 DTEND:20270328T170000Z
-SUMMARY:Seattle Torrent @ PWHL Detroit
-DESCRIPTION:PWHL 2026-27\nSeattle Torrent @ PWHL Detroit\nLittle Caesars Arena | Detroit, Detroit, MI
+SUMMARY:Seattle Torrent @ Detroit Clutch
+DESCRIPTION:PWHL 2026-27\nSeattle Torrent @ Detroit Clutch\nLittle Caesars Arena | Detroit, Detroit, MI
 LOCATION:Little Caesars Arena | Detroit, Detroit, MI
 CATEGORIES:Hockey,PWHL,PWHL 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T145023Z
+DTSTAMP:20261222T180823Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -351,7 +351,7 @@ DESCRIPTION:PWHL 2026-27\nToronto Sceptres @ Seattle Torrent\nClimate Pledge Are
 LOCATION:Climate Pledge Arena | Seattle, Seattle, WA
 CATEGORIES:Hockey,PWHL,PWHL 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T145023Z
+DTSTAMP:20261222T180823Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -363,7 +363,7 @@ DESCRIPTION:PWHL 2026-27\nVancouver Goldeneyes @ Seattle Torrent\nClimate Pledge
 LOCATION:Climate Pledge Arena | Seattle, Seattle, WA
 CATEGORIES:Hockey,PWHL,PWHL 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T145023Z
+DTSTAMP:20261222T180823Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -371,23 +371,23 @@ UID:pwhl-2026-27-2027-04-09-minnesota-frost-vs-seattle-torrent@open-sports-cal
 DTSTART:20270409T210000Z
 DTEND:20270410T000000Z
 SUMMARY:Minnesota Frost @ Seattle Torrent
-DESCRIPTION:PWHL 2026-27\nMinnesota Frost @ Seattle Torrent\nTBD
-LOCATION:TBD
+DESCRIPTION:PWHL 2026-27\nMinnesota Frost @ Seattle Torrent\nBall Arena | Denver, Denver, CO
+LOCATION:Ball Arena | Denver, Denver, CO
 CATEGORIES:Hockey,PWHL,PWHL 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T145023Z
+DTSTAMP:20261222T180823Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
 UID:pwhl-2026-27-2027-04-17-pwhl-san-jose-vs-seattle-torrent@open-sports-cal
 DTSTART:20270417T000000Z
 DTEND:20270417T030000Z
-SUMMARY:PWHL San Jose @ Seattle Torrent
-DESCRIPTION:PWHL 2026-27\nPWHL San Jose @ Seattle Torrent\nClimate Pledge Arena | Seattle, Seattle, WA
+SUMMARY:San Jose Sea Lions @ Seattle Torrent
+DESCRIPTION:PWHL 2026-27\nSan Jose Sea Lions @ Seattle Torrent\nClimate Pledge Arena | Seattle, Seattle, WA
 LOCATION:Climate Pledge Arena | Seattle, Seattle, WA
 CATEGORIES:Hockey,PWHL,PWHL 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T145023Z
+DTSTAMP:20261222T180823Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 END:VCALENDAR
