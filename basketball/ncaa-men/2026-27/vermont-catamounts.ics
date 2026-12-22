@@ -16,7 +16,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nVermont Catamounts @ Iona Gaels\
 LOCATION:Hynes Athletics Center\, New Rochelle\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -30,7 +30,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nVermont Catamounts @ Fairfield S
 LOCATION:Leo D. Mahoney Arena\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -44,7 +44,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nQuinnipiac Bobcats @ Vermont Cat
 LOCATION:Patrick Gymnasium\, Burlington\, VT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -59,7 +59,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPlattsburgh Cardinals @ Vermont
 LOCATION:Patrick Gymnasium\, Burlington\, VT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -74,7 +74,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nVermont Catamounts @ Yale Bulldo
 LOCATION:John J. Lee Amphitheater\, New Haven\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -88,7 +88,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBrown Bears @ Vermont Catamounts
 LOCATION:Patrick Gymnasium\, Burlington\, VT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -102,7 +102,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nVermont Catamounts @ Siena Saint
 LOCATION:MVP Arena\, Albany\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -110,15 +110,16 @@ BEGIN:VEVENT
 UID:ncaa-men-401924810@open-sports-cal
 DTSTART:20261127T180000Z
 DTEND:20261127T210000Z
-SUMMARY:Vermont Catamounts @ Merrimack Warriors
-DESCRIPTION:NCAA Men's Basketball 2026-27\nVermont Catamounts @ Merrimack W
- arriors\nDavid S. Mack Sports and Exhibition Complex\, Hempstead\, NY\nNeu
- tral site\nBroadcast: Broadcast not announced
+SUMMARY:Merrimack Warriors @ Vermont Catamounts
+DESCRIPTION:NCAA Men's Basketball 2026-27\nMerrimack Warriors @ Vermont Cat
+ amounts\nDavid S. Mack Sports and Exhibition Complex\, Hempstead\, NY\nNeu
+ tral site\nBroadcast: FloSports (streaming)
 LOCATION:David S. Mack Sports and Exhibition Complex\, Hempstead\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920775@open-sports-cal
@@ -127,12 +128,13 @@ DTEND:20261128T210000Z
 SUMMARY:Vermont Catamounts @ Colgate Raiders
 DESCRIPTION:NCAA Men's Basketball 2026-27\nVermont Catamounts @ Colgate Rai
  ders\nDavid S. Mack Sports and Exhibition Complex\, Hempstead\, NY\nNeutra
- l site\nBroadcast: Broadcast not announced
+ l site\nBroadcast: FloSports (streaming)
 LOCATION:David S. Mack Sports and Exhibition Complex\, Hempstead\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924823@open-sports-cal
@@ -141,12 +143,13 @@ DTEND:20261129T223000Z
 SUMMARY:Vermont Catamounts @ Hofstra Pride
 DESCRIPTION:NCAA Men's Basketball 2026-27\nVermont Catamounts @ Hofstra Pri
  de\nDavid S. Mack Sports and Exhibition Complex\, Hempstead\, NY\nBroadcas
- t: Broadcast not announced
+ t: FloSports (streaming)
 LOCATION:David S. Mack Sports and Exhibition Complex\, Hempstead\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920696@open-sports-cal
@@ -154,13 +157,13 @@ DTSTART:20261203T230000Z
 DTEND:20261204T020000Z
 SUMMARY:Princeton Tigers @ Vermont Catamounts
 DESCRIPTION:NCAA Men's Basketball 2026-27\nPrinceton Tigers @ Vermont Catam
- ounts\nPatrick Gymnasium\, Burlington\, VT\nBroadcast: Broadcast not annou
- nced
+ ounts\nPatrick Gymnasium\, Burlington\, VT\nBroadcast: ESPN+ (streaming)
 LOCATION:Patrick Gymnasium\, Burlington\, VT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401906776@open-sports-cal
@@ -168,14 +171,13 @@ DTSTART:20261206T170000Z
 DTEND:20261206T200000Z
 SUMMARY:Vermont Catamounts @ Florida Gators
 DESCRIPTION:NCAA Men's Basketball 2026-27\nVermont Catamounts @ Florida Gat
- ors\nStephen C. O'Connell Center\, Gainesville\, FL\nBroadcast: SEC Networ
- k / SECN+ (streaming)
-LOCATION:Stephen C. O'Connell Center\, Gainesville\, FL
+ ors\nTower Hill Arena\, Gainesville\, FL\nBroadcast: SEC Network
+LOCATION:Tower Hill Arena\, Gainesville\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:SEC Network / SECN+ (streaming)
+X-BROADCAST:SEC Network
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920697@open-sports-cal
@@ -183,13 +185,13 @@ DTSTART:20261211T000000Z
 DTEND:20261211T030000Z
 SUMMARY:Vermont Catamounts @ Merrimack Warriors
 DESCRIPTION:NCAA Men's Basketball 2026-27\nVermont Catamounts @ Merrimack W
- arriors\nLawler Arena\, North Andover\, MA\nBroadcast: Broadcast not annou
- nced
+ arriors\nLawler Arena\, North Andover\, MA\nBroadcast: ESPN+ (streaming)
 LOCATION:Lawler Arena\, North Andover\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920698@open-sports-cal
@@ -202,7 +204,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNortheastern Huskies @ Vermont C
 LOCATION:Patrick Gymnasium\, Burlington\, VT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -217,7 +219,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nVermont Catamounts @ Robert Morr
 LOCATION:UPMC Events Center\, Moon Township\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -227,13 +229,14 @@ DTSTART:20261230T000000Z
 DTEND:20261230T030000Z
 SUMMARY:Western New England Golden Bears @ Vermont Catamounts
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern New England Golden Bears
-  @ Vermont Catamounts\nPatrick Gymnasium\, Burlington\, VT\nBroadcast: Bro
- adcast not announced
+  @ Vermont Catamounts\nPatrick Gymnasium\, Burlington\, VT\nBroadcast: ESP
+ N+ (streaming)
 LOCATION:Patrick Gymnasium\, Burlington\, VT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401913272@open-sports-cal
@@ -241,13 +244,14 @@ DTSTART:20270102T190000Z
 DTEND:20270102T220000Z
 SUMMARY:Vermont Catamounts @ Binghamton Bearcats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nVermont Catamounts @ Binghamton 
- Bearcats\nEvents Center (Binghamton)\, Binghamton\, NY\nBroadcast: Broadca
- st not announced
+ Bearcats\nEvents Center (Binghamton)\, Binghamton\, NY\nBroadcast: ESPN+ (
+ streaming)
 LOCATION:Events Center (Binghamton)\, Binghamton\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401913278@open-sports-cal
@@ -255,13 +259,14 @@ DTSTART:20270108T000000Z
 DTEND:20270108T030000Z
 SUMMARY:UMass Lowell River Hawks @ Vermont Catamounts
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUMass Lowell River Hawks @ Vermo
- nt Catamounts\nPatrick Gymnasium\, Burlington\, VT\nBroadcast: Broadcast n
- ot announced
+ nt Catamounts\nPatrick Gymnasium\, Burlington\, VT\nBroadcast: ESPN+ (stre
+ aming)
 LOCATION:Patrick Gymnasium\, Burlington\, VT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401913284@open-sports-cal
@@ -269,13 +274,14 @@ DTSTART:20270114T230000Z
 DTEND:20270115T020000Z
 SUMMARY:Vermont Catamounts @ New Hampshire Wildcats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nVermont Catamounts @ New Hampshi
- re Wildcats\nLundholm Gymnasium\, Durham\, NH\nBroadcast: Broadcast not an
- nounced
+ re Wildcats\nLundholm Gymnasium\, Durham\, NH\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:Lundholm Gymnasium\, Durham\, NH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401913290@open-sports-cal
@@ -283,13 +289,13 @@ DTSTART:20270118T190000Z
 DTEND:20270118T220000Z
 SUMMARY:Bryant Bulldogs @ Vermont Catamounts
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBryant Bulldogs @ Vermont Catamo
- unts\nPatrick Gymnasium\, Burlington\, VT\nBroadcast: Broadcast not announ
- ced
+ unts\nPatrick Gymnasium\, Burlington\, VT\nBroadcast: ESPN+ (streaming)
 LOCATION:Patrick Gymnasium\, Burlington\, VT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401913293@open-sports-cal
@@ -297,13 +303,14 @@ DTSTART:20270121T230000Z
 DTEND:20270122T020000Z
 SUMMARY:Vermont Catamounts @ UMBC Retrievers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nVermont Catamounts @ UMBC Retrie
- vers\nChesapeake Employers Insurance Arena\, Baltimore\, MD\nBroadcast: Br
- oadcast not announced
+ vers\nChesapeake Employers Insurance Arena\, Baltimore\, MD\nBroadcast: ES
+ PN+ (streaming)
 LOCATION:Chesapeake Employers Insurance Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401913297@open-sports-cal
@@ -312,12 +319,13 @@ DTEND:20270124T000000Z
 SUMMARY:Vermont Catamounts @ NJIT Highlanders
 DESCRIPTION:NCAA Men's Basketball 2026-27\nVermont Catamounts @ NJIT Highla
  nders\nJoel & Diane Bloom Wellness and Events Center\, Newark\, NJ\nBroadc
- ast: Broadcast not announced
+ ast: ESPN+ (streaming)
 LOCATION:Joel & Diane Bloom Wellness and Events Center\, Newark\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401913299@open-sports-cal
@@ -326,12 +334,13 @@ DTEND:20270129T020000Z
 SUMMARY:Vermont Catamounts @ Maine Black Bears
 DESCRIPTION:NCAA Men's Basketball 2026-27\nVermont Catamounts @ Maine Black
   Bears\nSkip Chappelle Court in Memorial Gymnasium\, Orono\, ME\nBroadcast
- : Broadcast not announced
+ : ESPN+ (streaming)
 LOCATION:Skip Chappelle Court in Memorial Gymnasium\, Orono\, ME
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401913306@open-sports-cal
@@ -344,7 +353,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUAlbany Great Danes @ Vermont Ca
 LOCATION:Patrick Gymnasium\, Burlington\, VT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -358,7 +367,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Hampshire Wildcats @ Vermont
 LOCATION:Patrick Gymnasium\, Burlington\, VT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -372,7 +381,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nVermont Catamounts @ Bryant Bull
 LOCATION:Chace Athletic Center\, Smithfield\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -386,7 +395,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBinghamton Bearcats @ Vermont Ca
 LOCATION:Patrick Gymnasium\, Burlington\, VT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -400,7 +409,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nVermont Catamounts @ UAlbany Gre
 LOCATION:Broadview Center\, Albany\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -414,7 +423,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUMBC Retrievers @ Vermont Catamo
 LOCATION:Patrick Gymnasium\, Burlington\, VT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -428,7 +437,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNJIT Highlanders @ Vermont Catam
 LOCATION:Patrick Gymnasium\, Burlington\, VT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -442,7 +451,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nVermont Catamounts @ UMass Lowel
 LOCATION:Kennedy Family Athletic Complex\, Lowell\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -456,7 +465,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMaine Black Bears @ Vermont Cata
 LOCATION:Patrick Gymnasium\, Burlington\, VT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

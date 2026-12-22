@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Hampshire Wildcats @ Brown B
 LOCATION:Pizzitola Sports Center\, Providence\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBoston University Terriers @ Bro
 LOCATION:Pizzitola Sports Center\, Providence\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -46,7 +46,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBrown Bears @ Lehigh Mountain Ha
 LOCATION:Stabler Arena\, Bethlehem\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -61,7 +61,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCanisius Golden Griffins @ Brown
 LOCATION:Pizzitola Sports Center\, Providence\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -75,7 +75,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBrown Bears @ Siena Saints\nMVP
 LOCATION:MVP Arena\, Albany\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -89,7 +89,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBrown Bears @ Holy Cross Crusade
 LOCATION:Hart Center Arena\, Worcester\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -103,7 +103,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBrown Bears @ Vermont Catamounts
 LOCATION:Patrick Gymnasium\, Burlington\, VT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -118,7 +118,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nJohnson & Wales Griffins @ Brown
 LOCATION:Pizzitola Sports Center\, Providence\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -128,12 +128,13 @@ DTSTART:20261128T200000Z
 DTEND:20261128T230000Z
 SUMMARY:Brown Bears @ Air Force Falcons
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBrown Bears @ Air Force Falcons\
- nClune Arena\, Colorado Springs\, CO\nBroadcast: Broadcast not announced
+ nClune Arena\, Colorado Springs\, CO\nBroadcast: MW+ (streaming)
 LOCATION:Clune Arena\, Colorado Springs\, CO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911313@open-sports-cal
@@ -145,7 +146,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBrown Bears @ Rhode Island Rams\
 LOCATION:Thomas M. Ryan Center\, Kingston\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -159,7 +160,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBrown Bears @ Bryant Bulldogs\nC
 LOCATION:Chace Athletic Center\, Smithfield\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -167,15 +168,16 @@ BEGIN:VEVENT
 UID:ncaa-men-401911315@open-sports-cal
 DTSTART:20261206T203000Z
 DTEND:20261206T233000Z
-SUMMARY:Central Connecticut Blue Devils @ Brown Bears
-DESCRIPTION:NCAA Men's Basketball 2026-27\nCentral Connecticut Blue Devils 
- @ Brown Bears\nMassMutual Center\, Springfield\, MA\nNeutral site\nBroadca
- st: Broadcast not announced
+SUMMARY:Brown Bears @ Central Connecticut Blue Devils
+DESCRIPTION:NCAA Men's Basketball 2026-27\nBrown Bears @ Central Connecticu
+ t Blue Devils\nMassMutual Center\, Springfield\, MA\nNeutral site\nBroadca
+ st: ESPN+ (streaming)
 LOCATION:MassMutual Center\, Springfield\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911316@open-sports-cal
@@ -188,7 +190,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWheaton (MA) WHEATON (MA) @ Brow
 LOCATION:Pizzitola Sports Center\, Providence\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -203,7 +205,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStony Brook Seawolves @ Brown Be
 LOCATION:Pizzitola Sports Center\, Providence\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -217,7 +219,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMaine Black Bears @ Brown Bears\
 LOCATION:Pizzitola Sports Center\, Providence\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -227,12 +229,13 @@ DTSTART:20270105T000000Z
 DTEND:20270105T030000Z
 SUMMARY:Brown Bears @ Yale Bulldogs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBrown Bears @ Yale Bulldogs\nJoh
- n J. Lee Amphitheater\, New Haven\, CT\nBroadcast: Broadcast not announced
+ n J. Lee Amphitheater\, New Haven\, CT\nBroadcast: ESPN+ (streaming)
 LOCATION:John J. Lee Amphitheater\, New Haven\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911320@open-sports-cal
@@ -240,13 +243,14 @@ DTSTART:20270109T000000Z
 DTEND:20270109T030000Z
 SUMMARY:Pennsylvania Quakers @ Brown Bears
 DESCRIPTION:NCAA Men's Basketball 2026-27\nPennsylvania Quakers @ Brown Bea
- rs\nPizzitola Sports Center\, Providence\, RI\nBroadcast: Broadcast not an
- nounced
+ rs\nPizzitola Sports Center\, Providence\, RI\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:Pizzitola Sports Center\, Providence\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911321@open-sports-cal
@@ -258,7 +262,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBrown Bears @ Cornell Big Red\nN
 LOCATION:Newman Arena\, Ithaca\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -268,12 +272,13 @@ DTSTART:20270118T190000Z
 DTEND:20270118T220000Z
 SUMMARY:Brown Bears @ Columbia Lions
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBrown Bears @ Columbia Lions\nLe
- vien Gymnasium\, New York\, NY\nBroadcast: Broadcast not announced
+ vien Gymnasium\, New York\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Levien Gymnasium\, New York\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911323@open-sports-cal
@@ -281,13 +286,13 @@ DTSTART:20270123T190000Z
 DTEND:20270123T220000Z
 SUMMARY:Princeton Tigers @ Brown Bears
 DESCRIPTION:NCAA Men's Basketball 2026-27\nPrinceton Tigers @ Brown Bears\n
- Pizzitola Sports Center\, Providence\, RI\nBroadcast: Broadcast not announ
- ced
+ Pizzitola Sports Center\, Providence\, RI\nBroadcast: ESPN+ (streaming)
 LOCATION:Pizzitola Sports Center\, Providence\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911324@open-sports-cal
@@ -295,12 +300,13 @@ DTSTART:20270130T000000Z
 DTEND:20270130T030000Z
 SUMMARY:Brown Bears @ Dartmouth Big Green
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBrown Bears @ Dartmouth Big Gree
- n\nLeede Arena\, Hanover\, NH\nBroadcast: Broadcast not announced
+ n\nLeede Arena\, Hanover\, NH\nBroadcast: ESPN+ (streaming)
 LOCATION:Leede Arena\, Hanover\, NH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911325@open-sports-cal
@@ -308,12 +314,13 @@ DTSTART:20270130T230000Z
 DTEND:20270131T020000Z
 SUMMARY:Brown Bears @ Harvard Crimson
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBrown Bears @ Harvard Crimson\nL
- avietes Pavilion\, Cambridge\, MA\nBroadcast: Broadcast not announced
+ avietes Pavilion\, Cambridge\, MA\nBroadcast: ESPN+ (streaming)
 LOCATION:Lavietes Pavilion\, Cambridge\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911326@open-sports-cal
@@ -325,7 +332,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nYale Bulldogs @ Brown Bears\nPiz
 LOCATION:Pizzitola Sports Center\, Providence\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -339,7 +346,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDartmouth Big Green @ Brown Bear
 LOCATION:Pizzitola Sports Center\, Providence\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -353,7 +360,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHarvard Crimson @ Brown Bears\nP
 LOCATION:Pizzitola Sports Center\, Providence\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -366,7 +373,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBrown Bears @ Princeton Tigers\n
 LOCATION:Jadwin Gymnasium\, Princeton\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -379,7 +386,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCornell Big Red @ Brown Bears\nP
 LOCATION:Pizzitola Sports Center\, Providence\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -394,7 +401,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nColumbia Lions @ Brown Bears\nPi
 LOCATION:Pizzitola Sports Center\, Providence\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -407,7 +414,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBrown Bears @ Pennsylvania Quake
 LOCATION:The Palestra\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

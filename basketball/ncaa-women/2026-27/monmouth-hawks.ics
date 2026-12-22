@@ -18,7 +18,7 @@ LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -33,7 +33,7 @@ LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FloSports (streaming)
 END:VEVENT
@@ -49,7 +49,7 @@ LOCATION:Jersey Mike’s Arena\, Piscataway\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:B1G+ (streaming)
 END:VEVENT
@@ -65,24 +65,25 @@ LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401916100@open-sports-cal
-DTSTART:20261117T230000Z
-DTEND:20261118T020000Z
+DTSTART:20261118T000000Z
+DTEND:20261118T030000Z
 SUMMARY:Marist Red Foxes @ Monmouth Hawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMarist Red Foxes @ Monmouth Ha
  wks\nHackensack Meridian Athletic Center\, West Long Branch\, NJ\nBroadcas
- t: Broadcast not announced
+ t: FloSports (streaming)
 LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919627@open-sports-cal
@@ -96,7 +97,7 @@ LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -105,29 +106,30 @@ DTSTART:20261125T000000Z
 DTEND:20261125T030000Z
 SUMMARY:Monmouth Hawks @ Maryland Terrapins
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMonmouth Hawks @ Maryland Terr
- apins\nXFINITY Center\, College Park\, MD\nBroadcast: Broadcast not announ
- ced
+ apins\nXFINITY Center\, College Park\, MD\nBroadcast: B1G+ (streaming)
 LOCATION:XFINITY Center\, College Park\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919899@open-sports-cal
-DTSTART:20261128T180000Z
-DTEND:20261128T210000Z
+DTSTART:20261129T180000Z
+DTEND:20261129T210000Z
 SUMMARY:Fairleigh Dickinson Knights @ Monmouth Hawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nFairleigh Dickinson Knights @ 
  Monmouth Hawks\nHackensack Meridian Athletic Center\, West Long Branch\, N
- J\nBroadcast: Broadcast not announced
+ J\nBroadcast: FloSports (streaming)
 LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913792@open-sports-cal
@@ -141,7 +143,7 @@ LOCATION:Joel & Diane Bloom Wellness and Events Center\, Newark\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -156,7 +158,7 @@ LOCATION:Burr Gymnasium\, Washington\, DC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -165,14 +167,15 @@ DTSTART:20261211T230000Z
 DTEND:20261212T020000Z
 SUMMARY:Monmouth Hawks @ Coppin State Eagles
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMonmouth Hawks @ Coppin State 
- Eagles\nPhysical Education Complex\, Baltimore\, MD\nBroadcast: Broadcast 
- not announced
+ Eagles\nPhysical Education Complex\, Baltimore\, MD\nBroadcast: MEAC Netwo
+ rk (streaming)
 LOCATION:Physical Education Complex\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:MEAC Network (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927944@open-sports-cal
@@ -181,13 +184,14 @@ DTEND:20261215T193000Z
 SUMMARY:Georgian Court Lions @ Monmouth Hawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nGeorgian Court Lions @ Monmout
  h Hawks\nHackensack Meridian Athletic Center\, West Long Branch\, NJ\nBroa
- dcast: Broadcast not announced
+ dcast: FloSports (streaming)
 LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401914498@open-sports-cal
@@ -196,13 +200,14 @@ DTEND:20261220T210000Z
 SUMMARY:Cornell Big Red @ Monmouth Hawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCornell Big Red @ Monmouth Haw
  ks\nHackensack Meridian Athletic Center\, West Long Branch\, NJ\nBroadcast
- : Broadcast not announced
+ : FloSports (streaming)
 LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927945@open-sports-cal
@@ -211,13 +216,14 @@ DTEND:20261229T010000Z
 SUMMARY:Cheyney (PA) Wolves @ Monmouth Hawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCheyney (PA) Wolves @ Monmouth
   Hawks\nHackensack Meridian Athletic Center\, West Long Branch\, NJ\nBroad
- cast: Broadcast not announced
+ cast: FloSports (streaming)
 LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401903581@open-sports-cal
@@ -225,14 +231,15 @@ DTSTART:20270101T230000Z
 DTEND:20270102T020000Z
 SUMMARY:Monmouth Hawks @ UNC Wilmington Seahawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMonmouth Hawks @ UNC Wilmingto
- n Seahawks\nTrask Coliseum\, Wilmington\, NC\nBroadcast: Broadcast not ann
- ounced
+ n Seahawks\nTrask Coliseum\, Wilmington\, NC\nBroadcast: FloSports (stream
+ ing)
 LOCATION:Trask Coliseum\, Wilmington\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401903585@open-sports-cal
@@ -240,13 +247,14 @@ DTSTART:20270103T180000Z
 DTEND:20270103T210000Z
 SUMMARY:Monmouth Hawks @ Charleston Cougars
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMonmouth Hawks @ Charleston Co
- ugars\nTD Arena\, Charleston\, SC\nBroadcast: Broadcast not announced
+ ugars\nTD Arena\, Charleston\, SC\nBroadcast: FloSports (streaming)
 LOCATION:TD Arena\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401903593@open-sports-cal
@@ -260,7 +268,7 @@ LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -275,7 +283,7 @@ LOCATION:David S. Mack Sports and Exhibition Complex\, Hempstead\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -290,7 +298,7 @@ LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -305,7 +313,7 @@ LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -320,7 +328,7 @@ LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -329,13 +337,13 @@ DTSTART:20270130T000000Z
 DTEND:20270130T030000Z
 SUMMARY:Monmouth Hawks @ North Carolina A&T Aggies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMonmouth Hawks @ North Carolin
- a A&T Aggies\nCorbett Sports Center\, Greensboro\, NC\nBroadcast: Broadcas
- t not announced
-LOCATION:Corbett Sports Center\, Greensboro\, NC
+ a A&T Aggies\nEllis Corbett Sports Center\, Greensboro\, NC\nBroadcast: Br
+ oadcast not announced
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -350,7 +358,7 @@ LOCATION:John W. Pope Jr. Convocation Center\, Buies Creek\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -365,7 +373,7 @@ LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -380,7 +388,7 @@ LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -395,7 +403,7 @@ LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -410,7 +418,7 @@ LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -424,7 +432,7 @@ LOCATION:SECU Arena\, Towson\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -439,7 +447,7 @@ LOCATION:Stony Brook Arena\, Stony Brook\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -454,7 +462,7 @@ LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -469,7 +477,7 @@ LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -483,7 +491,7 @@ LOCATION:Cabot Center\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

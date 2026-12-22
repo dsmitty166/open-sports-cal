@@ -18,7 +18,7 @@ LOCATION:Petersen Events Center\, Pittsburgh\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -34,7 +34,7 @@ LOCATION:McDonough Arena\, Washington\, DC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -50,7 +50,7 @@ LOCATION:Watsco Center\, Coral Gables\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -66,24 +66,25 @@ LOCATION:Yanitelli Center\, Jersey City\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919450@open-sports-cal
-DTSTART:20261121T190000Z
-DTEND:20261121T220000Z
+DTSTART:20261121T180000Z
+DTEND:20261121T210000Z
 SUMMARY:Saint Peter's Peacocks @ Long Island University Sharks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSaint Peter's Peacocks @ Long 
  Island University Sharks\nBrooklyn Athletic Center\, Brooklyn\, NY\nBroadc
- ast: Broadcast not announced
+ ast: NEC Front Row
 LOCATION:Brooklyn Athletic Center\, Brooklyn\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:NEC Front Row
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919451@open-sports-cal
@@ -92,13 +93,14 @@ DTEND:20261124T030000Z
 SUMMARY:Saint Peter's Peacocks @ Fairleigh Dickinson Knights
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSaint Peter's Peacocks @ Fairl
  eigh Dickinson Knights\nBogota Savings Bank Center\, Hackensack\, NJ\nBroa
- dcast: Broadcast not announced
+ dcast: NEC Front Row
 LOCATION:Bogota Savings Bank Center\, Hackensack\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:NEC Front Row
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913791@open-sports-cal
@@ -112,7 +114,7 @@ LOCATION:Yanitelli Center\, Jersey City\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -122,14 +124,15 @@ DTSTART:20261203T000000Z
 DTEND:20261203T030000Z
 SUMMARY:Saint Peter's Peacocks @ Rutgers Scarlet Knights
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSaint Peter's Peacocks @ Rutge
- rs Scarlet Knights\nJersey Mike’s Arena\, Piscataway\, NJ\nBroadcast: Br
- oadcast not announced
+ rs Scarlet Knights\nJersey Mike’s Arena\, Piscataway\, NJ\nBroadcast: B1
+ G+ (streaming)
 LOCATION:Jersey Mike’s Arena\, Piscataway\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401917191@open-sports-cal
@@ -143,7 +146,7 @@ LOCATION:John J. Lee Amphitheater\, New Haven\, CT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -159,7 +162,7 @@ LOCATION:Yanitelli Center\, Jersey City\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -175,14 +178,14 @@ LOCATION:William H. Pitt Center\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401915698@open-sports-cal
-DTSTART:20261229T190000Z
-DTEND:20261229T220000Z
+DTSTART:20261229T230000Z
+DTEND:20261230T020000Z
 SUMMARY:Manhattan Jaspers @ Saint Peter's Peacocks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nManhattan Jaspers @ Saint Pete
  r's Peacocks\nYanitelli Center\, Jersey City\, NJ\nBroadcast: ESPN+ (strea
@@ -191,7 +194,7 @@ LOCATION:Yanitelli Center\, Jersey City\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -201,14 +204,15 @@ DTSTART:20270101T230000Z
 DTEND:20270102T020000Z
 SUMMARY:Quinnipiac Bobcats @ Saint Peter's Peacocks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nQuinnipiac Bobcats @ Saint Pet
- er's Peacocks\nYanitelli Center\, Jersey City\, NJ\nBroadcast: Broadcast n
- ot announced
+ er's Peacocks\nYanitelli Center\, Jersey City\, NJ\nBroadcast: ESPN+ (stre
+ aming)
 LOCATION:Yanitelli Center\, Jersey City\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919433@open-sports-cal
@@ -216,14 +220,15 @@ DTSTART:20270103T190000Z
 DTEND:20270103T220000Z
 SUMMARY:Saint Peter's Peacocks @ Rider Broncs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSaint Peter's Peacocks @ Rider
-  Broncs\nAlumni Gymnasium (Rider)\, Lawrenceville\, NJ\nBroadcast: Broadca
- st not announced
-LOCATION:Alumni Gymnasium (Rider)\, Lawrenceville\, NJ
+  Broncs\nCanastra Hammer Arena\, Lawrenceville\, NJ\nBroadcast: ESPN+ (str
+ eaming)
+LOCATION:Canastra Hammer Arena\, Lawrenceville\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401915606@open-sports-cal
@@ -231,14 +236,15 @@ DTSTART:20270107T230000Z
 DTEND:20270108T020000Z
 SUMMARY:Canisius Golden Griffins @ Saint Peter's Peacocks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCanisius Golden Griffins @ Sai
- nt Peter's Peacocks\nYanitelli Center\, Jersey City\, NJ\nBroadcast: Broad
- cast not announced
+ nt Peter's Peacocks\nYanitelli Center\, Jersey City\, NJ\nBroadcast: ESPN+
+  (streaming)
 LOCATION:Yanitelli Center\, Jersey City\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401916202@open-sports-cal
@@ -246,14 +252,15 @@ DTSTART:20270109T190000Z
 DTEND:20270109T220000Z
 SUMMARY:Niagara Purple Eagles @ Saint Peter's Peacocks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nNiagara Purple Eagles @ Saint 
- Peter's Peacocks\nYanitelli Center\, Jersey City\, NJ\nBroadcast: Broadcas
- t not announced
+ Peter's Peacocks\nYanitelli Center\, Jersey City\, NJ\nBroadcast: ESPN+ (s
+ treaming)
 LOCATION:Yanitelli Center\, Jersey City\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919453@open-sports-cal
@@ -261,14 +268,15 @@ DTSTART:20270114T000000Z
 DTEND:20270114T030000Z
 SUMMARY:Saint Peter's Peacocks @ Merrimack Warriors
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSaint Peter's Peacocks @ Merri
- mack Warriors\nHammel Court\, North Andover\, MA\nBroadcast: Broadcast not
-  announced
-LOCATION:Hammel Court\, North Andover\, MA
+ mack Warriors\nLawler Arena\, North Andover\, MA\nBroadcast: ESPN+ (stream
+ ing)
+LOCATION:Lawler Arena\, North Andover\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919454@open-sports-cal
@@ -276,13 +284,14 @@ DTSTART:20270116T190000Z
 DTEND:20270116T220000Z
 SUMMARY:Saint Peter's Peacocks @ Siena Saints
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSaint Peter's Peacocks @ Siena
-  Saints\nUHY Center\, Loudonville\, NY\nBroadcast: Broadcast not announced
+  Saints\nUHY Center\, Loudonville\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:UHY Center\, Loudonville\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401916175@open-sports-cal
@@ -291,13 +300,14 @@ DTEND:20270119T020000Z
 SUMMARY:Mount St. Mary's Mountaineers @ Saint Peter's Peacocks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMount St. Mary's Mountaineers 
  @ Saint Peter's Peacocks\nYanitelli Center\, Jersey City\, NJ\nBroadcast: 
- Broadcast not announced
+ ESPN+ (streaming)
 LOCATION:Yanitelli Center\, Jersey City\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919434@open-sports-cal
@@ -305,14 +315,14 @@ DTSTART:20270123T190000Z
 DTEND:20270123T220000Z
 SUMMARY:Rider Broncs @ Saint Peter's Peacocks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nRider Broncs @ Saint Peter's P
- eacocks\nYanitelli Center\, Jersey City\, NJ\nBroadcast: Broadcast not ann
- ounced
+ eacocks\nYanitelli Center\, Jersey City\, NJ\nBroadcast: ESPN+ (streaming)
 LOCATION:Yanitelli Center\, Jersey City\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401915632@open-sports-cal
@@ -320,14 +330,15 @@ DTSTART:20270128T160000Z
 DTEND:20270128T190000Z
 SUMMARY:Saint Peter's Peacocks @ Canisius Golden Griffins
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSaint Peter's Peacocks @ Canis
- ius Golden Griffins\nKoessler Athletic Center\, Buffalo\, NY\nBroadcast: B
- roadcast not announced
+ ius Golden Griffins\nKoessler Athletic Center\, Buffalo\, NY\nBroadcast: E
+ SPN+ (streaming)
 LOCATION:Koessler Athletic Center\, Buffalo\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401916206@open-sports-cal
@@ -335,14 +346,15 @@ DTSTART:20270130T180000Z
 DTEND:20270130T210000Z
 SUMMARY:Saint Peter's Peacocks @ Niagara Purple Eagles
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSaint Peter's Peacocks @ Niaga
- ra Purple Eagles\nGallagher Center\, Niagara Falls\, NY\nBroadcast: Broadc
- ast not announced
+ ra Purple Eagles\nGallagher Center\, Niagara Falls\, NY\nBroadcast: ESPN+ 
+ (streaming)
 LOCATION:Gallagher Center\, Niagara Falls\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919455@open-sports-cal
@@ -356,7 +368,7 @@ LOCATION:Yanitelli Center\, Jersey City\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -371,7 +383,7 @@ LOCATION:Yanitelli Center\, Jersey City\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -386,7 +398,7 @@ LOCATION:Hynes Athletics Center\, New Rochelle\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -401,7 +413,7 @@ LOCATION:McCann Arena\, Poughkeepsie\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -416,7 +428,7 @@ LOCATION:Yanitelli Center\, Jersey City\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -431,7 +443,7 @@ LOCATION:Draddy Gymnasium\, Riverdale\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -446,7 +458,7 @@ LOCATION:M&T Bank Arena\, Hamden\, CT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -461,7 +473,7 @@ LOCATION:Yanitelli Center\, Jersey City\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

@@ -16,7 +16,7 @@ DESCRIPTION:NCAA FBS Football 2026\nArkansas-Pine Bluff Golden Lions @ Miss
 LOCATION:Memorial Stadium\, Columbia\, MO
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -30,7 +30,7 @@ DESCRIPTION:NCAA FBS Football 2026\nMissouri Tigers @ Kansas Jayhawks\nDavi
 LOCATION:David Booth Kansas Memorial Stadium\, Lawrence\, KS
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:Fox
 END:VEVENT
@@ -44,7 +44,7 @@ DESCRIPTION:NCAA FBS Football 2026\nTroy Trojans @ Missouri Tigers\nMemoria
 LOCATION:Memorial Stadium\, Columbia\, MO
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -58,7 +58,7 @@ DESCRIPTION:NCAA FBS Football 2026\nMissouri Tigers @ Mississippi State Bul
 LOCATION:Davis Wade Stadium\, Starkville\, MS
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -72,7 +72,7 @@ DESCRIPTION:NCAA FBS Football 2026\nFlorida Gators @ Missouri Tigers\nMemor
 LOCATION:Memorial Stadium\, Columbia\, MO
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ABC
 END:VEVENT
@@ -86,7 +86,7 @@ DESCRIPTION:NCAA FBS Football 2026\nTexas A&M Aggies @ Missouri Tigers\nMem
 LOCATION:Memorial Stadium\, Columbia\, MO
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ABC / Disney+ (streaming)
 END:VEVENT
@@ -100,7 +100,7 @@ DESCRIPTION:NCAA FBS Football 2026\nMissouri Tigers @ Ole Miss Rebels\nVaug
 LOCATION:Vaught-Hemingway Stadium\, Oxford\, MS
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -115,7 +115,7 @@ DESCRIPTION:NCAA FBS Football 2026\nMissouri Tigers @ Arkansas Razorbacks\n
 LOCATION:Donald W. Reynolds Razorback Stadium\, Fayetteville\, AR
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -129,7 +129,7 @@ DESCRIPTION:NCAA FBS Football 2026\nTexas Longhorns @ Missouri Tigers\nMemo
 LOCATION:Memorial Stadium\, Columbia\, MO
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN / Disney+ (streaming)
 END:VEVENT
@@ -139,38 +139,40 @@ DTSTART:20261114T203000Z
 DTEND:20261114T233000Z
 SUMMARY:Missouri Tigers @ Georgia Bulldogs
 DESCRIPTION:NCAA FBS Football 2026\nMissouri Tigers @ Georgia Bulldogs\nSan
- ford Stadium\, Athens\, GA\nBroadcast: ABC
+ ford Stadium\, Athens\, GA\nBroadcast: ABC / Disney+ (streaming)
 LOCATION:Sanford Stadium\, Athens\, GA
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ABC
+X-BROADCAST:ABC / Disney+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-fbs-401856751@open-sports-cal
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
+DTSTART:20261122T003000Z
+DTEND:20261122T033000Z
 SUMMARY:Kentucky Wildcats @ Missouri Tigers
 DESCRIPTION:NCAA FBS Football 2026\nKentucky Wildcats @ Missouri Tigers\nMe
- morial Stadium\, Columbia\, MO\nStart time TBD\nBroadcast: Broadcast not a
- nnounced
+ morial Stadium\, Columbia\, MO\nBroadcast: SEC Network
 LOCATION:Memorial Stadium\, Columbia\, MO
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Chicago
+X-BROADCAST:SEC Network
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-fbs-401856763@open-sports-cal
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTART:20261128T211500Z
+DTEND:20261129T001500Z
 SUMMARY:Oklahoma Sooners @ Missouri Tigers
 DESCRIPTION:NCAA FBS Football 2026\nOklahoma Sooners @ Missouri Tigers\nMem
- orial Stadium\, Columbia\, MO\nStart time TBD\nBroadcast: Broadcast not an
- nounced
+ orial Stadium\, Columbia\, MO\nBroadcast: SEC Network
 LOCATION:Memorial Stadium\, Columbia\, MO
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Chicago
+X-BROADCAST:SEC Network
 END:VEVENT
 END:VCALENDAR

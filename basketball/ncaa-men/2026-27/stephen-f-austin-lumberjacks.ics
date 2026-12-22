@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLyon Scots @ Stephen F. Austin L
 LOCATION:William R. Johnson Coliseum\, Nacogdoches\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -32,14 +32,14 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas Lutheran Bulldogs @ Stephe
 LOCATION:William R. Johnson Coliseum\, Nacogdoches\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917963@open-sports-cal
-DTSTART:20261112T020000Z
-DTEND:20261112T050000Z
+DTSTART:20261112T010000Z
+DTEND:20261112T040000Z
 SUMMARY:Stephen F. Austin Lumberjacks @ Abilene Christian Wildcats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nStephen F. Austin Lumberjacks @ 
  Abilene Christian Wildcats\nMoody Coliseum (Abilene)\, Abilene\, TX\nBroad
@@ -47,7 +47,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStephen F. Austin Lumberjacks @
 LOCATION:Moody Coliseum (Abilene)\, Abilene\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -62,7 +62,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRice Owls @ Stephen F. Austin Lu
 LOCATION:William R. Johnson Coliseum\, Nacogdoches\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -78,7 +78,39 @@ LOCATION:Elridge Blake Sports and Fitness Center\, Charlotte Amalie\, Virgi
  n Islands
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/St_Thomas
+X-BROADCAST:ESPN+ (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-men-401921205@open-sports-cal
+DTSTART:20261122T223000Z
+DTEND:20261123T013000Z
+SUMMARY:Temple Owls @ Stephen F. Austin Lumberjacks
+DESCRIPTION:NCAA Men's Basketball 2026-27\nTemple Owls @ Stephen F. Austin 
+ Lumberjacks\nElridge Blake Sports and Fitness Center\, Charlotte Amalie\, 
+ Virgin Islands\nNeutral site\nBroadcast: ESPN+ (streaming)
+LOCATION:Elridge Blake Sports and Fitness Center\, Charlotte Amalie\, Virgi
+ n Islands
+CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/St_Thomas
+X-BROADCAST:ESPN+ (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-men-401921208@open-sports-cal
+DTSTART:20261124T010000Z
+DTEND:20261124T040000Z
+SUMMARY:Stephen F. Austin Lumberjacks @ Utah Valley Wolverines
+DESCRIPTION:NCAA Men's Basketball 2026-27\nStephen F. Austin Lumberjacks @ 
+ Utah Valley Wolverines\nElridge Blake Sports and Fitness Center\, Charlott
+ e Amalie\, Virgin Islands\nNeutral site\nBroadcast: ESPN+ (streaming)
+LOCATION:Elridge Blake Sports and Fitness Center\, Charlotte Amalie\, Virgi
+ n Islands
+CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/St_Thomas
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -93,14 +125,14 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStephen F. Austin Lumberjacks @
 LOCATION:Moody Coliseum (Dallas)\, Dallas\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920985@open-sports-cal
-DTSTART:20261205T223000Z
-DTEND:20261206T013000Z
+DTSTART:20261206T010000Z
+DTEND:20261206T040000Z
 SUMMARY:East Texas A&M Lions @ Stephen F. Austin Lumberjacks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nEast Texas A&M Lions @ Stephen F
  . Austin Lumberjacks\nWilliam R. Johnson Coliseum\, Nacogdoches\, TX\nBroa
@@ -108,7 +140,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEast Texas A&M Lions @ Stephen F
 LOCATION:William R. Johnson Coliseum\, Nacogdoches\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -123,7 +155,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUT Arlington Mavericks @ Stephen
 LOCATION:William R. Johnson Coliseum\, Nacogdoches\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -138,7 +170,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStephen F. Austin Lumberjacks @
 LOCATION:Thomas Assembly Center\, Ruston\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -153,7 +185,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStephen F. Austin Lumberjacks @
 LOCATION:UTRGV Fieldhouse\, Edinburg\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -168,7 +200,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStephen F. Austin Lumberjacks @
 LOCATION:Hilliard Center\, Corpus Christi\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -183,7 +215,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthwestern State Demons @ Step
 LOCATION:William R. Johnson Coliseum\, Nacogdoches\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -194,12 +226,13 @@ DTEND:20270103T013000Z
 SUMMARY:SE Louisiana Lions @ Stephen F. Austin Lumberjacks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSE Louisiana Lions @ Stephen F. 
  Austin Lumberjacks\nWilliam R. Johnson Coliseum\, Nacogdoches\, TX\nBroadc
- ast: Broadcast not announced
+ ast: ESPN+ (streaming)
 LOCATION:William R. Johnson Coliseum\, Nacogdoches\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925036@open-sports-cal
@@ -207,13 +240,13 @@ DTSTART:20270105T003000Z
 DTEND:20270105T033000Z
 SUMMARY:Stephen F. Austin Lumberjacks @ McNeese Cowboys
 DESCRIPTION:NCAA Men's Basketball 2026-27\nStephen F. Austin Lumberjacks @ 
- McNeese Cowboys\nTownsley Law Arena\, Lake Charles\, LA\nBroadcast: Broadc
- ast not announced
+ McNeese Cowboys\nTownsley Law Arena\, Lake Charles\, LA\nBroadcast: CBSSN
 LOCATION:Townsley Law Arena\, Lake Charles\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:CBSSN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924961@open-sports-cal
@@ -221,13 +254,14 @@ DTSTART:20270109T213000Z
 DTEND:20270110T003000Z
 SUMMARY:Stephen F. Austin Lumberjacks @ Houston Christian Huskies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nStephen F. Austin Lumberjacks @ 
- Houston Christian Huskies\nSharp Gymnasium\, Houston\, TX\nBroadcast: Broa
- dcast not announced
+ Houston Christian Huskies\nSharp Gymnasium\, Houston\, TX\nBroadcast: ESPN
+ + (streaming)
 LOCATION:Sharp Gymnasium\, Houston\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924999@open-sports-cal
@@ -236,12 +270,13 @@ DTEND:20270112T030000Z
 SUMMARY:Stephen F. Austin Lumberjacks @ Incarnate Word Cardinals
 DESCRIPTION:NCAA Men's Basketball 2026-27\nStephen F. Austin Lumberjacks @ 
  Incarnate Word Cardinals\nMcDermott Center\, San Antonio\, TX\nBroadcast: 
- Broadcast not announced
+ ESPN+ (streaming)
 LOCATION:McDermott Center\, San Antonio\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925056@open-sports-cal
@@ -250,12 +285,13 @@ DTEND:20270117T013000Z
 SUMMARY:LSU New Orleans Privateers @ Stephen F. Austin Lumberjacks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLSU New Orleans Privateers @ Ste
  phen F. Austin Lumberjacks\nWilliam R. Johnson Coliseum\, Nacogdoches\, TX
- \nBroadcast: Broadcast not announced
+ \nBroadcast: ESPN+ (streaming)
 LOCATION:William R. Johnson Coliseum\, Nacogdoches\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925072@open-sports-cal
@@ -264,12 +300,13 @@ DTEND:20270119T033000Z
 SUMMARY:Nicholls Colonels @ Stephen F. Austin Lumberjacks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNicholls Colonels @ Stephen F. A
  ustin Lumberjacks\nWilliam R. Johnson Coliseum\, Nacogdoches\, TX\nBroadca
- st: Broadcast not announced
+ st: ESPN+ (streaming)
 LOCATION:William R. Johnson Coliseum\, Nacogdoches\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925040@open-sports-cal
@@ -278,12 +315,13 @@ DTEND:20270124T013000Z
 SUMMARY:McNeese Cowboys @ Stephen F. Austin Lumberjacks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMcNeese Cowboys @ Stephen F. Aus
  tin Lumberjacks\nWilliam R. Johnson Coliseum\, Nacogdoches\, TX\nBroadcast
- : Broadcast not announced
+ : ESPN+ (streaming)
 LOCATION:William R. Johnson Coliseum\, Nacogdoches\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920831@open-sports-cal
@@ -291,13 +329,14 @@ DTSTART:20270127T000000Z
 DTEND:20270127T030000Z
 SUMMARY:Stephen F. Austin Lumberjacks @ SE Louisiana Lions
 DESCRIPTION:NCAA Men's Basketball 2026-27\nStephen F. Austin Lumberjacks @ 
- SE Louisiana Lions\nUniversity Center\, Hammond\, LA\nBroadcast: Broadcast
-  not announced
+ SE Louisiana Lions\nUniversity Center\, Hammond\, LA\nBroadcast: ESPN+ (st
+ reaming)
 LOCATION:University Center\, Hammond\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925024@open-sports-cal
@@ -306,12 +345,13 @@ DTEND:20270131T013000Z
 SUMMARY:Lamar Cardinals @ Stephen F. Austin Lumberjacks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLamar Cardinals @ Stephen F. Aus
  tin Lumberjacks\nWilliam R. Johnson Coliseum\, Nacogdoches\, TX\nBroadcast
- : Broadcast not announced
+ : ESPN+ (streaming)
 LOCATION:William R. Johnson Coliseum\, Nacogdoches\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925085@open-sports-cal
@@ -324,7 +364,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStephen F. Austin Lumberjacks @
 LOCATION:Prather Coliseum\, Natchitoches\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -338,7 +378,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStephen F. Austin Lumberjacks @
 LOCATION:Montagne Center\, Beaumont\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -352,7 +392,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStephen F. Austin Lumberjacks @
 LOCATION:The Field House\, Commerce\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -366,7 +406,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUT Rio Grande Valley Vaqueros @
 LOCATION:William R. Johnson Coliseum\, Nacogdoches\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -380,7 +420,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M-Corpus Christi Islande
 LOCATION:William R. Johnson Coliseum\, Nacogdoches\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -394,7 +434,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStephen F. Austin Lumberjacks @
 LOCATION:David R. Stopher Gymnasium\, Thibodaux\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -408,7 +448,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStephen F. Austin Lumberjacks @
 LOCATION:Lakefront Arena\, New Orleans\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -422,7 +462,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHouston Christian Huskies @ Step
 LOCATION:William R. Johnson Coliseum\, Nacogdoches\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -436,7 +476,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIncarnate Word Cardinals @ Steph
 LOCATION:William R. Johnson Coliseum\, Nacogdoches\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

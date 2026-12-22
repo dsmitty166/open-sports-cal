@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStetson Hatters @ South Carolina
 LOCATION:Colonial Life Arena\, Columbia\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSoutheast Missouri State Redhawk
 LOCATION:Colonial Life Arena\, Columbia\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -47,7 +47,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSaint Peter's Peacocks @ South C
 LOCATION:Colonial Life Arena\, Columbia\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -62,7 +62,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nGardner-Webb Runnin' Bulldogs @
 LOCATION:Colonial Life Arena\, Columbia\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -76,21 +76,21 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nElon Phoenix @ South Carolina Ga
 LOCATION:Colonial Life Arena\, Columbia\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SEC Network
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921670@open-sports-cal
-DTSTART:20261125T213000Z
-DTEND:20261126T003000Z
+DTSTART:20261125T221700Z
+DTEND:20261126T011700Z
 SUMMARY:South Carolina Gamecocks @ USC Trojans
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina Gamecocks @ USC T
  rojans\nAcrisure Arena\, Palm Springs\, CA\nNeutral site\nBroadcast: CBSSN
 LOCATION:Acrisure Arena\, Palm Springs\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:CBSSN
 END:VEVENT
@@ -98,15 +98,16 @@ BEGIN:VEVENT
 UID:ncaa-men-401921674@open-sports-cal
 DTSTART:20261126T190000Z
 DTEND:20261126T220000Z
-SUMMARY:South Carolina Gamecocks @ Arizona State Sun Devils
-DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina Gamecocks @ Arizo
- na State Sun Devils\nAcrisure Arena\, Palm Springs\, CA\nNeutral site\nBro
- adcast: Broadcast not announced
+SUMMARY:Arizona State Sun Devils @ South Carolina Gamecocks
+DESCRIPTION:NCAA Men's Basketball 2026-27\nArizona State Sun Devils @ South
+  Carolina Gamecocks\nAcrisure Arena\, Palm Springs\, CA\nNeutral site\nBro
+ adcast: CBSSN
 LOCATION:Acrisure Arena\, Palm Springs\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:CBSSN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401918962@open-sports-cal
@@ -118,7 +119,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina Gamecocks @ NC St
 LOCATION:Lenovo Center\, Raleigh\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACC Network
 END:VEVENT
@@ -133,7 +134,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUT Martin Skyhawks @ South Carol
 LOCATION:Colonial Life Arena\, Columbia\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -148,7 +149,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nYoungstown State Penguins @ Sout
 LOCATION:Colonial Life Arena\, Columbia\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -162,7 +163,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nClemson Tigers @ South Carolina
 LOCATION:Colonial Life Arena\, Columbia\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -177,7 +178,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina Gamecocks @ Maryl
 LOCATION:CFG Bank Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FS1
 END:VEVENT
@@ -188,17 +189,18 @@ DTEND:20261223T000000Z
 SUMMARY:North Carolina Central Eagles @ South Carolina Gamecocks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Carolina Central Eagles @ 
  South Carolina Gamecocks\nColonial Life Arena\, Columbia\, SC\nBroadcast: 
- Broadcast not announced
+ SECN+ (streaming)
 LOCATION:Colonial Life Arena\, Columbia\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:SECN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921824@open-sports-cal
-DTSTART:20261229T210000Z
-DTEND:20261230T000000Z
+DTSTART:20261229T230000Z
+DTEND:20261230T020000Z
 SUMMARY:South Carolina State Bulldogs @ South Carolina Gamecocks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina State Bulldogs @ 
  South Carolina Gamecocks\nColonial Life Arena\, Columbia\, SC\nBroadcast: 
@@ -206,7 +208,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina State Bulldogs @
 LOCATION:Colonial Life Arena\, Columbia\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -221,7 +223,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina Gamecocks @ LSU T
 LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -236,7 +238,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nArkansas Razorbacks @ South Caro
 LOCATION:Colonial Life Arena\, Columbia\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -250,7 +252,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M Aggies @ South Carolin
 LOCATION:Colonial Life Arena\, Columbia\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -265,7 +267,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina Gamecocks @ Vande
 LOCATION:Memorial Gymnasium (TN)\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -279,7 +281,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina Gamecocks @ Misso
 LOCATION:Mizzou Arena\, Columbia\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -294,7 +296,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAlabama Crimson Tide @ South Car
 LOCATION:Colonial Life Arena\, Columbia\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -309,7 +311,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina Gamecocks @ Missi
 LOCATION:Humphrey Coliseum\, Starkville\, MS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -323,7 +325,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas Longhorns @ South Carolina
 LOCATION:Colonial Life Arena\, Columbia\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -337,7 +339,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina Gamecocks @ Oklah
 LOCATION:Lloyd Noble Center\, Norman\, OK
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -347,12 +349,12 @@ DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:South Carolina Gamecocks @ Florida Gators
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina Gamecocks @ Flori
- da Gators\nStephen C. O'Connell Center\, Gainesville\, FL\nStart time TBD\
- nBroadcast: SEC Network
-LOCATION:Stephen C. O'Connell Center\, Gainesville\, FL
+ da Gators\nTower Hill Arena\, Gainesville\, FL\nStart time TBD\nBroadcast:
+  SEC Network
+LOCATION:Tower Hill Arena\, Gainesville\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-BROADCAST:SEC Network
 END:VEVENT
 BEGIN:VEVENT
@@ -365,7 +367,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nGeorgia Bulldogs @ South Carolin
 LOCATION:Colonial Life Arena\, Columbia\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -379,7 +381,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina Gamecocks @ Kentu
 LOCATION:Rupp Arena\, Lexington\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -393,7 +395,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAuburn Tigers @ South Carolina G
 LOCATION:Colonial Life Arena\, Columbia\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -407,7 +409,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOle Miss Rebels @ South Carolina
 LOCATION:Colonial Life Arena\, Columbia\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -421,7 +423,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina Gamecocks @ Tenne
 LOCATION:Food City Center\, Knoxville\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -436,7 +438,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMississippi State Bulldogs @ Sou
 LOCATION:Colonial Life Arena\, Columbia\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -450,7 +452,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFlorida Gators @ South Carolina
 LOCATION:Colonial Life Arena\, Columbia\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -464,7 +466,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina Gamecocks @ Georg
 LOCATION:Stegeman Coliseum\, Athens\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SEC Network
 END:VEVENT

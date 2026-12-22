@@ -17,7 +17,7 @@ LOCATION:Jadwin Gymnasium\, Princeton\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -33,7 +33,7 @@ LOCATION:Curb Event Center Arena\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -48,7 +48,7 @@ LOCATION:Curb Event Center Arena\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -63,7 +63,7 @@ LOCATION:Curb Event Center Arena\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -79,7 +79,7 @@ LOCATION:Curb Event Center Arena\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -94,7 +94,7 @@ LOCATION:Curb Event Center Arena\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -110,7 +110,7 @@ LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -118,31 +118,33 @@ BEGIN:VEVENT
 UID:ncaa-women-401917933@open-sports-cal
 DTSTART:20261127T210000Z
 DTEND:20261128T000000Z
-SUMMARY:Belmont Bruins @ Iowa State Cyclones
-DESCRIPTION:NCAA Women's Basketball 2026-27\nBelmont Bruins @ Iowa State Cy
- clones\nBaha Mar Convention Center\, Nassau\, Bahamas\nNeutral site\nBroad
- cast: Broadcast not announced
+SUMMARY:Iowa State Cyclones @ Belmont Bruins
+DESCRIPTION:NCAA Women's Basketball 2026-27\nIowa State Cyclones @ Belmont 
+ Bruins\nBaha Mar Convention Center\, Nassau\, Bahamas\nNeutral site\nBroad
+ cast: BDG Sports Live (streaming)
 LOCATION:Baha Mar Convention Center\, Nassau\, Bahamas
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Nassau
+X-BROADCAST:BDG Sports Live (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919079@open-sports-cal
 DTSTART:20261129T210000Z
 DTEND:20261130T000000Z
-SUMMARY:Marquette Golden Eagles @ Belmont Bruins
-DESCRIPTION:NCAA Women's Basketball 2026-27\nMarquette Golden Eagles @ Belm
- ont Bruins\nBaha Mar Convention Center\, Nassau\, Bahamas\nNeutral site\nB
- roadcast: Broadcast not announced
+SUMMARY:Belmont Bruins @ Marquette Golden Eagles
+DESCRIPTION:NCAA Women's Basketball 2026-27\nBelmont Bruins @ Marquette Gol
+ den Eagles\nBaha Mar Convention Center\, Nassau\, Bahamas\nNeutral site\nB
+ roadcast: FloSports (streaming) / BDG Sports Live (streaming)
 LOCATION:Baha Mar Convention Center\, Nassau\, Bahamas
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Nassau
+X-BROADCAST:FloSports (streaming) / BDG Sports Live (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401916074@open-sports-cal
@@ -155,7 +157,7 @@ LOCATION:Allen Arena\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -171,7 +173,7 @@ LOCATION:Curb Event Center Arena\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -187,7 +189,7 @@ LOCATION:Bridgestone Arena\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPNU
 END:VEVENT
@@ -202,7 +204,7 @@ LOCATION:Curb Event Center Arena\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -217,7 +219,7 @@ LOCATION:CEFCU Arena\, Normal\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -227,14 +229,14 @@ DTSTART:20270101T190000Z
 DTEND:20270101T220000Z
 SUMMARY:UIC Flames @ Belmont Bruins
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUIC Flames @ Belmont Bruins\nC
- urb Event Center Arena\, Nashville\, TN\nBroadcast: Broadcast not announce
- d
+ urb Event Center Arena\, Nashville\, TN\nBroadcast: ESPN+ (streaming)
 LOCATION:Curb Event Center Arena\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922391@open-sports-cal
@@ -242,14 +244,15 @@ DTSTART:20270103T200000Z
 DTEND:20270103T230000Z
 SUMMARY:Belmont Bruins @ Evansville Purple Aces
 DESCRIPTION:NCAA Women's Basketball 2026-27\nBelmont Bruins @ Evansville Pu
- rple Aces\nMeeks Family Fieldhouse\, Evansville\, IN\nBroadcast: Broadcast
-  not announced
+ rple Aces\nMeeks Family Fieldhouse\, Evansville\, IN\nBroadcast: ESPN+ (st
+ reaming)
 LOCATION:Meeks Family Fieldhouse\, Evansville\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922399@open-sports-cal
@@ -257,14 +260,15 @@ DTSTART:20270108T003000Z
 DTEND:20270108T033000Z
 SUMMARY:Southern Illinois Salukis @ Belmont Bruins
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSouthern Illinois Salukis @ Be
- lmont Bruins\nCurb Event Center Arena\, Nashville\, TN\nBroadcast: Broadca
- st not announced
+ lmont Bruins\nCurb Event Center Arena\, Nashville\, TN\nBroadcast: ESPN+ (
+ streaming)
 LOCATION:Curb Event Center Arena\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922403@open-sports-cal
@@ -272,14 +276,15 @@ DTSTART:20270109T220000Z
 DTEND:20270110T010000Z
 SUMMARY:Indiana State Sycamores @ Belmont Bruins
 DESCRIPTION:NCAA Women's Basketball 2026-27\nIndiana State Sycamores @ Belm
- ont Bruins\nCurb Event Center Arena\, Nashville\, TN\nBroadcast: Broadcast
-  not announced
+ ont Bruins\nCurb Event Center Arena\, Nashville\, TN\nBroadcast: ESPN+ (st
+ reaming)
 LOCATION:Curb Event Center Arena\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922408@open-sports-cal
@@ -287,14 +292,14 @@ DTSTART:20270115T000000Z
 DTEND:20270115T030000Z
 SUMMARY:Belmont Bruins @ Northern Iowa Panthers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nBelmont Bruins @ Northern Iowa
-  Panthers\nMcLeod Center\, Cedar Falls\, IA\nBroadcast: Broadcast not anno
- unced
+  Panthers\nMcLeod Center\, Cedar Falls\, IA\nBroadcast: ESPN+ (streaming)
 LOCATION:McLeod Center\, Cedar Falls\, IA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922413@open-sports-cal
@@ -302,13 +307,14 @@ DTSTART:20270116T200000Z
 DTEND:20270116T230000Z
 SUMMARY:Belmont Bruins @ Drake Bulldogs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nBelmont Bruins @ Drake Bulldog
- s\nKnapp Center\, Des Moines\, IA\nBroadcast: Broadcast not announced
+ s\nKnapp Center\, Des Moines\, IA\nBroadcast: ESPN+ (streaming)
 LOCATION:Knapp Center\, Des Moines\, IA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922420@open-sports-cal
@@ -316,14 +322,15 @@ DTSTART:20270122T003000Z
 DTEND:20270122T033000Z
 SUMMARY:Evansville Purple Aces @ Belmont Bruins
 DESCRIPTION:NCAA Women's Basketball 2026-27\nEvansville Purple Aces @ Belmo
- nt Bruins\nCurb Event Center Arena\, Nashville\, TN\nBroadcast: Broadcast 
- not announced
+ nt Bruins\nCurb Event Center Arena\, Nashville\, TN\nBroadcast: ESPN+ (str
+ eaming)
 LOCATION:Curb Event Center Arena\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922425@open-sports-cal
@@ -331,14 +338,15 @@ DTSTART:20270123T200000Z
 DTEND:20270123T230000Z
 SUMMARY:Belmont Bruins @ Southern Illinois Salukis
 DESCRIPTION:NCAA Women's Basketball 2026-27\nBelmont Bruins @ Southern Illi
- nois Salukis\nBanterra Center\, Carbondale\, IL\nBroadcast: Broadcast not 
- announced
+ nois Salukis\nBanterra Center\, Carbondale\, IL\nBroadcast: ESPN+ (streami
+ ng)
 LOCATION:Banterra Center\, Carbondale\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922435@open-sports-cal
@@ -346,28 +354,30 @@ DTSTART:20270129T003000Z
 DTEND:20270129T033000Z
 SUMMARY:Valparaiso Beacons @ Belmont Bruins
 DESCRIPTION:NCAA Women's Basketball 2026-27\nValparaiso Beacons @ Belmont B
- ruins\nCurb Event Center Arena\, Nashville\, TN\nBroadcast: Broadcast not 
- announced
+ ruins\nCurb Event Center Arena\, Nashville\, TN\nBroadcast: ESPN+ (streami
+ ng)
 LOCATION:Curb Event Center Arena\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922436@open-sports-cal
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
+DTSTART:20270131T010000Z
+DTEND:20270131T040000Z
 SUMMARY:Belmont Bruins @ Murray State Racers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nBelmont Bruins @ Murray State 
- Racers\nCFSB Center\, Murray\, KY\nStart time TBD\nBroadcast: Broadcast no
- t announced
+ Racers\nCFSB Center\, Murray\, KY\nBroadcast: ESPN+ (streaming)
 LOCATION:CFSB Center\, Murray\, KY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922441@open-sports-cal
@@ -381,7 +391,7 @@ LOCATION:Hulman Center\, Terre Haute\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -395,7 +405,7 @@ LOCATION:Renaissance Coliseum\, Peoria\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -410,7 +420,7 @@ LOCATION:Curb Event Center Arena\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -425,7 +435,7 @@ LOCATION:Curb Event Center Arena\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -440,7 +450,7 @@ LOCATION:Curb Event Center Arena\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -455,7 +465,7 @@ LOCATION:Curb Event Center Arena\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -470,7 +480,7 @@ LOCATION:Athletics-Recreation Center\, Valparaiso\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -484,7 +494,7 @@ LOCATION:Credit Union 1 Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

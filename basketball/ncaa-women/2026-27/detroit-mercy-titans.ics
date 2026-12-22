@@ -18,7 +18,7 @@ LOCATION:Calihan Hall\, Detroit\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -34,7 +34,7 @@ LOCATION:State Farm Center\, Champaign\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:B1G+ (streaming)
 END:VEVENT
@@ -50,7 +50,7 @@ LOCATION:Athletics-Recreation Center\, Valparaiso\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -66,7 +66,7 @@ LOCATION:Purcell Pavilion\, South Bend\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -82,7 +82,7 @@ LOCATION:Calihan Hall\, Detroit\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -97,7 +97,7 @@ LOCATION:Calihan Hall\, Detroit\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -112,7 +112,7 @@ LOCATION:Calihan Hall\, Detroit\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -120,16 +120,17 @@ BEGIN:VEVENT
 UID:ncaa-women-401918785@open-sports-cal
 DTSTART:20261127T230000Z
 DTEND:20261128T020000Z
-SUMMARY:Detroit Mercy Titans @ Omaha Mavericks
-DESCRIPTION:NCAA Women's Basketball 2026-27\nDetroit Mercy Titans @ Omaha M
- avericks\nKnapp Center\, Des Moines\, IA\nNeutral site\nBroadcast: Broadca
- st not announced
+SUMMARY:Omaha Mavericks @ Detroit Mercy Titans
+DESCRIPTION:NCAA Women's Basketball 2026-27\nOmaha Mavericks @ Detroit Merc
+ y Titans\nKnapp Center\, Des Moines\, IA\nNeutral site\nBroadcast: ESPN+ (
+ streaming)
 LOCATION:Knapp Center\, Des Moines\, IA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919677@open-sports-cal
@@ -142,7 +143,7 @@ LOCATION:Knapp Center\, Des Moines\, IA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -157,7 +158,7 @@ LOCATION:Nutter Center\, Dayton\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -173,7 +174,7 @@ LOCATION:Truist Arena\, Highland Heights\, KY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -188,7 +189,7 @@ LOCATION:Calihan Hall\, Detroit\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -203,7 +204,7 @@ LOCATION:Calihan Hall\, Detroit\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -213,14 +214,14 @@ DTSTART:20261221T170000Z
 DTEND:20261221T200000Z
 SUMMARY:Detroit Mercy Titans @ Michigan Wolverines
 DESCRIPTION:NCAA Women's Basketball 2026-27\nDetroit Mercy Titans @ Michiga
- n Wolverines\nCrisler Center\, Ann Arbor\, MI\nBroadcast: Broadcast not an
- nounced
+ n Wolverines\nCrisler Center\, Ann Arbor\, MI\nBroadcast: B1G+ (streaming)
 LOCATION:Crisler Center\, Ann Arbor\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919099@open-sports-cal
@@ -234,7 +235,7 @@ LOCATION:Calihan Hall\, Detroit\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -244,14 +245,15 @@ DTSTART:20270103T210000Z
 DTEND:20270104T000000Z
 SUMMARY:IU Indianapolis Jaguars @ Detroit Mercy Titans
 DESCRIPTION:NCAA Women's Basketball 2026-27\nIU Indianapolis Jaguars @ Detr
- oit Mercy Titans\nCalihan Hall\, Detroit\, MI\nBroadcast: Broadcast not an
- nounced
+ oit Mercy Titans\nCalihan Hall\, Detroit\, MI\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:Calihan Hall\, Detroit\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919107@open-sports-cal
@@ -259,14 +261,14 @@ DTSTART:20270108T000000Z
 DTEND:20270108T030000Z
 SUMMARY:Milwaukee Panthers @ Detroit Mercy Titans
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMilwaukee Panthers @ Detroit M
- ercy Titans\nCalihan Hall\, Detroit\, MI\nBroadcast: Broadcast not announc
- ed
+ ercy Titans\nCalihan Hall\, Detroit\, MI\nBroadcast: ESPN+ (streaming)
 LOCATION:Calihan Hall\, Detroit\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919116@open-sports-cal
@@ -274,14 +276,15 @@ DTSTART:20270110T190000Z
 DTEND:20270110T220000Z
 SUMMARY:Detroit Mercy Titans @ Cleveland State Vikings
 DESCRIPTION:NCAA Women's Basketball 2026-27\nDetroit Mercy Titans @ Clevela
- nd State Vikings\nWolstein Center\, Cleveland\, OH\nBroadcast: Broadcast n
- ot announced
+ nd State Vikings\nWolstein Center\, Cleveland\, OH\nBroadcast: ESPN+ (stre
+ aming)
 LOCATION:Wolstein Center\, Cleveland\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919122@open-sports-cal
@@ -295,7 +298,7 @@ LOCATION:Kress Center\, Green Bay\, WI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -310,7 +313,7 @@ LOCATION:Calihan Hall\, Detroit\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -319,14 +322,15 @@ DTSTART:20270121T230000Z
 DTEND:20270122T020000Z
 SUMMARY:Detroit Mercy Titans @ Robert Morris Colonials
 DESCRIPTION:NCAA Women's Basketball 2026-27\nDetroit Mercy Titans @ Robert 
- Morris Colonials\nUPMC Events Center\, Moon Township\, PA\nBroadcast: Broa
- dcast not announced
+ Morris Colonials\nUPMC Events Center\, Moon Township\, PA\nBroadcast: ESPN
+ + (streaming)
 LOCATION:UPMC Events Center\, Moon Township\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919137@open-sports-cal
@@ -335,13 +339,14 @@ DTEND:20270123T220000Z
 SUMMARY:Detroit Mercy Titans @ Youngstown State Penguins
 DESCRIPTION:NCAA Women's Basketball 2026-27\nDetroit Mercy Titans @ Youngst
  own State Penguins\nZidian Family Arena at Beeghly Center\, Youngstown\, O
- H\nBroadcast: Broadcast not announced
+ H\nBroadcast: ESPN+ (streaming)
 LOCATION:Zidian Family Arena at Beeghly Center\, Youngstown\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919143@open-sports-cal
@@ -350,13 +355,14 @@ DTEND:20270128T030000Z
 SUMMARY:Detroit Mercy Titans @ Purdue Fort Wayne Mastodons
 DESCRIPTION:NCAA Women's Basketball 2026-27\nDetroit Mercy Titans @ Purdue 
  Fort Wayne Mastodons\nHilliard Gates Sports Center\, Fort Wayne\, IN\nBroa
- dcast: Broadcast not announced
+ dcast: ESPN+ (streaming)
 LOCATION:Hilliard Gates Sports Center\, Fort Wayne\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919148@open-sports-cal
@@ -364,14 +370,15 @@ DTSTART:20270130T170000Z
 DTEND:20270130T200000Z
 SUMMARY:Northern Kentucky Norse @ Detroit Mercy Titans
 DESCRIPTION:NCAA Women's Basketball 2026-27\nNorthern Kentucky Norse @ Detr
- oit Mercy Titans\nCalihan Hall\, Detroit\, MI\nBroadcast: Broadcast not an
- nounced
+ oit Mercy Titans\nCalihan Hall\, Detroit\, MI\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:Calihan Hall\, Detroit\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919157@open-sports-cal
@@ -385,7 +392,7 @@ LOCATION:NIU Convocation Center\, Dekalb\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -400,7 +407,7 @@ LOCATION:Calihan Hall\, Detroit\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -415,7 +422,7 @@ LOCATION:Calihan Hall\, Detroit\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -430,7 +437,7 @@ LOCATION:James T. Morris Arena\, Indianapolis\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -445,7 +452,7 @@ LOCATION:Calihan Hall\, Detroit\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -460,7 +467,7 @@ LOCATION:Calihan Hall\, Detroit\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -475,7 +482,7 @@ LOCATION:Calihan Hall\, Detroit\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -490,7 +497,7 @@ LOCATION:OU Credit Union O'rena\, Rochester\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

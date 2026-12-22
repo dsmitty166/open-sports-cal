@@ -17,7 +17,7 @@ LOCATION:Cameron Indoor Stadium\, Durham\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ LOCATION:Kress Center\, Green Bay\, WI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -47,7 +47,7 @@ LOCATION:CEFCU Arena\, Normal\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -62,7 +62,7 @@ LOCATION:Kress Center\, Green Bay\, WI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -77,7 +77,7 @@ LOCATION:Kress Center\, Green Bay\, WI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -93,7 +93,7 @@ LOCATION:McLeod Center\, Cedar Falls\, IA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -109,7 +109,7 @@ LOCATION:Kress Center\, Green Bay\, WI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -125,7 +125,7 @@ LOCATION:UPMC Events Center\, Moon Township\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -141,7 +141,7 @@ LOCATION:Zidian Family Arena at Beeghly Center\, Youngstown\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -151,14 +151,15 @@ DTSTART:20261210T003000Z
 DTEND:20261210T033000Z
 SUMMARY:Wisconsin Stout Blue Devils @ Green Bay Phoenix
 DESCRIPTION:NCAA Women's Basketball 2026-27\nWisconsin Stout Blue Devils @ 
- Green Bay Phoenix\nKress Center\, Green Bay\, WI\nBroadcast: Broadcast not
-  announced
+ Green Bay Phoenix\nKress Center\, Green Bay\, WI\nBroadcast: ESPN+ (stream
+ ing)
 LOCATION:Kress Center\, Green Bay\, WI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918938@open-sports-cal
@@ -172,7 +173,7 @@ LOCATION:Jon M. Huntsman Center\, Salt Lake City\, UT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -182,14 +183,15 @@ DTSTART:20261217T003000Z
 DTEND:20261217T033000Z
 SUMMARY:Wisconsin Lutheran Warriors @ Green Bay Phoenix
 DESCRIPTION:NCAA Women's Basketball 2026-27\nWisconsin Lutheran Warriors @ 
- Green Bay Phoenix\nKress Center\, Green Bay\, WI\nBroadcast: Broadcast not
-  announced
+ Green Bay Phoenix\nKress Center\, Green Bay\, WI\nBroadcast: ESPN+ (stream
+ ing)
 LOCATION:Kress Center\, Green Bay\, WI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401929026@open-sports-cal
@@ -202,7 +204,7 @@ LOCATION:Kress Center\, Green Bay\, WI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -212,14 +214,16 @@ DTSTART:20261223T000000Z
 DTEND:20261223T030000Z
 SUMMARY:Green Bay Phoenix @ St. Thomas Tommies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nGreen Bay Phoenix @ St. Thomas
-  Tommies\nLee & Penny Anderson Arena\, Saint Paul\, MN\nBroadcast: Broadca
- st not announced
+  Tommies\nLee & Penny Anderson Arena\, Saint Paul\, MN\nBroadcast: Summit 
+ League Network (streaming) / Midco Sports Plus (streaming)
 LOCATION:Lee & Penny Anderson Arena\, Saint Paul\, MN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919098@open-sports-cal
@@ -232,7 +236,7 @@ LOCATION:Kress Center\, Green Bay\, WI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -242,14 +246,15 @@ DTSTART:20270102T190000Z
 DTEND:20270102T220000Z
 SUMMARY:Purdue Fort Wayne Mastodons @ Green Bay Phoenix
 DESCRIPTION:NCAA Women's Basketball 2026-27\nPurdue Fort Wayne Mastodons @ 
- Green Bay Phoenix\nKress Center\, Green Bay\, WI\nBroadcast: Broadcast not
-  announced
+ Green Bay Phoenix\nKress Center\, Green Bay\, WI\nBroadcast: ESPN+ (stream
+ ing)
 LOCATION:Kress Center\, Green Bay\, WI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919106@open-sports-cal
@@ -257,14 +262,14 @@ DTSTART:20270108T000000Z
 DTEND:20270108T030000Z
 SUMMARY:Green Bay Phoenix @ Wright State Raiders
 DESCRIPTION:NCAA Women's Basketball 2026-27\nGreen Bay Phoenix @ Wright Sta
- te Raiders\nNutter Center\, Dayton\, OH\nBroadcast: Broadcast not announce
- d
+ te Raiders\nNutter Center\, Dayton\, OH\nBroadcast: ESPN+ (streaming)
 LOCATION:Nutter Center\, Dayton\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919113@open-sports-cal
@@ -272,14 +277,15 @@ DTSTART:20270110T180000Z
 DTEND:20270110T210000Z
 SUMMARY:Green Bay Phoenix @ Northern Kentucky Norse
 DESCRIPTION:NCAA Women's Basketball 2026-27\nGreen Bay Phoenix @ Northern K
- entucky Norse\nTruist Arena\, Highland Heights\, KY\nBroadcast: Broadcast 
- not announced
+ entucky Norse\nTruist Arena\, Highland Heights\, KY\nBroadcast: ESPN+ (str
+ eaming)
 LOCATION:Truist Arena\, Highland Heights\, KY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919122@open-sports-cal
@@ -293,7 +299,7 @@ LOCATION:Kress Center\, Green Bay\, WI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -302,14 +308,14 @@ DTSTART:20270116T200000Z
 DTEND:20270116T230000Z
 SUMMARY:Green Bay Phoenix @ Milwaukee Panthers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nGreen Bay Phoenix @ Milwaukee 
- Panthers\nKlotsche Center\, Milwaukee\, WI\nBroadcast: Broadcast not annou
- nced
+ Panthers\nKlotsche Center\, Milwaukee\, WI\nBroadcast: ESPN+ (streaming)
 LOCATION:Klotsche Center\, Milwaukee\, WI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919132@open-sports-cal
@@ -317,14 +323,14 @@ DTSTART:20270122T003000Z
 DTEND:20270122T033000Z
 SUMMARY:Wright State Raiders @ Green Bay Phoenix
 DESCRIPTION:NCAA Women's Basketball 2026-27\nWright State Raiders @ Green B
- ay Phoenix\nKress Center\, Green Bay\, WI\nBroadcast: Broadcast not announ
- ced
+ ay Phoenix\nKress Center\, Green Bay\, WI\nBroadcast: ESPN+ (streaming)
 LOCATION:Kress Center\, Green Bay\, WI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919139@open-sports-cal
@@ -333,13 +339,14 @@ DTEND:20270124T220000Z
 SUMMARY:Green Bay Phoenix @ Purdue Fort Wayne Mastodons
 DESCRIPTION:NCAA Women's Basketball 2026-27\nGreen Bay Phoenix @ Purdue For
  t Wayne Mastodons\nHilliard Gates Sports Center\, Fort Wayne\, IN\nBroadca
- st: Broadcast not announced
+ st: ESPN+ (streaming)
 LOCATION:Hilliard Gates Sports Center\, Fort Wayne\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919147@open-sports-cal
@@ -347,14 +354,14 @@ DTSTART:20270129T003000Z
 DTEND:20270129T033000Z
 SUMMARY:Robert Morris Colonials @ Green Bay Phoenix
 DESCRIPTION:NCAA Women's Basketball 2026-27\nRobert Morris Colonials @ Gree
- n Bay Phoenix\nKress Center\, Green Bay\, WI\nBroadcast: Broadcast not ann
- ounced
+ n Bay Phoenix\nKress Center\, Green Bay\, WI\nBroadcast: ESPN+ (streaming)
 LOCATION:Kress Center\, Green Bay\, WI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919149@open-sports-cal
@@ -362,14 +369,15 @@ DTSTART:20270131T190000Z
 DTEND:20270131T220000Z
 SUMMARY:Northern Illinois Huskies @ Green Bay Phoenix
 DESCRIPTION:NCAA Women's Basketball 2026-27\nNorthern Illinois Huskies @ Gr
- een Bay Phoenix\nKress Center\, Green Bay\, WI\nBroadcast: Broadcast not a
- nnounced
+ een Bay Phoenix\nKress Center\, Green Bay\, WI\nBroadcast: ESPN+ (streamin
+ g)
 LOCATION:Kress Center\, Green Bay\, WI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919154@open-sports-cal
@@ -383,7 +391,7 @@ LOCATION:OU Credit Union O'rena\, Rochester\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -398,7 +406,7 @@ LOCATION:Calihan Hall\, Detroit\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -413,7 +421,7 @@ LOCATION:Wolstein Center\, Cleveland\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -428,7 +436,7 @@ LOCATION:Kress Center\, Green Bay\, WI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -443,7 +451,7 @@ LOCATION:Kress Center\, Green Bay\, WI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -458,7 +466,7 @@ LOCATION:Kress Center\, Green Bay\, WI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -473,7 +481,7 @@ LOCATION:NIU Convocation Center\, Dekalb\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -488,7 +496,7 @@ LOCATION:Kress Center\, Green Bay\, WI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

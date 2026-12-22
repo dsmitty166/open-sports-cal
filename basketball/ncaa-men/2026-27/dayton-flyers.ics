@@ -16,7 +16,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNJIT Highlanders @ Dayton Flyers
 LOCATION:UD Arena\, Dayton\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -30,7 +30,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthern Illinois Huskies @ Dayt
 LOCATION:UD Arena\, Dayton\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -45,7 +45,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSiena Saints @ Dayton Flyers\nUD
 LOCATION:UD Arena\, Dayton\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming) / Spectrum News 1 (streaming)
 END:VEVENT
@@ -59,7 +59,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCincinnati Bearcats @ Dayton Fly
 LOCATION:UD Arena\, Dayton\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming) / WHIO-TV
 END:VEVENT
@@ -74,7 +74,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCentral Michigan Chippewas @ Day
 LOCATION:UD Arena\, Dayton\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming) / Spectrum News 1 (streaming)
 END:VEVENT
@@ -88,7 +88,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDayton Flyers @ Utah Utes\nTD Ar
 LOCATION:TD Arena\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -102,7 +102,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDayton Flyers @ Northwestern Wil
 LOCATION:TD Arena\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -116,7 +116,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMemphis Tigers @ Dayton Flyers\n
 LOCATION:Nationwide Arena\, Columbus\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN
 END:VEVENT
@@ -126,13 +126,14 @@ DTSTART:20261203T000000Z
 DTEND:20261203T030000Z
 SUMMARY:Loyola Maryland Greyhounds @ Dayton Flyers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLoyola Maryland Greyhounds @ Day
- ton Flyers\nUD Arena\, Dayton\, OH\nBroadcast: ESPN+ (streaming)
+ ton Flyers\nUD Arena\, Dayton\, OH\nBroadcast: ESPN+ (streaming) / Spectru
+ m News 1 (streaming)
 LOCATION:UD Arena\, Dayton\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / Spectrum News 1 (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401909700@open-sports-cal
@@ -140,11 +141,11 @@ DTSTART:20261205T170000Z
 DTEND:20261205T200000Z
 SUMMARY:Dayton Flyers @ Florida State Seminoles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDayton Flyers @ Florida State Se
- minoles\nTucker Center\, Tallahassee\, FL\nBroadcast: CW
-LOCATION:Tucker Center\, Tallahassee\, FL
+ minoles\nDonald L. Tucker Center\, Tallahassee\, FL\nBroadcast: CW
+LOCATION:Donald L. Tucker Center\, Tallahassee\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:CW
 END:VEVENT
@@ -154,13 +155,14 @@ DTSTART:20261213T000000Z
 DTEND:20261213T030000Z
 SUMMARY:South Florida Bulls @ Dayton Flyers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Florida Bulls @ Dayton Fly
- ers\nUD Arena\, Dayton\, OH\nBroadcast: ESPN+ (streaming)
+ ers\nUD Arena\, Dayton\, OH\nBroadcast: ESPN+ (streaming) / Spectrum News 
+ 1 (streaming)
 LOCATION:UD Arena\, Dayton\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / Spectrum News 1 (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911192@open-sports-cal
@@ -172,7 +174,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUT Rio Grande Valley Vaqueros @
 LOCATION:UD Arena\, Dayton\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -186,7 +188,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDayton Flyers @ Liberty Flames\n
 LOCATION:Liberty Arena (VA)\, Lynchburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -200,7 +202,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSE Louisiana Lions @ Dayton Flye
 LOCATION:UD Arena\, Dayton\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -210,13 +212,14 @@ DTSTART:20261231T000000Z
 DTEND:20261231T030000Z
 SUMMARY:La Salle Explorers @ Dayton Flyers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLa Salle Explorers @ Dayton Flye
- rs\nUD Arena\, Dayton\, OH\nBroadcast: ESPN+ (streaming)
+ rs\nUD Arena\, Dayton\, OH\nBroadcast: ESPN+ (streaming) / Spectrum News 1
+  (streaming)
 LOCATION:UD Arena\, Dayton\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / Spectrum News 1 (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927216@open-sports-cal
@@ -224,12 +227,13 @@ DTSTART:20270102T193000Z
 DTEND:20270102T223000Z
 SUMMARY:Dayton Flyers @ Davidson Wildcats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDayton Flyers @ Davidson Wildcat
- s\nJohn M. Belk Arena\, Davidson\, NC\nBroadcast: Broadcast not announced
+ s\nJohn M. Belk Arena\, Davidson\, NC\nBroadcast: USA Net
 LOCATION:John M. Belk Arena\, Davidson\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:USA Net
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927226@open-sports-cal
@@ -237,12 +241,13 @@ DTSTART:20270107T000000Z
 DTEND:20270107T030000Z
 SUMMARY:Loyola Chicago Ramblers @ Dayton Flyers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLoyola Chicago Ramblers @ Dayton
-  Flyers\nUD Arena\, Dayton\, OH\nBroadcast: Broadcast not announced
+  Flyers\nUD Arena\, Dayton\, OH\nBroadcast: ESPN+ (streaming)
 LOCATION:UD Arena\, Dayton\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927230@open-sports-cal
@@ -254,7 +259,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDayton Flyers @ Saint Louis Bill
 LOCATION:Chaifetz Arena\, St. Louis\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -263,12 +268,13 @@ DTSTART:20270114T000000Z
 DTEND:20270114T030000Z
 SUMMARY:Richmond Spiders @ Dayton Flyers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nRichmond Spiders @ Dayton Flyers
- \nUD Arena\, Dayton\, OH\nBroadcast: Broadcast not announced
+ \nUD Arena\, Dayton\, OH\nBroadcast: ESPN+ (streaming)
 LOCATION:UD Arena\, Dayton\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927244@open-sports-cal
@@ -281,7 +287,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDayton Flyers @ St. Bonaventure
 LOCATION:Reilly Center\, Saint Bonaventure\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -290,12 +296,13 @@ DTSTART:20270123T000000Z
 DTEND:20270123T030000Z
 SUMMARY:VCU Rams @ Dayton Flyers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nVCU Rams @ Dayton Flyers\nUD Are
- na\, Dayton\, OH\nBroadcast: Broadcast not announced
+ na\, Dayton\, OH\nBroadcast: ESPN2
 LOCATION:UD Arena\, Dayton\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN2
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927258@open-sports-cal
@@ -303,13 +310,13 @@ DTSTART:20270127T000000Z
 DTEND:20270127T030000Z
 SUMMARY:Dayton Flyers @ Duquesne Dukes
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDayton Flyers @ Duquesne Dukes\n
- UPMC Cooper Fieldhouse\, Pittsburgh\, PA\nBroadcast: Broadcast not announc
- ed
+ UPMC Cooper Fieldhouse\, Pittsburgh\, PA\nBroadcast: ESPN+ (streaming)
 LOCATION:UPMC Cooper Fieldhouse\, Pittsburgh\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927265@open-sports-cal
@@ -317,12 +324,13 @@ DTSTART:20270129T230000Z
 DTEND:20270130T020000Z
 SUMMARY:Saint Louis Billikens @ Dayton Flyers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSaint Louis Billikens @ Dayton F
- lyers\nUD Arena\, Dayton\, OH\nBroadcast: Broadcast not announced
+ lyers\nUD Arena\, Dayton\, OH\nBroadcast: ESPN2
 LOCATION:UD Arena\, Dayton\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN2
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927272@open-sports-cal
@@ -334,7 +342,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDayton Flyers @ Loyola Chicago R
 LOCATION:Gentile Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -347,7 +355,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDayton Flyers @ Fordham Rams\nRo
 LOCATION:Rose Hill Gym\, Bronx\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -360,7 +368,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDuquesne Dukes @ Dayton Flyers\n
 LOCATION:UD Arena\, Dayton\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -374,7 +382,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDayton Flyers @ George Washingto
 LOCATION:Charles E. Smith Center\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -383,12 +391,13 @@ DTSTART:20270219T220000Z
 DTEND:20270220T010000Z
 SUMMARY:Saint Joseph's Hawks @ Dayton Flyers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSaint Joseph's Hawks @ Dayton Fl
- yers\nUD Arena\, Dayton\, OH\nBroadcast: Broadcast not announced
+ yers\nUD Arena\, Dayton\, OH\nBroadcast: ESPN2
 LOCATION:UD Arena\, Dayton\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN2
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927309@open-sports-cal
@@ -400,7 +409,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nGeorge Mason Patriots @ Dayton F
 LOCATION:UD Arena\, Dayton\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -414,7 +423,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDayton Flyers @ Rhode Island Ram
 LOCATION:Thomas M. Ryan Center\, Kingston\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -428,7 +437,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nGeorge Washington Revolutionarie
 LOCATION:UD Arena\, Dayton\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -441,7 +450,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDayton Flyers @ VCU Rams\nSiegel
 LOCATION:Siegel Center\, Richmond\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

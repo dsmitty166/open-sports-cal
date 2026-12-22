@@ -17,7 +17,7 @@ LOCATION:Cabot Center\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FloSports (streaming)
 END:VEVENT
@@ -33,7 +33,7 @@ LOCATION:Case Gym\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
@@ -49,7 +49,7 @@ LOCATION:William H. Pitt Center\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -65,7 +65,7 @@ LOCATION:Alumni Hall (RI)\, Providence\, RI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -75,13 +75,14 @@ DTSTART:20261121T180000Z
 DTEND:20261121T210000Z
 SUMMARY:Bryant Bulldogs @ Northeastern Huskies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nBryant Bulldogs @ Northeastern
-  Huskies\nCabot Center\, Boston\, MA\nBroadcast: Broadcast not announced
+  Huskies\nCabot Center\, Boston\, MA\nBroadcast: FloSports (streaming)
 LOCATION:Cabot Center\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401906037@open-sports-cal
@@ -95,7 +96,7 @@ LOCATION:Conte Forum\, Chestnut Hill\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -105,14 +106,14 @@ DTSTART:20261128T180000Z
 DTEND:20261128T210000Z
 SUMMARY:Merrimack Warriors @ Northeastern Huskies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMerrimack Warriors @ Northeast
- ern Huskies\nCabot Center\, Boston\, MA\nBroadcast: Broadcast not announce
- d
+ ern Huskies\nCabot Center\, Boston\, MA\nBroadcast: FloSports (streaming)
 LOCATION:Cabot Center\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401928537@open-sports-cal
@@ -121,13 +122,14 @@ DTEND:20261204T020000Z
 SUMMARY:Northeastern Huskies @ New Haven Chargers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nNortheastern Huskies @ New Hav
  en Chargers\nJeffery P. Hazell Athletics Center\, West Haven\, CT\nBroadca
- st: Broadcast not announced
+ st: NEC Front Row
 LOCATION:Jeffery P. Hazell Athletics Center\, West Haven\, CT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:NEC Front Row
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401917192@open-sports-cal
@@ -135,13 +137,14 @@ DTSTART:20261212T180000Z
 DTEND:20261212T210000Z
 SUMMARY:Yale Bulldogs @ Northeastern Huskies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nYale Bulldogs @ Northeastern H
- uskies\nCabot Center\, Boston\, MA\nBroadcast: Broadcast not announced
+ uskies\nCabot Center\, Boston\, MA\nBroadcast: FloSports (streaming)
 LOCATION:Cabot Center\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913821@open-sports-cal
@@ -149,14 +152,15 @@ DTSTART:20261222T160000Z
 DTEND:20261222T190000Z
 SUMMARY:UMass Lowell River Hawks @ Northeastern Huskies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUMass Lowell River Hawks @ Nor
- theastern Huskies\nCabot Center\, Boston\, MA\nBroadcast: Broadcast not an
- nounced
+ theastern Huskies\nCabot Center\, Boston\, MA\nBroadcast: FloSports (strea
+ ming)
 LOCATION:Cabot Center\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401903579@open-sports-cal
@@ -164,13 +168,14 @@ DTSTART:20270101T180000Z
 DTEND:20270101T210000Z
 SUMMARY:Hofstra Pride @ Northeastern Huskies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nHofstra Pride @ Northeastern H
- uskies\nCabot Center\, Boston\, MA\nBroadcast: Broadcast not announced
+ uskies\nCabot Center\, Boston\, MA\nBroadcast: FloSports (streaming)
 LOCATION:Cabot Center\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401903589@open-sports-cal
@@ -178,13 +183,14 @@ DTSTART:20270103T180000Z
 DTEND:20270103T210000Z
 SUMMARY:Drexel Dragons @ Northeastern Huskies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nDrexel Dragons @ Northeastern 
- Huskies\nCabot Center\, Boston\, MA\nBroadcast: Broadcast not announced
+ Huskies\nCabot Center\, Boston\, MA\nBroadcast: FloSports (streaming)
 LOCATION:Cabot Center\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401903597@open-sports-cal
@@ -198,7 +204,7 @@ LOCATION:Convocation Center (VA)\, Hampton\, VA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -213,7 +219,7 @@ LOCATION:Trask Coliseum\, Wilmington\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -228,7 +234,7 @@ LOCATION:TD Arena\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -242,7 +248,7 @@ LOCATION:Cabot Center\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -257,7 +263,7 @@ LOCATION:Cabot Center\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -272,7 +278,7 @@ LOCATION:Stony Brook Arena\, Stony Brook\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -287,7 +293,7 @@ LOCATION:David S. Mack Sports and Exhibition Complex\, Hempstead\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -302,7 +308,7 @@ LOCATION:Cabot Center\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -316,7 +322,7 @@ LOCATION:Cabot Center\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -331,7 +337,7 @@ LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -346,7 +352,7 @@ LOCATION:Cabot Center\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -361,7 +367,7 @@ LOCATION:Kaplan Arena\, Williamsburg\, VA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -376,7 +382,7 @@ LOCATION:John W. Pope Jr. Convocation Center\, Buies Creek\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -391,7 +397,7 @@ LOCATION:Cabot Center\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -406,7 +412,7 @@ LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -420,7 +426,7 @@ LOCATION:Cabot Center\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

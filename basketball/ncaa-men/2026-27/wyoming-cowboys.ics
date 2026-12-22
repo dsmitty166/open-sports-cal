@@ -10,14 +10,13 @@ BEGIN:VEVENT
 UID:ncaa-men-401924920@open-sports-cal
 DTSTART:20261104T013000Z
 DTEND:20261104T043000Z
-SUMMARY:Regis University REGIS UNIVERSITY @ Wyoming Cowboys
-DESCRIPTION:NCAA Men's Basketball 2026-27\nRegis University REGIS UNIVERSIT
- Y @ Wyoming Cowboys\nArena-Auditorium\, Laramie\, WY\nBroadcast: MW+ (stre
- aming)
+SUMMARY:Regis University Rangers @ Wyoming Cowboys
+DESCRIPTION:NCAA Men's Basketball 2026-27\nRegis University Rangers @ Wyomi
+ ng Cowboys\nArena-Auditorium\, Laramie\, WY\nBroadcast: MW+ (streaming)
 LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:MW+ (streaming)
 END:VEVENT
@@ -31,7 +30,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIdaho State Bengals @ Wyoming Co
 LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:MW+ (streaming)
 END:VEVENT
@@ -46,21 +45,21 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWyoming Cowboys @ North Carolina
 LOCATION:Dean E. Smith Center\, Chapel Hill\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACC Network
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924921@open-sports-cal
-DTSTART:20261114T210000Z
-DTEND:20261115T000000Z
+DTSTART:20261114T200000Z
+DTEND:20261114T230000Z
 SUMMARY:Wyoming Cowboys @ Denver Pioneers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWyoming Cowboys @ Denver Pioneer
  s\nHamilton Gymnasium\, Denver\, CO\nBroadcast: ESPN+ (streaming)
 LOCATION:Hamilton Gymnasium\, Denver\, CO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -74,7 +73,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSam Houston Bearkats @ Wyoming C
 LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:MW+ (streaming)
 END:VEVENT
@@ -84,27 +83,29 @@ DTSTART:20261122T190000Z
 DTEND:20261122T220000Z
 SUMMARY:Wyoming Cowboys @ Duquesne Dukes
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWyoming Cowboys @ Duquesne Dukes
- \nOcean Center\, Daytona Beach\, FL\nNeutral site\nBroadcast: Broadcast no
- t announced
+ \nOcean Center\, Daytona Beach\, FL\nNeutral site\nBroadcast: FloSports (s
+ treaming)
 LOCATION:Ocean Center\, Daytona Beach\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921707@open-sports-cal
 DTSTART:20261124T223000Z
 DTEND:20261125T013000Z
-SUMMARY:Wyoming Cowboys @ Kent State Golden Flashes
-DESCRIPTION:NCAA Men's Basketball 2026-27\nWyoming Cowboys @ Kent State Gol
- den Flashes\nOcean Center\, Daytona Beach\, FL\nNeutral site\nBroadcast: B
- roadcast not announced
+SUMMARY:Kent State Golden Flashes @ Wyoming Cowboys
+DESCRIPTION:NCAA Men's Basketball 2026-27\nKent State Golden Flashes @ Wyom
+ ing Cowboys\nOcean Center\, Daytona Beach\, FL\nNeutral site\nBroadcast: F
+ loSports (streaming)
 LOCATION:Ocean Center\, Daytona Beach\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920722@open-sports-cal
@@ -112,13 +113,13 @@ DTSTART:20261129T200000Z
 DTEND:20261129T230000Z
 SUMMARY:Eastern Washington Eagles @ Wyoming Cowboys
 DESCRIPTION:NCAA Men's Basketball 2026-27\nEastern Washington Eagles @ Wyom
- ing Cowboys\nArena-Auditorium\, Laramie\, WY\nBroadcast: Broadcast not ann
- ounced
+ ing Cowboys\nArena-Auditorium\, Laramie\, WY\nBroadcast: MW+ (streaming)
 LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917955@open-sports-cal
@@ -126,13 +127,13 @@ DTSTART:20261203T020000Z
 DTEND:20261203T050000Z
 SUMMARY:Austin Peay Governors @ Wyoming Cowboys
 DESCRIPTION:NCAA Men's Basketball 2026-27\nAustin Peay Governors @ Wyoming 
- Cowboys\nArena-Auditorium\, Laramie\, WY\nBroadcast: Broadcast not announc
- ed
+ Cowboys\nArena-Auditorium\, Laramie\, WY\nBroadcast: MW+ (streaming)
 LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917560@open-sports-cal
@@ -140,12 +141,13 @@ DTSTART:20261205T210000Z
 DTEND:20261206T000000Z
 SUMMARY:San Diego Toreros @ Wyoming Cowboys
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSan Diego Toreros @ Wyoming Cowb
- oys\nArena-Auditorium\, Laramie\, WY\nBroadcast: Broadcast not announced
+ oys\nArena-Auditorium\, Laramie\, WY\nBroadcast: MW+ (streaming)
 LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924923@open-sports-cal
@@ -157,7 +159,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWyoming Cowboys @ Colorado State
 LOCATION:Moby Arena\, Fort Collins\, CO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:CW
 END:VEVENT
@@ -167,12 +169,13 @@ DTSTART:20261215T013000Z
 DTEND:20261215T043000Z
 SUMMARY:Winthrop Eagles @ Wyoming Cowboys
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWinthrop Eagles @ Wyoming Cowboy
- s\nArena-Auditorium\, Laramie\, WY\nBroadcast: Broadcast not announced
+ s\nArena-Auditorium\, Laramie\, WY\nBroadcast: MW+ (streaming)
 LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917580@open-sports-cal
@@ -180,12 +183,13 @@ DTSTART:20261220T010000Z
 DTEND:20261220T040000Z
 SUMMARY:Wyoming Cowboys @ Portland Pilots
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWyoming Cowboys @ Portland Pilot
- s\nChiles Center\, Portland\, OR\nBroadcast: Broadcast not announced
+ s\nChiles Center\, Portland\, OR\nBroadcast: ESPN+ (streaming)
 LOCATION:Chiles Center\, Portland\, OR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917588@open-sports-cal
@@ -198,7 +202,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWyoming Cowboys @ Loyola Marymou
 LOCATION:Gersten Pavilion\, Los Angeles\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -208,12 +212,13 @@ DTSTART:20270103T011500Z
 DTEND:20270103T041500Z
 SUMMARY:Nevada Wolf Pack @ Wyoming Cowboys
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNevada Wolf Pack @ Wyoming Cowbo
- ys\nArena-Auditorium\, Laramie\, WY\nBroadcast: Broadcast not announced
+ ys\nArena-Auditorium\, Laramie\, WY\nBroadcast: CW
 LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:CW
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911538@open-sports-cal
@@ -221,12 +226,13 @@ DTSTART:20270106T020000Z
 DTEND:20270106T050000Z
 SUMMARY:Wyoming Cowboys @ UTEP Miners
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWyoming Cowboys @ UTEP Miners\nD
- on Haskins Center\, El Paso\, TX\nBroadcast: Broadcast not announced
+ on Haskins Center\, El Paso\, TX\nBroadcast: MW+ (streaming)
 LOCATION:Don Haskins Center\, El Paso\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911358@open-sports-cal
@@ -234,13 +240,13 @@ DTSTART:20270109T213000Z
 DTEND:20270110T003000Z
 SUMMARY:Wyoming Cowboys @ Grand Canyon Lopes
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWyoming Cowboys @ Grand Canyon L
- opes\nGlobal Credit Union Arena\, Phoenix\, AZ\nBroadcast: Broadcast not a
- nnounced
+ opes\nGlobal Credit Union Arena\, Phoenix\, AZ\nBroadcast: CW
 LOCATION:Global Credit Union Arena\, Phoenix\, AZ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Phoenix
+X-BROADCAST:CW
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924907@open-sports-cal
@@ -252,21 +258,22 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Davis Aggies @ Wyoming Cowboy
 LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911426@open-sports-cal
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270117
+DTSTART:20270117T045900Z
+DTEND:20270117T075900Z
 SUMMARY:Wyoming Cowboys @ Hawai'i Rainbow Warriors
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWyoming Cowboys @ Hawai'i Rainbo
- w Warriors\nStan Sheriff Center\, Honolulu\, HI\nStart time TBD\nBroadcast
- : Broadcast not announced
+ w Warriors\nStan Sheriff Center\, Honolulu\, HI\nBroadcast: Broadcast not 
+ announced
 LOCATION:Stan Sheriff Center\, Honolulu\, HI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:Pacific/Honolulu
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911541@open-sports-cal
@@ -278,7 +285,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUTEP Miners @ Wyoming Cowboys\nA
 LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -292,7 +299,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWyoming Cowboys @ Air Force Falc
 LOCATION:Clune Arena\, Colorado Springs\, CO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -305,7 +312,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUNLV Rebels @ Wyoming Cowboys\nA
 LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -318,7 +325,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nGrand Canyon Lopes @ Wyoming Cow
 LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -331,7 +338,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWyoming Cowboys @ Nevada Wolf Pa
 LOCATION:Lawlor Events Center\, Reno\, NV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -344,7 +351,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWyoming Cowboys @ UNLV Rebels\nT
 LOCATION:Thomas & Mack Center\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -358,7 +365,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHawai'i Rainbow Warriors @ Wyomi
 LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -371,7 +378,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Mexico Lobos @ Wyoming Cowbo
 LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -385,7 +392,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWyoming Cowboys @ San José Stat
 LOCATION:Provident Credit Union Event Center\, San Jose\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924909@open-sports-cal
@@ -398,7 +405,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWyoming Cowboys @ UC Davis Aggie
 LOCATION:University Credit Union Center\, Davis\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -411,7 +418,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAir Force Falcons @ Wyoming Cowb
 LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -424,7 +431,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWyoming Cowboys @ New Mexico Lob
 LOCATION:The Pit\, Albuquerque\, NM
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -438,7 +445,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSan José State Spartans @ Wyomi
 LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 END:VCALENDAR

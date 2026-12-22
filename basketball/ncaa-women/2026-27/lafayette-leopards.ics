@@ -18,7 +18,7 @@ LOCATION:Carnesecca Arena\, Queens\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
@@ -33,7 +33,7 @@ LOCATION:Kirby Sports Center\, Easton\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -48,7 +48,7 @@ LOCATION:Kirby Sports Center\, Easton\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -63,7 +63,7 @@ LOCATION:McCann Arena\, Poughkeepsie\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -79,7 +79,7 @@ LOCATION:Yanitelli Center\, Jersey City\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -89,13 +89,14 @@ DTSTART:20261122T180000Z
 DTEND:20261122T210000Z
 SUMMARY:Lafayette Leopards @ Wisconsin Badgers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLafayette Leopards @ Wisconsin
-  Badgers\nKohl Center\, Madison\, WI\nBroadcast: Broadcast not announced
+  Badgers\nKohl Center\, Madison\, WI\nBroadcast: B1G+ (streaming)
 LOCATION:Kohl Center\, Madison\, WI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919917@open-sports-cal
@@ -103,14 +104,14 @@ DTSTART:20261129T180000Z
 DTEND:20261129T210000Z
 SUMMARY:Lafayette Leopards @ Le Moyne Dolphins
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLafayette Leopards @ Le Moyne 
- Dolphins\nTed Grant Court\, Syracuse\, NY\nBroadcast: Broadcast not announ
- ced
+ Dolphins\nTed Grant Court\, Syracuse\, NY\nBroadcast: NEC Front Row
 LOCATION:Ted Grant Court\, Syracuse\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:NEC Front Row
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919900@open-sports-cal
@@ -124,7 +125,7 @@ LOCATION:Kirby Sports Center\, Easton\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -139,7 +140,7 @@ LOCATION:Kirby Sports Center\, Easton\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -150,13 +151,14 @@ DTEND:20261218T020000Z
 SUMMARY:Penn State Brandywine Nittany Lions @ Lafayette Leopards
 DESCRIPTION:NCAA Women's Basketball 2026-27\nPenn State Brandywine Nittany 
  Lions @ Lafayette Leopards\nKirby Sports Center\, Easton\, PA\nBroadcast: 
- Broadcast not announced
+ ESPN+ (streaming)
 LOCATION:Kirby Sports Center\, Easton\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913014@open-sports-cal
@@ -164,14 +166,15 @@ DTSTART:20261220T220000Z
 DTEND:20261221T010000Z
 SUMMARY:Lafayette Leopards @ Rutgers Scarlet Knights
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLafayette Leopards @ Rutgers S
- carlet Knights\nJersey Mike’s Arena\, Piscataway\, NJ\nBroadcast: Broadc
- ast not announced
+ carlet Knights\nJersey Mike’s Arena\, Piscataway\, NJ\nBroadcast: B1G+ (
+ streaming)
 LOCATION:Jersey Mike’s Arena\, Piscataway\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401926090@open-sports-cal
@@ -184,7 +187,7 @@ LOCATION:Kirby Sports Center\, Easton\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -194,14 +197,14 @@ DTSTART:20270102T190000Z
 DTEND:20270102T220000Z
 SUMMARY:Lafayette Leopards @ Colgate Raiders
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLafayette Leopards @ Colgate R
- aiders\nCotterell Court\, Hamilton\, NY\nBroadcast: Broadcast not announce
- d
+ aiders\nCotterell Court\, Hamilton\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Cotterell Court\, Hamilton\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401926020@open-sports-cal
@@ -209,14 +212,15 @@ DTSTART:20270107T000000Z
 DTEND:20270107T030000Z
 SUMMARY:Lafayette Leopards @ Loyola Maryland Greyhounds
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLafayette Leopards @ Loyola Ma
- ryland Greyhounds\nReitz Arena\, Baltimore\, MD\nBroadcast: Broadcast not 
- announced
+ ryland Greyhounds\nReitz Arena\, Baltimore\, MD\nBroadcast: ESPN+ (streami
+ ng)
 LOCATION:Reitz Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919474@open-sports-cal
@@ -224,14 +228,15 @@ DTSTART:20270109T180000Z
 DTEND:20270109T210000Z
 SUMMARY:American University Eagles @ Lafayette Leopards
 DESCRIPTION:NCAA Women's Basketball 2026-27\nAmerican University Eagles @ L
- afayette Leopards\nKirby Sports Center\, Easton\, PA\nBroadcast: Broadcast
-  not announced
+ afayette Leopards\nKirby Sports Center\, Easton\, PA\nBroadcast: ESPN+ (st
+ reaming)
 LOCATION:Kirby Sports Center\, Easton\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919525@open-sports-cal
@@ -239,14 +244,14 @@ DTSTART:20270113T163000Z
 DTEND:20270113T193000Z
 SUMMARY:Lafayette Leopards @ Boston University Terriers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLafayette Leopards @ Boston Un
- iversity Terriers\nCase Gym\, Boston\, MA\nBroadcast: Broadcast not announ
- ced
+ iversity Terriers\nCase Gym\, Boston\, MA\nBroadcast: ESPN+ (streaming)
 LOCATION:Case Gym\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919503@open-sports-cal
@@ -254,14 +259,14 @@ DTSTART:20270116T180000Z
 DTEND:20270116T210000Z
 SUMMARY:Army Black Knights @ Lafayette Leopards
 DESCRIPTION:NCAA Women's Basketball 2026-27\nArmy Black Knights @ Lafayette
-  Leopards\nKirby Sports Center\, Easton\, PA\nBroadcast: Broadcast not ann
- ounced
+  Leopards\nKirby Sports Center\, Easton\, PA\nBroadcast: ESPN+ (streaming)
 LOCATION:Kirby Sports Center\, Easton\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401926021@open-sports-cal
@@ -269,14 +274,15 @@ DTSTART:20270120T160000Z
 DTEND:20270120T190000Z
 SUMMARY:Loyola Maryland Greyhounds @ Lafayette Leopards
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLoyola Maryland Greyhounds @ L
- afayette Leopards\nKirby Sports Center\, Easton\, PA\nBroadcast: Broadcast
-  not announced
+ afayette Leopards\nKirby Sports Center\, Easton\, PA\nBroadcast: ESPN+ (st
+ reaming)
 LOCATION:Kirby Sports Center\, Easton\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919478@open-sports-cal
@@ -284,14 +290,15 @@ DTSTART:20270123T180000Z
 DTEND:20270123T210000Z
 SUMMARY:Lafayette Leopards @ American University Eagles
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLafayette Leopards @ American 
- University Eagles\nBender Arena\, Washington\, DC\nBroadcast: Broadcast no
- t announced
+ University Eagles\nBender Arena\, Washington\, DC\nBroadcast: ESPN+ (strea
+ ming)
 LOCATION:Bender Arena\, Washington\, DC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919528@open-sports-cal
@@ -299,14 +306,15 @@ DTSTART:20270127T230000Z
 DTEND:20270128T020000Z
 SUMMARY:Boston University Terriers @ Lafayette Leopards
 DESCRIPTION:NCAA Women's Basketball 2026-27\nBoston University Terriers @ L
- afayette Leopards\nKirby Sports Center\, Easton\, PA\nBroadcast: Broadcast
-  not announced
+ afayette Leopards\nKirby Sports Center\, Easton\, PA\nBroadcast: ESPN+ (st
+ reaming)
 LOCATION:Kirby Sports Center\, Easton\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401925874@open-sports-cal
@@ -314,14 +322,14 @@ DTSTART:20270130T220000Z
 DTEND:20270131T010000Z
 SUMMARY:Lafayette Leopards @ Lehigh Mountain Hawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLafayette Leopards @ Lehigh Mo
- untain Hawks\nStabler Arena\, Bethlehem\, PA\nBroadcast: Broadcast not ann
- ounced
+ untain Hawks\nStabler Arena\, Bethlehem\, PA\nBroadcast: ESPN+ (streaming)
 LOCATION:Stabler Arena\, Bethlehem\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401920151@open-sports-cal
@@ -335,7 +343,7 @@ LOCATION:Hart Center Arena\, Worcester\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -350,7 +358,7 @@ LOCATION:Kirby Sports Center\, Easton\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -365,7 +373,7 @@ LOCATION:Christl Arena\, West Point\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -380,7 +388,7 @@ LOCATION:Kirby Sports Center\, Easton\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -395,7 +403,7 @@ LOCATION:Alumni Hall (Navy)\, Annapolis\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -410,7 +418,7 @@ LOCATION:Kirby Sports Center\, Easton\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -425,7 +433,7 @@ LOCATION:Kirby Sports Center\, Easton\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -439,7 +447,7 @@ LOCATION:Sojka Pavilion\, Lewisburg\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

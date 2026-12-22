@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMaryland Eastern Shore Hawks @ W
 LOCATION:LJVM Coliseum\, Winston-Salem\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMaryland Eastern Shore Hawks @ H
 LOCATION:Qubein Center\, High Point\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -47,7 +47,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCheyney (PA) Wolves @ Maryland E
 LOCATION:Hytche Center\, Princess Anne\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -61,7 +61,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMaryland Eastern Shore Hawks @ B
 LOCATION:Conte Forum\, Chestnut Hill\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -76,7 +76,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMaryland Eastern Shore Hawks @ R
 LOCATION:Thomas M. Ryan Center\, Kingston\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -91,7 +91,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMaryland Eastern Shore Hawks @ D
 LOCATION:Wintrust Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -101,13 +101,14 @@ DTSTART:20261120T170000Z
 DTEND:20261120T200000Z
 SUMMARY:Bloomfield Deacons @ Maryland Eastern Shore Hawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBloomfield Deacons @ Maryland Ea
- stern Shore Hawks\nHytche Center\, Princess Anne\, MD\nBroadcast: Broadcas
- t not announced
+ stern Shore Hawks\nHytche Center\, Princess Anne\, MD\nBroadcast: MEAC Net
+ work (streaming)
 LOCATION:Hytche Center\, Princess Anne\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:MEAC Network (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921176@open-sports-cal
@@ -120,7 +121,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIU Indianapolis Jaguars @ Maryla
 LOCATION:Zidian Family Arena at Beeghly Center\, Youngstown\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -135,7 +136,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMaryland Eastern Shore Hawks @ Y
 LOCATION:Zidian Family Arena at Beeghly Center\, Youngstown\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -150,7 +151,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMaryland Eastern Shore Hawks @ L
 LOCATION:Joan Perry Brock Center\, Farmville\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -160,13 +161,14 @@ DTSTART:20261202T233000Z
 DTEND:20261203T023000Z
 SUMMARY:Maryland Eastern Shore Hawks @ Stony Brook Seawolves
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMaryland Eastern Shore Hawks @ S
- tony Brook Seawolves\nStony Brook Arena\, Stony Brook\, NY\nBroadcast: Bro
- adcast not announced
+ tony Brook Seawolves\nStony Brook Arena\, Stony Brook\, NY\nBroadcast: SNY
+  / FloSports (streaming)
 LOCATION:Stony Brook Arena\, Stony Brook\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:SNY / FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921160@open-sports-cal
@@ -174,13 +176,14 @@ DTSTART:20261205T190000Z
 DTEND:20261205T220000Z
 SUMMARY:North Carolina A&T Aggies @ Maryland Eastern Shore Hawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Carolina A&T Aggies @ Mary
- land Eastern Shore Hawks\nHytche Center\, Princess Anne\, MD\nBroadcast: B
- roadcast not announced
+ land Eastern Shore Hawks\nHytche Center\, Princess Anne\, MD\nBroadcast: M
+ EAC Network (streaming)
 LOCATION:Hytche Center\, Princess Anne\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:MEAC Network (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920385@open-sports-cal
@@ -193,7 +196,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMaryland Eastern Shore Hawks @ V
 LOCATION:Cassell Coliseum\, Blacksburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACC Network
 END:VEVENT
@@ -204,12 +207,13 @@ DTEND:20261213T220000Z
 SUMMARY:American University Eagles @ Maryland Eastern Shore Hawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nAmerican University Eagles @ Mar
  yland Eastern Shore Hawks\nHytche Center\, Princess Anne\, MD\nBroadcast: 
- Broadcast not announced
+ MEAC Network (streaming)
 LOCATION:Hytche Center\, Princess Anne\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:MEAC Network (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920199@open-sports-cal
@@ -222,7 +226,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMaryland Eastern Shore Hawks @ S
 LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -232,13 +236,14 @@ DTSTART:20261219T190000Z
 DTEND:20261219T220000Z
 SUMMARY:Maryland Eastern Shore Hawks @ Hampton Pirates
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMaryland Eastern Shore Hawks @ H
- ampton Pirates\nConvocation Center (VA)\, Hampton\, VA\nBroadcast: Broadca
- st not announced
+ ampton Pirates\nConvocation Center (VA)\, Hampton\, VA\nBroadcast: FloSpor
+ ts (streaming)
 LOCATION:Convocation Center (VA)\, Hampton\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925844@open-sports-cal
@@ -251,7 +256,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMaryland Eastern Shore Hawks @ L
 LOCATION:Liberty Arena (VA)\, Lynchburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -266,7 +271,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMaryland Eastern Shore Hawks @ M
 LOCATION:Hill Field House\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925846@open-sports-cal
@@ -279,7 +284,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMaryland Eastern Shore Hawks @ H
 LOCATION:Burr Gymnasium\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925847@open-sports-cal
@@ -292,7 +297,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorfolk State Spartans @ Marylan
 LOCATION:Hytche Center\, Princess Anne\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -306,7 +311,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMaryland Eastern Shore Hawks @ C
 LOCATION:Physical Education Complex\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -320,7 +325,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina State Bulldogs @
 LOCATION:Hytche Center\, Princess Anne\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -334,7 +339,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Carolina Central Eagles @
 LOCATION:Hytche Center\, Princess Anne\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -348,7 +353,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDelaware State Hornets @ Marylan
 LOCATION:Hytche Center\, Princess Anne\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -362,7 +367,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMorgan State Bears @ Maryland Ea
 LOCATION:Hytche Center\, Princess Anne\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -376,7 +381,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHoward Bison @ Maryland Eastern
 LOCATION:Hytche Center\, Princess Anne\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -390,7 +395,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMaryland Eastern Shore Hawks @ N
 LOCATION:Joseph G. Echols Hall\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -404,7 +409,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCoppin State Eagles @ Maryland E
 LOCATION:Hytche Center\, Princess Anne\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -418,7 +423,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMaryland Eastern Shore Hawks @ S
 LOCATION:Smith-Hammond-Middleton Memorial Center\, Orangeburg\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925855@open-sports-cal
@@ -431,7 +436,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMaryland Eastern Shore Hawks @ N
 LOCATION:McDougald-McLendon Arena\, Durham\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -445,7 +450,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMaryland Eastern Shore Hawks @ D
 LOCATION:Memorial Hall (DE)\, Dover\, DE
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

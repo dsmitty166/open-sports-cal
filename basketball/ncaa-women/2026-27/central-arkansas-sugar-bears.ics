@@ -18,7 +18,7 @@ LOCATION:Farris Center\, Conway\, AR
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -33,7 +33,7 @@ LOCATION:Foster Pavilion\, Waco\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -49,7 +49,7 @@ LOCATION:b1Bank Fant Coliseum\, Monroe\, LA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -65,7 +65,7 @@ LOCATION:Farris Center\, Conway\, AR
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -81,7 +81,7 @@ LOCATION:Farris Center\, Conway\, AR
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -97,14 +97,14 @@ LOCATION:Farris Center\, Conway\, AR
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918522@open-sports-cal
-DTSTART:20261129T213000Z
-DTEND:20261130T003000Z
+DTSTART:20261129T224000Z
+DTEND:20261130T014000Z
 SUMMARY:Central Arkansas Sugar Bears @ Arkansas State Red Wolves
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCentral Arkansas Sugar Bears @
   Arkansas State Red Wolves\nFirst National Bank Arena\, Jonesboro\, AR\nBr
@@ -113,7 +113,7 @@ LOCATION:First National Bank Arena\, Jonesboro\, AR
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -129,7 +129,7 @@ LOCATION:Bramlage Coliseum\, Manhattan\, KS
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -145,7 +145,7 @@ LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -161,9 +161,24 @@ LOCATION:Bud Walton Arena\, Fayetteville\, AR
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-women-401940406@open-sports-cal
+DTSTART:20261217T230000Z
+DTEND:20261218T020000Z
+SUMMARY:Lyon Scots @ Central Arkansas Sugar Bears
+DESCRIPTION:NCAA Women's Basketball 2026-27\nLyon Scots @ Central Arkansas 
+ Sugar Bears\nFarris Center\, Conway\, AR\nBroadcast: ESPN+ (streaming)
+LOCATION:Farris Center\, Conway\, AR
+CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
+ 27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918525@open-sports-cal
@@ -177,7 +192,7 @@ LOCATION:Farris Center\, Conway\, AR
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -193,7 +208,7 @@ LOCATION:Insight Credit Union Arena at Edmunds Center\, DeLand\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -209,7 +224,7 @@ LOCATION:Alico Arena\, Fort Myers\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -219,14 +234,15 @@ DTSTART:20270107T003000Z
 DTEND:20270107T033000Z
 SUMMARY:West Georgia Wolves @ Central Arkansas Sugar Bears
 DESCRIPTION:NCAA Women's Basketball 2026-27\nWest Georgia Wolves @ Central 
- Arkansas Sugar Bears\nFarris Center\, Conway\, AR\nBroadcast: Broadcast no
- t announced
+ Arkansas Sugar Bears\nFarris Center\, Conway\, AR\nBroadcast: ESPN+ (strea
+ ming)
 LOCATION:Farris Center\, Conway\, AR
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401905886@open-sports-cal
@@ -235,13 +251,14 @@ DTEND:20270109T220000Z
 SUMMARY:Central Arkansas Sugar Bears @ Abilene Christian Wildcats
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCentral Arkansas Sugar Bears @
   Abilene Christian Wildcats\nMoody Coliseum (Abilene)\, Abilene\, TX\nBroa
- dcast: Broadcast not announced
+ dcast: ESPN+ (streaming)
 LOCATION:Moody Coliseum (Abilene)\, Abilene\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401905892@open-sports-cal
@@ -249,14 +266,15 @@ DTSTART:20270113T230000Z
 DTEND:20270114T020000Z
 SUMMARY:UT Arlington Mavericks @ Central Arkansas Sugar Bears
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUT Arlington Mavericks @ Centr
- al Arkansas Sugar Bears\nFarris Center\, Conway\, AR\nBroadcast: Broadcast
-  not announced
+ al Arkansas Sugar Bears\nFarris Center\, Conway\, AR\nBroadcast: ESPN+ (st
+ reaming)
 LOCATION:Farris Center\, Conway\, AR
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401905900@open-sports-cal
@@ -265,13 +283,14 @@ DTEND:20270121T023000Z
 SUMMARY:Central Arkansas Sugar Bears @ North Alabama Lions
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCentral Arkansas Sugar Bears @
   North Alabama Lions\nCB&S Bank Arena at Flowers Hall\, Florence\, AL\nBro
- adcast: Broadcast not announced
+ adcast: ESPN+ (streaming)
 LOCATION:CB&S Bank Arena at Flowers Hall\, Florence\, AL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401905905@open-sports-cal
@@ -279,14 +298,15 @@ DTSTART:20270123T190000Z
 DTEND:20270123T220000Z
 SUMMARY:Central Arkansas Sugar Bears @ West Georgia Wolves
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCentral Arkansas Sugar Bears @
-  West Georgia Wolves\nThe Coliseum\, Carrollton\, GA\nBroadcast: Broadcast
-  not announced
+  West Georgia Wolves\nThe Coliseum\, Carrollton\, GA\nBroadcast: ESPN+ (st
+ reaming)
 LOCATION:The Coliseum\, Carrollton\, GA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401905908@open-sports-cal
@@ -294,14 +314,15 @@ DTSTART:20270127T230000Z
 DTEND:20270128T020000Z
 SUMMARY:Austin Peay Governors @ Central Arkansas Sugar Bears
 DESCRIPTION:NCAA Women's Basketball 2026-27\nAustin Peay Governors @ Centra
- l Arkansas Sugar Bears\nFarris Center\, Conway\, AR\nBroadcast: Broadcast 
- not announced
+ l Arkansas Sugar Bears\nFarris Center\, Conway\, AR\nBroadcast: ESPN+ (str
+ eaming)
 LOCATION:Farris Center\, Conway\, AR
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401905912@open-sports-cal
@@ -309,14 +330,15 @@ DTSTART:20270130T190000Z
 DTEND:20270130T220000Z
 SUMMARY:Eastern Kentucky Colonels @ Central Arkansas Sugar Bears
 DESCRIPTION:NCAA Women's Basketball 2026-27\nEastern Kentucky Colonels @ Ce
- ntral Arkansas Sugar Bears\nFarris Center\, Conway\, AR\nBroadcast: Broadc
- ast not announced
+ ntral Arkansas Sugar Bears\nFarris Center\, Conway\, AR\nBroadcast: ESPN+ 
+ (streaming)
 LOCATION:Farris Center\, Conway\, AR
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401905917@open-sports-cal
@@ -330,7 +352,7 @@ LOCATION:Jack Stephens Center\, Little Rock\, AR
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -345,7 +367,7 @@ LOCATION:EECU Center\, Stephenville\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -360,7 +382,7 @@ LOCATION:College Park Center\, Arlington\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -375,7 +397,7 @@ LOCATION:Farris Center\, Conway\, AR
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -390,7 +412,7 @@ LOCATION:F&M Bank Arena\, Clarksville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -405,7 +427,7 @@ LOCATION:Farris Center\, Conway\, AR
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -420,7 +442,7 @@ LOCATION:Farris Center\, Conway\, AR
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -435,7 +457,7 @@ LOCATION:Baptist Health Arena\, Richmond\, KY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -450,7 +472,7 @@ LOCATION:Farris Center\, Conway\, AR
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

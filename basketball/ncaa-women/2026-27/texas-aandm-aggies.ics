@@ -18,7 +18,7 @@ LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -33,7 +33,7 @@ LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -49,7 +49,7 @@ LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -64,7 +64,7 @@ LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -79,7 +79,7 @@ LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -95,7 +95,7 @@ LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -103,15 +103,15 @@ BEGIN:VEVENT
 UID:ncaa-women-401929165@open-sports-cal
 DTSTART:20261127T160000Z
 DTEND:20261127T190000Z
-SUMMARY:Bowling Green Falcons @ Texas A&M Aggies
-DESCRIPTION:NCAA Women's Basketball 2026-27\nBowling Green Falcons @ Texas 
- A&M Aggies\nCommunity School of Naples\, Naples\, FL\nNeutral site\nBroadc
+SUMMARY:Texas A&M Aggies @ Bowling Green Falcons
+DESCRIPTION:NCAA Women's Basketball 2026-27\nTexas A&M Aggies @ Bowling Gre
+ en Falcons\nCommunity School of Naples\, Naples\, FL\nNeutral site\nBroadc
  ast: Broadcast not announced
 LOCATION:Community School of Naples\, Naples\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -126,7 +126,7 @@ LOCATION:Community School of Naples\, Naples\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -140,7 +140,7 @@ LOCATION:Haas Pavilion\, Berkeley\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ACC Network
 END:VEVENT
@@ -150,13 +150,14 @@ DTSTART:20261206T170000Z
 DTEND:20261206T200000Z
 SUMMARY:Hofstra Pride @ Texas A&M Aggies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nHofstra Pride @ Texas A&M Aggi
- es\nReed Arena\, College Station\, TX\nBroadcast: Broadcast not announced
+ es\nReed Arena\, College Station\, TX\nBroadcast: SECN+ (streaming)
 LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:SECN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401921438@open-sports-cal
@@ -169,7 +170,7 @@ LOCATION:Pinnacle Bank Arena\, Lincoln\, NE
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:BTN
 END:VEVENT
@@ -179,14 +180,15 @@ DTSTART:20261216T010000Z
 DTEND:20261216T040000Z
 SUMMARY:Tarleton State Texans @ Texas A&M Aggies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nTarleton State Texans @ Texas 
- A&M Aggies\nReed Arena\, College Station\, TX\nBroadcast: Broadcast not an
- nounced
+ A&M Aggies\nReed Arena\, College Station\, TX\nBroadcast: SECN+ (streaming
+ )
 LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:SECN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401923488@open-sports-cal
@@ -194,14 +196,14 @@ DTSTART:20261217T200000Z
 DTEND:20261217T230000Z
 SUMMARY:Sam Houston Bearkats @ Texas A&M Aggies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSam Houston Bearkats @ Texas A
- &M Aggies\nReed Arena\, College Station\, TX\nBroadcast: Broadcast not ann
- ounced
+ &M Aggies\nReed Arena\, College Station\, TX\nBroadcast: SECN+ (streaming)
 LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:SECN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401923489@open-sports-cal
@@ -209,14 +211,15 @@ DTSTART:20261222T180000Z
 DTEND:20261222T210000Z
 SUMMARY:Prairie View A&M Lady Panthers @ Texas A&M Aggies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nPrairie View A&M Lady Panthers
-  @ Texas A&M Aggies\nReed Arena\, College Station\, TX\nBroadcast: Broadca
- st not announced
+  @ Texas A&M Aggies\nReed Arena\, College Station\, TX\nBroadcast: SECN+ (
+ streaming)
 LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:SECN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401912826@open-sports-cal
@@ -224,14 +227,15 @@ DTSTART:20261231T200000Z
 DTEND:20261231T230000Z
 SUMMARY:Tennessee Lady Volunteers @ Texas A&M Aggies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nTennessee Lady Volunteers @ Te
- xas A&M Aggies\nReed Arena\, College Station\, TX\nBroadcast: Broadcast no
- t announced
+ xas A&M Aggies\nReed Arena\, College Station\, TX\nBroadcast: SECN+ (strea
+ ming)
 LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:SECN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401912835@open-sports-cal
@@ -239,14 +243,15 @@ DTSTART:20270103T200000Z
 DTEND:20270103T230000Z
 SUMMARY:Texas A&M Aggies @ Mississippi State Bulldogs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nTexas A&M Aggies @ Mississippi
-  State Bulldogs\nHumphrey Coliseum\, Starkville\, MS\nBroadcast: Broadcast
-  not announced
+  State Bulldogs\nHumphrey Coliseum\, Starkville\, MS\nBroadcast: SECN+ (st
+ reaming)
 LOCATION:Humphrey Coliseum\, Starkville\, MS
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:SECN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401912843@open-sports-cal
@@ -259,7 +264,7 @@ LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -269,14 +274,14 @@ DTSTART:20270110T200000Z
 DTEND:20270110T230000Z
 SUMMARY:Missouri Tigers @ Texas A&M Aggies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMissouri Tigers @ Texas A&M Ag
- gies\nReed Arena\, College Station\, TX\nBroadcast: Broadcast not announce
- d
+ gies\nReed Arena\, College Station\, TX\nBroadcast: SECN+ (streaming)
 LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:SECN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401912863@open-sports-cal
@@ -290,7 +295,7 @@ LOCATION:Memorial Gymnasium (TN)\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -305,7 +310,7 @@ LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -315,13 +320,14 @@ DTSTART:20270124T200000Z
 DTEND:20270124T230000Z
 SUMMARY:Texas A&M Aggies @ Auburn Tigers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nTexas A&M Aggies @ Auburn Tige
- rs\nNeville Arena\, Auburn\, AL\nBroadcast: Broadcast not announced
+ rs\nNeville Arena\, Auburn\, AL\nBroadcast: SECN+ (streaming)
 LOCATION:Neville Arena\, Auburn\, AL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:SECN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401912885@open-sports-cal
@@ -329,14 +335,14 @@ DTSTART:20270129T010000Z
 DTEND:20270129T040000Z
 SUMMARY:Ole Miss Rebels @ Texas A&M Aggies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nOle Miss Rebels @ Texas A&M Ag
- gies\nReed Arena\, College Station\, TX\nBroadcast: Broadcast not announce
- d
+ gies\nReed Arena\, College Station\, TX\nBroadcast: SECN+ (streaming)
 LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:SECN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401912891@open-sports-cal
@@ -349,7 +355,7 @@ LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -365,7 +371,7 @@ LOCATION:Bud Walton Arena\, Fayetteville\, AR
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -379,7 +385,7 @@ LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -393,7 +399,7 @@ LOCATION:Colonial Life Arena\, Columbia\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -408,7 +414,7 @@ LOCATION:Moody Center\, Austin\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -423,7 +429,7 @@ LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -439,7 +445,7 @@ LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -454,7 +460,7 @@ LOCATION:Coleman Coliseum\, Tuscaloosa\, AL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

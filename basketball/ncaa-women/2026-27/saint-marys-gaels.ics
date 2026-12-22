@@ -17,7 +17,7 @@ LOCATION:Maples Pavilion\, Stanford\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ LOCATION:Clune Arena\, Colorado Springs\, CO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:MW+ (streaming)
 END:VEVENT
@@ -48,7 +48,7 @@ LOCATION:University Credit Union Pavilion\, Moraga\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -64,7 +64,7 @@ LOCATION:Stan Sheriff Center\, Honolulu\, HI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:Pacific/Honolulu
 X-BROADCAST:MW+ (streaming)
 END:VEVENT
@@ -80,7 +80,7 @@ LOCATION:Stan Sheriff Center\, Honolulu\, HI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:Pacific/Honolulu
 END:VEVENT
 BEGIN:VEVENT
@@ -89,13 +89,13 @@ DTSTART:20261124T000000Z
 DTEND:20261124T030000Z
 SUMMARY:SMU Mustangs @ Saint Mary's Gaels
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSMU Mustangs @ Saint Mary's Ga
- els\nComerica Center\, Frisco\, TX\nNeutral site\nBroadcast: Broadcast not
-  announced
-LOCATION:Comerica Center\, Frisco\, TX
+ els\nFifth Third Arena (TX)\, Frisco\, TX\nNeutral site\nBroadcast: Broadc
+ ast not announced
+LOCATION:Fifth Third Arena (TX)\, Frisco\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -104,13 +104,13 @@ DTSTART:20261125T180000Z
 DTEND:20261125T210000Z
 SUMMARY:Saint Mary's Gaels @ Old Dominion Monarchs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSaint Mary's Gaels @ Old Domin
- ion Monarchs\nComerica Center\, Frisco\, TX\nNeutral site\nBroadcast: Broa
- dcast not announced
-LOCATION:Comerica Center\, Frisco\, TX
+ ion Monarchs\nFifth Third Arena (TX)\, Frisco\, TX\nNeutral site\nBroadcas
+ t: Broadcast not announced
+LOCATION:Fifth Third Arena (TX)\, Frisco\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -125,7 +125,7 @@ LOCATION:University Credit Union Pavilion\, Moraga\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -141,24 +141,25 @@ LOCATION:Pan American Center\, Las Cruces\, NM
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401917741@open-sports-cal
-DTSTART:20261205T200000Z
-DTEND:20261205T230000Z
+DTSTART:20261205T223000Z
+DTEND:20261206T013000Z
 SUMMARY:Saint Mary's Gaels @ Fresno State Bulldogs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSaint Mary's Gaels @ Fresno St
- ate Bulldogs\nSave Mart Center\, Fresno\, CA\nBroadcast: Broadcast not ann
- ounced
+ ate Bulldogs\nSave Mart Center\, Fresno\, CA\nBroadcast: YouTube (streamin
+ g)
 LOCATION:Save Mart Center\, Fresno\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401917746@open-sports-cal
@@ -172,7 +173,7 @@ LOCATION:University Credit Union Pavilion\, Moraga\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -182,19 +183,19 @@ DTSTART:20261212T210000Z
 DTEND:20261213T000000Z
 SUMMARY:Saint Mary's Gaels @ Nevada Wolf Pack
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSaint Mary's Gaels @ Nevada Wo
- lf Pack\nLawlor Events Center\, Reno\, NV\nBroadcast: Broadcast not announ
- ced
+ lf Pack\nLawlor Events Center\, Reno\, NV\nBroadcast: MW+ (streaming)
 LOCATION:Lawlor Events Center\, Reno\, NV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401917755@open-sports-cal
-DTSTART:20261216T020000Z
-DTEND:20261216T050000Z
+DTSTART:20261216T030000Z
+DTEND:20261216T060000Z
 SUMMARY:San Francisco State Gators @ Saint Mary's Gaels
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSan Francisco State Gators @ S
  aint Mary's Gaels\nUniversity Credit Union Pavilion\, Moraga\, CA\nBroadca
@@ -203,7 +204,7 @@ LOCATION:University Credit Union Pavilion\, Moraga\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -213,19 +214,19 @@ DTSTART:20261222T210000Z
 DTEND:20261223T000000Z
 SUMMARY:Saint Mary's Gaels @ Boise State Broncos
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSaint Mary's Gaels @ Boise Sta
- te Broncos\nExtraMile Arena\, Boise\, ID\nBroadcast: Broadcast not announc
- ed
+ te Broncos\nExtraMile Arena\, Boise\, ID\nBroadcast: YouTube (streaming)
 LOCATION:ExtraMile Arena\, Boise\, ID
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401917773@open-sports-cal
-DTSTART:20261231T210000Z
-DTEND:20270101T000000Z
+DTSTART:20261231T220000Z
+DTEND:20270101T010000Z
 SUMMARY:Saint Mary's Gaels @ San Diego Toreros
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSaint Mary's Gaels @ San Diego
   Toreros\nJenny Craig Pavilion\, San Diego\, CA\nBroadcast: ESPN+ (streami
@@ -234,7 +235,7 @@ LOCATION:Jenny Craig Pavilion\, San Diego\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -244,14 +245,15 @@ DTSTART:20270102T220000Z
 DTEND:20270103T010000Z
 SUMMARY:Saint Mary's Gaels @ Loyola Marymount Lions
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSaint Mary's Gaels @ Loyola Ma
- rymount Lions\nGersten Pavilion\, Los Angeles\, CA\nBroadcast: Broadcast n
- ot announced
+ rymount Lions\nGersten Pavilion\, Los Angeles\, CA\nBroadcast: ESPN+ (stre
+ aming)
 LOCATION:Gersten Pavilion\, Los Angeles\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401917785@open-sports-cal
@@ -259,28 +261,31 @@ DTSTART:20270108T030000Z
 DTEND:20270108T060000Z
 SUMMARY:Santa Clara Broncos @ Saint Mary's Gaels
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSanta Clara Broncos @ Saint Ma
- ry's Gaels\nUniversity Credit Union Pavilion\, Moraga\, CA\nBroadcast: Bro
- adcast not announced
+ ry's Gaels\nUniversity Credit Union Pavilion\, Moraga\, CA\nBroadcast: ESP
+ N+ (streaming)
 LOCATION:University Credit Union Pavilion\, Moraga\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401917788@open-sports-cal
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
+DTSTART:20270109T220000Z
+DTEND:20270110T010000Z
 SUMMARY:Pepperdine Waves @ Saint Mary's Gaels
 DESCRIPTION:NCAA Women's Basketball 2026-27\nPepperdine Waves @ Saint Mary'
- s Gaels\nUniversity Credit Union Pavilion\, Moraga\, CA\nStart time TBD\nB
- roadcast: Broadcast not announced
+ s Gaels\nUniversity Credit Union Pavilion\, Moraga\, CA\nBroadcast: ESPN+ 
+ (streaming)
 LOCATION:University Credit Union Pavilion\, Moraga\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401917794@open-sports-cal
@@ -288,28 +293,31 @@ DTSTART:20270115T020000Z
 DTEND:20270115T050000Z
 SUMMARY:Saint Mary's Gaels @ San Francisco Dons
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSaint Mary's Gaels @ San Franc
- isco Dons\nThe Sobrato Center\, San Francisco\, CA\nBroadcast: Broadcast n
- ot announced
+ isco Dons\nThe Sobrato Center\, San Francisco\, CA\nBroadcast: ESPN+ (stre
+ aming)
 LOCATION:The Sobrato Center\, San Francisco\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401917800@open-sports-cal
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270117
+DTSTART:20270116T220000Z
+DTEND:20270117T010000Z
 SUMMARY:Seattle U Redhawks @ Saint Mary's Gaels
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSeattle U Redhawks @ Saint Mar
- y's Gaels\nUniversity Credit Union Pavilion\, Moraga\, CA\nStart time TBD\
- nBroadcast: Broadcast not announced
+ y's Gaels\nUniversity Credit Union Pavilion\, Moraga\, CA\nBroadcast: ESPN
+ + (streaming)
 LOCATION:University Credit Union Pavilion\, Moraga\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401917804@open-sports-cal
@@ -317,28 +325,30 @@ DTSTART:20270122T020000Z
 DTEND:20270122T050000Z
 SUMMARY:Saint Mary's Gaels @ Pacific Tigers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSaint Mary's Gaels @ Pacific T
- igers\nAlex G. Spanos Center\, Stockton\, CA\nBroadcast: Broadcast not ann
- ounced
+ igers\nAlex G. Spanos Center\, Stockton\, CA\nBroadcast: ESPN+ (streaming)
 LOCATION:Alex G. Spanos Center\, Stockton\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401917809@open-sports-cal
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
+DTSTART:20270123T220000Z
+DTEND:20270124T010000Z
 SUMMARY:Denver Pioneers @ Saint Mary's Gaels
 DESCRIPTION:NCAA Women's Basketball 2026-27\nDenver Pioneers @ Saint Mary's
-  Gaels\nUniversity Credit Union Pavilion\, Moraga\, CA\nStart time TBD\nBr
- oadcast: Broadcast not announced
+  Gaels\nUniversity Credit Union Pavilion\, Moraga\, CA\nBroadcast: ESPN+ (
+ streaming)
 LOCATION:University Credit Union Pavilion\, Moraga\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401917816@open-sports-cal
@@ -346,13 +356,14 @@ DTSTART:20270129T020000Z
 DTEND:20270129T050000Z
 SUMMARY:Saint Mary's Gaels @ Portland Pilots
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSaint Mary's Gaels @ Portland 
- Pilots\nChiles Center\, Portland\, OR\nBroadcast: Broadcast not announced
+ Pilots\nChiles Center\, Portland\, OR\nBroadcast: ESPN+ (streaming)
 LOCATION:Chiles Center\, Portland\, OR
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401917817@open-sports-cal
@@ -360,14 +371,14 @@ DTSTART:20270130T210000Z
 DTEND:20270131T000000Z
 SUMMARY:Saint Mary's Gaels @ Seattle U Redhawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSaint Mary's Gaels @ Seattle U
-  Redhawks\nRedhawk Center\, Seattle\, WA\nBroadcast: Broadcast not announc
- ed
+  Redhawks\nRedhawk Center\, Seattle\, WA\nBroadcast: ESPN+ (streaming)
 LOCATION:Redhawk Center\, Seattle\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401917824@open-sports-cal
@@ -381,7 +392,7 @@ LOCATION:University Credit Union Pavilion\, Moraga\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -396,7 +407,7 @@ LOCATION:Leavey Center\, Santa Clara\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -411,7 +422,7 @@ LOCATION:University Credit Union Pavilion\, Moraga\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -420,13 +431,13 @@ DTSTART:20270213T220000Z
 DTEND:20270214T010000Z
 SUMMARY:Saint Mary's Gaels @ Pepperdine Waves
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSaint Mary's Gaels @ Pepperdin
- e Waves\nFirestone Fieldhouse\, Malibu\, CA\nBroadcast: Broadcast not anno
- unced
-LOCATION:Firestone Fieldhouse\, Malibu\, CA
+ e Waves\nThe Mountain at Mullin Park\, Malibu\, CA\nBroadcast: Broadcast n
+ ot announced
+LOCATION:The Mountain at Mullin Park\, Malibu\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -441,7 +452,7 @@ LOCATION:University Credit Union Pavilion\, Moraga\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -456,7 +467,7 @@ LOCATION:University Credit Union Pavilion\, Moraga\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401917852@open-sports-cal
@@ -470,7 +481,7 @@ LOCATION:Hamilton Gymnasium\, Denver\, CO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -485,7 +496,7 @@ LOCATION:University Credit Union Pavilion\, Moraga\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 END:VCALENDAR

@@ -17,7 +17,7 @@ LOCATION:CEFCU Arena\, Normal\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -33,7 +33,7 @@ LOCATION:Jones Convocation Center\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -48,7 +48,7 @@ LOCATION:Jones Convocation Center\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -63,7 +63,7 @@ LOCATION:Jones Convocation Center\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -77,7 +77,7 @@ LOCATION:Credit Union 1 Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -87,14 +87,15 @@ DTSTART:20261118T190000Z
 DTEND:20261118T220000Z
 SUMMARY:South Dakota Coyotes @ Chicago State Cougars
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSouth Dakota Coyotes @ Chicago
-  State Cougars\nJones Convocation Center\, Chicago\, IL\nBroadcast: Broadc
- ast not announced
+  State Cougars\nJones Convocation Center\, Chicago\, IL\nBroadcast: NEC Fr
+ ont Row
 LOCATION:Jones Convocation Center\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:NEC Front Row
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401917713@open-sports-cal
@@ -102,14 +103,30 @@ DTSTART:20261122T021500Z
 DTEND:20261122T051500Z
 SUMMARY:Seattle U Redhawks @ Chicago State Cougars
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSeattle U Redhawks @ Chicago S
- tate Cougars\nAlaska Airlines Arena\, Seattle\, WA\nNeutral site\nBroadcas
- t: Broadcast not announced
-LOCATION:Alaska Airlines Arena\, Seattle\, WA
+ tate Cougars\nAlaska Airlines Center\, Anchorage\, AK\nNeutral site\nBroad
+ cast: GNAC Network (streaming)
+LOCATION:Alaska Airlines Center\, Anchorage\, AK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
-X-TIMEZONE:America/Los_Angeles
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Anchorage
+X-BROADCAST:GNAC Network (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-women-401929636@open-sports-cal
+DTSTART:20261123T013000Z
+DTEND:20261123T043000Z
+SUMMARY:Chicago State Cougars @ Alaska Anchorage Seawolves
+DESCRIPTION:NCAA Women's Basketball 2026-27\nChicago State Cougars @ Alaska
+  Anchorage Seawolves\nAlaska Airlines Center\, Anchorage\, AK\nBroadcast: 
+ Broadcast not announced
+LOCATION:Alaska Airlines Center\, Anchorage\, AK
+CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
+ 27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Anchorage
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919878@open-sports-cal
@@ -118,13 +135,14 @@ DTEND:20261125T030000Z
 SUMMARY:Western Illinois Leathernecks @ Chicago State Cougars
 DESCRIPTION:NCAA Women's Basketball 2026-27\nWestern Illinois Leathernecks 
  @ Chicago State Cougars\nJones Convocation Center\, Chicago\, IL\nBroadcas
- t: Broadcast not announced
+ t: NEC Front Row
 LOCATION:Jones Convocation Center\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:NEC Front Row
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919703@open-sports-cal
@@ -138,7 +156,7 @@ LOCATION:Hulman Center\, Terre Haute\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -154,7 +172,7 @@ LOCATION:Winthrop Coliseum\, Rock Hill\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -164,14 +182,15 @@ DTSTART:20261207T170000Z
 DTEND:20261207T200000Z
 SUMMARY:Chicago State Cougars @ Illinois Fighting Illini
 DESCRIPTION:NCAA Women's Basketball 2026-27\nChicago State Cougars @ Illino
- is Fighting Illini\nState Farm Center\, Champaign\, IL\nBroadcast: Broadca
- st not announced
+ is Fighting Illini\nState Farm Center\, Champaign\, IL\nBroadcast: B1G+ (s
+ treaming)
 LOCATION:State Farm Center\, Champaign\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401917937@open-sports-cal
@@ -179,28 +198,28 @@ DTSTART:20261213T180000Z
 DTEND:20261213T210000Z
 SUMMARY:Chicago State Cougars @ Iowa State Cyclones
 DESCRIPTION:NCAA Women's Basketball 2026-27\nChicago State Cougars @ Iowa S
- tate Cyclones\nHilton Coliseum\, Ames\, IA\nBroadcast: Broadcast not annou
- nced
+ tate Cyclones\nHilton Coliseum\, Ames\, IA\nBroadcast: ESPN+ (streaming)
 LOCATION:Hilton Coliseum\, Ames\, IA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919880@open-sports-cal
-DTSTART:20261218T150000Z
-DTEND:20261218T180000Z
+DTSTART:20261218T140000Z
+DTEND:20261218T170000Z
 SUMMARY:Eastern Washington Eagles @ Chicago State Cougars
 DESCRIPTION:NCAA Women's Basketball 2026-27\nEastern Washington Eagles @ Ch
- icago State Cougars\nRuben Rodriguez Coliseum\, Bayamon\, Puerto Rico\nNeu
- tral site\nBroadcast: Broadcast not announced
-LOCATION:Ruben Rodriguez Coliseum\, Bayamon\, Puerto Rico
+ icago State Cougars\nColiseo Guillermo Angulo\, Carolina\, Puerto Rico\nNe
+ utral site\nBroadcast: Broadcast not announced
+LOCATION:Coliseo Guillermo Angulo\, Carolina\, Puerto Rico
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Puerto_Rico
 END:VEVENT
 BEGIN:VEVENT
@@ -209,13 +228,13 @@ DTSTART:20261219T140000Z
 DTEND:20261219T170000Z
 SUMMARY:Cleveland State Vikings @ Chicago State Cougars
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCleveland State Vikings @ Chic
- ago State Cougars\nRuben Rodriguez Coliseum\, Bayamon\, Puerto Rico\nNeutr
- al site\nBroadcast: Broadcast not announced
-LOCATION:Ruben Rodriguez Coliseum\, Bayamon\, Puerto Rico
+ ago State Cougars\nColiseo Guillermo Angulo\, Carolina\, Puerto Rico\nNeut
+ ral site\nBroadcast: Broadcast not announced
+LOCATION:Coliseo Guillermo Angulo\, Carolina\, Puerto Rico
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Puerto_Rico
 END:VEVENT
 BEGIN:VEVENT
@@ -230,7 +249,7 @@ LOCATION:Jones Convocation Center\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -245,7 +264,7 @@ LOCATION:Detrick Gymnasium\, New Britain\, CT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -260,7 +279,7 @@ LOCATION:Jones Convocation Center\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -275,7 +294,7 @@ LOCATION:Jones Convocation Center\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -290,7 +309,7 @@ LOCATION:Brooklyn Athletic Center\, Brooklyn\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -305,7 +324,7 @@ LOCATION:Jeffery P. Hazell Athletics Center\, West Haven\, CT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -320,7 +339,7 @@ LOCATION:Spiro Sports Center\, Staten Island\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -335,7 +354,7 @@ LOCATION:Merkert Gymnasium\, South Easton\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919889@open-sports-cal
@@ -349,7 +368,7 @@ LOCATION:Jones Convocation Center\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -364,7 +383,7 @@ LOCATION:Jones Convocation Center\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -379,7 +398,7 @@ LOCATION:Bogota Savings Bank Center\, Hackensack\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -394,7 +413,7 @@ LOCATION:Jones Convocation Center\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -409,7 +428,7 @@ LOCATION:Jones Convocation Center\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -424,7 +443,7 @@ LOCATION:Mercyhurst Athletic Center\, Erie\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -439,7 +458,7 @@ LOCATION:Ted Grant Court\, Syracuse\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -454,7 +473,7 @@ LOCATION:Jones Convocation Center\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -469,7 +488,7 @@ LOCATION:Jones Convocation Center\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

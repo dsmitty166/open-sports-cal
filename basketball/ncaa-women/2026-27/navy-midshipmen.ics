@@ -18,7 +18,7 @@ LOCATION:Knott Arena\, Emmitsburg\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -33,7 +33,7 @@ LOCATION:Liacouras Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -49,7 +49,7 @@ LOCATION:Atlantic Union Bank Center\, Harrisonburg\, VA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
@@ -65,7 +65,7 @@ LOCATION:Alumni Hall (Navy)\, Annapolis\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
@@ -81,7 +81,7 @@ LOCATION:Alumni Hall (Navy)\, Annapolis\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
@@ -92,14 +92,14 @@ DTEND:20261121T020000Z
 SUMMARY:North Carolina A&T Aggies @ Navy Midshipmen
 DESCRIPTION:NCAA Women's Basketball 2026-27\nNorth Carolina A&T Aggies @ Na
  vy Midshipmen\nAlumni Hall (Navy)\, Annapolis\, MD\nBroadcast: ESPN+ (stre
- aming)
+ aming) / Patriot League TV (streaming)
 LOCATION:Alumni Hall (Navy)\, Annapolis\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401926088@open-sports-cal
@@ -108,13 +108,14 @@ DTEND:20261123T190000Z
 SUMMARY:Toledo Rockets @ Navy Midshipmen
 DESCRIPTION:NCAA Women's Basketball 2026-27\nToledo Rockets @ Navy Midshipm
  en\nBaha Mar Convention Center\, Nassau\, Bahamas\nNeutral site\nBroadcast
- : Broadcast not announced
+ : BDG Sports Live (streaming)
 LOCATION:Baha Mar Convention Center\, Nassau\, Bahamas
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Nassau
+X-BROADCAST:BDG Sports Live (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401921428@open-sports-cal
@@ -123,13 +124,14 @@ DTEND:20261125T190000Z
 SUMMARY:Navy Midshipmen @ Iowa Hawkeyes
 DESCRIPTION:NCAA Women's Basketball 2026-27\nNavy Midshipmen @ Iowa Hawkeye
  s\nBaha Mar Convention Center\, Nassau\, Bahamas\nNeutral site\nBroadcast:
-  Broadcast not announced
+  BDG Sports Live (streaming)
 LOCATION:Baha Mar Convention Center\, Nassau\, Bahamas
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Nassau
+X-BROADCAST:BDG Sports Live (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401926089@open-sports-cal
@@ -138,14 +140,14 @@ DTEND:20261201T020000Z
 SUMMARY:Old Dominion Monarchs @ Navy Midshipmen
 DESCRIPTION:NCAA Women's Basketball 2026-27\nOld Dominion Monarchs @ Navy M
  idshipmen\nAlumni Hall (Navy)\, Annapolis\, MD\nBroadcast: ESPN+ (streamin
- g)
+ g) / Patriot League TV (streaming)
 LOCATION:Alumni Hall (Navy)\, Annapolis\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401916039@open-sports-cal
@@ -153,14 +155,15 @@ DTSTART:20261203T230000Z
 DTEND:20261204T020000Z
 SUMMARY:UMBC Retrievers @ Navy Midshipmen
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUMBC Retrievers @ Navy Midship
- men\nAlumni Hall (Navy)\, Annapolis\, MD\nBroadcast: Broadcast not announc
- ed
+ men\nAlumni Hall (Navy)\, Annapolis\, MD\nBroadcast: ESPN+ (streaming) / P
+ atriot League TV (streaming)
 LOCATION:Alumni Hall (Navy)\, Annapolis\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401921082@open-sports-cal
@@ -168,14 +171,15 @@ DTSTART:20261207T230000Z
 DTEND:20261208T020000Z
 SUMMARY:George Mason Patriots @ Navy Midshipmen
 DESCRIPTION:NCAA Women's Basketball 2026-27\nGeorge Mason Patriots @ Navy M
- idshipmen\nAlumni Hall (Navy)\, Annapolis\, MD\nBroadcast: Broadcast not a
- nnounced
+ idshipmen\nAlumni Hall (Navy)\, Annapolis\, MD\nBroadcast: ESPN+ (streamin
+ g) / Patriot League TV (streaming)
 LOCATION:Alumni Hall (Navy)\, Annapolis\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401916011@open-sports-cal
@@ -189,7 +193,7 @@ LOCATION:John Paul Jones Arena\, Charlottesville\, VA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACC Network
 END:VEVENT
@@ -204,7 +208,7 @@ LOCATION:Reynolds Coliseum\, Raleigh\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACC Network
 END:VEVENT
@@ -219,7 +223,7 @@ LOCATION:Kirby Sports Center\, Easton\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -229,13 +233,14 @@ DTSTART:20270102T190000Z
 DTEND:20270102T220000Z
 SUMMARY:Navy Midshipmen @ Bucknell Bison
 DESCRIPTION:NCAA Women's Basketball 2026-27\nNavy Midshipmen @ Bucknell Bis
- on\nSojka Pavilion\, Lewisburg\, PA\nBroadcast: Broadcast not announced
+ on\nSojka Pavilion\, Lewisburg\, PA\nBroadcast: ESPN+ (streaming)
 LOCATION:Sojka Pavilion\, Lewisburg\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401920147@open-sports-cal
@@ -243,14 +248,15 @@ DTSTART:20270106T230000Z
 DTEND:20270107T020000Z
 SUMMARY:Holy Cross Crusaders @ Navy Midshipmen
 DESCRIPTION:NCAA Women's Basketball 2026-27\nHoly Cross Crusaders @ Navy Mi
- dshipmen\nAlumni Hall (Navy)\, Annapolis\, MD\nBroadcast: Broadcast not an
- nounced
+ dshipmen\nAlumni Hall (Navy)\, Annapolis\, MD\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:Alumni Hall (Navy)\, Annapolis\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919524@open-sports-cal
@@ -264,7 +270,7 @@ LOCATION:Alumni Hall (Navy)\, Annapolis\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -278,7 +284,7 @@ LOCATION:Cotterell Court\, Hamilton\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -287,14 +293,14 @@ DTSTART:20270116T190000Z
 DTEND:20270116T220000Z
 SUMMARY:Navy Midshipmen @ Lehigh Mountain Hawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nNavy Midshipmen @ Lehigh Mount
- ain Hawks\nStabler Arena\, Bethlehem\, PA\nBroadcast: Broadcast not announ
- ced
+ ain Hawks\nStabler Arena\, Bethlehem\, PA\nBroadcast: ESPN+ (streaming)
 LOCATION:Stabler Arena\, Bethlehem\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919477@open-sports-cal
@@ -302,14 +308,15 @@ DTSTART:20270120T230000Z
 DTEND:20270121T020000Z
 SUMMARY:American University Eagles @ Navy Midshipmen
 DESCRIPTION:NCAA Women's Basketball 2026-27\nAmerican University Eagles @ N
- avy Midshipmen\nAlumni Hall (Navy)\, Annapolis\, MD\nBroadcast: Broadcast 
- not announced
+ avy Midshipmen\nAlumni Hall (Navy)\, Annapolis\, MD\nBroadcast: ESPN+ (str
+ eaming)
 LOCATION:Alumni Hall (Navy)\, Annapolis\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919505@open-sports-cal
@@ -323,7 +330,7 @@ LOCATION:Christl Arena\, West Point\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401926022@open-sports-cal
@@ -331,14 +338,14 @@ DTSTART:20270128T000000Z
 DTEND:20270128T030000Z
 SUMMARY:Navy Midshipmen @ Loyola Maryland Greyhounds
 DESCRIPTION:NCAA Women's Basketball 2026-27\nNavy Midshipmen @ Loyola Maryl
- and Greyhounds\nReitz Arena\, Baltimore\, MD\nBroadcast: Broadcast not ann
- ounced
+ and Greyhounds\nReitz Arena\, Baltimore\, MD\nBroadcast: ESPN+ (streaming)
 LOCATION:Reitz Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919562@open-sports-cal
@@ -352,7 +359,7 @@ LOCATION:Alumni Hall (Navy)\, Annapolis\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -367,7 +374,7 @@ LOCATION:Alumni Hall (Navy)\, Annapolis\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -382,7 +389,7 @@ LOCATION:Hart Center Arena\, Worcester\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -397,7 +404,7 @@ LOCATION:Alumni Hall (Navy)\, Annapolis\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -412,7 +419,7 @@ LOCATION:Bender Arena\, Washington\, DC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -427,7 +434,7 @@ LOCATION:Alumni Hall (Navy)\, Annapolis\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -442,7 +449,7 @@ LOCATION:Alumni Hall (Navy)\, Annapolis\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919534@open-sports-cal
@@ -455,7 +462,7 @@ LOCATION:Case Gym\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -470,7 +477,7 @@ LOCATION:Alumni Hall (Navy)\, Annapolis\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

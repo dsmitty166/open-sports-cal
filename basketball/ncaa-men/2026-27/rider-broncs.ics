@@ -16,7 +16,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRider Broncs @ Pittsburgh Panthe
 LOCATION:Petersen Events Center\, Pittsburgh\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -26,12 +26,12 @@ DTSTART:20261106T000000Z
 DTEND:20261106T030000Z
 SUMMARY:New Hampshire Wildcats @ Rider Broncs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Hampshire Wildcats @ Rider B
- roncs\nAlumni Gymnasium (Rider)\, Lawrenceville\, NJ\nBroadcast: ESPN+ (st
- reaming)
-LOCATION:Alumni Gymnasium (Rider)\, Lawrenceville\, NJ
+ roncs\nCanastra Hammer Arena\, Lawrenceville\, NJ\nBroadcast: ESPN+ (strea
+ ming)
+LOCATION:Canastra Hammer Arena\, Lawrenceville\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -46,7 +46,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRider Broncs @ Binghamton Bearca
 LOCATION:Events Center (Binghamton)\, Binghamton\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -56,12 +56,12 @@ DTSTART:20261112T000000Z
 DTEND:20261112T030000Z
 SUMMARY:William Paterson Pioneers @ Rider Broncs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWilliam Paterson Pioneers @ Ride
- r Broncs\nAlumni Gymnasium (Rider)\, Lawrenceville\, NJ\nBroadcast: ESPN+ 
- (streaming)
-LOCATION:Alumni Gymnasium (Rider)\, Lawrenceville\, NJ
+ r Broncs\nCanastra Hammer Arena\, Lawrenceville\, NJ\nBroadcast: ESPN+ (st
+ reaming)
+LOCATION:Canastra Hammer Arena\, Lawrenceville\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -75,7 +75,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRider Broncs @ Villanova Wildcat
 LOCATION:Finneran Pavilion\, Villanova\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -89,7 +89,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRider Broncs @ Miami Hurricanes\
 LOCATION:Watsco Center\, Coral Gables\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -99,12 +99,11 @@ DTSTART:20261121T190000Z
 DTEND:20261121T220000Z
 SUMMARY:Navy Midshipmen @ Rider Broncs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNavy Midshipmen @ Rider Broncs\n
- Alumni Gymnasium (Rider)\, Lawrenceville\, NJ\nBroadcast: ESPN+ (streaming
- )
-LOCATION:Alumni Gymnasium (Rider)\, Lawrenceville\, NJ
+ Canastra Hammer Arena\, Lawrenceville\, NJ\nBroadcast: ESPN+ (streaming)
+LOCATION:Canastra Hammer Arena\, Lawrenceville\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -114,25 +113,26 @@ DTSTART:20261125T000000Z
 DTEND:20261125T030000Z
 SUMMARY:Rider Broncs @ Loyola Maryland Greyhounds
 DESCRIPTION:NCAA Men's Basketball 2026-27\nRider Broncs @ Loyola Maryland G
- reyhounds\nReitz Arena\, Baltimore\, MD\nBroadcast: ESPN+ (streaming)
+ reyhounds\nReitz Arena\, Baltimore\, MD\nBroadcast: ESPN+ (streaming) / Pa
+ triot League TV (streaming)
 LOCATION:Reitz Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401912232@open-sports-cal
-DTSTART:20261128T180000Z
-DTEND:20261128T210000Z
+DTSTART:20261129T000000Z
+DTEND:20261129T030000Z
 SUMMARY:Rider Broncs @ Army Black Knights
 DESCRIPTION:NCAA Men's Basketball 2026-27\nRider Broncs @ Army Black Knight
  s\nChristl Arena\, West Point\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Christl Arena\, West Point\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -146,7 +146,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRider Broncs @ UConn Huskies\nM&
 LOCATION:M&T Bank Center at Gampel Pavilion\, Storrs\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FS1
 END:VEVENT
@@ -161,7 +161,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRider Broncs @ Canisius Golden G
 LOCATION:Koessler Athletic Center\, Buffalo\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -175,7 +175,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRider Broncs @ Niagara Purple Ea
 LOCATION:Gallagher Center\, Niagara Falls\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -189,7 +189,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRider Broncs @ Georgetown Hoyas\
 LOCATION:Capital One Arena\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -199,12 +199,12 @@ DTSTART:20261230T000000Z
 DTEND:20261230T030000Z
 SUMMARY:Quinnipiac Bobcats @ Rider Broncs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nQuinnipiac Bobcats @ Rider Bronc
- s\nAlumni Gymnasium (Rider)\, Lawrenceville\, NJ\nBroadcast: ESPN+ (stream
- ing)
-LOCATION:Alumni Gymnasium (Rider)\, Lawrenceville\, NJ
+ s\nCanastra Hammer Arena\, Lawrenceville\, NJ\nBroadcast: ESPN+ (streaming
+ )
+LOCATION:Canastra Hammer Arena\, Lawrenceville\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -214,13 +214,13 @@ DTSTART:20270102T000000Z
 DTEND:20270102T030000Z
 SUMMARY:Fairfield Stags @ Rider Broncs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nFairfield Stags @ Rider Broncs\n
- Alumni Gymnasium (Rider)\, Lawrenceville\, NJ\nBroadcast: Broadcast not an
- nounced
-LOCATION:Alumni Gymnasium (Rider)\, Lawrenceville\, NJ
+ Canastra Hammer Arena\, Lawrenceville\, NJ\nBroadcast: ESPN+ (streaming)
+LOCATION:Canastra Hammer Arena\, Lawrenceville\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924871@open-sports-cal
@@ -228,13 +228,13 @@ DTSTART:20270103T190000Z
 DTEND:20270103T220000Z
 SUMMARY:Rider Broncs @ Saint Peter's Peacocks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nRider Broncs @ Saint Peter's Pea
- cocks\nYanitelli Center\, Jersey City\, NJ\nBroadcast: Broadcast not annou
- nced
+ cocks\nYanitelli Center\, Jersey City\, NJ\nBroadcast: ESPN+ (streaming)
 LOCATION:Yanitelli Center\, Jersey City\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920931@open-sports-cal
@@ -242,13 +242,14 @@ DTSTART:20270109T000000Z
 DTEND:20270109T030000Z
 SUMMARY:Mount St. Mary's Mountaineers @ Rider Broncs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMount St. Mary's Mountaineers @ 
- Rider Broncs\nAlumni Gymnasium (Rider)\, Lawrenceville\, NJ\nBroadcast: Br
- oadcast not announced
-LOCATION:Alumni Gymnasium (Rider)\, Lawrenceville\, NJ
+ Rider Broncs\nCanastra Hammer Arena\, Lawrenceville\, NJ\nBroadcast: ESPN+
+  (streaming)
+LOCATION:Canastra Hammer Arena\, Lawrenceville\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921200@open-sports-cal
@@ -256,12 +257,13 @@ DTSTART:20270114T000000Z
 DTEND:20270114T030000Z
 SUMMARY:Rider Broncs @ Iona Gaels
 DESCRIPTION:NCAA Men's Basketball 2026-27\nRider Broncs @ Iona Gaels\nHynes
-  Athletics Center\, New Rochelle\, NY\nBroadcast: Broadcast not announced
+  Athletics Center\, New Rochelle\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Hynes Athletics Center\, New Rochelle\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924787@open-sports-cal
@@ -269,12 +271,13 @@ DTSTART:20270116T180000Z
 DTEND:20270116T210000Z
 SUMMARY:Rider Broncs @ Manhattan Jaspers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nRider Broncs @ Manhattan Jaspers
- \nDraddy Gymnasium\, Riverdale\, NY\nBroadcast: Broadcast not announced
+ \nDraddy Gymnasium\, Riverdale\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Draddy Gymnasium\, Riverdale\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924802@open-sports-cal
@@ -282,13 +285,13 @@ DTSTART:20270118T190000Z
 DTEND:20270118T220000Z
 SUMMARY:Marist Red Foxes @ Rider Broncs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMarist Red Foxes @ Rider Broncs\
- nAlumni Gymnasium (Rider)\, Lawrenceville\, NJ\nBroadcast: Broadcast not a
- nnounced
-LOCATION:Alumni Gymnasium (Rider)\, Lawrenceville\, NJ
+ nCanastra Hammer Arena\, Lawrenceville\, NJ\nBroadcast: ESPN+ (streaming)
+LOCATION:Canastra Hammer Arena\, Lawrenceville\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924771@open-sports-cal
@@ -296,12 +299,13 @@ DTSTART:20270123T000000Z
 DTEND:20270123T030000Z
 SUMMARY:Rider Broncs @ Fairfield Stags
 DESCRIPTION:NCAA Men's Basketball 2026-27\nRider Broncs @ Fairfield Stags\n
- Leo D. Mahoney Arena\, Fairfield\, CT\nBroadcast: Broadcast not announced
+ Leo D. Mahoney Arena\, Fairfield\, CT\nBroadcast: ESPN+ (streaming)
 LOCATION:Leo D. Mahoney Arena\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924872@open-sports-cal
@@ -309,13 +313,14 @@ DTSTART:20270124T190000Z
 DTEND:20270124T220000Z
 SUMMARY:Saint Peter's Peacocks @ Rider Broncs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSaint Peter's Peacocks @ Rider B
- roncs\nAlumni Gymnasium (Rider)\, Lawrenceville\, NJ\nBroadcast: Broadcast
-  not announced
-LOCATION:Alumni Gymnasium (Rider)\, Lawrenceville\, NJ
+ roncs\nCanastra Hammer Arena\, Lawrenceville\, NJ\nBroadcast: ESPN+ (strea
+ ming)
+LOCATION:Canastra Hammer Arena\, Lawrenceville\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924873@open-sports-cal
@@ -323,13 +328,14 @@ DTSTART:20270130T000000Z
 DTEND:20270130T030000Z
 SUMMARY:Sacred Heart Pioneers @ Rider Broncs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSacred Heart Pioneers @ Rider Br
- oncs\nAlumni Gymnasium (Rider)\, Lawrenceville\, NJ\nBroadcast: Broadcast 
- not announced
-LOCATION:Alumni Gymnasium (Rider)\, Lawrenceville\, NJ
+ oncs\nCanastra Hammer Arena\, Lawrenceville\, NJ\nBroadcast: ESPN+ (stream
+ ing)
+LOCATION:Canastra Hammer Arena\, Lawrenceville\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924868@open-sports-cal
@@ -341,7 +347,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRider Broncs @ Quinnipiac Bobcat
 LOCATION:M&T Bank Arena\, Hamden\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -350,12 +356,12 @@ DTSTART:20270207T190000Z
 DTEND:20270207T220000Z
 SUMMARY:Merrimack Warriors @ Rider Broncs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMerrimack Warriors @ Rider Bronc
- s\nAlumni Gymnasium (Rider)\, Lawrenceville\, NJ\nBroadcast: Broadcast not
-  announced
-LOCATION:Alumni Gymnasium (Rider)\, Lawrenceville\, NJ
+ s\nCanastra Hammer Arena\, Lawrenceville\, NJ\nBroadcast: Broadcast not an
+ nounced
+LOCATION:Canastra Hammer Arena\, Lawrenceville\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -369,7 +375,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRider Broncs @ Mount St. Mary's
 LOCATION:Knott Arena\, Emmitsburg\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -378,12 +384,12 @@ DTSTART:20270214T000000Z
 DTEND:20270214T030000Z
 SUMMARY:Manhattan Jaspers @ Rider Broncs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nManhattan Jaspers @ Rider Broncs
- \nAlumni Gymnasium (Rider)\, Lawrenceville\, NJ\nBroadcast: Broadcast not 
- announced
-LOCATION:Alumni Gymnasium (Rider)\, Lawrenceville\, NJ
+ \nCanastra Hammer Arena\, Lawrenceville\, NJ\nBroadcast: Broadcast not ann
+ ounced
+LOCATION:Canastra Hammer Arena\, Lawrenceville\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -396,7 +402,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRider Broncs @ Siena Saints\nMVP
 LOCATION:MVP Arena\, Albany\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -409,7 +415,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRider Broncs @ Marist Red Foxes\
 LOCATION:McCann Arena\, Poughkeepsie\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -418,12 +424,12 @@ DTSTART:20270227T000000Z
 DTEND:20270227T030000Z
 SUMMARY:Niagara Purple Eagles @ Rider Broncs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNiagara Purple Eagles @ Rider Br
- oncs\nAlumni Gymnasium (Rider)\, Lawrenceville\, NJ\nBroadcast: Broadcast 
- not announced
-LOCATION:Alumni Gymnasium (Rider)\, Lawrenceville\, NJ
+ oncs\nCanastra Hammer Arena\, Lawrenceville\, NJ\nBroadcast: Broadcast not
+  announced
+LOCATION:Canastra Hammer Arena\, Lawrenceville\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -432,12 +438,12 @@ DTSTART:20270228T190000Z
 DTEND:20270228T220000Z
 SUMMARY:Canisius Golden Griffins @ Rider Broncs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCanisius Golden Griffins @ Rider
-  Broncs\nAlumni Gymnasium (Rider)\, Lawrenceville\, NJ\nBroadcast: Broadca
- st not announced
-LOCATION:Alumni Gymnasium (Rider)\, Lawrenceville\, NJ
+  Broncs\nCanastra Hammer Arena\, Lawrenceville\, NJ\nBroadcast: Broadcast 
+ not announced
+LOCATION:Canastra Hammer Arena\, Lawrenceville\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

@@ -18,7 +18,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M-Corpus Christi Islande
 LOCATION:Strahan Arena at the University Events Center\, San Marcos\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -32,7 +32,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M-Corpus Christi Islande
 LOCATION:Cajundome\, Lafayette\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -47,7 +47,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDallas Christian Crusaders @ Tex
 LOCATION:Hilliard Center\, Corpus Christi\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -57,12 +57,12 @@ DTSTART:20261113T220000Z
 DTEND:20261114T010000Z
 SUMMARY:Texas A&M-Corpus Christi Islanders @ Florida State Seminoles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M-Corpus Christi Islande
- rs @ Florida State Seminoles\nTucker Center\, Tallahassee\, FL\nBroadcast:
-  ACCNX (streaming)
-LOCATION:Tucker Center\, Tallahassee\, FL
+ rs @ Florida State Seminoles\nDonald L. Tucker Center\, Tallahassee\, FL\n
+ Broadcast: ACCNX (streaming)
+LOCATION:Donald L. Tucker Center\, Tallahassee\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -77,7 +77,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M-Corpus Christi Islande
 LOCATION:Tudor Fieldhouse\, Houston\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -87,13 +87,14 @@ DTSTART:20261122T010000Z
 DTEND:20261122T040000Z
 SUMMARY:Texas A&M-Corpus Christi Islanders @ Oral Roberts Golden Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M-Corpus Christi Islande
- rs @ Oral Roberts Golden Eagles\nMabee Center\, Tulsa\, OK\nBroadcast: Bro
- adcast not announced
+ rs @ Oral Roberts Golden Eagles\nMabee Center\, Tulsa\, OK\nBroadcast: Sum
+ mit League Network (streaming)
 LOCATION:Mabee Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401919032@open-sports-cal
@@ -106,7 +107,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M-Corpus Christi Islande
 LOCATION:Charles Koch Arena\, Wichita\, KS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -121,7 +122,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouthwestern Adventist Knights @
 LOCATION:Hilliard Center\, Corpus Christi\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -136,7 +137,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M-Corpus Christi Islande
 LOCATION:David R. Stopher Gymnasium\, Thibodaux\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -151,7 +152,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M-Corpus Christi Islande
 LOCATION:Lakefront Arena\, New Orleans\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -161,13 +162,13 @@ DTSTART:20261212T193000Z
 DTEND:20261212T223000Z
 SUMMARY:Texas A&M-Corpus Christi Islanders @ Boise State Broncos
 DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M-Corpus Christi Islande
- rs @ Boise State Broncos\nExtraMile Arena\, Boise\, ID\nBroadcast: Broadca
- st not announced
+ rs @ Boise State Broncos\nExtraMile Arena\, Boise\, ID\nBroadcast: USA Net
 LOCATION:ExtraMile Arena\, Boise\, ID
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:USA Net
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925017@open-sports-cal
@@ -180,7 +181,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLamar Cardinals @ Texas A&M-Corp
 LOCATION:Hilliard Center\, Corpus Christi\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -195,14 +196,14 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStephen F. Austin Lumberjacks @
 LOCATION:Hilliard Center\, Corpus Christi\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925102@open-sports-cal
-DTSTART:20261229T210000Z
-DTEND:20261230T000000Z
+DTSTART:20261229T190000Z
+DTEND:20261229T220000Z
 SUMMARY:Texas A&M-Corpus Christi Islanders @ Houston Cougars
 DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M-Corpus Christi Islande
  rs @ Houston Cougars\nFertitta Center\, Houston\, TX\nBroadcast: ESPN+ (st
@@ -210,7 +211,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M-Corpus Christi Islande
 LOCATION:Fertitta Center\, Houston\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -221,12 +222,13 @@ DTEND:20270103T013000Z
 SUMMARY:Texas A&M-Corpus Christi Islanders @ UT Rio Grande Valley Vaqueros
 DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M-Corpus Christi Islande
  rs @ UT Rio Grande Valley Vaqueros\nUTRGV Fieldhouse\, Edinburg\, TX\nBroa
- dcast: Broadcast not announced
+ dcast: ESPN+ (streaming)
 LOCATION:UTRGV Fieldhouse\, Edinburg\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924960@open-sports-cal
@@ -235,12 +237,13 @@ DTEND:20270105T040000Z
 SUMMARY:Houston Christian Huskies @ Texas A&M-Corpus Christi Islanders
 DESCRIPTION:NCAA Men's Basketball 2026-27\nHouston Christian Huskies @ Texa
  s A&M-Corpus Christi Islanders\nHilliard Center\, Corpus Christi\, TX\nBro
- adcast: Broadcast not announced
+ adcast: ESPN+ (streaming)
 LOCATION:Hilliard Center\, Corpus Christi\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925083@open-sports-cal
@@ -249,12 +252,13 @@ DTEND:20270110T003000Z
 SUMMARY:Northwestern State Demons @ Texas A&M-Corpus Christi Islanders
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthwestern State Demons @ Texa
  s A&M-Corpus Christi Islanders\nHilliard Center\, Corpus Christi\, TX\nBro
- adcast: Broadcast not announced
+ adcast: ESPN+ (streaming)
 LOCATION:Hilliard Center\, Corpus Christi\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920991@open-sports-cal
@@ -263,12 +267,13 @@ DTEND:20270112T040000Z
 SUMMARY:East Texas A&M Lions @ Texas A&M-Corpus Christi Islanders
 DESCRIPTION:NCAA Men's Basketball 2026-27\nEast Texas A&M Lions @ Texas A&M
  -Corpus Christi Islanders\nHilliard Center\, Corpus Christi\, TX\nBroadcas
- t: Broadcast not announced
+ t: ESPN+ (streaming)
 LOCATION:Hilliard Center\, Corpus Christi\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920828@open-sports-cal
@@ -276,13 +281,14 @@ DTSTART:20270116T213000Z
 DTEND:20270117T003000Z
 SUMMARY:Texas A&M-Corpus Christi Islanders @ SE Louisiana Lions
 DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M-Corpus Christi Islande
- rs @ SE Louisiana Lions\nUniversity Center\, Hammond\, LA\nBroadcast: Broa
- dcast not announced
+ rs @ SE Louisiana Lions\nUniversity Center\, Hammond\, LA\nBroadcast: ESPN
+ + (streaming)
 LOCATION:University Center\, Hammond\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925039@open-sports-cal
@@ -290,13 +296,14 @@ DTSTART:20270119T003000Z
 DTEND:20270119T033000Z
 SUMMARY:Texas A&M-Corpus Christi Islanders @ McNeese Cowboys
 DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M-Corpus Christi Islande
- rs @ McNeese Cowboys\nTownsley Law Arena\, Lake Charles\, LA\nBroadcast: B
- roadcast not announced
+ rs @ McNeese Cowboys\nTownsley Law Arena\, Lake Charles\, LA\nBroadcast: E
+ SPN+ (streaming)
 LOCATION:Townsley Law Arena\, Lake Charles\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925001@open-sports-cal
@@ -305,12 +312,13 @@ DTEND:20270124T003000Z
 SUMMARY:Incarnate Word Cardinals @ Texas A&M-Corpus Christi Islanders
 DESCRIPTION:NCAA Men's Basketball 2026-27\nIncarnate Word Cardinals @ Texas
   A&M-Corpus Christi Islanders\nHilliard Center\, Corpus Christi\, TX\nBroa
- dcast: Broadcast not announced
+ dcast: ESPN+ (streaming)
 LOCATION:Hilliard Center\, Corpus Christi\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924985@open-sports-cal
@@ -319,12 +327,13 @@ DTEND:20270127T040000Z
 SUMMARY:Texas A&M-Corpus Christi Islanders @ Houston Christian Huskies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M-Corpus Christi Islande
  rs @ Houston Christian Huskies\nSharp Gymnasium\, Houston\, TX\nBroadcast:
-  Broadcast not announced
+  ESPN+ (streaming)
 LOCATION:Sharp Gymnasium\, Houston\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925003@open-sports-cal
@@ -333,12 +342,13 @@ DTEND:20270131T010000Z
 SUMMARY:Texas A&M-Corpus Christi Islanders @ Incarnate Word Cardinals
 DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M-Corpus Christi Islande
  rs @ Incarnate Word Cardinals\nMcDermott Center\, San Antonio\, TX\nBroadc
- ast: Broadcast not announced
+ ast: ESPN+ (streaming)
 LOCATION:McDermott Center\, San Antonio\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925104@open-sports-cal
@@ -351,7 +361,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUT Rio Grande Valley Vaqueros @
 LOCATION:Hilliard Center\, Corpus Christi\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -365,7 +375,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNicholls Colonels @ Texas A&M-Co
 LOCATION:Hilliard Center\, Corpus Christi\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -379,7 +389,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLSU New Orleans Privateers @ Tex
 LOCATION:Hilliard Center\, Corpus Christi\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -393,7 +403,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M-Corpus Christi Islande
 LOCATION:Montagne Center\, Beaumont\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -407,7 +417,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M-Corpus Christi Islande
 LOCATION:William R. Johnson Coliseum\, Nacogdoches\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -421,7 +431,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMcNeese Cowboys @ Texas A&M-Corp
 LOCATION:Hilliard Center\, Corpus Christi\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -435,7 +445,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSE Louisiana Lions @ Texas A&M-C
 LOCATION:Hilliard Center\, Corpus Christi\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -449,7 +459,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M-Corpus Christi Islande
 LOCATION:Prather Coliseum\, Natchitoches\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -463,7 +473,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M-Corpus Christi Islande
 LOCATION:The Field House\, Commerce\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

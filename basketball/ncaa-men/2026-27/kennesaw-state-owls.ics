@@ -16,7 +16,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMidway Eagles @ Kennesaw State O
 LOCATION:VyStar Arena\, Kennesaw\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -30,7 +30,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAustin Peay Governors @ Kennesaw
 LOCATION:VyStar Arena\, Kennesaw\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -44,7 +44,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWinthrop Eagles @ Kennesaw State
 LOCATION:VyStar Arena\, Kennesaw\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -58,7 +58,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLaGrange Panthers @ Kennesaw Sta
 LOCATION:VyStar Arena\, Kennesaw\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -73,7 +73,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKennesaw State Owls @ Alabama Cr
 LOCATION:Coleman Coliseum\, Tuscaloosa\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -87,7 +87,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSE Louisiana Lions @ Kennesaw St
 LOCATION:VyStar Arena\, Kennesaw\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -98,12 +98,28 @@ DTEND:20261125T020000Z
 SUMMARY:Eastern Michigan Eagles @ Kennesaw State Owls
 DESCRIPTION:NCAA Men's Basketball 2026-27\nEastern Michigan Eagles @ Kennes
  aw State Owls\nHard Rock Hotel Riviera Maya\, Cancun\, Mexico\nNeutral sit
- e\nBroadcast: Broadcast not announced
+ e\nBroadcast: FloSports (streaming)
 LOCATION:Hard Rock Hotel Riviera Maya\, Cancun\, Mexico
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Cancun
+X-BROADCAST:FloSports (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-men-401920549@open-sports-cal
+DTSTART:20261125T230000Z
+DTEND:20261126T020000Z
+SUMMARY:Kennesaw State Owls @ Charleston Cougars
+DESCRIPTION:NCAA Men's Basketball 2026-27\nKennesaw State Owls @ Charleston
+  Cougars\nHard Rock Hotel Riviera Maya\, Cancun\, Mexico\nNeutral site\nBr
+ oadcast: FloHoops (streaming)
+LOCATION:Hard Rock Hotel Riviera Maya\, Cancun\, Mexico
+CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Cancun
+X-BROADCAST:FloHoops (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401926789@open-sports-cal
@@ -115,7 +131,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFlorida A&M Rattlers @ Kennesaw
 LOCATION:VyStar Arena\, Kennesaw\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -130,7 +146,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKennesaw State Owls @ Austin Pea
 LOCATION:F&M Bank Arena\, Clarksville\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -145,7 +161,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKennesaw State Owls @ Georgia St
 LOCATION:GSU Convocation Center\, Atlanta\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -159,21 +175,21 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKennesaw State Owls @ South Flor
 LOCATION:Yuengling Center\, Tampa\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401926791@open-sports-cal
-DTSTART:20261223T000000Z
-DTEND:20261223T030000Z
-SUMMARY:Paine Lions @ Kennesaw State Owls
-DESCRIPTION:NCAA Men's Basketball 2026-27\nPaine Lions @ Kennesaw State Owl
- s\nVyStar Arena\, Kennesaw\, GA\nBroadcast: ESPN+ (streaming)
+DTSTART:20261222T000000Z
+DTEND:20261222T030000Z
+SUMMARY:Reinhardt Eagles @ Kennesaw State Owls
+DESCRIPTION:NCAA Men's Basketball 2026-27\nReinhardt Eagles @ Kennesaw Stat
+ e Owls\nVyStar Arena\, Kennesaw\, GA\nBroadcast: ESPN+ (streaming)
 LOCATION:VyStar Arena\, Kennesaw\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -183,13 +199,14 @@ DTSTART:20261231T230000Z
 DTEND:20270101T020000Z
 SUMMARY:Western Kentucky Hilltoppers @ Kennesaw State Owls
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Kentucky Hilltoppers @ K
- ennesaw State Owls\nVyStar Arena\, Kennesaw\, GA\nBroadcast: ESPN2
+ ennesaw State Owls\nVyStar Arena\, Kennesaw\, GA\nBroadcast: ESPN2 / ESPN+
+  (streaming)
 LOCATION:VyStar Arena\, Kennesaw\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN2
+X-BROADCAST:ESPN2 / ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905610@open-sports-cal
@@ -197,13 +214,14 @@ DTSTART:20270102T190000Z
 DTEND:20270102T220000Z
 SUMMARY:Middle Tennessee Blue Raiders @ Kennesaw State Owls
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMiddle Tennessee Blue Raiders @ 
- Kennesaw State Owls\nVyStar Arena\, Kennesaw\, GA\nBroadcast: Broadcast no
- t announced
+ Kennesaw State Owls\nVyStar Arena\, Kennesaw\, GA\nBroadcast: ESPN+ (strea
+ ming)
 LOCATION:VyStar Arena\, Kennesaw\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905617@open-sports-cal
@@ -211,13 +229,14 @@ DTSTART:20270109T190000Z
 DTEND:20270109T220000Z
 SUMMARY:Jacksonville State Gamecocks @ Kennesaw State Owls
 DESCRIPTION:NCAA Men's Basketball 2026-27\nJacksonville State Gamecocks @ K
- ennesaw State Owls\nVyStar Arena\, Kennesaw\, GA\nBroadcast: Broadcast not
-  announced
+ ennesaw State Owls\nVyStar Arena\, Kennesaw\, GA\nBroadcast: ESPN+ (stream
+ ing)
 LOCATION:VyStar Arena\, Kennesaw\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905623@open-sports-cal
@@ -225,13 +244,14 @@ DTSTART:20270115T003000Z
 DTEND:20270115T033000Z
 SUMMARY:Kennesaw State Owls @ Sam Houston Bearkats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nKennesaw State Owls @ Sam Housto
- n Bearkats\nBernard G. Johnson Coliseum\, Huntsville\, TX\nBroadcast: Broa
- dcast not announced
+ n Bearkats\nBernard G. Johnson Coliseum\, Huntsville\, TX\nBroadcast: ESPN
+ + (streaming)
 LOCATION:Bernard G. Johnson Coliseum\, Huntsville\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905628@open-sports-cal
@@ -239,13 +259,14 @@ DTSTART:20270116T210000Z
 DTEND:20270117T000000Z
 SUMMARY:Kennesaw State Owls @ New Mexico State Aggies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nKennesaw State Owls @ New Mexico
-  State Aggies\nPan American Center\, Las Cruces\, NM\nBroadcast: Broadcast
-  not announced
+  State Aggies\nPan American Center\, Las Cruces\, NM\nBroadcast: ESPN+ (st
+ reaming)
 LOCATION:Pan American Center\, Las Cruces\, NM
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905630@open-sports-cal
@@ -253,12 +274,13 @@ DTSTART:20270122T000000Z
 DTEND:20270122T030000Z
 SUMMARY:Delaware Blue Hens @ Kennesaw State Owls
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDelaware Blue Hens @ Kennesaw St
- ate Owls\nVyStar Arena\, Kennesaw\, GA\nBroadcast: Broadcast not announced
+ ate Owls\nVyStar Arena\, Kennesaw\, GA\nBroadcast: ESPN+ (streaming)
 LOCATION:VyStar Arena\, Kennesaw\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905636@open-sports-cal
@@ -266,12 +288,13 @@ DTSTART:20270123T230000Z
 DTEND:20270124T020000Z
 SUMMARY:Liberty Flames @ Kennesaw State Owls
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLiberty Flames @ Kennesaw State 
- Owls\nVyStar Arena\, Kennesaw\, GA\nBroadcast: Broadcast not announced
+ Owls\nVyStar Arena\, Kennesaw\, GA\nBroadcast: ESPN+ (streaming)
 LOCATION:VyStar Arena\, Kennesaw\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905641@open-sports-cal
@@ -279,27 +302,29 @@ DTSTART:20270129T010000Z
 DTEND:20270129T040000Z
 SUMMARY:Kennesaw State Owls @ Missouri State Bears
 DESCRIPTION:NCAA Men's Basketball 2026-27\nKennesaw State Owls @ Missouri S
- tate Bears\nGreat Southern Bank Arena\, Springfield\, MO\nBroadcast: Broad
- cast not announced
+ tate Bears\nGreat Southern Bank Arena\, Springfield\, MO\nBroadcast: ESPN+
+  (streaming)
 LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905644@open-sports-cal
-DTSTART:20270130T200000Z
-DTEND:20270130T230000Z
+DTSTART:20270130T190000Z
+DTEND:20270130T220000Z
 SUMMARY:Kennesaw State Owls @ Florida International Panthers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nKennesaw State Owls @ Florida In
  ternational Panthers\nOcean Bank Convocation Center\, Miami\, FL\nBroadcas
- t: Broadcast not announced
+ t: ESPN+ (streaming)
 LOCATION:Ocean Bank Convocation Center\, Miami\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905654@open-sports-cal
@@ -312,7 +337,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKennesaw State Owls @ Jacksonvil
 LOCATION:Pete Mathews Coliseum\, Jacksonville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -326,7 +351,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Mexico State Aggies @ Kennes
 LOCATION:VyStar Arena\, Kennesaw\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -340,7 +365,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSam Houston Bearkats @ Kennesaw
 LOCATION:VyStar Arena\, Kennesaw\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -354,7 +379,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKennesaw State Owls @ Liberty Fl
 LOCATION:Liberty Arena (VA)\, Lynchburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -368,7 +393,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKennesaw State Owls @ Delaware B
 LOCATION:Bob Carpenter Center\, Newark\, DE
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -382,7 +407,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMissouri State Bears @ Kennesaw
 LOCATION:VyStar Arena\, Kennesaw\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -396,7 +421,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFlorida International Panthers @
 LOCATION:VyStar Arena\, Kennesaw\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -410,7 +435,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKennesaw State Owls @ Middle Ten
 LOCATION:Murphy Center\, Murfreesboro\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -424,7 +449,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKennesaw State Owls @ Western Ke
 LOCATION:E.A. Diddle Arena\, Bowling Green\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

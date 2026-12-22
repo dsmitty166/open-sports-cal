@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKent State Golden Flashes @ Loui
 LOCATION:Thomas Assembly Center\, Ruston\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nArkansas Monticello Boll Weevils
 LOCATION:Thomas Assembly Center\, Ruston\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -47,7 +47,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLouisiana Tech Bulldogs @ LSU Ti
 LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -62,7 +62,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLouisiana Tech Bulldogs @ Nichol
 LOCATION:David R. Stopher Gymnasium\, Thibodaux\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -77,7 +77,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nJacksonville State Gamecocks @ L
 LOCATION:Thomas Assembly Center\, Ruston\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -92,7 +92,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTulane Green Wave @ Louisiana Te
 LOCATION:Thomas Assembly Center\, Ruston\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -107,7 +107,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAlcorn State Braves @ Louisiana
 LOCATION:Thomas Assembly Center\, Ruston\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -122,7 +122,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas State Bobcats @ Louisiana
 LOCATION:Thomas Assembly Center\, Ruston\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -133,12 +133,13 @@ DTEND:20261203T040000Z
 SUMMARY:Louisiana Tech Bulldogs @ Texas State Bobcats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLouisiana Tech Bulldogs @ Texas 
  State Bobcats\nStrahan Arena at the University Events Center\, San Marcos\
- , TX\nBroadcast: Broadcast not announced
+ , TX\nBroadcast: YouTube (streaming)
 LOCATION:Strahan Arena at the University Events Center\, San Marcos\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401926785@open-sports-cal
@@ -151,7 +152,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLouisiana Tech Bulldogs @ Jackso
 LOCATION:Pete Mathews Coliseum\, Jacksonville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -159,14 +160,14 @@ BEGIN:VEVENT
 UID:ncaa-men-401928470@open-sports-cal
 DTSTART:20261210T003000Z
 DTEND:20261210T033000Z
-SUMMARY:Arlington Baptist Patriots @ Louisiana Tech Bulldogs
-DESCRIPTION:NCAA Men's Basketball 2026-27\nArlington Baptist Patriots @ Lou
+SUMMARY:Arkansas Baptist Buffaloes @ Louisiana Tech Bulldogs
+DESCRIPTION:NCAA Men's Basketball 2026-27\nArkansas Baptist Buffaloes @ Lou
  isiana Tech Bulldogs\nThomas Assembly Center\, Ruston\, LA\nBroadcast: ESP
  N+ (streaming)
 LOCATION:Thomas Assembly Center\, Ruston\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -181,21 +182,21 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStephen F. Austin Lumberjacks @
 LOCATION:Thomas Assembly Center\, Ruston\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911950@open-sports-cal
-DTSTART:20261217T013000Z
-DTEND:20261217T043000Z
+DTSTART:20261217T020000Z
+DTEND:20261217T050000Z
 SUMMARY:Louisiana Tech Bulldogs @ Troy Trojans
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLouisiana Tech Bulldogs @ Troy T
  rojans\nTrojan Arena\, Troy\, AL\nBroadcast: ESPN+ (streaming)
 LOCATION:Trojan Arena\, Troy\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -210,7 +211,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nApp State Mountaineers @ Louisia
 LOCATION:Thomas Assembly Center\, Ruston\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -225,7 +226,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nJackson State Tigers @ Louisiana
 LOCATION:Thomas Assembly Center\, Ruston\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -240,7 +241,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLouisiana Tech Bulldogs @ Coasta
 LOCATION:The HTC Center\, Conway\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -250,13 +251,14 @@ DTSTART:20270102T190000Z
 DTEND:20270102T220000Z
 SUMMARY:Louisiana Tech Bulldogs @ Old Dominion Monarchs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLouisiana Tech Bulldogs @ Old Do
- minion Monarchs\nChartway Arena\, Norfolk\, VA\nBroadcast: Broadcast not a
- nnounced
+ minion Monarchs\nChartway Arena\, Norfolk\, VA\nBroadcast: ESPN+ (streamin
+ g)
 LOCATION:Chartway Arena\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911975@open-sports-cal
@@ -264,13 +266,14 @@ DTSTART:20270108T003000Z
 DTEND:20270108T033000Z
 SUMMARY:James Madison Dukes @ Louisiana Tech Bulldogs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nJames Madison Dukes @ Louisiana 
- Tech Bulldogs\nThomas Assembly Center\, Ruston\, LA\nBroadcast: Broadcast 
- not announced
+ Tech Bulldogs\nThomas Assembly Center\, Ruston\, LA\nBroadcast: ESPN+ (str
+ eaming)
 LOCATION:Thomas Assembly Center\, Ruston\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911983@open-sports-cal
@@ -278,13 +281,14 @@ DTSTART:20270109T210000Z
 DTEND:20270110T000000Z
 SUMMARY:Marshall Thundering Herd @ Louisiana Tech Bulldogs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMarshall Thundering Herd @ Louis
- iana Tech Bulldogs\nThomas Assembly Center\, Ruston\, LA\nBroadcast: Broad
- cast not announced
+ iana Tech Bulldogs\nThomas Assembly Center\, Ruston\, LA\nBroadcast: ESPN+
+  (streaming)
 LOCATION:Thomas Assembly Center\, Ruston\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911989@open-sports-cal
@@ -292,13 +296,14 @@ DTSTART:20270115T003000Z
 DTEND:20270115T033000Z
 SUMMARY:Arkansas State Red Wolves @ Louisiana Tech Bulldogs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nArkansas State Red Wolves @ Loui
- siana Tech Bulldogs\nThomas Assembly Center\, Ruston\, LA\nBroadcast: Broa
- dcast not announced
+ siana Tech Bulldogs\nThomas Assembly Center\, Ruston\, LA\nBroadcast: ESPN
+ + (streaming)
 LOCATION:Thomas Assembly Center\, Ruston\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911996@open-sports-cal
@@ -306,13 +311,14 @@ DTSTART:20270116T210000Z
 DTEND:20270117T000000Z
 SUMMARY:Louisiana Tech Bulldogs @ South Alabama Jaguars
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLouisiana Tech Bulldogs @ South 
- Alabama Jaguars\nMitchell Center\, Mobile\, AL\nBroadcast: Broadcast not a
- nnounced
+ Alabama Jaguars\nMitchell Center\, Mobile\, AL\nBroadcast: ESPN+ (streamin
+ g)
 LOCATION:Mitchell Center\, Mobile\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401912003@open-sports-cal
@@ -320,13 +326,13 @@ DTSTART:20270122T003000Z
 DTEND:20270122T033000Z
 SUMMARY:Troy Trojans @ Louisiana Tech Bulldogs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nTroy Trojans @ Louisiana Tech Bu
- lldogs\nThomas Assembly Center\, Ruston\, LA\nBroadcast: Broadcast not ann
- ounced
+ lldogs\nThomas Assembly Center\, Ruston\, LA\nBroadcast: ESPN+ (streaming)
 LOCATION:Thomas Assembly Center\, Ruston\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401912008@open-sports-cal
@@ -334,13 +340,14 @@ DTSTART:20270123T203000Z
 DTEND:20270123T233000Z
 SUMMARY:Louisiana Tech Bulldogs @ UL Monroe Warhawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLouisiana Tech Bulldogs @ UL Mon
- roe Warhawks\nb1Bank Fant Coliseum\, Monroe\, LA\nBroadcast: Broadcast not
-  announced
+ roe Warhawks\nb1Bank Fant Coliseum\, Monroe\, LA\nBroadcast: ESPN+ (stream
+ ing)
 LOCATION:b1Bank Fant Coliseum\, Monroe\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401912016@open-sports-cal
@@ -348,13 +355,14 @@ DTSTART:20270129T013000Z
 DTEND:20270129T043000Z
 SUMMARY:Southern Miss Golden Eagles @ Louisiana Tech Bulldogs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSouthern Miss Golden Eagles @ Lo
- uisiana Tech Bulldogs\nThomas Assembly Center\, Ruston\, LA\nBroadcast: Br
- oadcast not announced
+ uisiana Tech Bulldogs\nThomas Assembly Center\, Ruston\, LA\nBroadcast: ES
+ PN+ (streaming)
 LOCATION:Thomas Assembly Center\, Ruston\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401912021@open-sports-cal
@@ -362,13 +370,14 @@ DTSTART:20270130T210000Z
 DTEND:20270131T000000Z
 SUMMARY:South Alabama Jaguars @ Louisiana Tech Bulldogs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Alabama Jaguars @ Louisian
- a Tech Bulldogs\nThomas Assembly Center\, Ruston\, LA\nBroadcast: Broadcas
- t not announced
+ a Tech Bulldogs\nThomas Assembly Center\, Ruston\, LA\nBroadcast: ESPN+ (s
+ treaming)
 LOCATION:Thomas Assembly Center\, Ruston\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401912027@open-sports-cal
@@ -381,7 +390,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLouisiana Tech Bulldogs @ Louisi
 LOCATION:Cajundome\, Lafayette\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -395,7 +404,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLouisiana Tech Bulldogs @ Southe
 LOCATION:Reed Green Coliseum\, Hattiesburg\, MS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -409,7 +418,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUL Monroe Warhawks @ Louisiana T
 LOCATION:Thomas Assembly Center\, Ruston\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -423,7 +432,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLouisiana Tech Bulldogs @ Georgi
 LOCATION:Jack and Ruth Ann Hill Convocation Center\, Statesboro\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -437,7 +446,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLouisiana Ragin' Cajuns @ Louisi
 LOCATION:Thomas Assembly Center\, Ruston\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -451,7 +460,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLouisiana Tech Bulldogs @ Arkans
 LOCATION:First National Bank Arena\, Jonesboro\, AR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

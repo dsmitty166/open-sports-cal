@@ -17,7 +17,7 @@ LOCATION:Wintrust Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -33,7 +33,7 @@ LOCATION:Wintrust Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -48,7 +48,7 @@ LOCATION:Wintrust Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -64,7 +64,7 @@ LOCATION:Wintrust Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -75,13 +75,14 @@ DTEND:20261114T210000Z
 SUMMARY:DePaul Blue Demons @ Notre Dame Fighting Irish
 DESCRIPTION:NCAA Women's Basketball 2026-27\nDePaul Blue Demons @ Notre Dam
  e Fighting Irish\nColonial Hall\, White Sulphur Springs\, WV\nNeutral site
- \nBroadcast: Broadcast not announced
+ \nBroadcast: NBC
 LOCATION:Colonial Hall\, White Sulphur Springs\, WV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:NBC
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913048@open-sports-cal
@@ -94,7 +95,7 @@ LOCATION:Wintrust Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -110,7 +111,7 @@ LOCATION:Wintrust Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -121,13 +122,14 @@ DTEND:20261125T040000Z
 SUMMARY:DePaul Blue Demons @ Loyola Chicago Ramblers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nDePaul Blue Demons @ Loyola Ch
  icago Ramblers\nGentile Arena\, Chicago\, IL\nBroadcast: ESPN+ (streaming)
+  / Marquee Sports Net
 LOCATION:Gentile Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / Marquee Sports Net
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913050@open-sports-cal
@@ -135,14 +137,15 @@ DTSTART:20261127T170000Z
 DTEND:20261127T200000Z
 SUMMARY:DePaul Blue Demons @ Northwestern Wildcats
 DESCRIPTION:NCAA Women's Basketball 2026-27\nDePaul Blue Demons @ Northwest
- ern Wildcats\nWelsh-Ryan Arena\, Evanston\, IL\nBroadcast: Broadcast not a
- nnounced
+ ern Wildcats\nWelsh-Ryan Arena\, Evanston\, IL\nBroadcast: B1G+ (streaming
+ )
 LOCATION:Welsh-Ryan Arena\, Evanston\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913051@open-sports-cal
@@ -155,7 +158,7 @@ LOCATION:Wintrust Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -171,7 +174,7 @@ LOCATION:Finneran Pavilion\, Villanova\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -186,7 +189,7 @@ LOCATION:McDonough Arena\, Washington\, DC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -201,7 +204,7 @@ LOCATION:Wintrust Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -211,14 +214,15 @@ DTSTART:20261213T190000Z
 DTEND:20261213T220000Z
 SUMMARY:DePaul Blue Demons @ Michigan State Spartans
 DESCRIPTION:NCAA Women's Basketball 2026-27\nDePaul Blue Demons @ Michigan 
- State Spartans\nBreslin Center\, East Lansing\, MI\nBroadcast: Broadcast n
- ot announced
+ State Spartans\nBreslin Center\, East Lansing\, MI\nBroadcast: B1G+ (strea
+ ming)
 LOCATION:Breslin Center\, East Lansing\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913053@open-sports-cal
@@ -232,7 +236,7 @@ LOCATION:Wintrust Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -247,7 +251,7 @@ LOCATION:Wintrust Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -262,7 +266,7 @@ LOCATION:Wintrust Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:NBC
 END:VEVENT
@@ -272,14 +276,15 @@ DTSTART:20270108T000000Z
 DTEND:20270108T030000Z
 SUMMARY:DePaul Blue Demons @ Seton Hall Pirates
 DESCRIPTION:NCAA Women's Basketball 2026-27\nDePaul Blue Demons @ Seton Hal
- l Pirates\nWalsh Gymnasium\, South Orange\, NJ\nBroadcast: Broadcast not a
- nnounced
+ l Pirates\nWalsh Gymnasium\, South Orange\, NJ\nBroadcast: ESPN+ (streamin
+ g)
 LOCATION:Walsh Gymnasium\, South Orange\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401923042@open-sports-cal
@@ -287,14 +292,15 @@ DTSTART:20270110T200000Z
 DTEND:20270110T230000Z
 SUMMARY:Marquette Golden Eagles @ DePaul Blue Demons
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMarquette Golden Eagles @ DePa
- ul Blue Demons\nWintrust Arena\, Chicago\, IL\nBroadcast: Broadcast not an
- nounced
+ ul Blue Demons\nWintrust Arena\, Chicago\, IL\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:Wintrust Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401923047@open-sports-cal
@@ -302,14 +308,14 @@ DTSTART:20270113T233000Z
 DTEND:20270114T023000Z
 SUMMARY:DePaul Blue Demons @ Xavier Musketeers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nDePaul Blue Demons @ Xavier Mu
- sketeers\nCintas Center\, Cincinnati\, OH\nBroadcast: Broadcast not announ
- ced
+ sketeers\nCintas Center\, Cincinnati\, OH\nBroadcast: ESPN+ (streaming)
 LOCATION:Cintas Center\, Cincinnati\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401923053@open-sports-cal
@@ -323,7 +329,7 @@ LOCATION:Carnesecca Arena\, Queens\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -332,14 +338,14 @@ DTSTART:20270121T000000Z
 DTEND:20270121T030000Z
 SUMMARY:Providence Friars @ DePaul Blue Demons
 DESCRIPTION:NCAA Women's Basketball 2026-27\nProvidence Friars @ DePaul Blu
- e Demons\nWintrust Arena\, Chicago\, IL\nBroadcast: Broadcast not announce
- d
+ e Demons\nWintrust Arena\, Chicago\, IL\nBroadcast: ESPN+ (streaming)
 LOCATION:Wintrust Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401923060@open-sports-cal
@@ -347,13 +353,14 @@ DTSTART:20270123T200000Z
 DTEND:20270123T230000Z
 SUMMARY:Georgetown Hoyas @ DePaul Blue Demons
 DESCRIPTION:NCAA Women's Basketball 2026-27\nGeorgetown Hoyas @ DePaul Blue
-  Demons\nWintrust Arena\, Chicago\, IL\nBroadcast: Broadcast not announced
+  Demons\nWintrust Arena\, Chicago\, IL\nBroadcast: ESPN+ (streaming)
 LOCATION:Wintrust Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401923068@open-sports-cal
@@ -366,7 +373,7 @@ LOCATION:M&T Bank Center at Gampel Pavilion\, Storrs\, CT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FS1
 END:VEVENT
@@ -381,7 +388,7 @@ LOCATION:Wintrust Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:truTV
 END:VEVENT
@@ -397,7 +404,7 @@ LOCATION:Wintrust Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -412,7 +419,7 @@ LOCATION:D.J. Sokol Arena\, Omaha\, NE
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -427,7 +434,7 @@ LOCATION:Alumni Hall (RI)\, Providence\, RI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -442,7 +449,7 @@ LOCATION:Wintrust Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -457,7 +464,7 @@ LOCATION:Hinkle Fieldhouse\, Indianapolis\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -472,7 +479,7 @@ LOCATION:Al McGuire Center\, Milwaukee\, WI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -487,7 +494,7 @@ LOCATION:Wintrust Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

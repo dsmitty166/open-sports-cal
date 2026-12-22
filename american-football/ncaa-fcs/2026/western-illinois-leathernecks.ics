@@ -17,7 +17,7 @@ DESCRIPTION:NCAA FCS Football 2026\nNorthwestern (IA) Red Raiders @ Western
 LOCATION:Hanson Field\, Macomb\, IL
 CATEGORIES:American Football,NCAA FCS Football,NCAA FCS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA FCS Football 2026\nIllinois State Redbirds @ Western Illin
 LOCATION:Hanson Field\, Macomb\, IL
 CATEGORIES:American Football,NCAA FCS Football,NCAA FCS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -45,7 +45,7 @@ DESCRIPTION:NCAA FCS Football 2026\nWestern Illinois Leathernecks @ Wiscons
 LOCATION:Camp Randall Stadium\, Madison\, WI
 CATEGORIES:American Football,NCAA FCS Football,NCAA FCS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:BTN
 END:VEVENT
@@ -59,7 +59,7 @@ DESCRIPTION:NCAA FCS Football 2026\nMorehead State Eagles @ Western Illinoi
 LOCATION:Hanson Field\, Macomb\, IL
 CATEGORIES:American Football,NCAA FCS Football,NCAA FCS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -69,11 +69,12 @@ DTSTART:20260926T200000Z
 DTEND:20260926T230000Z
 SUMMARY:Western Illinois Leathernecks @ North Alabama Lions
 DESCRIPTION:NCAA FCS Football 2026\nWestern Illinois Leathernecks @ North A
- labama Lions\nBraly Stadium\, Florence\, AL\nBroadcast: ESPN+ (streaming)
-LOCATION:Braly Stadium\, Florence\, AL
+ labama Lions\nBank Independent Stadium\, Florence\, AL\nBroadcast: ESPN+ (
+ streaming)
+LOCATION:Bank Independent Stadium\, Florence\, AL
 CATEGORIES:American Football,NCAA FCS Football,NCAA FCS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -87,7 +88,7 @@ DESCRIPTION:NCAA FCS Football 2026\nTennessee State Tigers @ Western Illino
 LOCATION:Hanson Field\, Macomb\, IL
 CATEGORIES:American Football,NCAA FCS Football,NCAA FCS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -102,7 +103,7 @@ DESCRIPTION:NCAA FCS Football 2026\nWestern Illinois Leathernecks @ Southea
 LOCATION:Houck Field\, Cape Girardeau\, MO
 CATEGORIES:American Football,NCAA FCS Football,NCAA FCS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -116,7 +117,7 @@ DESCRIPTION:NCAA FCS Football 2026\nUT Martin Skyhawks @ Western Illinois L
 LOCATION:Hanson Field\, Macomb\, IL
 CATEGORIES:American Football,NCAA FCS Football,NCAA FCS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -131,7 +132,7 @@ DESCRIPTION:NCAA FCS Football 2026\nWestern Illinois Leathernecks @ Charles
 LOCATION:Buccaneer Field\, Charleston\, SC
 CATEGORIES:American Football,NCAA FCS Football,NCAA FCS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -146,7 +147,7 @@ DESCRIPTION:NCAA FCS Football 2026\nWestern Illinois Leathernecks @ Eastern
 LOCATION:O'Brien Field\, Charleston\, IL
 CATEGORIES:American Football,NCAA FCS Football,NCAA FCS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -161,7 +162,7 @@ DESCRIPTION:NCAA FCS Football 2026\nGardner-Webb Runnin' Bulldogs @ Western
 LOCATION:Hanson Field\, Macomb\, IL
 CATEGORIES:American Football,NCAA FCS Football,NCAA FCS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -176,8 +177,22 @@ DESCRIPTION:NCAA FCS Football 2026\nWestern Illinois Leathernecks @ Lindenw
 LOCATION:Hunter Stadium\, Saint Charles\, MO
 CATEGORIES:American Football,NCAA FCS Football,NCAA FCS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-fcs-401934099@open-sports-cal
+DTSTART:20261128T200000Z
+DTEND:20261128T230000Z
+SUMMARY:Western Illinois Leathernecks @ Weber State Wildcats
+DESCRIPTION:NCAA FCS Football 2026\nWestern Illinois Leathernecks @ Weber S
+ tate Wildcats\nStewart Stadium\, Ogden\, UT\nBroadcast: ESPN+ (streaming)
+LOCATION:Stewart Stadium\, Ogden\, UT
+CATEGORIES:American Football,NCAA FCS Football,NCAA FCS Football 2026
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Denver
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 END:VCALENDAR

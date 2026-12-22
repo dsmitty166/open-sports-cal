@@ -19,7 +19,7 @@ LOCATION:Betty Engelstad Sioux Center\, Grand Forks\, ND
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
  g)
@@ -36,7 +36,7 @@ LOCATION:Betty Engelstad Sioux Center\, Grand Forks\, ND
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
  g)
@@ -53,7 +53,7 @@ LOCATION:Klotsche Center\, Milwaukee\, WI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -69,7 +69,7 @@ LOCATION:Calihan Hall\, Detroit\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -80,13 +80,16 @@ DTEND:20261120T210000Z
 SUMMARY:Jacksonville State Gamecocks @ North Dakota Fighting Hawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nJacksonville State Gamecocks @
   North Dakota Fighting Hawks\nBetty Engelstad Sioux Center\, Grand Forks\,
-  ND\nBroadcast: Broadcast not announced
+  ND\nBroadcast: Summit League Network (streaming) / Midco Sports Plus (str
+ eaming)
 LOCATION:Betty Engelstad Sioux Center\, Grand Forks\, ND
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927987@open-sports-cal
@@ -100,7 +103,23 @@ LOCATION:Ocean Bank Convocation Center\, Miami\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-women-401930119@open-sports-cal
+DTSTART:20261129T160000Z
+DTEND:20261129T190000Z
+SUMMARY:Northern Illinois Huskies @ North Dakota Fighting Hawks
+DESCRIPTION:NCAA Women's Basketball 2026-27\nNorthern Illinois Huskies @ No
+ rth Dakota Fighting Hawks\nOcean Bank Convocation Center\, Miami\, FL\nNeu
+ tral site\nBroadcast: ESPN+ (streaming)
+LOCATION:Ocean Bank Convocation Center\, Miami\, FL
+CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
+ 27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -111,13 +130,15 @@ DTEND:20261203T040000Z
 SUMMARY:Texas State Bobcats @ North Dakota Fighting Hawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nTexas State Bobcats @ North Da
  kota Fighting Hawks\nBetty Engelstad Sioux Center\, Grand Forks\, ND\nBroa
- dcast: Broadcast not announced
+ dcast: Summit League Network (streaming) / Midco Sports Plus (streaming)
 LOCATION:Betty Engelstad Sioux Center\, Grand Forks\, ND
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918811@open-sports-cal
@@ -125,14 +146,15 @@ DTSTART:20261209T010000Z
 DTEND:20261209T040000Z
 SUMMARY:North Dakota Fighting Hawks @ Nebraska Cornhuskers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nNorth Dakota Fighting Hawks @ 
- Nebraska Cornhuskers\nPinnacle Bank Arena\, Lincoln\, NE\nBroadcast: Broad
- cast not announced
+ Nebraska Cornhuskers\nPinnacle Bank Arena\, Lincoln\, NE\nBroadcast: B1G+ 
+ (streaming)
 LOCATION:Pinnacle Bank Arena\, Lincoln\, NE
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918812@open-sports-cal
@@ -141,13 +163,15 @@ DTEND:20261213T220000Z
 SUMMARY:Drake Bulldogs @ North Dakota Fighting Hawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nDrake Bulldogs @ North Dakota 
  Fighting Hawks\nBetty Engelstad Sioux Center\, Grand Forks\, ND\nBroadcast
- : Broadcast not announced
+ : Summit League Network (streaming) / Midco Sports Plus (streaming)
 LOCATION:Betty Engelstad Sioux Center\, Grand Forks\, ND
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918813@open-sports-cal
@@ -156,13 +180,15 @@ DTEND:20261216T040000Z
 SUMMARY:Mayville State Comets @ North Dakota Fighting Hawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMayville State Comets @ North 
  Dakota Fighting Hawks\nBetty Engelstad Sioux Center\, Grand Forks\, ND\nBr
- oadcast: Broadcast not announced
+ oadcast: Summit League Network (streaming) / Midco Sports Plus (streaming)
 LOCATION:Betty Engelstad Sioux Center\, Grand Forks\, ND
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918814@open-sports-cal
@@ -171,13 +197,15 @@ DTEND:20261231T030000Z
 SUMMARY:Buena Vista Beavers @ North Dakota Fighting Hawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nBuena Vista Beavers @ North Da
  kota Fighting Hawks\nBetty Engelstad Sioux Center\, Grand Forks\, ND\nBroa
- dcast: Broadcast not announced
+ dcast: Summit League Network (streaming) / Midco Sports Plus (streaming)
 LOCATION:Betty Engelstad Sioux Center\, Grand Forks\, ND
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401905753@open-sports-cal
@@ -191,7 +219,7 @@ LOCATION:Betty Engelstad Sioux Center\, Grand Forks\, ND
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -206,7 +234,7 @@ LOCATION:Betty Engelstad Sioux Center\, Grand Forks\, ND
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -221,7 +249,7 @@ LOCATION:Mabee Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -236,7 +264,7 @@ LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -251,7 +279,7 @@ LOCATION:Betty Engelstad Sioux Center\, Grand Forks\, ND
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -266,7 +294,7 @@ LOCATION:Betty Engelstad Sioux Center\, Grand Forks\, ND
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -281,7 +309,7 @@ LOCATION:Betty Engelstad Sioux Center\, Grand Forks\, ND
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -296,7 +324,7 @@ LOCATION:Lee & Penny Anderson Arena\, Saint Paul\, MN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -311,7 +339,7 @@ LOCATION:Baxter Arena\, Omaha\, NE
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -326,7 +354,7 @@ LOCATION:Betty Engelstad Sioux Center\, Grand Forks\, ND
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -341,7 +369,7 @@ LOCATION:Betty Engelstad Sioux Center\, Grand Forks\, ND
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -356,7 +384,7 @@ LOCATION:First Bank & Trust Arena\, Brookings\, SD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -371,7 +399,7 @@ LOCATION:Sanford Coyote Sports Center\, Vermillion\, SD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -386,7 +414,7 @@ LOCATION:Scheels Center\, Fargo\, ND
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

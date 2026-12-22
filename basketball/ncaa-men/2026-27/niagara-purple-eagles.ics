@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNiagara Purple Eagles @ West Vir
 LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMorgan State Bears @ Niagara Pur
 LOCATION:Gallagher Center\, Niagara Falls\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -47,7 +47,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNiagara Purple Eagles @ Bowling
 LOCATION:Stroh Center\, Bowling Green\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -61,7 +61,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNiagara Purple Eagles @ Iowa Sta
 LOCATION:Hilton Coliseum\, Ames\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -71,13 +71,14 @@ DTSTART:20261121T000000Z
 DTEND:20261121T030000Z
 SUMMARY:Niagara Purple Eagles @ Delaware State Hornets
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNiagara Purple Eagles @ Delaware
-  State Hornets\nMemorial Hall (DE)\, Dover\, DE\nBroadcast: Broadcast not 
- announced
+  State Hornets\nMemorial Hall (DE)\, Dover\, DE\nBroadcast: MEAC Network (
+ streaming)
 LOCATION:Memorial Hall (DE)\, Dover\, DE
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:MEAC Network (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924845@open-sports-cal
@@ -90,7 +91,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNiagara Purple Eagles @ Lafayett
 LOCATION:Kirby Sports Center\, Easton\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -105,7 +106,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLe Moyne Dolphins @ Niagara Purp
 LOCATION:Kirby Sports Center\, Easton\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -120,7 +121,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNiagara Purple Eagles @ Maine Bl
 LOCATION:Kirby Sports Center\, Easton\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -135,7 +136,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMount St. Mary's Mountaineers @
 LOCATION:Gallagher Center\, Niagara Falls\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -149,7 +150,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRider Broncs @ Niagara Purple Ea
 LOCATION:Gallagher Center\, Niagara Falls\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -164,7 +165,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMansfield Mountaineers @ Niagara
 LOCATION:Gallagher Center\, Niagara Falls\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -179,7 +180,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBinghamton Bearcats @ Niagara Pu
 LOCATION:Gallagher Center\, Niagara Falls\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -194,7 +195,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNiagara Purple Eagles @ Duquesne
 LOCATION:UPMC Cooper Fieldhouse\, Pittsburgh\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -204,13 +205,14 @@ DTSTART:20270101T190000Z
 DTEND:20270101T220000Z
 SUMMARY:Niagara Purple Eagles @ Sacred Heart Pioneers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNiagara Purple Eagles @ Sacred H
- eart Pioneers\nWilliam H. Pitt Center\, Fairfield\, CT\nBroadcast: Broadca
- st not announced
+ eart Pioneers\nWilliam H. Pitt Center\, Fairfield\, CT\nBroadcast: ESPN+ (
+ streaming)
 LOCATION:William H. Pitt Center\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924799@open-sports-cal
@@ -218,13 +220,13 @@ DTSTART:20270103T190000Z
 DTEND:20270103T220000Z
 SUMMARY:Niagara Purple Eagles @ Marist Red Foxes
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNiagara Purple Eagles @ Marist R
- ed Foxes\nMcCann Arena\, Poughkeepsie\, NY\nBroadcast: Broadcast not annou
- nced
+ ed Foxes\nMcCann Arena\, Poughkeepsie\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:McCann Arena\, Poughkeepsie\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921199@open-sports-cal
@@ -232,13 +234,13 @@ DTSTART:20270108T233000Z
 DTEND:20270109T023000Z
 SUMMARY:Iona Gaels @ Niagara Purple Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nIona Gaels @ Niagara Purple Eagl
- es\nGallagher Center\, Niagara Falls\, NY\nBroadcast: Broadcast not announ
- ced
+ es\nGallagher Center\, Niagara Falls\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Gallagher Center\, Niagara Falls\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924850@open-sports-cal
@@ -246,13 +248,14 @@ DTSTART:20270110T190000Z
 DTEND:20270110T220000Z
 SUMMARY:Saint Peter's Peacocks @ Niagara Purple Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSaint Peter's Peacocks @ Niagara
-  Purple Eagles\nGallagher Center\, Niagara Falls\, NY\nBroadcast: Broadcas
- t not announced
+  Purple Eagles\nGallagher Center\, Niagara Falls\, NY\nBroadcast: ESPN+ (s
+ treaming)
 LOCATION:Gallagher Center\, Niagara Falls\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924851@open-sports-cal
@@ -260,13 +263,13 @@ DTSTART:20270116T190000Z
 DTEND:20270116T220000Z
 SUMMARY:Niagara Purple Eagles @ Quinnipiac Bobcats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNiagara Purple Eagles @ Quinnipi
- ac Bobcats\nM&T Bank Arena\, Hamden\, CT\nBroadcast: Broadcast not announc
- ed
+ ac Bobcats\nM&T Bank Arena\, Hamden\, CT\nBroadcast: ESPN+ (streaming)
 LOCATION:M&T Bank Arena\, Hamden\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924816@open-sports-cal
@@ -274,13 +277,14 @@ DTSTART:20270118T180000Z
 DTEND:20270118T210000Z
 SUMMARY:Niagara Purple Eagles @ Merrimack Warriors
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNiagara Purple Eagles @ Merrimac
- k Warriors\nLawler Arena\, North Andover\, MA\nBroadcast: Broadcast not an
- nounced
+ k Warriors\nLawler Arena\, North Andover\, MA\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:Lawler Arena\, North Andover\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924852@open-sports-cal
@@ -288,13 +292,13 @@ DTSTART:20270122T233000Z
 DTEND:20270123T023000Z
 SUMMARY:Siena Saints @ Niagara Purple Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSiena Saints @ Niagara Purple Ea
- gles\nGallagher Center\, Niagara Falls\, NY\nBroadcast: Broadcast not anno
- unced
+ gles\nGallagher Center\, Niagara Falls\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Gallagher Center\, Niagara Falls\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920391@open-sports-cal
@@ -302,13 +306,14 @@ DTSTART:20270124T173000Z
 DTEND:20270124T203000Z
 SUMMARY:Canisius Golden Griffins @ Niagara Purple Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCanisius Golden Griffins @ Niaga
- ra Purple Eagles\nGallagher Center\, Niagara Falls\, NY\nBroadcast: Broadc
- ast not announced
+ ra Purple Eagles\nGallagher Center\, Niagara Falls\, NY\nBroadcast: ESPN+ 
+ (streaming)
 LOCATION:Gallagher Center\, Niagara Falls\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924790@open-sports-cal
@@ -316,13 +321,13 @@ DTSTART:20270130T000000Z
 DTEND:20270130T030000Z
 SUMMARY:Niagara Purple Eagles @ Manhattan Jaspers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNiagara Purple Eagles @ Manhatta
- n Jaspers\nDraddy Gymnasium\, Riverdale\, NY\nBroadcast: Broadcast not ann
- ounced
+ n Jaspers\nDraddy Gymnasium\, Riverdale\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Draddy Gymnasium\, Riverdale\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924853@open-sports-cal
@@ -330,13 +335,14 @@ DTSTART:20270131T190000Z
 DTEND:20270131T220000Z
 SUMMARY:Niagara Purple Eagles @ Saint Peter's Peacocks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNiagara Purple Eagles @ Saint Pe
- ter's Peacocks\nYanitelli Center\, Jersey City\, NJ\nBroadcast: Broadcast 
- not announced
+ ter's Peacocks\nYanitelli Center\, Jersey City\, NJ\nBroadcast: ESPN+ (str
+ eaming)
 LOCATION:Yanitelli Center\, Jersey City\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924806@open-sports-cal
@@ -349,7 +355,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMarist Red Foxes @ Niagara Purpl
 LOCATION:Gallagher Center\, Niagara Falls\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -363,7 +369,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nQuinnipiac Bobcats @ Niagara Pur
 LOCATION:Gallagher Center\, Niagara Falls\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -377,7 +383,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNiagara Purple Eagles @ Canisius
 LOCATION:Koessler Athletic Center\, Buffalo\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -391,7 +397,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNiagara Purple Eagles @ Iona Gae
 LOCATION:Hynes Athletics Center\, New Rochelle\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -405,7 +411,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMerrimack Warriors @ Niagara Pur
 LOCATION:Gallagher Center\, Niagara Falls\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -419,7 +425,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFairfield Stags @ Niagara Purple
 LOCATION:Gallagher Center\, Niagara Falls\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -428,12 +434,12 @@ DTSTART:20270227T000000Z
 DTEND:20270227T030000Z
 SUMMARY:Niagara Purple Eagles @ Rider Broncs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNiagara Purple Eagles @ Rider Br
- oncs\nAlumni Gymnasium (Rider)\, Lawrenceville\, NJ\nBroadcast: Broadcast 
- not announced
-LOCATION:Alumni Gymnasium (Rider)\, Lawrenceville\, NJ
+ oncs\nCanastra Hammer Arena\, Lawrenceville\, NJ\nBroadcast: Broadcast not
+  announced
+LOCATION:Canastra Hammer Arena\, Lawrenceville\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -447,7 +453,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNiagara Purple Eagles @ Mount St
 LOCATION:Knott Arena\, Emmitsburg\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

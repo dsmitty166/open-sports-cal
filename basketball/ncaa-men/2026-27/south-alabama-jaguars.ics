@@ -16,7 +16,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOhio Bobcats @ South Alabama Jag
 LOCATION:Mitchell Center\, Mobile\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nJacksonville State Gamecocks @ S
 LOCATION:Mitchell Center\, Mobile\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -45,7 +45,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Alabama Jaguars @ UCF Knig
 LOCATION:Addition Financial Arena\, Orlando\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -60,7 +60,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLoyola Marymount Lions @ South A
 LOCATION:Pensacola Bay Center\, Pensacola\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -73,21 +73,21 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Alabama Jaguars @ North Te
 LOCATION:The Super Pit\, Denton\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401930568@open-sports-cal
-DTSTART:20261118T010000Z
-DTEND:20261118T040000Z
+DTSTART:20261118T000000Z
+DTEND:20261118T030000Z
 SUMMARY:Spring Hill Badgers @ South Alabama Jaguars
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSpring Hill Badgers @ South Alab
  ama Jaguars\nMitchell Center\, Mobile\, AL\nBroadcast: ESPN+ (streaming)
 LOCATION:Mitchell Center\, Mobile\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -101,7 +101,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Alabama Jaguars @ SMU Must
 LOCATION:Moody Coliseum (Dallas)\, Dallas\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -116,7 +116,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Florida Argonauts @ South A
 LOCATION:Mitchell Center\, Mobile\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -130,7 +130,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFlorida A&M Rattlers @ South Ala
 LOCATION:Mitchell Center\, Mobile\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -138,15 +138,16 @@ BEGIN:VEVENT
 UID:ncaa-men-401929181@open-sports-cal
 DTSTART:20261127T190000Z
 DTEND:20261127T220000Z
-SUMMARY:South Alabama Jaguars @ Fresno State Bulldogs
-DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Alabama Jaguars @ Fresno S
- tate Bulldogs\nConvocation Center (LA)\, New Orleans\, LA\nNeutral site\nB
- roadcast: Broadcast not announced
+SUMMARY:Fresno State Bulldogs @ South Alabama Jaguars
+DESCRIPTION:NCAA Men's Basketball 2026-27\nFresno State Bulldogs @ South Al
+ abama Jaguars\nConvocation Center (LA)\, New Orleans\, LA\nNeutral site\nB
+ roadcast: YouTube (streaming)
 LOCATION:Convocation Center (LA)\, New Orleans\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401929413@open-sports-cal
@@ -155,12 +156,13 @@ DTEND:20261129T020000Z
 SUMMARY:South Alabama Jaguars @ South Dakota State Jackrabbits
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Alabama Jaguars @ South Da
  kota State Jackrabbits\nConvocation Center (LA)\, New Orleans\, LA\nNeutra
- l site\nBroadcast: Broadcast not announced
+ l site\nBroadcast: YouTube (streaming)
 LOCATION:Convocation Center (LA)\, New Orleans\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401929621@open-sports-cal
@@ -172,7 +174,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUTSA Roadrunners @ South Alabama
 LOCATION:Mitchell Center\, Mobile\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -187,7 +189,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Alabama Jaguars @ Arkansas
 LOCATION:First National Bank Arena\, Jonesboro\, AR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -197,25 +199,25 @@ DTSTART:20261219T223000Z
 DTEND:20261220T013000Z
 SUMMARY:Old Dominion Monarchs @ South Alabama Jaguars
 DESCRIPTION:NCAA Men's Basketball 2026-27\nOld Dominion Monarchs @ South Al
- abama Jaguars\nMitchell Center\, Mobile\, AL\nBroadcast: Broadcast not ann
- ounced
+ abama Jaguars\nMitchell Center\, Mobile\, AL\nBroadcast: ESPN+ (streaming)
 LOCATION:Mitchell Center\, Mobile\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401930569@open-sports-cal
-DTSTART:20261229T000000Z
-DTEND:20261229T030000Z
+DTSTART:20261229T010000Z
+DTEND:20261229T040000Z
 SUMMARY:Mobile Rams @ South Alabama Jaguars
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMobile Rams @ South Alabama Jagu
  ars\nMitchell Center\, Mobile\, AL\nBroadcast: ESPN+ (streaming)
 LOCATION:Mitchell Center\, Mobile\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -230,7 +232,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Alabama Jaguars @ Marshall
 LOCATION:Cam Henderson Center\, Huntington\, WV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -240,13 +242,14 @@ DTSTART:20270102T180000Z
 DTEND:20270102T210000Z
 SUMMARY:South Alabama Jaguars @ App State Mountaineers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Alabama Jaguars @ App Stat
- e Mountaineers\nHolmes Convocation Center\, Boone\, NC\nBroadcast: Broadca
- st not announced
+ e Mountaineers\nHolmes Convocation Center\, Boone\, NC\nBroadcast: ESPN+ (
+ streaming)
 LOCATION:Holmes Convocation Center\, Boone\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911974@open-sports-cal
@@ -254,13 +257,14 @@ DTSTART:20270108T010000Z
 DTEND:20270108T040000Z
 SUMMARY:Georgia Southern Eagles @ South Alabama Jaguars
 DESCRIPTION:NCAA Men's Basketball 2026-27\nGeorgia Southern Eagles @ South 
- Alabama Jaguars\nMitchell Center\, Mobile\, AL\nBroadcast: Broadcast not a
- nnounced
+ Alabama Jaguars\nMitchell Center\, Mobile\, AL\nBroadcast: ESPN+ (streamin
+ g)
 LOCATION:Mitchell Center\, Mobile\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911979@open-sports-cal
@@ -268,13 +272,14 @@ DTSTART:20270109T210000Z
 DTEND:20270110T000000Z
 SUMMARY:Coastal Carolina Chanticleers @ South Alabama Jaguars
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCoastal Carolina Chanticleers @ 
- South Alabama Jaguars\nMitchell Center\, Mobile\, AL\nBroadcast: Broadcast
-  not announced
+ South Alabama Jaguars\nMitchell Center\, Mobile\, AL\nBroadcast: ESPN+ (st
+ reaming)
 LOCATION:Mitchell Center\, Mobile\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911990@open-sports-cal
@@ -282,13 +287,14 @@ DTSTART:20270115T003000Z
 DTEND:20270115T033000Z
 SUMMARY:South Alabama Jaguars @ UL Monroe Warhawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Alabama Jaguars @ UL Monro
- e Warhawks\nb1Bank Fant Coliseum\, Monroe\, LA\nBroadcast: Broadcast not a
- nnounced
+ e Warhawks\nb1Bank Fant Coliseum\, Monroe\, LA\nBroadcast: ESPN+ (streamin
+ g)
 LOCATION:b1Bank Fant Coliseum\, Monroe\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911996@open-sports-cal
@@ -296,13 +302,14 @@ DTSTART:20270116T210000Z
 DTEND:20270117T000000Z
 SUMMARY:Louisiana Tech Bulldogs @ South Alabama Jaguars
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLouisiana Tech Bulldogs @ South 
- Alabama Jaguars\nMitchell Center\, Mobile\, AL\nBroadcast: Broadcast not a
- nnounced
+ Alabama Jaguars\nMitchell Center\, Mobile\, AL\nBroadcast: ESPN+ (streamin
+ g)
 LOCATION:Mitchell Center\, Mobile\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401912002@open-sports-cal
@@ -310,13 +317,13 @@ DTSTART:20270122T013000Z
 DTEND:20270122T043000Z
 SUMMARY:South Alabama Jaguars @ Louisiana Ragin' Cajuns
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Alabama Jaguars @ Louisian
- a Ragin' Cajuns\nCajundome\, Lafayette\, LA\nBroadcast: Broadcast not anno
- unced
+ a Ragin' Cajuns\nCajundome\, Lafayette\, LA\nBroadcast: ESPN+ (streaming)
 LOCATION:Cajundome\, Lafayette\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401912010@open-sports-cal
@@ -324,13 +331,14 @@ DTSTART:20270123T223000Z
 DTEND:20270124T013000Z
 SUMMARY:Southern Miss Golden Eagles @ South Alabama Jaguars
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSouthern Miss Golden Eagles @ So
- uth Alabama Jaguars\nMitchell Center\, Mobile\, AL\nBroadcast: Broadcast n
- ot announced
+ uth Alabama Jaguars\nMitchell Center\, Mobile\, AL\nBroadcast: ESPN+ (stre
+ aming)
 LOCATION:Mitchell Center\, Mobile\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401912014@open-sports-cal
@@ -338,12 +346,13 @@ DTSTART:20270128T000000Z
 DTEND:20270128T030000Z
 SUMMARY:South Alabama Jaguars @ Troy Trojans
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Alabama Jaguars @ Troy Tro
- jans\nTrojan Arena\, Troy\, AL\nBroadcast: Broadcast not announced
+ jans\nTrojan Arena\, Troy\, AL\nBroadcast: ESPN+ (streaming)
 LOCATION:Trojan Arena\, Troy\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401912021@open-sports-cal
@@ -351,13 +360,14 @@ DTSTART:20270130T210000Z
 DTEND:20270131T000000Z
 SUMMARY:South Alabama Jaguars @ Louisiana Tech Bulldogs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Alabama Jaguars @ Louisian
- a Tech Bulldogs\nThomas Assembly Center\, Ruston\, LA\nBroadcast: Broadcas
- t not announced
+ a Tech Bulldogs\nThomas Assembly Center\, Ruston\, LA\nBroadcast: ESPN+ (s
+ treaming)
 LOCATION:Thomas Assembly Center\, Ruston\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401912029@open-sports-cal
@@ -370,7 +380,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nArkansas State Red Wolves @ Sout
 LOCATION:Mitchell Center\, Mobile\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -384,7 +394,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Alabama Jaguars @ Georgia
 LOCATION:GSU Convocation Center\, Atlanta\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -397,7 +407,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTroy Trojans @ South Alabama Jag
 LOCATION:Mitchell Center\, Mobile\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -411,7 +421,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLouisiana Ragin' Cajuns @ South
 LOCATION:Mitchell Center\, Mobile\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -425,7 +435,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUL Monroe Warhawks @ South Alaba
 LOCATION:Mitchell Center\, Mobile\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -439,7 +449,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Alabama Jaguars @ Southern
 LOCATION:Reed Green Coliseum\, Hattiesburg\, MS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

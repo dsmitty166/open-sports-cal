@@ -16,7 +16,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDartmouth Big Green @ Marist Red
 LOCATION:McCann Arena\, Poughkeepsie\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -30,7 +30,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUMBC Retrievers @ Marist Red Fox
 LOCATION:McCann Arena\, Poughkeepsie\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -45,7 +45,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMarist Red Foxes @ UMass Lowell
 LOCATION:Kennedy Family Athletic Complex\, Lowell\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -59,7 +59,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMarist Red Foxes @ Lehigh Mounta
 LOCATION:Stabler Arena\, Bethlehem\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -73,7 +73,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMarist Red Foxes @ Army Black Kn
 LOCATION:Christl Arena\, West Point\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -87,7 +87,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBryant Bulldogs @ Marist Red Fox
 LOCATION:McCann Arena\, Poughkeepsie\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -101,7 +101,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMarist Red Foxes @ George Mason
 LOCATION:EagleBank Arena\, Fairfax\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -115,7 +115,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSacred Heart Pioneers @ Marist R
 LOCATION:McCann Arena\, Poughkeepsie\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -125,13 +125,14 @@ DTSTART:20261206T180000Z
 DTEND:20261206T210000Z
 SUMMARY:Marist Red Foxes @ Iona Gaels
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMarist Red Foxes @ Iona Gaels\nH
- ynes Athletics Center\, New Rochelle\, NY\nBroadcast: ESPN+ (streaming)
+ ynes Athletics Center\, New Rochelle\, NY\nBroadcast: ESPN+ (streaming) / 
+ SNY
 LOCATION:Hynes Athletics Center\, New Rochelle\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / SNY
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924798@open-sports-cal
@@ -144,7 +145,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSUNY Oneonta Red Dragons @ Maris
 LOCATION:McCann Arena\, Poughkeepsie\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -158,7 +159,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMarist Red Foxes @ Tennessee Vol
 LOCATION:Food City Center\, Knoxville\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -168,11 +169,12 @@ DTSTART:20261223T000000Z
 DTEND:20261223T030000Z
 SUMMARY:Marist Red Foxes @ Cincinnati Bearcats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMarist Red Foxes @ Cincinnati Be
- arcats\nFifth Third Arena\, Cincinnati\, OH\nBroadcast: ESPN+ (streaming)
-LOCATION:Fifth Third Arena\, Cincinnati\, OH
+ arcats\nFifth Third Arena (OH)\, Cincinnati\, OH\nBroadcast: ESPN+ (stream
+ ing)
+LOCATION:Fifth Third Arena (OH)\, Cincinnati\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -187,7 +189,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMarist Red Foxes @ Mount St. Mar
 LOCATION:Knott Arena\, Emmitsburg\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -197,13 +199,14 @@ DTSTART:20270101T190000Z
 DTEND:20270101T220000Z
 SUMMARY:Canisius Golden Griffins @ Marist Red Foxes
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCanisius Golden Griffins @ Maris
- t Red Foxes\nMcCann Arena\, Poughkeepsie\, NY\nBroadcast: Broadcast not an
- nounced
+ t Red Foxes\nMcCann Arena\, Poughkeepsie\, NY\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:McCann Arena\, Poughkeepsie\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924799@open-sports-cal
@@ -211,13 +214,13 @@ DTSTART:20270103T190000Z
 DTEND:20270103T220000Z
 SUMMARY:Niagara Purple Eagles @ Marist Red Foxes
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNiagara Purple Eagles @ Marist R
- ed Foxes\nMcCann Arena\, Poughkeepsie\, NY\nBroadcast: Broadcast not annou
- nced
+ ed Foxes\nMcCann Arena\, Poughkeepsie\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:McCann Arena\, Poughkeepsie\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924800@open-sports-cal
@@ -230,7 +233,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMarist Red Foxes @ Merrimack War
 LOCATION:Lawler Arena\, North Andover\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -243,7 +246,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMarist Red Foxes @ Quinnipiac Bo
 LOCATION:M&T Bank Arena\, Hamden\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -252,12 +255,13 @@ DTSTART:20270114T000000Z
 DTEND:20270114T030000Z
 SUMMARY:Manhattan Jaspers @ Marist Red Foxes
 DESCRIPTION:NCAA Men's Basketball 2026-27\nManhattan Jaspers @ Marist Red F
- oxes\nMcCann Arena\, Poughkeepsie\, NY\nBroadcast: Broadcast not announced
+ oxes\nMcCann Arena\, Poughkeepsie\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:McCann Arena\, Poughkeepsie\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924802@open-sports-cal
@@ -265,13 +269,13 @@ DTSTART:20270118T190000Z
 DTEND:20270118T220000Z
 SUMMARY:Marist Red Foxes @ Rider Broncs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMarist Red Foxes @ Rider Broncs\
- nAlumni Gymnasium (Rider)\, Lawrenceville\, NJ\nBroadcast: Broadcast not a
- nnounced
-LOCATION:Alumni Gymnasium (Rider)\, Lawrenceville\, NJ
+ nCanastra Hammer Arena\, Lawrenceville\, NJ\nBroadcast: ESPN+ (streaming)
+LOCATION:Canastra Hammer Arena\, Lawrenceville\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924803@open-sports-cal
@@ -284,7 +288,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMerrimack Warriors @ Marist Red
 LOCATION:McCann Arena\, Poughkeepsie\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -293,13 +297,14 @@ DTSTART:20270125T000000Z
 DTEND:20270125T030000Z
 SUMMARY:Marist Red Foxes @ Sacred Heart Pioneers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMarist Red Foxes @ Sacred Heart 
- Pioneers\nWilliam H. Pitt Center\, Fairfield\, CT\nBroadcast: Broadcast no
- t announced
+ Pioneers\nWilliam H. Pitt Center\, Fairfield\, CT\nBroadcast: ESPN+ (strea
+ ming)
 LOCATION:William H. Pitt Center\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921203@open-sports-cal
@@ -307,12 +312,13 @@ DTSTART:20270130T000000Z
 DTEND:20270130T030000Z
 SUMMARY:Iona Gaels @ Marist Red Foxes
 DESCRIPTION:NCAA Men's Basketball 2026-27\nIona Gaels @ Marist Red Foxes\nM
- cCann Arena\, Poughkeepsie\, NY\nBroadcast: Broadcast not announced
+ cCann Arena\, Poughkeepsie\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:McCann Arena\, Poughkeepsie\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924805@open-sports-cal
@@ -320,12 +326,13 @@ DTSTART:20270131T190000Z
 DTEND:20270131T220000Z
 SUMMARY:Siena Saints @ Marist Red Foxes
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSiena Saints @ Marist Red Foxes\
- nMcCann Arena\, Poughkeepsie\, NY\nBroadcast: Broadcast not announced
+ nMcCann Arena\, Poughkeepsie\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:McCann Arena\, Poughkeepsie\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924806@open-sports-cal
@@ -338,7 +345,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMarist Red Foxes @ Niagara Purpl
 LOCATION:Gallagher Center\, Niagara Falls\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -352,7 +359,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMarist Red Foxes @ Canisius Gold
 LOCATION:Koessler Athletic Center\, Buffalo\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -365,7 +372,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFairfield Stags @ Marist Red Fox
 LOCATION:McCann Arena\, Poughkeepsie\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -379,7 +386,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMarist Red Foxes @ Saint Peter's
 LOCATION:Yanitelli Center\, Jersey City\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -393,7 +400,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMount St. Mary's Mountaineers @
 LOCATION:McCann Arena\, Poughkeepsie\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -406,7 +413,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRider Broncs @ Marist Red Foxes\
 LOCATION:McCann Arena\, Poughkeepsie\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -419,7 +426,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMarist Red Foxes @ Siena Saints\
 LOCATION:MVP Arena\, Albany\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

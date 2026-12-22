@@ -17,7 +17,7 @@ LOCATION:Cabot Center\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FloSports (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ LOCATION:Broadview Center\, Albany\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -48,7 +48,7 @@ LOCATION:Knott Arena\, Emmitsburg\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -64,7 +64,7 @@ LOCATION:The Sandy and John Black Pavilion at Ole Miss\, Oxford\, MS
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -80,7 +80,7 @@ LOCATION:Jersey Mike’s Arena\, Piscataway\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:B1G+ (streaming)
 END:VEVENT
@@ -95,7 +95,7 @@ LOCATION:Broadview Center\, Albany\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -110,24 +110,25 @@ LOCATION:Broadview Center\, Albany\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913803@open-sports-cal
-DTSTART:20261125T200000Z
-DTEND:20261125T230000Z
+DTSTART:20261125T190000Z
+DTEND:20261125T220000Z
 SUMMARY:Union Garnet Chargers @ UAlbany Great Danes
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUnion Garnet Chargers @ UAlban
- y Great Danes\nBroadview Center\, Albany\, NY\nBroadcast: Broadcast not an
- nounced
+ y Great Danes\nBroadview Center\, Albany\, NY\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:Broadview Center\, Albany\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913804@open-sports-cal
@@ -140,7 +141,7 @@ LOCATION:Broadview Center\, Albany\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -155,7 +156,7 @@ LOCATION:UHY Center\, Loudonville\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -165,14 +166,14 @@ DTSTART:20261208T233000Z
 DTEND:20261209T023000Z
 SUMMARY:Colgate Raiders @ UAlbany Great Danes
 DESCRIPTION:NCAA Women's Basketball 2026-27\nColgate Raiders @ UAlbany Grea
- t Danes\nBroadview Center\, Albany\, NY\nBroadcast: Broadcast not announce
- d
+ t Danes\nBroadview Center\, Albany\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Broadview Center\, Albany\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913807@open-sports-cal
@@ -181,13 +182,14 @@ DTEND:20261212T220000Z
 SUMMARY:UAlbany Great Danes @ Hofstra Pride
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUAlbany Great Danes @ Hofstra 
  Pride\nDavid S. Mack Sports and Exhibition Complex\, Hempstead\, NY\nBroad
- cast: Broadcast not announced
+ cast: FloSports (streaming)
 LOCATION:David S. Mack Sports and Exhibition Complex\, Hempstead\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913808@open-sports-cal
@@ -201,7 +203,7 @@ LOCATION:Colonial Life Arena\, Columbia\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -217,7 +219,7 @@ LOCATION:Broadview Center\, Albany\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -227,14 +229,15 @@ DTSTART:20261221T183000Z
 DTEND:20261221T213000Z
 SUMMARY:UAlbany Great Danes @ Massachusetts Minutewomen
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUAlbany Great Danes @ Massachu
- setts Minutewomen\nMullins Center\, Amherst\, MA\nBroadcast: Broadcast not
-  announced
+ setts Minutewomen\nMullins Center\, Amherst\, MA\nBroadcast: ESPN+ (stream
+ ing)
 LOCATION:Mullins Center\, Amherst\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913346@open-sports-cal
@@ -248,7 +251,7 @@ LOCATION:Kennedy Family Athletic Complex\, Lowell\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -258,14 +261,15 @@ DTSTART:20270107T230000Z
 DTEND:20270108T020000Z
 SUMMARY:UAlbany Great Danes @ Bryant Bulldogs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUAlbany Great Danes @ Bryant B
- ulldogs\nChace Athletic Center\, Smithfield\, RI\nBroadcast: Broadcast not
-  announced
+ ulldogs\nChace Athletic Center\, Smithfield\, RI\nBroadcast: ESPN+ (stream
+ ing)
 LOCATION:Chace Athletic Center\, Smithfield\, RI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913358@open-sports-cal
@@ -279,7 +283,7 @@ LOCATION:Broadview Center\, Albany\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -288,14 +292,14 @@ DTSTART:20270114T233000Z
 DTEND:20270115T023000Z
 SUMMARY:NJIT Highlanders @ UAlbany Great Danes
 DESCRIPTION:NCAA Women's Basketball 2026-27\nNJIT Highlanders @ UAlbany Gre
- at Danes\nBroadview Center\, Albany\, NY\nBroadcast: Broadcast not announc
- ed
+ at Danes\nBroadview Center\, Albany\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Broadview Center\, Albany\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913366@open-sports-cal
@@ -303,14 +307,14 @@ DTSTART:20270116T190000Z
 DTEND:20270116T220000Z
 SUMMARY:UMBC Retrievers @ UAlbany Great Danes
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUMBC Retrievers @ UAlbany Grea
- t Danes\nBroadview Center\, Albany\, NY\nBroadcast: Broadcast not announce
- d
+ t Danes\nBroadview Center\, Albany\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Broadview Center\, Albany\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913368@open-sports-cal
@@ -318,14 +322,15 @@ DTSTART:20270121T160000Z
 DTEND:20270121T190000Z
 SUMMARY:UAlbany Great Danes @ New Hampshire Wildcats
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUAlbany Great Danes @ New Hamp
- shire Wildcats\nLundholm Gymnasium\, Durham\, NH\nBroadcast: Broadcast not
-  announced
+ shire Wildcats\nLundholm Gymnasium\, Durham\, NH\nBroadcast: ESPN+ (stream
+ ing)
 LOCATION:Lundholm Gymnasium\, Durham\, NH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913371@open-sports-cal
@@ -334,13 +339,14 @@ DTEND:20270123T210000Z
 SUMMARY:UAlbany Great Danes @ Maine Black Bears
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUAlbany Great Danes @ Maine Bl
  ack Bears\nSkip Chappelle Court in Memorial Gymnasium\, Orono\, ME\nBroadc
- ast: Broadcast not announced
+ ast: ESPN+ (streaming)
 LOCATION:Skip Chappelle Court in Memorial Gymnasium\, Orono\, ME
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913377@open-sports-cal
@@ -348,14 +354,15 @@ DTSTART:20270128T233000Z
 DTEND:20270129T023000Z
 SUMMARY:UMass Lowell River Hawks @ UAlbany Great Danes
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUMass Lowell River Hawks @ UAl
- bany Great Danes\nBroadview Center\, Albany\, NY\nBroadcast: Broadcast not
-  announced
+ bany Great Danes\nBroadview Center\, Albany\, NY\nBroadcast: ESPN+ (stream
+ ing)
 LOCATION:Broadview Center\, Albany\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913380@open-sports-cal
@@ -369,7 +376,7 @@ LOCATION:Broadview Center\, Albany\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -384,7 +391,7 @@ LOCATION:Joel & Diane Bloom Wellness and Events Center\, Newark\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -399,7 +406,7 @@ LOCATION:Chesapeake Employers Insurance Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913394@open-sports-cal
@@ -413,7 +420,7 @@ LOCATION:Broadview Center\, Albany\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -428,7 +435,7 @@ LOCATION:Patrick Gymnasium\, Burlington\, VT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -443,7 +450,7 @@ LOCATION:Events Center (Binghamton)\, Binghamton\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -458,7 +465,7 @@ LOCATION:Broadview Center\, Albany\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -473,7 +480,7 @@ LOCATION:Broadview Center\, Albany\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

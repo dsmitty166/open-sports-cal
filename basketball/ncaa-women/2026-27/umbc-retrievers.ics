@@ -18,7 +18,7 @@ LOCATION:Chesapeake Employers Insurance Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -34,7 +34,7 @@ LOCATION:Chesapeake Employers Insurance Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -49,7 +49,7 @@ LOCATION:M&T Bank Arena\, Hamden\, CT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -65,9 +65,23 @@ LOCATION:Chesapeake Employers Insurance Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-women-401934275@open-sports-cal
+DTSTART:20261115T203000Z
+DTEND:20261115T233000Z
+SUMMARY:UMBC Retrievers @ Towson Tigers
+DESCRIPTION:NCAA Women's Basketball 2026-27\nUMBC Retrievers @ Towson Tiger
+ s\nSECU Arena\, Towson\, MD\nBroadcast: Broadcast not announced
+LOCATION:SECU Arena\, Towson\, MD
+CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
+ 27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913748@open-sports-cal
@@ -81,7 +95,7 @@ LOCATION:Petersen Events Center\, Pittsburgh\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -96,7 +110,7 @@ LOCATION:Pizzitola Sports Center\, Providence\, RI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -111,7 +125,23 @@ LOCATION:Hynes Athletics Center\, New Rochelle\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-women-401930116@open-sports-cal
+DTSTART:20261128T183000Z
+DTEND:20261128T213000Z
+SUMMARY:UMBC Retrievers @ Southern Miss Lady Eagles
+DESCRIPTION:NCAA Women's Basketball 2026-27\nUMBC Retrievers @ Southern Mis
+ s Lady Eagles\nHynes Athletics Center\, New Rochelle\, NY\nNeutral site\nB
+ roadcast: ESPN+ (streaming)
+LOCATION:Hynes Athletics Center\, New Rochelle\, NY
+CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
+ 27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -121,14 +151,15 @@ DTSTART:20261203T230000Z
 DTEND:20261204T020000Z
 SUMMARY:UMBC Retrievers @ Navy Midshipmen
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUMBC Retrievers @ Navy Midship
- men\nAlumni Hall (Navy)\, Annapolis\, MD\nBroadcast: Broadcast not announc
- ed
+ men\nAlumni Hall (Navy)\, Annapolis\, MD\nBroadcast: ESPN+ (streaming) / P
+ atriot League TV (streaming)
 LOCATION:Alumni Hall (Navy)\, Annapolis\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401916040@open-sports-cal
@@ -142,7 +173,7 @@ LOCATION:Chesapeake Employers Insurance Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -158,7 +189,7 @@ LOCATION:Chesapeake Employers Insurance Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -168,14 +199,14 @@ DTSTART:20261218T160000Z
 DTEND:20261218T190000Z
 SUMMARY:UMBC Retrievers @ Maryland Terrapins
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUMBC Retrievers @ Maryland Ter
- rapins\nXFINITY Center\, College Park\, MD\nBroadcast: Broadcast not annou
- nced
+ rapins\nXFINITY Center\, College Park\, MD\nBroadcast: B1G+ (streaming)
 LOCATION:XFINITY Center\, College Park\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401916043@open-sports-cal
@@ -189,7 +220,7 @@ LOCATION:Chesapeake Employers Insurance Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -205,7 +236,7 @@ LOCATION:Events Center (Binghamton)\, Binghamton\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -215,14 +246,15 @@ DTSTART:20270103T190000Z
 DTEND:20270103T220000Z
 SUMMARY:NJIT Highlanders @ UMBC Retrievers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nNJIT Highlanders @ UMBC Retrie
- vers\nChesapeake Employers Insurance Arena\, Baltimore\, MD\nBroadcast: Br
- oadcast not announced
+ vers\nChesapeake Employers Insurance Arena\, Baltimore\, MD\nBroadcast: ES
+ PN+ (streaming)
 LOCATION:Chesapeake Employers Insurance Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913354@open-sports-cal
@@ -230,14 +262,15 @@ DTSTART:20270107T230000Z
 DTEND:20270108T020000Z
 SUMMARY:Maine Black Bears @ UMBC Retrievers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMaine Black Bears @ UMBC Retri
- evers\nChesapeake Employers Insurance Arena\, Baltimore\, MD\nBroadcast: B
- roadcast not announced
+ evers\nChesapeake Employers Insurance Arena\, Baltimore\, MD\nBroadcast: E
+ SPN+ (streaming)
 LOCATION:Chesapeake Employers Insurance Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913357@open-sports-cal
@@ -246,13 +279,14 @@ DTEND:20270109T220000Z
 SUMMARY:New Hampshire Wildcats @ UMBC Retrievers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nNew Hampshire Wildcats @ UMBC 
  Retrievers\nChesapeake Employers Insurance Arena\, Baltimore\, MD\nBroadca
- st: Broadcast not announced
+ st: ESPN+ (streaming)
 LOCATION:Chesapeake Employers Insurance Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913359@open-sports-cal
@@ -260,14 +294,15 @@ DTSTART:20270114T170000Z
 DTEND:20270114T200000Z
 SUMMARY:Bryant Bulldogs @ UMBC Retrievers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nBryant Bulldogs @ UMBC Retriev
- ers\nChesapeake Employers Insurance Arena\, Baltimore\, MD\nBroadcast: Bro
- adcast not announced
+ ers\nChesapeake Employers Insurance Arena\, Baltimore\, MD\nBroadcast: ESP
+ N+ (streaming)
 LOCATION:Chesapeake Employers Insurance Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913366@open-sports-cal
@@ -275,14 +310,14 @@ DTSTART:20270116T190000Z
 DTEND:20270116T220000Z
 SUMMARY:UMBC Retrievers @ UAlbany Great Danes
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUMBC Retrievers @ UAlbany Grea
- t Danes\nBroadview Center\, Albany\, NY\nBroadcast: Broadcast not announce
- d
+ t Danes\nBroadview Center\, Albany\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Broadview Center\, Albany\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913370@open-sports-cal
@@ -290,14 +325,14 @@ DTSTART:20270121T230000Z
 DTEND:20270122T020000Z
 SUMMARY:UMBC Retrievers @ Vermont Catamounts
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUMBC Retrievers @ Vermont Cata
- mounts\nPatrick Gymnasium\, Burlington\, VT\nBroadcast: Broadcast not anno
- unced
+ mounts\nPatrick Gymnasium\, Burlington\, VT\nBroadcast: ESPN+ (streaming)
 LOCATION:Patrick Gymnasium\, Burlington\, VT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913373@open-sports-cal
@@ -305,14 +340,15 @@ DTSTART:20270123T220000Z
 DTEND:20270124T010000Z
 SUMMARY:UMBC Retrievers @ UMass Lowell River Hawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUMBC Retrievers @ UMass Lowell
-  River Hawks\nKennedy Family Athletic Complex\, Lowell\, MA\nBroadcast: Br
- oadcast not announced
+  River Hawks\nKennedy Family Athletic Complex\, Lowell\, MA\nBroadcast: ES
+ PN+ (streaming)
 LOCATION:Kennedy Family Athletic Complex\, Lowell\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913375@open-sports-cal
@@ -321,13 +357,14 @@ DTEND:20270129T020000Z
 SUMMARY:Binghamton Bearcats @ UMBC Retrievers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nBinghamton Bearcats @ UMBC Ret
  rievers\nChesapeake Employers Insurance Arena\, Baltimore\, MD\nBroadcast:
-  Broadcast not announced
+  ESPN+ (streaming)
 LOCATION:Chesapeake Employers Insurance Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913383@open-sports-cal
@@ -341,7 +378,7 @@ LOCATION:Chace Athletic Center\, Smithfield\, RI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -356,7 +393,7 @@ LOCATION:Chesapeake Employers Insurance Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913391@open-sports-cal
@@ -370,7 +407,7 @@ LOCATION:Skip Chappelle Court in Memorial Gymnasium\, Orono\, ME
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -385,7 +422,7 @@ LOCATION:Lundholm Gymnasium\, Durham\, NH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -400,7 +437,7 @@ LOCATION:Chesapeake Employers Insurance Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -415,7 +452,7 @@ LOCATION:Chesapeake Employers Insurance Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -430,7 +467,7 @@ LOCATION:Joel & Diane Bloom Wellness and Events Center\, Newark\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

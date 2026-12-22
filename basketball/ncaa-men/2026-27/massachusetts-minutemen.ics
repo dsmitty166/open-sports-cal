@@ -16,7 +16,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMassachusetts Minutemen @ Troy T
 LOCATION:Trojan Arena\, Troy\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMassachusetts Minutemen @ Boston
 LOCATION:TD Garden\, Boston\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -46,7 +46,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUMass Lowell River Hawks @ Massa
 LOCATION:Mullins Center\, Amherst\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -60,7 +60,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBryant Bulldogs @ Massachusetts
 LOCATION:Mullins Center\, Amherst\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -74,7 +74,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMaine Black Bears @ Massachusett
 LOCATION:Mullins Center\, Amherst\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -89,7 +89,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLoyola Chicago Ramblers @ Massac
 LOCATION:Mullins Center\, Amherst\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -104,7 +104,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMassachusetts Minutemen @ Easter
 LOCATION:Gervin GameAbove Center\, Ypsilanti\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -115,13 +115,13 @@ DTEND:20261206T210000Z
 SUMMARY:Wake Forest Demon Deacons @ Massachusetts Minutemen
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWake Forest Demon Deacons @ Mass
  achusetts Minutemen\nMassMutual Center\, Springfield\, MA\nNeutral site\nB
- roadcast: ESPNU
+ roadcast: ESPN2
 LOCATION:MassMutual Center\, Springfield\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPNU
+X-BROADCAST:ESPN2
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911044@open-sports-cal
@@ -134,7 +134,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Michigan Broncos @ Massa
 LOCATION:Mullins Center\, Amherst\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -149,7 +149,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMassachusetts Minutemen @ Kent S
 LOCATION:M.A.C. Center\, Kent\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -159,13 +159,13 @@ DTSTART:20261219T180000Z
 DTEND:20261219T210000Z
 SUMMARY:Stonehill Skyhawks @ Massachusetts Minutemen
 DESCRIPTION:NCAA Men's Basketball 2026-27\nStonehill Skyhawks @ Massachuset
- ts Minutemen\nMullins Center\, Amherst\, MA\nBroadcast: Broadcast not anno
- unced
+ ts Minutemen\nMullins Center\, Amherst\, MA\nBroadcast: ESPN+ (streaming)
 LOCATION:Mullins Center\, Amherst\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911060@open-sports-cal
@@ -173,13 +173,14 @@ DTSTART:20261221T160000Z
 DTEND:20261221T190000Z
 SUMMARY:UMass Boston Beacons @ Massachusetts Minutemen
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUMass Boston Beacons @ Massachus
- etts Minutemen\nMullins Center\, Amherst\, MA\nBroadcast: Broadcast not an
- nounced
+ etts Minutemen\nMullins Center\, Amherst\, MA\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:Mullins Center\, Amherst\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911067@open-sports-cal
@@ -191,7 +192,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAkron Zips @ Massachusetts Minut
 LOCATION:Mullins Center\, Amherst\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -201,13 +202,14 @@ DTSTART:20270102T190000Z
 DTEND:20270102T220000Z
 SUMMARY:Ball State Cardinals @ Massachusetts Minutemen
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBall State Cardinals @ Massachus
- etts Minutemen\nMullins Center\, Amherst\, MA\nBroadcast: Broadcast not an
- nounced
+ etts Minutemen\nMullins Center\, Amherst\, MA\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:Mullins Center\, Amherst\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911076@open-sports-cal
@@ -215,13 +217,13 @@ DTSTART:20270105T233000Z
 DTEND:20270106T023000Z
 SUMMARY:Massachusetts Minutemen @ Buffalo Bulls
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMassachusetts Minutemen @ Buffal
- o Bulls\nBroadview Arena\, Buffalo\, NY\nBroadcast: Broadcast not announce
- d
+ o Bulls\nBroadview Arena\, Buffalo\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Broadview Arena\, Buffalo\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911086@open-sports-cal
@@ -229,13 +231,14 @@ DTSTART:20270109T190000Z
 DTEND:20270109T220000Z
 SUMMARY:Massachusetts Minutemen @ Ohio Bobcats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMassachusetts Minutemen @ Ohio B
- obcats\nConvocation Center (OH)\, Athens\, OH\nBroadcast: Broadcast not an
- nounced
+ obcats\nConvocation Center (OH)\, Athens\, OH\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:Convocation Center (OH)\, Athens\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911087@open-sports-cal
@@ -243,13 +246,13 @@ DTSTART:20270113T000000Z
 DTEND:20270113T030000Z
 SUMMARY:Toledo Rockets @ Massachusetts Minutemen
 DESCRIPTION:NCAA Men's Basketball 2026-27\nToledo Rockets @ Massachusetts M
- inutemen\nMullins Center\, Amherst\, MA\nBroadcast: Broadcast not announce
- d
+ inutemen\nMullins Center\, Amherst\, MA\nBroadcast: ESPN+ (streaming)
 LOCATION:Mullins Center\, Amherst\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911097@open-sports-cal
@@ -262,7 +265,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCentral Michigan Chippewas @ Mas
 LOCATION:Mullins Center\, Amherst\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -276,7 +279,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMassachusetts Minutemen @ Bowlin
 LOCATION:Stroh Center\, Bowling Green\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -285,12 +288,13 @@ DTSTART:20270123T170000Z
 DTEND:20270123T200000Z
 SUMMARY:Ohio Bobcats @ Massachusetts Minutemen
 DESCRIPTION:NCAA Men's Basketball 2026-27\nOhio Bobcats @ Massachusetts Min
- utemen\nMullins Center\, Amherst\, MA\nBroadcast: Broadcast not announced
+ utemen\nMullins Center\, Amherst\, MA\nBroadcast: ESPN+ (streaming)
 LOCATION:Mullins Center\, Amherst\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911111@open-sports-cal
@@ -298,13 +302,13 @@ DTSTART:20270126T230000Z
 DTEND:20270127T020000Z
 SUMMARY:Miami (OH) RedHawks @ Massachusetts Minutemen
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMiami (OH) RedHawks @ Massachuse
- tts Minutemen\nMullins Center\, Amherst\, MA\nBroadcast: Broadcast not ann
- ounced
+ tts Minutemen\nMullins Center\, Amherst\, MA\nBroadcast: ESPN+ (streaming)
 LOCATION:Mullins Center\, Amherst\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911118@open-sports-cal
@@ -312,13 +316,13 @@ DTSTART:20270130T190000Z
 DTEND:20270130T220000Z
 SUMMARY:Massachusetts Minutemen @ Akron Zips
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMassachusetts Minutemen @ Akron 
- Zips\nJames A. Rhodes Arena\, Akron\, OH\nBroadcast: Broadcast not announc
- ed
+ Zips\nJames A. Rhodes Arena\, Akron\, OH\nBroadcast: ESPN+ (streaming)
 LOCATION:James A. Rhodes Arena\, Akron\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911128@open-sports-cal
@@ -331,7 +335,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMassachusetts Minutemen @ Centra
 LOCATION:McGuirk Arena\, Mount Pleasant\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -345,7 +349,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKent State Golden Flashes @ Mass
 LOCATION:Mullins Center\, Amherst\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -359,7 +363,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEastern Michigan Eagles @ Massac
 LOCATION:Mullins Center\, Amherst\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -373,7 +377,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMassachusetts Minutemen @ Ball S
 LOCATION:Worthen Arena\, Muncie\, IN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -387,7 +391,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMassachusetts Minutemen @ Wester
 LOCATION:University Arena (MI)\, Kalamazoo\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -400,7 +404,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBuffalo Bulls @ Massachusetts Mi
 LOCATION:Mullins Center\, Amherst\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -414,7 +418,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBowling Green Falcons @ Massachu
 LOCATION:Mullins Center\, Amherst\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -427,7 +431,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMassachusetts Minutemen @ Toledo
 LOCATION:Savage Arena\, Toledo\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -441,7 +445,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMassachusetts Minutemen @ Miami
 LOCATION:Millett Hall\, Oxford\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

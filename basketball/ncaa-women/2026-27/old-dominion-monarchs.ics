@@ -18,7 +18,7 @@ LOCATION:McGuirk Arena\, Mount Pleasant\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -34,7 +34,7 @@ LOCATION:Chartway Arena\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -50,7 +50,7 @@ LOCATION:Chartway Arena\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -65,7 +65,7 @@ LOCATION:Robins Center\, Richmond\, VA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -80,7 +80,7 @@ LOCATION:Chartway Arena\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -96,7 +96,7 @@ LOCATION:Chartway Arena\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -104,15 +104,15 @@ BEGIN:VEVENT
 UID:ncaa-women-401926044@open-sports-cal
 DTSTART:20261123T210000Z
 DTEND:20261124T000000Z
-SUMMARY:Old Dominion Monarchs @ Memphis Tigers
-DESCRIPTION:NCAA Women's Basketball 2026-27\nOld Dominion Monarchs @ Memphi
- s Tigers\nComerica Center\, Frisco\, TX\nNeutral site\nBroadcast: Broadcas
- t not announced
-LOCATION:Comerica Center\, Frisco\, TX
+SUMMARY:Memphis Tigers @ Old Dominion Monarchs
+DESCRIPTION:NCAA Women's Basketball 2026-27\nMemphis Tigers @ Old Dominion 
+ Monarchs\nFifth Third Arena (TX)\, Frisco\, TX\nNeutral site\nBroadcast: B
+ roadcast not announced
+LOCATION:Fifth Third Arena (TX)\, Frisco\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -121,13 +121,13 @@ DTSTART:20261125T180000Z
 DTEND:20261125T210000Z
 SUMMARY:Saint Mary's Gaels @ Old Dominion Monarchs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSaint Mary's Gaels @ Old Domin
- ion Monarchs\nComerica Center\, Frisco\, TX\nNeutral site\nBroadcast: Broa
- dcast not announced
-LOCATION:Comerica Center\, Frisco\, TX
+ ion Monarchs\nFifth Third Arena (TX)\, Frisco\, TX\nNeutral site\nBroadcas
+ t: Broadcast not announced
+LOCATION:Fifth Third Arena (TX)\, Frisco\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -137,14 +137,14 @@ DTEND:20261201T020000Z
 SUMMARY:Old Dominion Monarchs @ Navy Midshipmen
 DESCRIPTION:NCAA Women's Basketball 2026-27\nOld Dominion Monarchs @ Navy M
  idshipmen\nAlumni Hall (Navy)\, Annapolis\, MD\nBroadcast: ESPN+ (streamin
- g)
+ g) / Patriot League TV (streaming)
 LOCATION:Alumni Hall (Navy)\, Annapolis\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919326@open-sports-cal
@@ -152,14 +152,14 @@ DTSTART:20261204T000000Z
 DTEND:20261204T030000Z
 SUMMARY:Old Dominion Monarchs @ Columbia Lions
 DESCRIPTION:NCAA Women's Basketball 2026-27\nOld Dominion Monarchs @ Columb
- ia Lions\nLevien Gymnasium\, New York\, NY\nBroadcast: Broadcast not annou
- nced
+ ia Lions\nLevien Gymnasium\, New York\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Levien Gymnasium\, New York\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401929345@open-sports-cal
@@ -167,14 +167,15 @@ DTSTART:20261215T233000Z
 DTEND:20261216T023000Z
 SUMMARY:Virginia Union Panthers @ Old Dominion Monarchs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nVirginia Union Panthers @ Old 
- Dominion Monarchs\nChartway Arena\, Norfolk\, VA\nBroadcast: Broadcast not
-  announced
+ Dominion Monarchs\nChartway Arena\, Norfolk\, VA\nBroadcast: ESPN+ (stream
+ ing)
 LOCATION:Chartway Arena\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401912080@open-sports-cal
@@ -188,7 +189,7 @@ LOCATION:Chartway Arena\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -198,14 +199,15 @@ DTSTART:20261222T170000Z
 DTEND:20261222T200000Z
 SUMMARY:Old Dominion Monarchs @ Illinois Fighting Illini
 DESCRIPTION:NCAA Women's Basketball 2026-27\nOld Dominion Monarchs @ Illino
- is Fighting Illini\nState Farm Center\, Champaign\, IL\nBroadcast: Broadca
- st not announced
+ is Fighting Illini\nState Farm Center\, Champaign\, IL\nBroadcast: B1G+ (s
+ treaming)
 LOCATION:State Farm Center\, Champaign\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401929348@open-sports-cal
@@ -219,7 +221,7 @@ LOCATION:Chartway Arena\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -235,7 +237,7 @@ LOCATION:b1Bank Fant Coliseum\, Monroe\, LA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -246,13 +248,14 @@ DTEND:20270103T000000Z
 SUMMARY:Old Dominion Monarchs @ Louisiana Tech Lady Techsters
 DESCRIPTION:NCAA Women's Basketball 2026-27\nOld Dominion Monarchs @ Louisi
  ana Tech Lady Techsters\nThomas Assembly Center\, Ruston\, LA\nBroadcast: 
- Broadcast not announced
+ ESPN+ (streaming)
 LOCATION:Thomas Assembly Center\, Ruston\, LA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401912096@open-sports-cal
@@ -260,14 +263,15 @@ DTSTART:20270106T233000Z
 DTEND:20270107T023000Z
 SUMMARY:Louisiana Ragin' Cajuns @ Old Dominion Monarchs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLouisiana Ragin' Cajuns @ Old 
- Dominion Monarchs\nChartway Arena\, Norfolk\, VA\nBroadcast: Broadcast not
-  announced
+ Dominion Monarchs\nChartway Arena\, Norfolk\, VA\nBroadcast: ESPN+ (stream
+ ing)
 LOCATION:Chartway Arena\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401912109@open-sports-cal
@@ -281,7 +285,7 @@ LOCATION:Chartway Arena\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -296,7 +300,7 @@ LOCATION:Holmes Convocation Center\, Boone\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -305,14 +309,15 @@ DTSTART:20270116T180000Z
 DTEND:20270116T210000Z
 SUMMARY:Old Dominion Monarchs @ Coastal Carolina Chanticleers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nOld Dominion Monarchs @ Coasta
- l Carolina Chanticleers\nThe HTC Center\, Conway\, SC\nBroadcast: Broadcas
- t not announced
+ l Carolina Chanticleers\nThe HTC Center\, Conway\, SC\nBroadcast: ESPN+ (s
+ treaming)
 LOCATION:The HTC Center\, Conway\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401912124@open-sports-cal
@@ -320,14 +325,14 @@ DTSTART:20270120T233000Z
 DTEND:20270121T023000Z
 SUMMARY:James Madison Dukes @ Old Dominion Monarchs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nJames Madison Dukes @ Old Domi
- nion Monarchs\nChartway Arena\, Norfolk\, VA\nBroadcast: Broadcast not ann
- ounced
+ nion Monarchs\nChartway Arena\, Norfolk\, VA\nBroadcast: ESPN+ (streaming)
 LOCATION:Chartway Arena\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401912134@open-sports-cal
@@ -335,14 +340,15 @@ DTSTART:20270123T210000Z
 DTEND:20270124T000000Z
 SUMMARY:Marshall Thundering Herd @ Old Dominion Monarchs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMarshall Thundering Herd @ Old
-  Dominion Monarchs\nChartway Arena\, Norfolk\, VA\nBroadcast: Broadcast no
- t announced
+  Dominion Monarchs\nChartway Arena\, Norfolk\, VA\nBroadcast: ESPN+ (strea
+ ming)
 LOCATION:Chartway Arena\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401912136@open-sports-cal
@@ -350,14 +356,15 @@ DTSTART:20270127T160000Z
 DTEND:20270127T190000Z
 SUMMARY:Old Dominion Monarchs @ Georgia State Panthers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nOld Dominion Monarchs @ Georgi
- a State Panthers\nGSU Convocation Center\, Atlanta\, GA\nBroadcast: Broadc
- ast not announced
+ a State Panthers\nGSU Convocation Center\, Atlanta\, GA\nBroadcast: ESPN+ 
+ (streaming)
 LOCATION:GSU Convocation Center\, Atlanta\, GA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401912145@open-sports-cal
@@ -366,13 +373,14 @@ DTEND:20270130T220000Z
 SUMMARY:Old Dominion Monarchs @ James Madison Dukes
 DESCRIPTION:NCAA Women's Basketball 2026-27\nOld Dominion Monarchs @ James 
  Madison Dukes\nAtlantic Union Bank Center\, Harrisonburg\, VA\nBroadcast: 
- Broadcast not announced
+ ESPN+ (streaming)
 LOCATION:Atlantic Union Bank Center\, Harrisonburg\, VA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401912152@open-sports-cal
@@ -386,7 +394,7 @@ LOCATION:First National Bank Arena\, Jonesboro\, AR
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -401,7 +409,7 @@ LOCATION:Chartway Arena\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -416,7 +424,7 @@ LOCATION:Chartway Arena\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -431,7 +439,7 @@ LOCATION:Chartway Arena\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -446,7 +454,7 @@ LOCATION:Chartway Arena\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -461,7 +469,7 @@ LOCATION:Cam Henderson Center\, Huntington\, WV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -476,7 +484,7 @@ LOCATION:Jack and Ruth Ann Hill Convocation Center\, Statesboro\, GA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

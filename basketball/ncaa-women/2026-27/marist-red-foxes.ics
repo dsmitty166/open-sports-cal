@@ -18,7 +18,7 @@ LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -33,7 +33,7 @@ LOCATION:Chace Athletic Center\, Smithfield\, RI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -48,7 +48,7 @@ LOCATION:McCann Arena\, Poughkeepsie\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -64,7 +64,7 @@ LOCATION:UPMC Cooper Fieldhouse\, Pittsburgh\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -79,24 +79,25 @@ LOCATION:McCann Arena\, Poughkeepsie\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401916100@open-sports-cal
-DTSTART:20261117T230000Z
-DTEND:20261118T020000Z
+DTSTART:20261118T000000Z
+DTEND:20261118T030000Z
 SUMMARY:Marist Red Foxes @ Monmouth Hawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMarist Red Foxes @ Monmouth Ha
  wks\nHackensack Meridian Athletic Center\, West Long Branch\, NJ\nBroadcas
- t: Broadcast not announced
+ t: FloSports (streaming)
 LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401916101@open-sports-cal
@@ -109,7 +110,7 @@ LOCATION:McCann Arena\, Poughkeepsie\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -124,7 +125,7 @@ LOCATION:McCann Arena\, Poughkeepsie\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -139,7 +140,7 @@ LOCATION:Pizzitola Sports Center\, Providence\, RI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -155,7 +156,7 @@ LOCATION:McCann Arena\, Poughkeepsie\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -165,19 +166,20 @@ DTSTART:20261212T170000Z
 DTEND:20261212T200000Z
 SUMMARY:Marist Red Foxes @ Boston University Terriers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMarist Red Foxes @ Boston Univ
- ersity Terriers\nCase Gym\, Boston\, MA\nBroadcast: Broadcast not announce
- d
+ ersity Terriers\nCase Gym\, Boston\, MA\nBroadcast: ESPN+ (streaming) / Pa
+ triot League TV (streaming)
 LOCATION:Case Gym\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401916104@open-sports-cal
-DTSTART:20261219T190000Z
-DTEND:20261219T220000Z
+DTSTART:20261219T000000Z
+DTEND:20261219T030000Z
 SUMMARY:Marist Red Foxes @ Sacred Heart Pioneers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMarist Red Foxes @ Sacred Hear
  t Pioneers\nWilliam H. Pitt Center\, Fairfield\, CT\nBroadcast: ESPN+ (str
@@ -186,7 +188,7 @@ LOCATION:William H. Pitt Center\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -201,7 +203,7 @@ LOCATION:McCann Arena\, Poughkeepsie\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -217,7 +219,7 @@ LOCATION:McCann Arena\, Poughkeepsie\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -227,14 +229,15 @@ DTSTART:20270101T180000Z
 DTEND:20270101T210000Z
 SUMMARY:Marist Red Foxes @ Canisius Golden Griffins
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMarist Red Foxes @ Canisius Go
- lden Griffins\nKoessler Athletic Center\, Buffalo\, NY\nBroadcast: Broadca
- st not announced
+ lden Griffins\nKoessler Athletic Center\, Buffalo\, NY\nBroadcast: ESPN+ (
+ streaming)
 LOCATION:Koessler Athletic Center\, Buffalo\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401916106@open-sports-cal
@@ -242,14 +245,15 @@ DTSTART:20270103T170000Z
 DTEND:20270103T200000Z
 SUMMARY:Marist Red Foxes @ Niagara Purple Eagles
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMarist Red Foxes @ Niagara Pur
- ple Eagles\nGallagher Center\, Niagara Falls\, NY\nBroadcast: Broadcast no
- t announced
+ ple Eagles\nGallagher Center\, Niagara Falls\, NY\nBroadcast: ESPN+ (strea
+ ming)
 LOCATION:Gallagher Center\, Niagara Falls\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401916107@open-sports-cal
@@ -263,7 +267,7 @@ LOCATION:McCann Arena\, Poughkeepsie\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -278,7 +282,7 @@ LOCATION:McCann Arena\, Poughkeepsie\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -287,14 +291,14 @@ DTSTART:20270114T000000Z
 DTEND:20270114T030000Z
 SUMMARY:Marist Red Foxes @ Manhattan Jaspers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMarist Red Foxes @ Manhattan J
- aspers\nDraddy Gymnasium\, Riverdale\, NY\nBroadcast: Broadcast not announ
- ced
+ aspers\nDraddy Gymnasium\, Riverdale\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Draddy Gymnasium\, Riverdale\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401916109@open-sports-cal
@@ -302,13 +306,14 @@ DTSTART:20270118T190000Z
 DTEND:20270118T220000Z
 SUMMARY:Rider Broncs @ Marist Red Foxes
 DESCRIPTION:NCAA Women's Basketball 2026-27\nRider Broncs @ Marist Red Foxe
- s\nMcCann Arena\, Poughkeepsie\, NY\nBroadcast: Broadcast not announced
+ s\nMcCann Arena\, Poughkeepsie\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:McCann Arena\, Poughkeepsie\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401916110@open-sports-cal
@@ -316,13 +321,13 @@ DTSTART:20270122T000000Z
 DTEND:20270122T030000Z
 SUMMARY:Marist Red Foxes @ Merrimack Warriors
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMarist Red Foxes @ Merrimack W
- arriors\nHammel Court\, North Andover\, MA\nBroadcast: Broadcast not annou
+ arriors\nLawler Arena\, North Andover\, MA\nBroadcast: Broadcast not annou
  nced
-LOCATION:Hammel Court\, North Andover\, MA
+LOCATION:Lawler Arena\, North Andover\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -331,14 +336,14 @@ DTSTART:20270124T000000Z
 DTEND:20270124T030000Z
 SUMMARY:Sacred Heart Pioneers @ Marist Red Foxes
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSacred Heart Pioneers @ Marist
-  Red Foxes\nMcCann Arena\, Poughkeepsie\, NY\nBroadcast: Broadcast not ann
- ounced
+  Red Foxes\nMcCann Arena\, Poughkeepsie\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:McCann Arena\, Poughkeepsie\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401915683@open-sports-cal
@@ -346,14 +351,14 @@ DTSTART:20270128T230000Z
 DTEND:20270129T020000Z
 SUMMARY:Marist Red Foxes @ Iona Gaels
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMarist Red Foxes @ Iona Gaels\
- nHynes Athletics Center\, New Rochelle\, NY\nBroadcast: Broadcast not anno
- unced
+ nHynes Athletics Center\, New Rochelle\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Hynes Athletics Center\, New Rochelle\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401916112@open-sports-cal
@@ -361,13 +366,14 @@ DTSTART:20270130T190000Z
 DTEND:20270130T220000Z
 SUMMARY:Marist Red Foxes @ Siena Saints
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMarist Red Foxes @ Siena Saint
- s\nUHY Center\, Loudonville\, NY\nBroadcast: Broadcast not announced
+ s\nUHY Center\, Loudonville\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:UHY Center\, Loudonville\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401916113@open-sports-cal
@@ -381,7 +387,7 @@ LOCATION:McCann Arena\, Poughkeepsie\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -396,7 +402,7 @@ LOCATION:McCann Arena\, Poughkeepsie\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -411,7 +417,7 @@ LOCATION:Leo D. Mahoney Arena\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -426,7 +432,7 @@ LOCATION:McCann Arena\, Poughkeepsie\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -441,7 +447,7 @@ LOCATION:Knott Arena\, Emmitsburg\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -450,13 +456,13 @@ DTSTART:20270220T190000Z
 DTEND:20270220T220000Z
 SUMMARY:Marist Red Foxes @ Rider Broncs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMarist Red Foxes @ Rider Bronc
- s\nAlumni Gymnasium (Rider)\, Lawrenceville\, NJ\nBroadcast: Broadcast not
-  announced
-LOCATION:Alumni Gymnasium (Rider)\, Lawrenceville\, NJ
+ s\nCanastra Hammer Arena\, Lawrenceville\, NJ\nBroadcast: Broadcast not an
+ nounced
+LOCATION:Canastra Hammer Arena\, Lawrenceville\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -470,7 +476,7 @@ LOCATION:McCann Arena\, Poughkeepsie\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

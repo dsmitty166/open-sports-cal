@@ -18,7 +18,7 @@ LOCATION:OU Credit Union O'rena\, Rochester\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -33,7 +33,7 @@ LOCATION:Kohl Center\, Madison\, WI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:B1G+ (streaming)
 END:VEVENT
@@ -49,7 +49,7 @@ LOCATION:OU Credit Union O'rena\, Rochester\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -65,7 +65,7 @@ LOCATION:Breslin Center\, East Lansing\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:B1G+ (streaming)
 END:VEVENT
@@ -80,7 +80,7 @@ LOCATION:Millett Hall\, Oxford\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -96,24 +96,25 @@ LOCATION:OU Credit Union O'rena\, Rochester\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401921444@open-sports-cal
-DTSTART:20261124T010000Z
-DTEND:20261124T040000Z
+DTSTART:20261124T000000Z
+DTEND:20261124T030000Z
 SUMMARY:Oakland Golden Grizzlies @ Northwestern Wildcats
 DESCRIPTION:NCAA Women's Basketball 2026-27\nOakland Golden Grizzlies @ Nor
- thwestern Wildcats\nWelsh-Ryan Arena\, Evanston\, IL\nBroadcast: Broadcast
-  not announced
+ thwestern Wildcats\nWelsh-Ryan Arena\, Evanston\, IL\nBroadcast: B1G+ (str
+ eaming)
 LOCATION:Welsh-Ryan Arena\, Evanston\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927935@open-sports-cal
@@ -127,7 +128,7 @@ LOCATION:Groniger Arena\, Charleston\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -143,7 +144,7 @@ LOCATION:NIU Convocation Center\, Dekalb\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -154,13 +155,14 @@ DTEND:20261206T220000Z
 SUMMARY:IU Indianapolis Jaguars @ Oakland Golden Grizzlies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nIU Indianapolis Jaguars @ Oakl
  and Golden Grizzlies\nOU Credit Union O'rena\, Rochester\, MI\nBroadcast: 
- Broadcast not announced
+ ESPN+ (streaming)
 LOCATION:OU Credit Union O'rena\, Rochester\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913065@open-sports-cal
@@ -174,7 +176,7 @@ LOCATION:McKale Center at ALKEME Arena\, Tucson\, AZ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Phoenix
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -190,7 +192,7 @@ LOCATION:University Arena (MI)\, Kalamazoo\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -205,7 +207,7 @@ LOCATION:Savage Arena\, Toledo\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -221,7 +223,7 @@ LOCATION:Truist Arena\, Highland Heights\, KY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -231,14 +233,15 @@ DTSTART:20270102T190000Z
 DTEND:20270102T220000Z
 SUMMARY:Oakland Golden Grizzlies @ Wright State Raiders
 DESCRIPTION:NCAA Women's Basketball 2026-27\nOakland Golden Grizzlies @ Wri
- ght State Raiders\nNutter Center\, Dayton\, OH\nBroadcast: Broadcast not a
- nnounced
+ ght State Raiders\nNutter Center\, Dayton\, OH\nBroadcast: ESPN+ (streamin
+ g)
 LOCATION:Nutter Center\, Dayton\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919111@open-sports-cal
@@ -247,13 +250,14 @@ DTEND:20270108T023000Z
 SUMMARY:Youngstown State Penguins @ Oakland Golden Grizzlies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nYoungstown State Penguins @ Oa
  kland Golden Grizzlies\nOU Credit Union O'rena\, Rochester\, MI\nBroadcast
- : Broadcast not announced
+ : ESPN+ (streaming)
 LOCATION:OU Credit Union O'rena\, Rochester\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919112@open-sports-cal
@@ -261,14 +265,15 @@ DTSTART:20270109T180000Z
 DTEND:20270109T210000Z
 SUMMARY:Milwaukee Panthers @ Oakland Golden Grizzlies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMilwaukee Panthers @ Oakland G
- olden Grizzlies\nOU Credit Union O'rena\, Rochester\, MI\nBroadcast: Broad
- cast not announced
+ olden Grizzlies\nOU Credit Union O'rena\, Rochester\, MI\nBroadcast: ESPN+
+  (streaming)
 LOCATION:OU Credit Union O'rena\, Rochester\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919123@open-sports-cal
@@ -277,13 +282,14 @@ DTEND:20270114T023000Z
 SUMMARY:Cleveland State Vikings @ Oakland Golden Grizzlies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCleveland State Vikings @ Oakl
  and Golden Grizzlies\nOU Credit Union O'rena\, Rochester\, MI\nBroadcast: 
- Broadcast not announced
+ ESPN+ (streaming)
 LOCATION:OU Credit Union O'rena\, Rochester\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919128@open-sports-cal
@@ -297,7 +303,7 @@ LOCATION:Calihan Hall\, Detroit\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -307,13 +313,14 @@ DTEND:20270122T023000Z
 SUMMARY:Oakland Golden Grizzlies @ Youngstown State Penguins
 DESCRIPTION:NCAA Women's Basketball 2026-27\nOakland Golden Grizzlies @ You
  ngstown State Penguins\nZidian Family Arena at Beeghly Center\, Youngstown
- \, OH\nBroadcast: Broadcast not announced
+ \, OH\nBroadcast: ESPN+ (streaming)
 LOCATION:Zidian Family Arena at Beeghly Center\, Youngstown\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919138@open-sports-cal
@@ -322,13 +329,14 @@ DTEND:20270124T000000Z
 SUMMARY:Oakland Golden Grizzlies @ Robert Morris Colonials
 DESCRIPTION:NCAA Women's Basketball 2026-27\nOakland Golden Grizzlies @ Rob
  ert Morris Colonials\nUPMC Events Center\, Moon Township\, PA\nBroadcast: 
- Broadcast not announced
+ ESPN+ (streaming)
 LOCATION:UPMC Events Center\, Moon Township\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919142@open-sports-cal
@@ -337,13 +345,14 @@ DTEND:20270128T023000Z
 SUMMARY:Northern Kentucky Norse @ Oakland Golden Grizzlies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nNorthern Kentucky Norse @ Oakl
  and Golden Grizzlies\nOU Credit Union O'rena\, Rochester\, MI\nBroadcast: 
- Broadcast not announced
+ ESPN+ (streaming)
 LOCATION:OU Credit Union O'rena\, Rochester\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919150@open-sports-cal
@@ -352,13 +361,14 @@ DTEND:20270131T220000Z
 SUMMARY:Purdue Fort Wayne Mastodons @ Oakland Golden Grizzlies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nPurdue Fort Wayne Mastodons @ 
  Oakland Golden Grizzlies\nOU Credit Union O'rena\, Rochester\, MI\nBroadca
- st: Broadcast not announced
+ st: ESPN+ (streaming)
 LOCATION:OU Credit Union O'rena\, Rochester\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919154@open-sports-cal
@@ -372,7 +382,7 @@ LOCATION:OU Credit Union O'rena\, Rochester\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -387,7 +397,7 @@ LOCATION:Wolstein Center\, Cleveland\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -402,7 +412,7 @@ LOCATION:Klotsche Center\, Milwaukee\, WI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -417,7 +427,7 @@ LOCATION:OU Credit Union O'rena\, Rochester\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -432,7 +442,7 @@ LOCATION:Hilliard Gates Sports Center\, Fort Wayne\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -447,7 +457,7 @@ LOCATION:OU Credit Union O'rena\, Rochester\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -462,7 +472,7 @@ LOCATION:James T. Morris Arena\, Indianapolis\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -477,7 +487,7 @@ LOCATION:OU Credit Union O'rena\, Rochester\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

@@ -18,7 +18,7 @@ LOCATION:McCarthey Athletic Center\, Spokane\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -33,7 +33,7 @@ LOCATION:Scheels Center\, Fargo\, ND
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:WDAY / Midco Sports Plus (streaming)
 END:VEVENT
@@ -49,7 +49,7 @@ LOCATION:Scheels Center\, Fargo\, ND
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:WDAY / Midco Sports Plus (streaming)
 END:VEVENT
@@ -65,7 +65,7 @@ LOCATION:Hinkle Fieldhouse\, Indianapolis\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -81,7 +81,7 @@ LOCATION:UTRGV Fieldhouse\, Edinburg\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -97,7 +97,7 @@ LOCATION:UTSA Convocation Center\, San Antonio\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -105,16 +105,17 @@ BEGIN:VEVENT
 UID:ncaa-women-401918799@open-sports-cal
 DTSTART:20261126T203000Z
 DTEND:20261126T233000Z
-SUMMARY:Fairfield Stags @ North Dakota State Bison
-DESCRIPTION:NCAA Women's Basketball 2026-27\nFairfield Stags @ North Dakota
-  State Bison\nMcArthur Center\, St. Petersburg\, FL\nNeutral site\nBroadca
- st: Broadcast not announced
+SUMMARY:North Dakota State Bison @ Fairfield Stags
+DESCRIPTION:NCAA Women's Basketball 2026-27\nNorth Dakota State Bison @ Fai
+ rfield Stags\nMcArthur Center\, St. Petersburg\, FL\nNeutral site\nBroadca
+ st: BallerTV (streaming)
 LOCATION:McArthur Center\, St. Petersburg\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:BallerTV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918800@open-sports-cal
@@ -123,13 +124,14 @@ DTEND:20261128T200000Z
 SUMMARY:McNeese Cowgirls @ North Dakota State Bison
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMcNeese Cowgirls @ North Dakot
  a State Bison\nMcArthur Center\, St. Petersburg\, FL\nNeutral site\nBroadc
- ast: Broadcast not announced
+ ast: BallerTV (streaming)
 LOCATION:McArthur Center\, St. Petersburg\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:BallerTV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918801@open-sports-cal
@@ -137,14 +139,16 @@ DTSTART:20261203T170000Z
 DTEND:20261203T200000Z
 SUMMARY:Concordia (MN) Cobbers @ North Dakota State Bison
 DESCRIPTION:NCAA Women's Basketball 2026-27\nConcordia (MN) Cobbers @ North
-  Dakota State Bison\nScheels Center\, Fargo\, ND\nBroadcast: Broadcast not
-  announced
+  Dakota State Bison\nScheels Center\, Fargo\, ND\nBroadcast: WDAY / Summit
+  League Network (streaming) / Midco Sports Plus (streaming)
 LOCATION:Scheels Center\, Fargo\, ND
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:WDAY / Summit League Network (streaming) / Midco Sports Plus (s
+ treaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918802@open-sports-cal
@@ -158,7 +162,7 @@ LOCATION:Scheels Center\, Fargo\, ND
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -173,7 +177,7 @@ LOCATION:Allen Fieldhouse\, Lawrence\, KS
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -189,7 +193,7 @@ LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -197,31 +201,33 @@ BEGIN:VEVENT
 UID:ncaa-women-401915895@open-sports-cal
 DTSTART:20261220T160000Z
 DTEND:20261220T190000Z
-SUMMARY:Saint Louis Billikens @ North Dakota State Bison
-DESCRIPTION:NCAA Women's Basketball 2026-27\nSaint Louis Billikens @ North 
- Dakota State Bison\nRubin Arena\, Palm Beach\, FL\nNeutral site\nBroadcast
- : Broadcast not announced
+SUMMARY:North Dakota State Bison @ Saint Louis Billikens
+DESCRIPTION:NCAA Women's Basketball 2026-27\nNorth Dakota State Bison @ Sai
+ nt Louis Billikens\nRubin Arena\, Palm Beach\, FL\nNeutral site\nBroadcast
+ : BallerTV (streaming)
 LOCATION:Rubin Arena\, Palm Beach\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:BallerTV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401915898@open-sports-cal
 DTSTART:20261221T160000Z
 DTEND:20261221T190000Z
-SUMMARY:North Dakota State Bison @ Temple Owls
-DESCRIPTION:NCAA Women's Basketball 2026-27\nNorth Dakota State Bison @ Tem
- ple Owls\nRubin Arena\, Palm Beach\, FL\nNeutral site\nBroadcast: Broadcas
- t not announced
+SUMMARY:Temple Owls @ North Dakota State Bison
+DESCRIPTION:NCAA Women's Basketball 2026-27\nTemple Owls @ North Dakota Sta
+ te Bison\nRubin Arena\, Palm Beach\, FL\nNeutral site\nBroadcast: BallerTV
+  (streaming)
 LOCATION:Rubin Arena\, Palm Beach\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:BallerTV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918804@open-sports-cal
@@ -229,14 +235,16 @@ DTSTART:20261230T230000Z
 DTEND:20261231T020000Z
 SUMMARY:Dordt Defenders @ North Dakota State Bison
 DESCRIPTION:NCAA Women's Basketball 2026-27\nDordt Defenders @ North Dakota
-  State Bison\nScheels Center\, Fargo\, ND\nBroadcast: Broadcast not announ
- ced
+  State Bison\nScheels Center\, Fargo\, ND\nBroadcast: WDAY / Summit League
+  Network (streaming) / Midco Sports Plus (streaming)
 LOCATION:Scheels Center\, Fargo\, ND
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:WDAY / Summit League Network (streaming) / Midco Sports Plus (s
+ treaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401905754@open-sports-cal
@@ -250,7 +258,7 @@ LOCATION:Scheels Center\, Fargo\, ND
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -265,7 +273,7 @@ LOCATION:Scheels Center\, Fargo\, ND
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -280,7 +288,7 @@ LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -295,7 +303,7 @@ LOCATION:Mabee Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -310,7 +318,7 @@ LOCATION:Scheels Center\, Fargo\, ND
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -325,7 +333,22 @@ LOCATION:Scheels Center\, Fargo\, ND
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Chicago
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-women-401938767@open-sports-cal
+DTSTART:20270128T000000Z
+DTEND:20270128T030000Z
+SUMMARY:Northern Iowa Panthers @ North Dakota State Bison
+DESCRIPTION:NCAA Women's Basketball 2026-27\nNorthern Iowa Panthers @ North
+  Dakota State Bison\nScheels Center\, Fargo\, ND\nBroadcast: Broadcast not
+  announced
+LOCATION:Scheels Center\, Fargo\, ND
+CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
+ 27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -340,7 +363,7 @@ LOCATION:Betty Engelstad Sioux Center\, Grand Forks\, ND
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -355,7 +378,7 @@ LOCATION:Baxter Arena\, Omaha\, NE
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -370,7 +393,7 @@ LOCATION:Lee & Penny Anderson Arena\, Saint Paul\, MN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -385,7 +408,7 @@ LOCATION:Scheels Center\, Fargo\, ND
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -400,7 +423,7 @@ LOCATION:Scheels Center\, Fargo\, ND
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -415,7 +438,7 @@ LOCATION:Sanford Coyote Sports Center\, Vermillion\, SD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -430,7 +453,7 @@ LOCATION:First Bank & Trust Arena\, Brookings\, SD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -445,7 +468,7 @@ LOCATION:Scheels Center\, Fargo\, ND
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

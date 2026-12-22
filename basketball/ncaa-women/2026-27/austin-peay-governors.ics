@@ -18,7 +18,7 @@ LOCATION:John W. Pope Jr. Convocation Center\, Buies Creek\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FloSports (streaming)
 END:VEVENT
@@ -34,7 +34,7 @@ LOCATION:F&M Bank Arena\, Clarksville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -50,7 +50,7 @@ LOCATION:Addition Financial Arena\, Orlando\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -66,14 +66,14 @@ LOCATION:F&M Bank Arena\, Clarksville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918532@open-sports-cal
-DTSTART:20261128T200000Z
-DTEND:20261128T230000Z
+DTSTART:20261128T170000Z
+DTEND:20261128T200000Z
 SUMMARY:Evansville Purple Aces @ Austin Peay Governors
 DESCRIPTION:NCAA Women's Basketball 2026-27\nEvansville Purple Aces @ Austi
  n Peay Governors\nF&M Bank Arena\, Clarksville\, TN\nBroadcast: ESPN+ (str
@@ -82,7 +82,7 @@ LOCATION:F&M Bank Arena\, Clarksville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -98,7 +98,7 @@ LOCATION:F&M Bank Arena\, Clarksville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -113,14 +113,14 @@ LOCATION:F&M Bank Arena\, Clarksville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918535@open-sports-cal
-DTSTART:20261209T233000Z
-DTEND:20261210T023000Z
+DTSTART:20261210T003000Z
+DTEND:20261210T033000Z
 SUMMARY:Austin Peay Governors @ Bellarmine Knights
 DESCRIPTION:NCAA Women's Basketball 2026-27\nAustin Peay Governors @ Bellar
  mine Knights\nKnights Hall\, Louisville\, KY\nBroadcast: ESPN+ (streaming)
@@ -128,7 +128,7 @@ LOCATION:Knights Hall\, Louisville\, KY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -143,7 +143,7 @@ LOCATION:CFSB Center\, Murray\, KY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -158,7 +158,7 @@ LOCATION:Allen Arena\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -173,7 +173,7 @@ LOCATION:Mizzou Arena\, Columbia\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -189,7 +189,7 @@ LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -205,7 +205,7 @@ LOCATION:F&M Bank Arena\, Clarksville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -215,29 +215,31 @@ DTSTART:20270102T200000Z
 DTEND:20270102T230000Z
 SUMMARY:West Florida Argonauts @ Austin Peay Governors
 DESCRIPTION:NCAA Women's Basketball 2026-27\nWest Florida Argonauts @ Austi
- n Peay Governors\nF&M Bank Arena\, Clarksville\, TN\nBroadcast: Broadcast 
- not announced
+ n Peay Governors\nF&M Bank Arena\, Clarksville\, TN\nBroadcast: ESPN+ (str
+ eaming)
 LOCATION:F&M Bank Arena\, Clarksville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401905885@open-sports-cal
-DTSTART:20270107T000000Z
-DTEND:20270107T030000Z
-SUMMARY:Austin Peay Governors @ Eastern Kentucky Colonels
-DESCRIPTION:NCAA Women's Basketball 2026-27\nAustin Peay Governors @ Easter
- n Kentucky Colonels\nBaptist Health Arena\, Richmond\, KY\nBroadcast: Broa
- dcast not announced
-LOCATION:Baptist Health Arena\, Richmond\, KY
+DTSTART:20270106T230000Z
+DTEND:20270107T020000Z
+SUMMARY:Eastern Kentucky Colonels @ Austin Peay Governors
+DESCRIPTION:NCAA Women's Basketball 2026-27\nEastern Kentucky Colonels @ Au
+ stin Peay Governors\nF&M Bank Arena\, Clarksville\, TN\nBroadcast: ESPN+ (
+ streaming)
+LOCATION:F&M Bank Arena\, Clarksville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
-X-TIMEZONE:America/New_York
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401905889@open-sports-cal
@@ -245,14 +247,15 @@ DTSTART:20270109T200000Z
 DTEND:20270109T230000Z
 SUMMARY:North Alabama Lions @ Austin Peay Governors
 DESCRIPTION:NCAA Women's Basketball 2026-27\nNorth Alabama Lions @ Austin P
- eay Governors\nF&M Bank Arena\, Clarksville\, TN\nBroadcast: Broadcast not
-  announced
+ eay Governors\nF&M Bank Arena\, Clarksville\, TN\nBroadcast: ESPN+ (stream
+ ing)
 LOCATION:F&M Bank Arena\, Clarksville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401905890@open-sports-cal
@@ -260,14 +263,15 @@ DTSTART:20270114T000000Z
 DTEND:20270114T030000Z
 SUMMARY:Abilene Christian Wildcats @ Austin Peay Governors
 DESCRIPTION:NCAA Women's Basketball 2026-27\nAbilene Christian Wildcats @ A
- ustin Peay Governors\nF&M Bank Arena\, Clarksville\, TN\nBroadcast: Broadc
- ast not announced
+ ustin Peay Governors\nF&M Bank Arena\, Clarksville\, TN\nBroadcast: ESPN+ 
+ (streaming)
 LOCATION:F&M Bank Arena\, Clarksville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401905897@open-sports-cal
@@ -275,14 +279,15 @@ DTSTART:20270116T200000Z
 DTEND:20270116T230000Z
 SUMMARY:West Georgia Wolves @ Austin Peay Governors
 DESCRIPTION:NCAA Women's Basketball 2026-27\nWest Georgia Wolves @ Austin P
- eay Governors\nF&M Bank Arena\, Clarksville\, TN\nBroadcast: Broadcast not
-  announced
+ eay Governors\nF&M Bank Arena\, Clarksville\, TN\nBroadcast: ESPN+ (stream
+ ing)
 LOCATION:F&M Bank Arena\, Clarksville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401905904@open-sports-cal
@@ -290,14 +295,15 @@ DTSTART:20270123T200000Z
 DTEND:20270123T230000Z
 SUMMARY:Austin Peay Governors @ UT Arlington Mavericks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nAustin Peay Governors @ UT Arl
- ington Mavericks\nCollege Park Center\, Arlington\, TX\nBroadcast: Broadca
- st not announced
+ ington Mavericks\nCollege Park Center\, Arlington\, TX\nBroadcast: ESPN+ (
+ streaming)
 LOCATION:College Park Center\, Arlington\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401905908@open-sports-cal
@@ -305,14 +311,15 @@ DTSTART:20270127T230000Z
 DTEND:20270128T020000Z
 SUMMARY:Austin Peay Governors @ Central Arkansas Sugar Bears
 DESCRIPTION:NCAA Women's Basketball 2026-27\nAustin Peay Governors @ Centra
- l Arkansas Sugar Bears\nFarris Center\, Conway\, AR\nBroadcast: Broadcast 
- not announced
+ l Arkansas Sugar Bears\nFarris Center\, Conway\, AR\nBroadcast: ESPN+ (str
+ eaming)
 LOCATION:Farris Center\, Conway\, AR
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401905913@open-sports-cal
@@ -320,14 +327,15 @@ DTSTART:20270130T190000Z
 DTEND:20270130T220000Z
 SUMMARY:Austin Peay Governors @ Little Rock Trojans
 DESCRIPTION:NCAA Women's Basketball 2026-27\nAustin Peay Governors @ Little
-  Rock Trojans\nJack Stephens Center\, Little Rock\, AR\nBroadcast: Broadca
- st not announced
+  Rock Trojans\nJack Stephens Center\, Little Rock\, AR\nBroadcast: ESPN+ (
+ streaming)
 LOCATION:Jack Stephens Center\, Little Rock\, AR
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401905915@open-sports-cal
@@ -341,7 +349,7 @@ LOCATION:F&M Bank Arena\, Clarksville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -356,7 +364,7 @@ LOCATION:F&M Bank Arena\, Clarksville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -371,7 +379,7 @@ LOCATION:F&M Bank Arena\, Clarksville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -386,7 +394,7 @@ LOCATION:CB&S Bank Arena at Flowers Hall\, Florence\, AL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -401,7 +409,7 @@ LOCATION:F&M Bank Arena\, Clarksville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -416,7 +424,7 @@ LOCATION:EECU Center\, Stephenville\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -431,7 +439,7 @@ LOCATION:Moody Coliseum (Abilene)\, Abilene\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -446,7 +454,7 @@ LOCATION:The Coliseum\, Carrollton\, GA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -461,7 +469,7 @@ LOCATION:F&M Bank Arena\, Clarksville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

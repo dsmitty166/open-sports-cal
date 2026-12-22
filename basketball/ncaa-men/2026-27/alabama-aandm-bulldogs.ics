@@ -16,7 +16,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOakwood Ambassadors @ Alabama A&
 LOCATION:Event Center\, Huntsville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SWAC TV (streaming)
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMississippi U for Women Owls @ A
 LOCATION:Event Center\, Huntsville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SWAC TV (streaming)
 END:VEVENT
@@ -45,7 +45,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAlabama A&M Bulldogs @ DePaul Bl
 LOCATION:Wintrust Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:truTV
 END:VEVENT
@@ -55,13 +55,14 @@ DTSTART:20261113T010000Z
 DTEND:20261113T040000Z
 SUMMARY:West Florida Argonauts @ Alabama A&M Bulldogs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Florida Argonauts @ Alabama
-  A&M Bulldogs\nEvent Center\, Huntsville\, AL\nBroadcast: Broadcast not an
- nounced
+  A&M Bulldogs\nEvent Center\, Huntsville\, AL\nBroadcast: SWAC TV (streami
+ ng)
 LOCATION:Event Center\, Huntsville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:SWAC TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921168@open-sports-cal
@@ -69,13 +70,14 @@ DTSTART:20261115T200000Z
 DTEND:20261115T230000Z
 SUMMARY:Cleveland State Vikings @ Alabama A&M Bulldogs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCleveland State Vikings @ Alabam
- a A&M Bulldogs\nEvent Center\, Huntsville\, AL\nBroadcast: Broadcast not a
- nnounced
+ a A&M Bulldogs\nEvent Center\, Huntsville\, AL\nBroadcast: SWAC TV (stream
+ ing)
 LOCATION:Event Center\, Huntsville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:SWAC TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920707@open-sports-cal
@@ -83,12 +85,13 @@ DTSTART:20261121T010000Z
 DTEND:20261121T040000Z
 SUMMARY:Lipscomb Bisons @ Alabama A&M Bulldogs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLipscomb Bisons @ Alabama A&M Bu
- lldogs\nEvent Center\, Huntsville\, AL\nBroadcast: Broadcast not announced
+ lldogs\nEvent Center\, Huntsville\, AL\nBroadcast: SWAC TV (streaming)
 LOCATION:Event Center\, Huntsville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:SWAC TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925642@open-sports-cal
@@ -101,7 +104,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAlabama A&M Bulldogs @ North Ala
 LOCATION:CB&S Bank Arena at Flowers Hall\, Florence\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -111,13 +114,13 @@ DTSTART:20261202T000000Z
 DTEND:20261202T030000Z
 SUMMARY:Alabama A&M Bulldogs @ Chattanooga Mocs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nAlabama A&M Bulldogs @ Chattanoo
- ga Mocs\nMcKenzie Arena\, Chattanooga\, TN\nBroadcast: Broadcast not annou
- nced
+ ga Mocs\nMcKenzie Arena\, Chattanooga\, TN\nBroadcast: ESPN+ (streaming)
 LOCATION:McKenzie Arena\, Chattanooga\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401906796@open-sports-cal
@@ -130,7 +133,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAlabama A&M Bulldogs @ Mississip
 LOCATION:Humphrey Coliseum\, Starkville\, MS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -144,23 +147,24 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAlabama A&M Bulldogs @ Georgia B
 LOCATION:Stegeman Coliseum\, Athens\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925643@open-sports-cal
-DTSTART:20261216T000000Z
-DTEND:20261216T030000Z
+DTSTART:20261216T010000Z
+DTEND:20261216T040000Z
 SUMMARY:LeMoyne-Owen Magicians @ Alabama A&M Bulldogs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLeMoyne-Owen Magicians @ Alabama
-  A&M Bulldogs\nEvent Center\, Huntsville\, AL\nBroadcast: Broadcast not an
- nounced
+  A&M Bulldogs\nEvent Center\, Huntsville\, AL\nBroadcast: SWAC TV (streami
+ ng)
 LOCATION:Event Center\, Huntsville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:SWAC TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920768@open-sports-cal
@@ -173,7 +177,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAlabama A&M Bulldogs @ Tennessee
 LOCATION:Gentry Center\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -187,7 +191,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAlabama A&M Bulldogs @ NC State
 LOCATION:Lenovo Center\, Raleigh\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -197,13 +201,14 @@ DTSTART:20261231T000000Z
 DTEND:20261231T030000Z
 SUMMARY:William Carey Crusaders @ Alabama A&M Bulldogs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWilliam Carey Crusaders @ Alabam
- a A&M Bulldogs\nEvent Center\, Huntsville\, AL\nBroadcast: Broadcast not a
- nnounced
+ a A&M Bulldogs\nEvent Center\, Huntsville\, AL\nBroadcast: SWAC TV (stream
+ ing)
 LOCATION:Event Center\, Huntsville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:SWAC TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925645@open-sports-cal
@@ -211,13 +216,14 @@ DTSTART:20270102T210000Z
 DTEND:20270103T000000Z
 SUMMARY:Arkansas-Pine Bluff Golden Lions @ Alabama A&M Bulldogs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nArkansas-Pine Bluff Golden Lions
-  @ Alabama A&M Bulldogs\nEvent Center\, Huntsville\, AL\nBroadcast: Broadc
- ast not announced
+  @ Alabama A&M Bulldogs\nEvent Center\, Huntsville\, AL\nBroadcast: SWAC T
+ V (streaming)
 LOCATION:Event Center\, Huntsville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:SWAC TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925646@open-sports-cal
@@ -225,13 +231,14 @@ DTSTART:20270105T003000Z
 DTEND:20270105T033000Z
 SUMMARY:Mississippi Valley State Delta Devils @ Alabama A&M Bulldogs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMississippi Valley State Delta D
- evils @ Alabama A&M Bulldogs\nEvent Center\, Huntsville\, AL\nBroadcast: B
- roadcast not announced
+ evils @ Alabama A&M Bulldogs\nEvent Center\, Huntsville\, AL\nBroadcast: S
+ WAC TV (streaming)
 LOCATION:Event Center\, Huntsville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:SWAC TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925661@open-sports-cal
@@ -244,7 +251,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAlabama A&M Bulldogs @ Alcorn St
 LOCATION:Davey L. Whitney Complex\, Lorman\, MS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921043@open-sports-cal
@@ -257,7 +264,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAlabama A&M Bulldogs @ Jackson S
 LOCATION:Lee E. Williams Athletics and Assembly Center\, Jackson\, MS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -271,7 +278,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAlabama State Hornets @ Alabama
 LOCATION:Event Center\, Huntsville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -285,7 +292,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas Southern Tigers @ Alabama
 LOCATION:Event Center\, Huntsville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -299,7 +306,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPrairie View A&M Panthers @ Alab
 LOCATION:Event Center\, Huntsville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -313,7 +320,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAlabama A&M Bulldogs @ Florida A
 LOCATION:Al Lawson Center\, Tallahassee\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925651@open-sports-cal
@@ -326,7 +333,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAlabama A&M Bulldogs @ Bethune-C
 LOCATION:Moore Gymnasium (FL)\, Daytona Beach\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925652@open-sports-cal
@@ -339,7 +346,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouthern Jaguars @ Alabama A&M B
 LOCATION:Event Center\, Huntsville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -353,7 +360,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nGrambling Tigers @ Alabama A&M B
 LOCATION:Event Center\, Huntsville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -367,7 +374,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAlabama A&M Bulldogs @ Mississip
 LOCATION:R.W. Harrison HPER Complex\, Itta Bena\, MS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925655@open-sports-cal
@@ -380,7 +387,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAlabama A&M Bulldogs @ Arkansas-
 LOCATION:H.O. Clemmons Arena\, Pine Bluff\, AR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401929442@open-sports-cal
@@ -393,7 +400,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFlorida A&M Rattlers @ Alabama A
 LOCATION:Event Center\, Huntsville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -407,7 +414,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBethune-Cookman Wildcats @ Alaba
 LOCATION:Event Center\, Huntsville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925658@open-sports-cal
@@ -420,20 +427,21 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAlabama A&M Bulldogs @ Alabama S
 LOCATION:Dunn-Oliver Acadome\, Montgomery\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925659@open-sports-cal
-DTSTART;VALUE=DATE:20270302
-DTEND;VALUE=DATE:20270303
+DTSTART:20270303T023000Z
+DTEND:20270303T053000Z
 SUMMARY:Alabama A&M Bulldogs @ Grambling Tigers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nAlabama A&M Bulldogs @ Grambling
-  Tigers\nFredrick C. Hobdy Assembly Center\, Grambling\, LA\nStart time TB
- D\nBroadcast: Broadcast not announced
+  Tigers\nFredrick C. Hobdy Assembly Center\, Grambling\, LA\nBroadcast: Br
+ oadcast not announced
 LOCATION:Fredrick C. Hobdy Assembly Center\, Grambling\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925660@open-sports-cal
@@ -446,6 +454,6 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAlabama A&M Bulldogs @ Southern
 LOCATION:F.G. Clark Activity Center\, Baton Rouge\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 END:VCALENDAR

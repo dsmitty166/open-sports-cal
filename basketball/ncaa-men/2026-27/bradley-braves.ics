@@ -16,7 +16,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMonmouth (IL) Fighting Scots @ B
 LOCATION:Carver Arena\, Peoria\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -30,7 +30,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPacific Tigers @ Bradley Braves\
 LOCATION:Carver Arena\, Peoria\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -44,7 +44,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBradley Braves @ Davidson Wildca
 LOCATION:John M. Belk Arena\, Davidson\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -54,26 +54,27 @@ DTSTART:20261112T230000Z
 DTEND:20261113T020000Z
 SUMMARY:Bradley Braves @ Coppin State Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBradley Braves @ Coppin State Ea
- gles\nMcArthur Center\, St. Petersburg\, FL\nNeutral site\nBroadcast: Broa
- dcast not announced
+ gles\nMcArthur Center\, St. Petersburg\, FL\nNeutral site\nBroadcast: YouT
+ ube (streaming)
 LOCATION:McArthur Center\, St. Petersburg\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920074@open-sports-cal
 DTSTART:20261114T180000Z
 DTEND:20261114T210000Z
-SUMMARY:Bradley Braves @ George Mason Patriots
-DESCRIPTION:NCAA Men's Basketball 2026-27\nBradley Braves @ George Mason Pa
- triots\nMcArthur Center\, St. Petersburg\, FL\nNeutral site\nBroadcast: Yo
+SUMMARY:George Mason Patriots @ Bradley Braves
+DESCRIPTION:NCAA Men's Basketball 2026-27\nGeorge Mason Patriots @ Bradley 
+ Braves\nMcArthur Center\, St. Petersburg\, FL\nNeutral site\nBroadcast: Yo
  uTube (streaming)
 LOCATION:McArthur Center\, St. Petersburg\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:YouTube (streaming)
 END:VEVENT
@@ -87,22 +88,22 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPurdue Fort Wayne Mastodons @ Br
 LOCATION:Carver Arena\, Peoria\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917537@open-sports-cal
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
+DTSTART:20261122T030000Z
+DTEND:20261122T060000Z
 SUMMARY:Bradley Braves @ Pacific Tigers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBradley Braves @ Pacific Tigers\
- nAlex G. Spanos Center\, Stockton\, CA\nStart time TBD\nBroadcast: ESPN+ (
- streaming)
+ nAlex G. Spanos Center\, Stockton\, CA\nBroadcast: ESPN+ (streaming)
 LOCATION:Alex G. Spanos Center\, Stockton\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
@@ -115,7 +116,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nChicago State Cougars @ Bradley
 LOCATION:Carver Arena\, Peoria\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -125,12 +126,13 @@ DTSTART:20261202T010000Z
 DTEND:20261202T040000Z
 SUMMARY:Loras Duhawks @ Bradley Braves
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLoras Duhawks @ Bradley Braves\n
- Carver Arena\, Peoria\, IL\nBroadcast: Broadcast not announced
+ Carver Arena\, Peoria\, IL\nBroadcast: ESPN+ (streaming)
 LOCATION:Carver Arena\, Peoria\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925832@open-sports-cal
@@ -138,12 +140,13 @@ DTSTART:20261205T010000Z
 DTEND:20261205T040000Z
 SUMMARY:Bradley Braves @ North Texas Mean Green
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBradley Braves @ North Texas Mea
- n Green\nThe Super Pit\, Denton\, TX\nBroadcast: Broadcast not announced
+ n Green\nThe Super Pit\, Denton\, TX\nBroadcast: ESPN+ (streaming)
 LOCATION:The Super Pit\, Denton\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927359@open-sports-cal
@@ -151,12 +154,13 @@ DTSTART:20261209T010000Z
 DTEND:20261209T040000Z
 SUMMARY:Green Bay Phoenix @ Bradley Braves
 DESCRIPTION:NCAA Men's Basketball 2026-27\nGreen Bay Phoenix @ Bradley Brav
- es\nCarver Arena\, Peoria\, IL\nBroadcast: Broadcast not announced
+ es\nCarver Arena\, Peoria\, IL\nBroadcast: ESPN+ (streaming)
 LOCATION:Carver Arena\, Peoria\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922514@open-sports-cal
@@ -168,7 +172,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBelmont Bruins @ Bradley Braves\
 LOCATION:Carver Arena\, Peoria\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -182,7 +186,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBradley Braves @ Northern Iowa P
 LOCATION:McLeod Center\, Cedar Falls\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -196,7 +200,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nValparaiso Beacons @ Bradley Bra
 LOCATION:Carver Arena\, Peoria\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -206,12 +210,13 @@ DTSTART:20270105T003000Z
 DTEND:20270105T033000Z
 SUMMARY:Murray State Racers @ Bradley Braves
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMurray State Racers @ Bradley Br
- aves\nCarver Arena\, Peoria\, IL\nBroadcast: Broadcast not announced
+ aves\nCarver Arena\, Peoria\, IL\nBroadcast: CBSSN
 LOCATION:Carver Arena\, Peoria\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:CBSSN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922540@open-sports-cal
@@ -219,13 +224,14 @@ DTSTART:20270110T000000Z
 DTEND:20270110T030000Z
 SUMMARY:Bradley Braves @ Southern Illinois Salukis
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBradley Braves @ Southern Illino
- is Salukis\nBanterra Center\, Carbondale\, IL\nBroadcast: Broadcast not an
- nounced
+ is Salukis\nBanterra Center\, Carbondale\, IL\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:Banterra Center\, Carbondale\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922543@open-sports-cal
@@ -238,7 +244,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBradley Braves @ Indiana State S
 LOCATION:Hulman Center\, Terre Haute\, IN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922547@open-sports-cal
@@ -246,12 +252,12 @@ DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Drake Bulldogs @ Bradley Braves
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDrake Bulldogs @ Bradley Braves\
- nCarver Arena\, Peoria\, IL\nStart time TBD\nBroadcast: Broadcast not anno
- unced
+ nCarver Arena\, Peoria\, IL\nStart time TBD\nBroadcast: ESPN+ (streaming)
 LOCATION:Carver Arena\, Peoria\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922555@open-sports-cal
@@ -259,12 +265,13 @@ DTSTART:20270120T000000Z
 DTEND:20270120T030000Z
 SUMMARY:Bradley Braves @ UIC Flames
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBradley Braves @ UIC Flames\nCre
- dit Union 1 Arena\, Chicago\, IL\nBroadcast: Broadcast not announced
+ dit Union 1 Arena\, Chicago\, IL\nBroadcast: ESPN+ (streaming)
 LOCATION:Credit Union 1 Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922556@open-sports-cal
@@ -277,7 +284,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEvansville Purple Aces @ Bradley
 LOCATION:Carver Arena\, Peoria\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922562@open-sports-cal
@@ -290,7 +297,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIllinois State Redbirds @ Bradle
 LOCATION:Carver Arena\, Peoria\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922567@open-sports-cal
@@ -298,12 +305,13 @@ DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Bradley Braves @ Murray State Racers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBradley Braves @ Murray State Ra
- cers\nCFSB Center\, Murray\, KY\nStart time TBD\nBroadcast: Broadcast not 
- announced
+ cers\nCFSB Center\, Murray\, KY\nStart time TBD\nBroadcast: ESPN+ (streami
+ ng)
 LOCATION:CFSB Center\, Murray\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922576@open-sports-cal
@@ -315,7 +323,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBradley Braves @ Evansville Purp
 LOCATION:Ford Center\, Evansville\, IN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -329,7 +337,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUIC Flames @ Bradley Braves\nCar
 LOCATION:Carver Arena\, Peoria\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922586@open-sports-cal
@@ -342,7 +350,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBradley Braves @ Belmont Bruins\
 LOCATION:Curb Event Center Arena\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -356,7 +364,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBradley Braves @ Drake Bulldogs\
 LOCATION:Knapp Center\, Des Moines\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922598@open-sports-cal
@@ -369,7 +377,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthern Iowa Panthers @ Bradley
 LOCATION:Carver Arena\, Peoria\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922601@open-sports-cal
@@ -382,7 +390,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBradley Braves @ Valparaiso Beac
 LOCATION:Athletics-Recreation Center\, Valparaiso\, IN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -396,7 +404,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouthern Illinois Salukis @ Brad
 LOCATION:Carver Arena\, Peoria\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922612@open-sports-cal
@@ -409,7 +417,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIndiana State Sycamores @ Bradle
 LOCATION:Carver Arena\, Peoria\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922615@open-sports-cal
@@ -422,6 +430,6 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBradley Braves @ Illinois State
 LOCATION:CEFCU Arena\, Normal\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 END:VCALENDAR

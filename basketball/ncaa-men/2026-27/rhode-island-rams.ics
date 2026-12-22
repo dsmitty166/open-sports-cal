@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHoly Cross Crusaders @ Rhode Isl
 LOCATION:Thomas M. Ryan Center\, Kingston\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMonmouth Hawks @ Rhode Island Ra
 LOCATION:Mohegan Sun Arena\, Uncasville\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:NESN
 END:VEVENT
@@ -45,7 +45,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMaine Black Bears @ Rhode Island
 LOCATION:Thomas M. Ryan Center\, Kingston\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -60,7 +60,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMaryland Eastern Shore Hawks @ R
 LOCATION:Thomas M. Ryan Center\, Kingston\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -74,7 +74,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPrinceton Tigers @ Rhode Island
 LOCATION:Thomas M. Ryan Center\, Kingston\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -84,27 +84,29 @@ DTSTART:20261120T213000Z
 DTEND:20261121T003000Z
 SUMMARY:Rhode Island Rams @ Liberty Flames
 DESCRIPTION:NCAA Men's Basketball 2026-27\nRhode Island Rams @ Liberty Flam
- es\nColonial Hall\, White Sulphur Springs\, WV\nNeutral site\nBroadcast: B
- roadcast not announced
+ es\nColonial Hall\, White Sulphur Springs\, WV\nNeutral site\nBroadcast: C
+ BSSN
 LOCATION:Colonial Hall\, White Sulphur Springs\, WV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:CBSSN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401919020@open-sports-cal
-DTSTART:20261123T000000Z
-DTEND:20261123T030000Z
+DTSTART:20261123T004000Z
+DTEND:20261123T034000Z
 SUMMARY:Rhode Island Rams @ UAB Blazers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nRhode Island Rams @ UAB Blazers\
- nColonial Hall\, White Sulphur Springs\, WV\nNeutral site\nBroadcast: Broa
- dcast not announced
+ nColonial Hall\, White Sulphur Springs\, WV\nNeutral site\nBroadcast: PTB 
+ Live (streaming)
 LOCATION:Colonial Hall\, White Sulphur Springs\, WV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:PTB Live (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920067@open-sports-cal
@@ -117,7 +119,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAmerican International Yellow Ja
 LOCATION:Thomas M. Ryan Center\, Kingston\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -131,7 +133,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBrown Bears @ Rhode Island Rams\
 LOCATION:Thomas M. Ryan Center\, Kingston\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -141,13 +143,13 @@ DTSTART:20261205T170000Z
 DTEND:20261205T200000Z
 SUMMARY:Providence Friars @ Rhode Island Rams
 DESCRIPTION:NCAA Men's Basketball 2026-27\nProvidence Friars @ Rhode Island
-  Rams\nThomas M. Ryan Center\, Kingston\, RI\nBroadcast: Broadcast not ann
- ounced
+  Rams\nThomas M. Ryan Center\, Kingston\, RI\nBroadcast: CBSSN
 LOCATION:Thomas M. Ryan Center\, Kingston\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:CBSSN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401919011@open-sports-cal
@@ -156,13 +158,14 @@ DTEND:20261212T220000Z
 SUMMARY:Rhode Island Rams @ Tulane Green Wave
 DESCRIPTION:NCAA Men's Basketball 2026-27\nRhode Island Rams @ Tulane Green
   Wave\nAvron B. Fogelman Arena in the Devlin Fieldhouse\, New Orleans\, LA
- \nBroadcast: Broadcast not announced
+ \nBroadcast: ESPN+ (streaming)
 LOCATION:Avron B. Fogelman Arena in the Devlin Fieldhouse\, New Orleans\, L
  A
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920068@open-sports-cal
@@ -170,12 +173,13 @@ DTSTART:20261219T180000Z
 DTEND:20261219T210000Z
 SUMMARY:Rhode Island Rams @ Northeastern Huskies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nRhode Island Rams @ Northeastern
-  Huskies\nCabot Center\, Boston\, MA\nBroadcast: Broadcast not announced
+  Huskies\nCabot Center\, Boston\, MA\nBroadcast: FloSports (streaming)
 LOCATION:Cabot Center\, Boston\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911062@open-sports-cal
@@ -187,7 +191,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBuffalo Bulls @ Rhode Island Ram
 LOCATION:Thomas M. Ryan Center\, Kingston\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -202,7 +206,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRhode Island Rams @ Saint Joseph
 LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -212,13 +216,13 @@ DTSTART:20270102T213000Z
 DTEND:20270103T003000Z
 SUMMARY:George Mason Patriots @ Rhode Island Rams
 DESCRIPTION:NCAA Men's Basketball 2026-27\nGeorge Mason Patriots @ Rhode Is
- land Rams\nThomas M. Ryan Center\, Kingston\, RI\nBroadcast: Broadcast not
-  announced
+ land Rams\nThomas M. Ryan Center\, Kingston\, RI\nBroadcast: USA Net
 LOCATION:Thomas M. Ryan Center\, Kingston\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:USA Net
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927227@open-sports-cal
@@ -226,13 +230,13 @@ DTSTART:20270107T000000Z
 DTEND:20270107T030000Z
 SUMMARY:Rhode Island Rams @ Duquesne Dukes
 DESCRIPTION:NCAA Men's Basketball 2026-27\nRhode Island Rams @ Duquesne Duk
- es\nUPMC Cooper Fieldhouse\, Pittsburgh\, PA\nBroadcast: Broadcast not ann
- ounced
+ es\nUPMC Cooper Fieldhouse\, Pittsburgh\, PA\nBroadcast: ESPN+ (streaming)
 LOCATION:UPMC Cooper Fieldhouse\, Pittsburgh\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927233@open-sports-cal
@@ -245,7 +249,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLa Salle Explorers @ Rhode Islan
 LOCATION:Thomas M. Ryan Center\, Kingston\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -254,13 +258,14 @@ DTSTART:20270114T000000Z
 DTEND:20270114T030000Z
 SUMMARY:George Washington Revolutionaries @ Rhode Island Rams
 DESCRIPTION:NCAA Men's Basketball 2026-27\nGeorge Washington Revolutionarie
- s @ Rhode Island Rams\nThomas M. Ryan Center\, Kingston\, RI\nBroadcast: B
- roadcast not announced
+ s @ Rhode Island Rams\nThomas M. Ryan Center\, Kingston\, RI\nBroadcast: E
+ SPN+ (streaming)
 LOCATION:Thomas M. Ryan Center\, Kingston\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927246@open-sports-cal
@@ -272,7 +277,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRhode Island Rams @ Richmond Spi
 LOCATION:Robins Center\, Richmond\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -281,13 +286,13 @@ DTSTART:20270123T180000Z
 DTEND:20270123T210000Z
 SUMMARY:Duquesne Dukes @ Rhode Island Rams
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDuquesne Dukes @ Rhode Island Ra
- ms\nThomas M. Ryan Center\, Kingston\, RI\nBroadcast: Broadcast not announ
- ced
+ ms\nThomas M. Ryan Center\, Kingston\, RI\nBroadcast: ESPN+ (streaming)
 LOCATION:Thomas M. Ryan Center\, Kingston\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927259@open-sports-cal
@@ -300,7 +305,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRhode Island Rams @ Saint Louis
 LOCATION:Chaifetz Arena\, St. Louis\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -314,7 +319,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRhode Island Rams @ La Salle Exp
 LOCATION:John Glaser Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -328,7 +333,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFordham Rams @ Rhode Island Rams
 LOCATION:Thomas M. Ryan Center\, Kingston\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -342,7 +347,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDavidson Wildcats @ Rhode Island
 LOCATION:Thomas M. Ryan Center\, Kingston\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -355,7 +360,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRhode Island Rams @ VCU Rams\nSi
 LOCATION:Siegel Center\, Richmond\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -369,7 +374,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRhode Island Rams @ Loyola Chica
 LOCATION:Gentile Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -383,7 +388,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRichmond Spiders @ Rhode Island
 LOCATION:Thomas M. Ryan Center\, Kingston\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -396,7 +401,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRhode Island Rams @ Fordham Rams
 LOCATION:Rose Hill Gym\, Bronx\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -410,7 +415,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDayton Flyers @ Rhode Island Ram
 LOCATION:Thomas M. Ryan Center\, Kingston\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -424,7 +429,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRhode Island Rams @ George Mason
 LOCATION:EagleBank Arena\, Fairfax\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -438,7 +443,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSt. Bonaventure Bonnies @ Rhode
 LOCATION:Thomas M. Ryan Center\, Kingston\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

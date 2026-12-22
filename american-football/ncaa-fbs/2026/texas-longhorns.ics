@@ -16,7 +16,7 @@ DESCRIPTION:NCAA FBS Football 2026\nTexas State Bobcats @ Texas Longhorns\n
 LOCATION:DKR-Texas Memorial Stadium\, Austin\, TX
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN
 END:VEVENT
@@ -30,7 +30,7 @@ DESCRIPTION:NCAA FBS Football 2026\nOhio State Buckeyes @ Texas Longhorns\n
 LOCATION:DKR-Texas Memorial Stadium\, Austin\, TX
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ABC
 END:VEVENT
@@ -44,7 +44,7 @@ DESCRIPTION:NCAA FBS Football 2026\nUTSA Roadrunners @ Texas Longhorns\nDKR
 LOCATION:DKR-Texas Memorial Stadium\, Austin\, TX
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -58,7 +58,7 @@ DESCRIPTION:NCAA FBS Football 2026\nTexas Longhorns @ Tennessee Volunteers\
 LOCATION:Neyland Stadium\, Knoxville\, TN
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ABC
 END:VEVENT
@@ -72,7 +72,7 @@ DESCRIPTION:NCAA FBS Football 2026\nTexas Longhorns @ Oklahoma Sooners\nCot
 LOCATION:Cotton Bowl\, Dallas\, TX
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ABC
 END:VEVENT
@@ -86,7 +86,7 @@ DESCRIPTION:NCAA FBS Football 2026\nFlorida Gators @ Texas Longhorns\nDKR-T
 LOCATION:DKR-Texas Memorial Stadium\, Austin\, TX
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ABC
 END:VEVENT
@@ -100,7 +100,7 @@ DESCRIPTION:NCAA FBS Football 2026\nOle Miss Rebels @ Texas Longhorns\nDKR-
 LOCATION:DKR-Texas Memorial Stadium\, Austin\, TX
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ABC
 END:VEVENT
@@ -115,7 +115,7 @@ DESCRIPTION:NCAA FBS Football 2026\nMississippi State Bulldogs @ Texas Long
 LOCATION:DKR-Texas Memorial Stadium\, Austin\, TX
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN / Disney+ (streaming)
 END:VEVENT
@@ -129,7 +129,7 @@ DESCRIPTION:NCAA FBS Football 2026\nTexas Longhorns @ Missouri Tigers\nMemo
 LOCATION:Memorial Stadium\, Columbia\, MO
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN / Disney+ (streaming)
 END:VEVENT
@@ -143,22 +143,24 @@ DESCRIPTION:NCAA FBS Football 2026\nTexas Longhorns @ LSU Tigers\nTiger Sta
 LOCATION:Tiger Stadium (LA)\, Baton Rouge\, LA
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ABC
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-fbs-401856755@open-sports-cal
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
+DTSTART:20261121T203000Z
+DTEND:20261121T233000Z
 SUMMARY:Arkansas Razorbacks @ Texas Longhorns
 DESCRIPTION:NCAA FBS Football 2026\nArkansas Razorbacks @ Texas Longhorns\n
- DKR-Texas Memorial Stadium\, Austin\, TX\nStart time TBD\nBroadcast: Broad
- cast not announced
+ DKR-Texas Memorial Stadium\, Austin\, TX\nBroadcast: ESPN / Disney+ (strea
+ ming)
 LOCATION:DKR-Texas Memorial Stadium\, Austin\, TX
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN / Disney+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-fbs-401856756@open-sports-cal
@@ -170,8 +172,22 @@ DESCRIPTION:NCAA FBS Football 2026\nTexas Longhorns @ Texas A&M Aggies\nKyl
 LOCATION:Kyle Field\, College Station\, TX
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ABC
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-fbs-401869545@open-sports-cal
+DTSTART:20261205T210000Z
+DTEND:20261206T000000Z
+SUMMARY:Texas Longhorns @ Georgia Bulldogs
+DESCRIPTION:NCAA FBS Football 2026\nTexas Longhorns @ Georgia Bulldogs\nMer
+ cedes-Benz Stadium\, Atlanta\, GA\nNeutral site\nBroadcast: ABC
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
+CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
 X-BROADCAST:ABC
 END:VEVENT
 END:VCALENDAR

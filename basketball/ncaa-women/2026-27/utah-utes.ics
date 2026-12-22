@@ -18,7 +18,7 @@ LOCATION:Jon M. Huntsman Center\, Salt Lake City\, UT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -34,7 +34,7 @@ LOCATION:Jon M. Huntsman Center\, Salt Lake City\, UT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -50,7 +50,7 @@ LOCATION:Jon M. Huntsman Center\, Salt Lake City\, UT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -65,14 +65,14 @@ LOCATION:ExtraMile Arena\, Boise\, ID
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918934@open-sports-cal
-DTSTART:20261117T000000Z
-DTEND:20261117T030000Z
+DTSTART:20261117T020000Z
+DTEND:20261117T050000Z
 SUMMARY:Houston Christian Huskies @ Utah Utes
 DESCRIPTION:NCAA Women's Basketball 2026-27\nHouston Christian Huskies @ Ut
  ah Utes\nJon M. Huntsman Center\, Salt Lake City\, UT\nBroadcast: ESPN+ (s
@@ -81,7 +81,7 @@ LOCATION:Jon M. Huntsman Center\, Salt Lake City\, UT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -97,7 +97,7 @@ LOCATION:Jon M. Huntsman Center\, Salt Lake City\, UT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -105,31 +105,33 @@ BEGIN:VEVENT
 UID:ncaa-women-401921427@open-sports-cal
 DTSTART:20261123T183000Z
 DTEND:20261123T213000Z
-SUMMARY:Utah Utes @ Iowa Hawkeyes
-DESCRIPTION:NCAA Women's Basketball 2026-27\nUtah Utes @ Iowa Hawkeyes\nBah
- a Mar Convention Center\, Nassau\, Bahamas\nNeutral site\nBroadcast: Broad
- cast not announced
+SUMMARY:Iowa Hawkeyes @ Utah Utes
+DESCRIPTION:NCAA Women's Basketball 2026-27\nIowa Hawkeyes @ Utah Utes\nBah
+ a Mar Convention Center\, Nassau\, Bahamas\nNeutral site\nBroadcast: BDG S
+ ports Live (streaming)
 LOCATION:Baha Mar Convention Center\, Nassau\, Bahamas
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Nassau
+X-BROADCAST:BDG Sports Live (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401929205@open-sports-cal
 DTSTART:20261125T210000Z
 DTEND:20261126T000000Z
-SUMMARY:Miami Hurricanes @ Utah Utes
-DESCRIPTION:NCAA Women's Basketball 2026-27\nMiami Hurricanes @ Utah Utes\n
- Baha Mar Convention Center\, Nassau\, Bahamas\nNeutral site\nBroadcast: Br
- oadcast not announced
+SUMMARY:Utah Utes @ Miami Hurricanes
+DESCRIPTION:NCAA Women's Basketball 2026-27\nUtah Utes @ Miami Hurricanes\n
+ Baha Mar Convention Center\, Nassau\, Bahamas\nNeutral site\nBroadcast: BD
+ G Sports Live (streaming)
 LOCATION:Baha Mar Convention Center\, Nassau\, Bahamas
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Nassau
+X-BROADCAST:BDG Sports Live (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918936@open-sports-cal
@@ -143,7 +145,7 @@ LOCATION:Jon M. Huntsman Center\, Salt Lake City\, UT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -158,7 +160,7 @@ LOCATION:Jon M. Huntsman Center\, Salt Lake City\, UT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -174,7 +176,7 @@ LOCATION:Jon M. Huntsman Center\, Salt Lake City\, UT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -190,7 +192,7 @@ LOCATION:Jon M. Huntsman Center\, Salt Lake City\, UT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -205,14 +207,14 @@ LOCATION:Desert Financial Arena\, Tempe\, AZ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Phoenix
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922867@open-sports-cal
-DTSTART:20261231T020000Z
-DTEND:20261231T050000Z
+DTSTART:20261230T210000Z
+DTEND:20261231T000000Z
 SUMMARY:Houston Cougars @ Utah Utes
 DESCRIPTION:NCAA Women's Basketball 2026-27\nHouston Cougars @ Utah Utes\nJ
  on M. Huntsman Center\, Salt Lake City\, UT\nBroadcast: ESPN+ (streaming)
@@ -220,7 +222,7 @@ LOCATION:Jon M. Huntsman Center\, Salt Lake City\, UT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -230,14 +232,15 @@ DTSTART:20270103T000000Z
 DTEND:20270103T030000Z
 SUMMARY:Kansas State Wildcats @ Utah Utes
 DESCRIPTION:NCAA Women's Basketball 2026-27\nKansas State Wildcats @ Utah U
- tes\nJon M. Huntsman Center\, Salt Lake City\, UT\nBroadcast: Broadcast no
- t announced
+ tes\nJon M. Huntsman Center\, Salt Lake City\, UT\nBroadcast: ESPN+ (strea
+ ming)
 LOCATION:Jon M. Huntsman Center\, Salt Lake City\, UT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922886@open-sports-cal
@@ -245,13 +248,14 @@ DTSTART:20270107T003000Z
 DTEND:20270107T033000Z
 SUMMARY:Utah Utes @ TCU Horned Frogs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUtah Utes @ TCU Horned Frogs\n
- Schollmaier Arena\, Fort Worth\, TX\nBroadcast: Broadcast not announced
+ Schollmaier Arena\, Fort Worth\, TX\nBroadcast: ESPN+ (streaming)
 LOCATION:Schollmaier Arena\, Fort Worth\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922894@open-sports-cal
@@ -259,14 +263,15 @@ DTSTART:20270109T200000Z
 DTEND:20270109T230000Z
 SUMMARY:Utah Utes @ Texas Tech Lady Raiders
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUtah Utes @ Texas Tech Lady Ra
- iders\nUnited Supermarkets Arena\, Lubbock\, TX\nBroadcast: Broadcast not 
- announced
+ iders\nUnited Supermarkets Arena\, Lubbock\, TX\nBroadcast: ESPN+ (streami
+ ng)
 LOCATION:United Supermarkets Arena\, Lubbock\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922903@open-sports-cal
@@ -274,14 +279,14 @@ DTSTART:20270117T000000Z
 DTEND:20270117T030000Z
 SUMMARY:Kansas Jayhawks @ Utah Utes
 DESCRIPTION:NCAA Women's Basketball 2026-27\nKansas Jayhawks @ Utah Utes\nJ
- on M. Huntsman Center\, Salt Lake City\, UT\nBroadcast: Broadcast not anno
- unced
+ on M. Huntsman Center\, Salt Lake City\, UT\nBroadcast: ESPN+ (streaming)
 LOCATION:Jon M. Huntsman Center\, Salt Lake City\, UT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922910@open-sports-cal
@@ -289,14 +294,15 @@ DTSTART:20270120T020000Z
 DTEND:20270120T050000Z
 SUMMARY:Oklahoma State Cowgirls @ Utah Utes
 DESCRIPTION:NCAA Women's Basketball 2026-27\nOklahoma State Cowgirls @ Utah
-  Utes\nJon M. Huntsman Center\, Salt Lake City\, UT\nBroadcast: Broadcast 
- not announced
+  Utes\nJon M. Huntsman Center\, Salt Lake City\, UT\nBroadcast: ESPN+ (str
+ eaming)
 LOCATION:Jon M. Huntsman Center\, Salt Lake City\, UT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922922@open-sports-cal
@@ -304,13 +310,14 @@ DTSTART:20270123T230000Z
 DTEND:20270124T020000Z
 SUMMARY:Utah Utes @ Baylor Bears
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUtah Utes @ Baylor Bears\nFost
- er Pavilion\, Waco\, TX\nBroadcast: Broadcast not announced
+ er Pavilion\, Waco\, TX\nBroadcast: ESPN+ (streaming)
 LOCATION:Foster Pavilion\, Waco\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922929@open-sports-cal
@@ -318,14 +325,14 @@ DTSTART:20270128T010000Z
 DTEND:20270128T040000Z
 SUMMARY:Utah Utes @ Arizona Wildcats
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUtah Utes @ Arizona Wildcats\n
- McKale Center at ALKEME Arena\, Tucson\, AZ\nBroadcast: Broadcast not anno
- unced
+ McKale Center at ALKEME Arena\, Tucson\, AZ\nBroadcast: ESPN+ (streaming)
 LOCATION:McKale Center at ALKEME Arena\, Tucson\, AZ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Phoenix
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922934@open-sports-cal
@@ -333,14 +340,14 @@ DTSTART:20270130T210000Z
 DTEND:20270131T000000Z
 SUMMARY:UCF Knights @ Utah Utes
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUCF Knights @ Utah Utes\nJon M
- . Huntsman Center\, Salt Lake City\, UT\nBroadcast: Broadcast not announce
- d
+ . Huntsman Center\, Salt Lake City\, UT\nBroadcast: ESPN+ (streaming)
 LOCATION:Jon M. Huntsman Center\, Salt Lake City\, UT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922940@open-sports-cal
@@ -354,7 +361,7 @@ LOCATION:Jon M. Huntsman Center\, Salt Lake City\, UT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -363,12 +370,13 @@ DTSTART:20270206T190000Z
 DTEND:20270206T220000Z
 SUMMARY:Utah Utes @ Cincinnati Bearcats
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUtah Utes @ Cincinnati Bearcat
- s\nFifth Third Arena\, Cincinnati\, OH\nBroadcast: Broadcast not announced
-LOCATION:Fifth Third Arena\, Cincinnati\, OH
+ s\nFifth Third Arena (OH)\, Cincinnati\, OH\nBroadcast: Broadcast not anno
+ unced
+LOCATION:Fifth Third Arena (OH)\, Cincinnati\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -383,7 +391,7 @@ LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -398,7 +406,7 @@ LOCATION:Jon M. Huntsman Center\, Salt Lake City\, UT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -412,7 +420,7 @@ LOCATION:Hilton Coliseum\, Ames\, IA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -427,7 +435,7 @@ LOCATION:Jon M. Huntsman Center\, Salt Lake City\, UT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -442,7 +450,7 @@ LOCATION:Jon M. Huntsman Center\, Salt Lake City\, UT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -456,7 +464,7 @@ LOCATION:Marriott Center\, Provo\, UT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 END:VCALENDAR

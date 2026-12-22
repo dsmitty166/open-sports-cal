@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLong Beach State Beach @ Utah Ut
 LOCATION:Jon M. Huntsman Center\, Salt Lake City\, UT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLong Beach State Beach @ Montana
 LOCATION:Worthington Arena\, Bozeman\, MT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -47,7 +47,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPacific Tigers @ Long Beach Stat
 LOCATION:LBS Financial Credit Union Pyramid\, Long Beach\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -61,7 +61,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLong Beach State Beach @ UCLA Br
 LOCATION:Pauley Pavilion\, Los Angeles\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:BTN
 END:VEVENT
@@ -76,22 +76,22 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLong Beach State Beach @ Florida
 LOCATION:Ocean Bank Convocation Center\, Miami\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924267@open-sports-cal
-DTSTART:20261124T203000Z
-DTEND:20261124T233000Z
-SUMMARY:Long Beach State Beach @ Arkansas State Red Wolves
-DESCRIPTION:NCAA Men's Basketball 2026-27\nLong Beach State Beach @ Arkansa
- s State Red Wolves\nOcean Bank Convocation Center\, Miami\, FL\nNeutral si
+DTSTART:20261124T204500Z
+DTEND:20261124T234500Z
+SUMMARY:Arkansas State Red Wolves @ Long Beach State Beach
+DESCRIPTION:NCAA Men's Basketball 2026-27\nArkansas State Red Wolves @ Long
+  Beach State Beach\nOcean Bank Convocation Center\, Miami\, FL\nNeutral si
  te\nBroadcast: ESPN+ (streaming)
 LOCATION:Ocean Bank Convocation Center\, Miami\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -106,7 +106,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouthern Utah Thunderbirds @ Lon
 LOCATION:Ocean Bank Convocation Center\, Miami\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -121,7 +121,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUtah Valley Wolverines @ Long Be
 LOCATION:LBS Financial Credit Union Pyramid\, Long Beach\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -136,7 +136,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLong Beach State Beach @ Cal Sta
 LOCATION:Titan Gym\, Fullerton\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -147,12 +147,13 @@ DTEND:20261209T060000Z
 SUMMARY:Long Beach State Beach @ San José State Spartans
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLong Beach State Beach @ San Jos
  é State Spartans\nProvident Credit Union Event Center\, San Jose\, CA\nBr
- oadcast: Broadcast not announced
+ oadcast: MW+ (streaming)
 LOCATION:Provident Credit Union Event Center\, San Jose\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924269@open-sports-cal
@@ -164,7 +165,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLong Beach State Beach @ Illinoi
 LOCATION:CEFCU Arena\, Normal\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -179,7 +180,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPortland Pilots @ Long Beach Sta
 LOCATION:LBS Financial Credit Union Pyramid\, Long Beach\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -194,7 +195,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Irvine Anteaters @ Long Beach
 LOCATION:LBS Financial Credit Union Pyramid\, Long Beach\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -205,26 +206,28 @@ DTEND:20270103T050000Z
 SUMMARY:UC San Diego Tritons @ Long Beach State Beach
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUC San Diego Tritons @ Long Beac
  h State Beach\nLBS Financial Credit Union Pyramid\, Long Beach\, CA\nBroad
- cast: Broadcast not announced
+ cast: ESPN+ (streaming)
 LOCATION:LBS Financial Credit Union Pyramid\, Long Beach\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917400@open-sports-cal
-DTSTART:20270108T030000Z
-DTEND:20270108T060000Z
+DTSTART:20270108T020000Z
+DTEND:20270108T050000Z
 SUMMARY:Long Beach State Beach @ Cal Poly Mustangs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLong Beach State Beach @ Cal Pol
- y Mustangs\nMott Athletics Center\, San Luis Obispo\, CA\nBroadcast: Broad
- cast not announced
+ y Mustangs\nMott Athletics Center\, San Luis Obispo\, CA\nBroadcast: ESPN+
+  (streaming)
 LOCATION:Mott Athletics Center\, San Luis Obispo\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917404@open-sports-cal
@@ -232,13 +235,14 @@ DTSTART:20270110T020000Z
 DTEND:20270110T050000Z
 SUMMARY:Long Beach State Beach @ UC Santa Barbara Gauchos
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLong Beach State Beach @ UC Sant
- a Barbara Gauchos\nThe Thunderdome\, Santa Barbara\, CA\nBroadcast: Broadc
- ast not announced
+ a Barbara Gauchos\nThe Thunderdome\, Santa Barbara\, CA\nBroadcast: ESPN+ 
+ (streaming)
 LOCATION:The Thunderdome\, Santa Barbara\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917415@open-sports-cal
@@ -247,12 +251,13 @@ DTEND:20270115T060000Z
 SUMMARY:Cal State Northridge Matadors @ Long Beach State Beach
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCal State Northridge Matadors @ 
  Long Beach State Beach\nLBS Financial Credit Union Pyramid\, Long Beach\, 
- CA\nBroadcast: Broadcast not announced
+ CA\nBroadcast: ESPN+ (streaming)
 LOCATION:LBS Financial Credit Union Pyramid\, Long Beach\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917416@open-sports-cal
@@ -261,12 +266,13 @@ DTEND:20270117T050000Z
 SUMMARY:Cal State Bakersfield Roadrunners @ Long Beach State Beach
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCal State Bakersfield Roadrunner
  s @ Long Beach State Beach\nLBS Financial Credit Union Pyramid\, Long Beac
- h\, CA\nBroadcast: Broadcast not announced
+ h\, CA\nBroadcast: ESPN+ (streaming)
 LOCATION:LBS Financial Credit Union Pyramid\, Long Beach\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917423@open-sports-cal
@@ -274,13 +280,14 @@ DTSTART:20270122T030000Z
 DTEND:20270122T060000Z
 SUMMARY:Long Beach State Beach @ UC San Diego Tritons
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLong Beach State Beach @ UC San 
- Diego Tritons\nLionTree Arena\, San Diego\, CA\nBroadcast: Broadcast not a
- nnounced
+ Diego Tritons\nLionTree Arena\, San Diego\, CA\nBroadcast: ESPN+ (streamin
+ g)
 LOCATION:LionTree Arena\, San Diego\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917428@open-sports-cal
@@ -288,13 +295,14 @@ DTSTART:20270124T030000Z
 DTEND:20270124T060000Z
 SUMMARY:Long Beach State Beach @ UC Irvine Anteaters
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLong Beach State Beach @ UC Irvi
- ne Anteaters\nBren Events Center\, Irvine\, CA\nBroadcast: Broadcast not a
- nnounced
+ ne Anteaters\nBren Events Center\, Irvine\, CA\nBroadcast: ESPN+ (streamin
+ g)
 LOCATION:Bren Events Center\, Irvine\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917436@open-sports-cal
@@ -303,12 +311,13 @@ DTEND:20270129T060000Z
 SUMMARY:Long Beach State Beach @ California Baptist Lancers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLong Beach State Beach @ Califor
  nia Baptist Lancers\nDale E. and Sarah Ann Fowler Events Center\, Riversid
- e\, CA\nBroadcast: Broadcast not announced
+ e\, CA\nBroadcast: ESPN+ (streaming)
 LOCATION:Dale E. and Sarah Ann Fowler Events Center\, Riverside\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917440@open-sports-cal
@@ -316,13 +325,14 @@ DTSTART:20270131T010000Z
 DTEND:20270131T040000Z
 SUMMARY:Long Beach State Beach @ UC Riverside Highlanders
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLong Beach State Beach @ UC Rive
- rside Highlanders\nSRC Arena\, Riverside\, CA\nBroadcast: Broadcast not an
- nounced
+ rside Highlanders\nSRC Arena\, Riverside\, CA\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:SRC Arena\, Riverside\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917450@open-sports-cal
@@ -335,7 +345,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Santa Barbara Gauchos @ Long
 LOCATION:LBS Financial Credit Union Pyramid\, Long Beach\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -349,7 +359,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCal Poly Mustangs @ Long Beach S
 LOCATION:LBS Financial Credit Union Pyramid\, Long Beach\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -363,7 +373,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLong Beach State Beach @ Cal Sta
 LOCATION:Icardo Center\, Bakersfield\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -377,7 +387,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLong Beach State Beach @ Cal Sta
 LOCATION:Premier America Credit Union Arena\, Northridge\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -391,7 +401,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSacramento State Hornets @ Long
 LOCATION:LBS Financial Credit Union Pyramid\, Long Beach\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -405,7 +415,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCal State Fullerton Titans @ Lon
 LOCATION:LBS Financial Credit Union Pyramid\, Long Beach\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -419,7 +429,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLong Beach State Beach @ Utah Va
 LOCATION:UCCU Center\, Orem\, UT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -433,7 +443,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLong Beach State Beach @ Sacrame
 LOCATION:Hornet Pavilion\, Sacramento\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -447,7 +457,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Riverside Highlanders @ Long
 LOCATION:LBS Financial Credit Union Pyramid\, Long Beach\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -461,7 +471,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCalifornia Baptist Lancers @ Lon
 LOCATION:LBS Financial Credit Union Pyramid\, Long Beach\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 END:VCALENDAR

@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLaGrange Panthers @ Jacksonville
 LOCATION:Pete Mathews Coliseum\, Jacksonville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nJacksonville State Gamecocks @ S
 LOCATION:Mitchell Center\, Mobile\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -47,7 +47,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nJacksonville State Gamecocks @ H
 LOCATION:Fertitta Center\, Houston\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -62,7 +62,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUAB Blazers @ Jacksonville State
 LOCATION:Pete Mathews Coliseum\, Jacksonville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -77,7 +77,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nJacksonville State Gamecocks @ L
 LOCATION:Thomas Assembly Center\, Ruston\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -92,51 +92,54 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nGeorgia State Panthers @ Jackson
 LOCATION:Pete Mathews Coliseum\, Jacksonville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917544@open-sports-cal
-DTSTART:20261126T033000Z
-DTEND:20261126T063000Z
+DTSTART:20261126T035500Z
+DTEND:20261126T065500Z
 SUMMARY:Pacific Tigers @ Jacksonville State Gamecocks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nPacific Tigers @ Jacksonville St
  ate Gamecocks\nResorts World Event Center\, Las Vegas\, NV\nNeutral site\n
- Broadcast: Broadcast not announced
+ Broadcast: FloSports (streaming)
 LOCATION:Resorts World Event Center\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911523@open-sports-cal
 DTSTART:20261127T010000Z
 DTEND:20261127T040000Z
-SUMMARY:Jacksonville State Gamecocks @ UC Davis Aggies
-DESCRIPTION:NCAA Men's Basketball 2026-27\nJacksonville State Gamecocks @ U
- C Davis Aggies\nResorts World Event Center\, Las Vegas\, NV\nNeutral site\
- nBroadcast: Broadcast not announced
+SUMMARY:UC Davis Aggies @ Jacksonville State Gamecocks
+DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Davis Aggies @ Jacksonville S
+ tate Gamecocks\nResorts World Event Center\, Las Vegas\, NV\nNeutral site\
+ nBroadcast: FloSports (streaming)
 LOCATION:Resorts World Event Center\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401926783@open-sports-cal
 DTSTART:20261128T033000Z
 DTEND:20261128T063000Z
-SUMMARY:Jacksonville State Gamecocks @ Omaha Mavericks
-DESCRIPTION:NCAA Men's Basketball 2026-27\nJacksonville State Gamecocks @ O
- maha Mavericks\nResorts World Event Center\, Las Vegas\, NV\nNeutral site\
- nBroadcast: Broadcast not announced
+SUMMARY:Omaha Mavericks @ Jacksonville State Gamecocks
+DESCRIPTION:NCAA Men's Basketball 2026-27\nOmaha Mavericks @ Jacksonville S
+ tate Gamecocks\nResorts World Event Center\, Las Vegas\, NV\nNeutral site\
+ nBroadcast: FloSports (streaming)
 LOCATION:Resorts World Event Center\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401926784@open-sports-cal
@@ -149,7 +152,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLittle Rock Trojans @ Jacksonvil
 LOCATION:Pete Mathews Coliseum\, Jacksonville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -164,7 +167,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLouisiana Tech Bulldogs @ Jackso
 LOCATION:Pete Mathews Coliseum\, Jacksonville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -179,7 +182,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEast Tennessee State Buccaneers
 LOCATION:Pete Mathews Coliseum\, Jacksonville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -194,7 +197,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nReinhardt Eagles @ Jacksonville
 LOCATION:Pete Mathews Coliseum\, Jacksonville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -209,7 +212,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nJacksonville State Gamecocks @ W
 LOCATION:Charles Koch Arena\, Wichita\, KS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -224,7 +227,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMiddle Tennessee Blue Raiders @
 LOCATION:Pete Mathews Coliseum\, Jacksonville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -235,12 +238,13 @@ DTEND:20270103T010000Z
 SUMMARY:Western Kentucky Hilltoppers @ Jacksonville State Gamecocks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Kentucky Hilltoppers @ J
  acksonville State Gamecocks\nPete Mathews Coliseum\, Jacksonville\, AL\nBr
- oadcast: Broadcast not announced
+ oadcast: ESPN+ (streaming)
 LOCATION:Pete Mathews Coliseum\, Jacksonville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905617@open-sports-cal
@@ -248,13 +252,14 @@ DTSTART:20270109T190000Z
 DTEND:20270109T220000Z
 SUMMARY:Jacksonville State Gamecocks @ Kennesaw State Owls
 DESCRIPTION:NCAA Men's Basketball 2026-27\nJacksonville State Gamecocks @ K
- ennesaw State Owls\nVyStar Arena\, Kennesaw\, GA\nBroadcast: Broadcast not
-  announced
+ ennesaw State Owls\nVyStar Arena\, Kennesaw\, GA\nBroadcast: ESPN+ (stream
+ ing)
 LOCATION:VyStar Arena\, Kennesaw\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905622@open-sports-cal
@@ -263,12 +268,13 @@ DTEND:20270115T043000Z
 SUMMARY:Jacksonville State Gamecocks @ New Mexico State Aggies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nJacksonville State Gamecocks @ N
  ew Mexico State Aggies\nPan American Center\, Las Cruces\, NM\nBroadcast: 
- Broadcast not announced
+ ESPN+ (streaming)
 LOCATION:Pan American Center\, Las Cruces\, NM
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905627@open-sports-cal
@@ -277,12 +283,13 @@ DTEND:20270116T233000Z
 SUMMARY:Jacksonville State Gamecocks @ Sam Houston Bearkats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nJacksonville State Gamecocks @ S
  am Houston Bearkats\nBernard G. Johnson Coliseum\, Huntsville\, TX\nBroadc
- ast: Broadcast not announced
+ ast: ESPN+ (streaming)
 LOCATION:Bernard G. Johnson Coliseum\, Huntsville\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905632@open-sports-cal
@@ -290,13 +297,14 @@ DTSTART:20270122T000000Z
 DTEND:20270122T030000Z
 SUMMARY:Liberty Flames @ Jacksonville State Gamecocks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLiberty Flames @ Jacksonville St
- ate Gamecocks\nPete Mathews Coliseum\, Jacksonville\, AL\nBroadcast: Broad
- cast not announced
+ ate Gamecocks\nPete Mathews Coliseum\, Jacksonville\, AL\nBroadcast: ESPN+
+  (streaming)
 LOCATION:Pete Mathews Coliseum\, Jacksonville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905634@open-sports-cal
@@ -304,13 +312,14 @@ DTSTART:20270123T220000Z
 DTEND:20270124T010000Z
 SUMMARY:Delaware Blue Hens @ Jacksonville State Gamecocks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDelaware Blue Hens @ Jacksonvill
- e State Gamecocks\nPete Mathews Coliseum\, Jacksonville\, AL\nBroadcast: B
- roadcast not announced
+ e State Gamecocks\nPete Mathews Coliseum\, Jacksonville\, AL\nBroadcast: E
+ SPN+ (streaming)
 LOCATION:Pete Mathews Coliseum\, Jacksonville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905640@open-sports-cal
@@ -319,12 +328,13 @@ DTEND:20270129T030000Z
 SUMMARY:Jacksonville State Gamecocks @ Florida International Panthers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nJacksonville State Gamecocks @ F
  lorida International Panthers\nOcean Bank Convocation Center\, Miami\, FL\
- nBroadcast: Broadcast not announced
+ nBroadcast: ESPN+ (streaming)
 LOCATION:Ocean Bank Convocation Center\, Miami\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905645@open-sports-cal
@@ -333,12 +343,13 @@ DTEND:20270130T230000Z
 SUMMARY:Jacksonville State Gamecocks @ Missouri State Bears
 DESCRIPTION:NCAA Men's Basketball 2026-27\nJacksonville State Gamecocks @ M
  issouri State Bears\nGreat Southern Bank Arena\, Springfield\, MO\nBroadca
- st: Broadcast not announced
+ st: ESPN+ (streaming)
 LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905654@open-sports-cal
@@ -351,7 +362,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKennesaw State Owls @ Jacksonvil
 LOCATION:Pete Mathews Coliseum\, Jacksonville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -365,7 +376,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSam Houston Bearkats @ Jacksonvi
 LOCATION:Pete Mathews Coliseum\, Jacksonville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -379,7 +390,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Mexico State Aggies @ Jackso
 LOCATION:Pete Mathews Coliseum\, Jacksonville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -393,7 +404,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nJacksonville State Gamecocks @ D
 LOCATION:Bob Carpenter Center\, Newark\, DE
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -407,7 +418,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nJacksonville State Gamecocks @ L
 LOCATION:Liberty Arena (VA)\, Lynchburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -421,7 +432,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFlorida International Panthers @
 LOCATION:Pete Mathews Coliseum\, Jacksonville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -435,7 +446,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMissouri State Bears @ Jacksonvi
 LOCATION:Pete Mathews Coliseum\, Jacksonville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -449,7 +460,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nJacksonville State Gamecocks @ W
 LOCATION:E.A. Diddle Arena\, Bowling Green\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -463,7 +474,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nJacksonville State Gamecocks @ M
 LOCATION:Murphy Center\, Murfreesboro\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

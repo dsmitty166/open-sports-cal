@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOral Roberts Golden Eagles @ Cen
 LOCATION:Farris Center\, Conway\, AR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthwestern (OK) Rangers @ Oral
 LOCATION:Mabee Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:Summit League Network (streaming)
 END:VEVENT
@@ -47,7 +47,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOral Roberts Golden Eagles @ Tul
 LOCATION:Reynolds Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -58,13 +58,14 @@ DTEND:20261115T040000Z
 SUMMARY:Oklahoma City Okies @ Oral Roberts Golden Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nOklahoma City Okies @ Oral Rober
  ts Golden Eagles\nMabee Center\, Tulsa\, OK\nBroadcast: Summit League Netw
- ork (streaming)
+ ork (streaming) / Midco Sports Plus (streaming)
 LOCATION:Mabee Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
-X-BROADCAST:Summit League Network (streaming)
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401918970@open-sports-cal
@@ -77,7 +78,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOral Roberts Golden Eagles @ SMU
 LOCATION:Moody Coliseum (Dallas)\, Dallas\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -87,13 +88,14 @@ DTSTART:20261122T010000Z
 DTEND:20261122T040000Z
 SUMMARY:Texas A&M-Corpus Christi Islanders @ Oral Roberts Golden Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M-Corpus Christi Islande
- rs @ Oral Roberts Golden Eagles\nMabee Center\, Tulsa\, OK\nBroadcast: Bro
- adcast not announced
+ rs @ Oral Roberts Golden Eagles\nMabee Center\, Tulsa\, OK\nBroadcast: Sum
+ mit League Network (streaming)
 LOCATION:Mabee Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401929359@open-sports-cal
@@ -106,7 +108,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOral Roberts Golden Eagles @ UT
 LOCATION:College Park Center\, Arlington\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -116,13 +118,15 @@ DTSTART:20261128T010000Z
 DTEND:20261128T040000Z
 SUMMARY:Missouri State Bears @ Oral Roberts Golden Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMissouri State Bears @ Oral Robe
- rts Golden Eagles\nMabee Center\, Tulsa\, OK\nBroadcast: Broadcast not ann
- ounced
+ rts Golden Eagles\nMabee Center\, Tulsa\, OK\nBroadcast: Summit League Net
+ work (streaming) / Midco Sports Plus (streaming)
 LOCATION:Mabee Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401909496@open-sports-cal
@@ -130,14 +134,13 @@ DTSTART:20261202T010000Z
 DTEND:20261202T040000Z
 SUMMARY:Oral Roberts Golden Eagles @ Creighton Bluejays
 DESCRIPTION:NCAA Men's Basketball 2026-27\nOral Roberts Golden Eagles @ Cre
- ighton Bluejays\nCHI Health Center Omaha\, Omaha\, NE\nBroadcast: ESPN+ (s
- treaming)
+ ighton Bluejays\nCHI Health Center Omaha\, Omaha\, NE\nBroadcast: Broadcas
+ t not announced
 LOCATION:CHI Health Center Omaha\, Omaha\, NE
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
-X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401929374@open-sports-cal
@@ -150,7 +153,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOral Roberts Golden Eagles @ Ark
 LOCATION:Simmons Bank Arena\, North Little Rock\, AR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -160,13 +163,15 @@ DTSTART:20261212T200000Z
 DTEND:20261212T230000Z
 SUMMARY:Louisiana Ragin' Cajuns @ Oral Roberts Golden Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLouisiana Ragin' Cajuns @ Oral R
- oberts Golden Eagles\nMabee Center\, Tulsa\, OK\nBroadcast: Broadcast not 
- announced
+ oberts Golden Eagles\nMabee Center\, Tulsa\, OK\nBroadcast: Summit League 
+ Network (streaming) / Midco Sports Plus (streaming)
 LOCATION:Mabee Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401919044@open-sports-cal
@@ -179,7 +184,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOral Roberts Golden Eagles @ Okl
 LOCATION:Gallagher-Iba Arena\, Stillwater\, OK
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -189,13 +194,15 @@ DTSTART:20261220T010000Z
 DTEND:20261220T040000Z
 SUMMARY:Central Arkansas Bears @ Oral Roberts Golden Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCentral Arkansas Bears @ Oral Ro
- berts Golden Eagles\nMabee Center\, Tulsa\, OK\nBroadcast: Broadcast not a
- nnounced
+ berts Golden Eagles\nMabee Center\, Tulsa\, OK\nBroadcast: Summit League N
+ etwork (streaming) / Midco Sports Plus (streaming)
 LOCATION:Mabee Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401929402@open-sports-cal
@@ -203,13 +210,15 @@ DTSTART:20261223T010000Z
 DTEND:20261223T040000Z
 SUMMARY:Central Baptist Mustangs @ Oral Roberts Golden Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCentral Baptist Mustangs @ Oral 
- Roberts Golden Eagles\nMabee Center\, Tulsa\, OK\nBroadcast: Broadcast not
-  announced
+ Roberts Golden Eagles\nMabee Center\, Tulsa\, OK\nBroadcast: Summit League
+  Network (streaming) / Midco Sports Plus (streaming)
 LOCATION:Mabee Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401919055@open-sports-cal
@@ -222,7 +231,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOral Roberts Golden Eagles @ TCU
 LOCATION:Schollmaier Arena\, Fort Worth\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -232,13 +241,14 @@ DTSTART:20270103T010000Z
 DTEND:20270103T040000Z
 SUMMARY:Oklahoma Panhandle PANHANDLE ST @ Oral Roberts Golden Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nOklahoma Panhandle PANHANDLE ST 
- @ Oral Roberts Golden Eagles\nMabee Center\, Tulsa\, OK\nBroadcast: Broadc
- ast not announced
+ @ Oral Roberts Golden Eagles\nMabee Center\, Tulsa\, OK\nBroadcast: Summit
+  League Network (streaming)
 LOCATION:Mabee Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905699@open-sports-cal
@@ -251,7 +261,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Dakota Coyotes @ Oral Robe
 LOCATION:Mabee Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -265,7 +275,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Dakota State Jackrabbits @
 LOCATION:Mabee Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -279,7 +289,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOral Roberts Golden Eagles @ Nor
 LOCATION:Betty Engelstad Sioux Center\, Grand Forks\, ND
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -293,7 +303,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOral Roberts Golden Eagles @ Nor
 LOCATION:Scheels Center\, Fargo\, ND
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -307,7 +317,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSt. Thomas Tommies @ Oral Robert
 LOCATION:Mabee Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -321,7 +331,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOmaha Mavericks @ Oral Roberts G
 LOCATION:Mabee Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -335,7 +345,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOral Roberts Golden Eagles @ Kan
 LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -349,7 +359,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOral Roberts Golden Eagles @ Sou
 LOCATION:First Bank & Trust Arena\, Brookings\, SD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -363,7 +373,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOral Roberts Golden Eagles @ Sou
 LOCATION:Sanford Coyote Sports Center\, Vermillion\, SD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -377,7 +387,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Dakota State Bison @ Oral
 LOCATION:Mabee Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -391,7 +401,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Dakota Fighting Hawks @ Or
 LOCATION:Mabee Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -405,7 +415,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOral Roberts Golden Eagles @ Oma
 LOCATION:Baxter Arena\, Omaha\, NE
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -419,7 +429,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOral Roberts Golden Eagles @ St.
 LOCATION:Lee & Penny Anderson Arena\, Saint Paul\, MN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -433,7 +443,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKansas City Roos @ Oral Roberts
 LOCATION:Mabee Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

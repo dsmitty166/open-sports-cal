@@ -18,7 +18,7 @@ LOCATION:Joel & Diane Bloom Wellness and Events Center\, Newark\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -34,7 +34,7 @@ LOCATION:Detrick Gymnasium\, New Britain\, CT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -48,7 +48,7 @@ LOCATION:John J. Lee Amphitheater\, New Haven\, CT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -58,14 +58,14 @@ DTSTART:20261118T000000Z
 DTEND:20261118T030000Z
 SUMMARY:Rider Broncs @ Fairleigh Dickinson Knights
 DESCRIPTION:NCAA Women's Basketball 2026-27\nRider Broncs @ Fairleigh Dicki
- nson Knights\nBogota Savings Bank Center\, Hackensack\, NJ\nBroadcast: Bro
- adcast not announced
+ nson Knights\nBogota Savings Bank Center\, Hackensack\, NJ\nBroadcast: YES
 LOCATION:Bogota Savings Bank Center\, Hackensack\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:YES
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919410@open-sports-cal
@@ -73,14 +73,14 @@ DTSTART:20261121T000000Z
 DTEND:20261121T030000Z
 SUMMARY:Rider Broncs @ Wagner Seahawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nRider Broncs @ Wagner Seahawks
- \nSpiro Sports Center\, Staten Island\, NY\nBroadcast: Broadcast not annou
- nced
+ \nSpiro Sports Center\, Staten Island\, NY\nBroadcast: NEC Front Row
 LOCATION:Spiro Sports Center\, Staten Island\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:NEC Front Row
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913029@open-sports-cal
@@ -93,7 +93,7 @@ LOCATION:Walsh Gymnasium\, South Orange\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -103,13 +103,13 @@ DTSTART:20261202T230000Z
 DTEND:20261203T020000Z
 SUMMARY:Long Island University Sharks @ Rider Broncs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLong Island University Sharks 
- @ Rider Broncs\nAlumni Gymnasium (Rider)\, Lawrenceville\, NJ\nBroadcast: 
- ESPN+ (streaming)
-LOCATION:Alumni Gymnasium (Rider)\, Lawrenceville\, NJ
+ @ Rider Broncs\nCanastra Hammer Arena\, Lawrenceville\, NJ\nBroadcast: ESP
+ N+ (streaming)
+LOCATION:Canastra Hammer Arena\, Lawrenceville\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -124,7 +124,7 @@ LOCATION:Kirby Sports Center\, Easton\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -140,7 +140,7 @@ LOCATION:Charles E. Smith Center\, Washington\, DC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -150,13 +150,13 @@ DTSTART:20261219T190000Z
 DTEND:20261219T220000Z
 SUMMARY:Canisius Golden Griffins @ Rider Broncs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCanisius Golden Griffins @ Rid
- er Broncs\nAlumni Gymnasium (Rider)\, Lawrenceville\, NJ\nBroadcast: ESPN+
-  (streaming)
-LOCATION:Alumni Gymnasium (Rider)\, Lawrenceville\, NJ
+ er Broncs\nCanastra Hammer Arena\, Lawrenceville\, NJ\nBroadcast: ESPN+ (s
+ treaming)
+LOCATION:Canastra Hammer Arena\, Lawrenceville\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -166,13 +166,13 @@ DTSTART:20261221T210000Z
 DTEND:20261222T000000Z
 SUMMARY:Niagara Purple Eagles @ Rider Broncs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nNiagara Purple Eagles @ Rider 
- Broncs\nAlumni Gymnasium (Rider)\, Lawrenceville\, NJ\nBroadcast: ESPN+ (s
- treaming)
-LOCATION:Alumni Gymnasium (Rider)\, Lawrenceville\, NJ
+ Broncs\nCanastra Hammer Arena\, Lawrenceville\, NJ\nBroadcast: ESPN+ (stre
+ aming)
+LOCATION:Canastra Hammer Arena\, Lawrenceville\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -187,7 +187,7 @@ LOCATION:M&T Bank Arena\, Hamden\, CT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -197,14 +197,14 @@ DTSTART:20270101T190000Z
 DTEND:20270101T220000Z
 SUMMARY:Rider Broncs @ Fairfield Stags
 DESCRIPTION:NCAA Women's Basketball 2026-27\nRider Broncs @ Fairfield Stags
- \nLeo D. Mahoney Arena\, Fairfield\, CT\nBroadcast: Broadcast not announce
- d
+ \nLeo D. Mahoney Arena\, Fairfield\, CT\nBroadcast: ESPN+ (streaming)
 LOCATION:Leo D. Mahoney Arena\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919433@open-sports-cal
@@ -212,14 +212,15 @@ DTSTART:20270103T190000Z
 DTEND:20270103T220000Z
 SUMMARY:Saint Peter's Peacocks @ Rider Broncs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSaint Peter's Peacocks @ Rider
-  Broncs\nAlumni Gymnasium (Rider)\, Lawrenceville\, NJ\nBroadcast: Broadca
- st not announced
-LOCATION:Alumni Gymnasium (Rider)\, Lawrenceville\, NJ
+  Broncs\nCanastra Hammer Arena\, Lawrenceville\, NJ\nBroadcast: ESPN+ (str
+ eaming)
+LOCATION:Canastra Hammer Arena\, Lawrenceville\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401916172@open-sports-cal
@@ -227,29 +228,30 @@ DTSTART:20270108T000000Z
 DTEND:20270108T030000Z
 SUMMARY:Rider Broncs @ Mount St. Mary's Mountaineers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nRider Broncs @ Mount St. Mary'
- s Mountaineers\nKnott Arena\, Emmitsburg\, MD\nBroadcast: Broadcast not an
- nounced
+ s Mountaineers\nKnott Arena\, Emmitsburg\, MD\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:Knott Arena\, Emmitsburg\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401915679@open-sports-cal
 DTSTART:20270113T230000Z
 DTEND:20270114T020000Z
 SUMMARY:Iona Gaels @ Rider Broncs
-DESCRIPTION:NCAA Women's Basketball 2026-27\nIona Gaels @ Rider Broncs\nAlu
- mni Gymnasium (Rider)\, Lawrenceville\, NJ\nBroadcast: Broadcast not annou
- nced
-LOCATION:Alumni Gymnasium (Rider)\, Lawrenceville\, NJ
+DESCRIPTION:NCAA Women's Basketball 2026-27\nIona Gaels @ Rider Broncs\nCan
+ astra Hammer Arena\, Lawrenceville\, NJ\nBroadcast: ESPN+ (streaming)
+LOCATION:Canastra Hammer Arena\, Lawrenceville\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401915704@open-sports-cal
@@ -257,14 +259,15 @@ DTSTART:20270116T230000Z
 DTEND:20270117T020000Z
 SUMMARY:Manhattan Jaspers @ Rider Broncs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nManhattan Jaspers @ Rider Bron
- cs\nAlumni Gymnasium (Rider)\, Lawrenceville\, NJ\nBroadcast: Broadcast no
- t announced
-LOCATION:Alumni Gymnasium (Rider)\, Lawrenceville\, NJ
+ cs\nCanastra Hammer Arena\, Lawrenceville\, NJ\nBroadcast: ESPN+ (streamin
+ g)
+LOCATION:Canastra Hammer Arena\, Lawrenceville\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401916109@open-sports-cal
@@ -272,13 +275,14 @@ DTSTART:20270118T190000Z
 DTEND:20270118T220000Z
 SUMMARY:Rider Broncs @ Marist Red Foxes
 DESCRIPTION:NCAA Women's Basketball 2026-27\nRider Broncs @ Marist Red Foxe
- s\nMcCann Arena\, Poughkeepsie\, NY\nBroadcast: Broadcast not announced
+ s\nMcCann Arena\, Poughkeepsie\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:McCann Arena\, Poughkeepsie\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401915654@open-sports-cal
@@ -286,14 +290,14 @@ DTSTART:20270121T230000Z
 DTEND:20270122T020000Z
 SUMMARY:Fairfield Stags @ Rider Broncs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nFairfield Stags @ Rider Broncs
- \nAlumni Gymnasium (Rider)\, Lawrenceville\, NJ\nBroadcast: Broadcast not 
- announced
-LOCATION:Alumni Gymnasium (Rider)\, Lawrenceville\, NJ
+ \nCanastra Hammer Arena\, Lawrenceville\, NJ\nBroadcast: ESPN+ (streaming)
+LOCATION:Canastra Hammer Arena\, Lawrenceville\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919434@open-sports-cal
@@ -301,29 +305,30 @@ DTSTART:20270123T190000Z
 DTEND:20270123T220000Z
 SUMMARY:Rider Broncs @ Saint Peter's Peacocks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nRider Broncs @ Saint Peter's P
- eacocks\nYanitelli Center\, Jersey City\, NJ\nBroadcast: Broadcast not ann
- ounced
+ eacocks\nYanitelli Center\, Jersey City\, NJ\nBroadcast: ESPN+ (streaming)
 LOCATION:Yanitelli Center\, Jersey City\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919435@open-sports-cal
-DTSTART:20270129T000000Z
-DTEND:20270129T030000Z
+DTSTART:20270128T230000Z
+DTEND:20270129T020000Z
 SUMMARY:Rider Broncs @ Sacred Heart Pioneers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nRider Broncs @ Sacred Heart Pi
- oneers\nWilliam H. Pitt Center\, Fairfield\, CT\nBroadcast: Broadcast not 
- announced
+ oneers\nWilliam H. Pitt Center\, Fairfield\, CT\nBroadcast: ESPN+ (streami
+ ng)
 LOCATION:William H. Pitt Center\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401916223@open-sports-cal
@@ -331,14 +336,15 @@ DTSTART:20270130T180000Z
 DTEND:20270130T210000Z
 SUMMARY:Quinnipiac Bobcats @ Rider Broncs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nQuinnipiac Bobcats @ Rider Bro
- ncs\nAlumni Gymnasium (Rider)\, Lawrenceville\, NJ\nBroadcast: Broadcast n
- ot announced
-LOCATION:Alumni Gymnasium (Rider)\, Lawrenceville\, NJ
+ ncs\nCanastra Hammer Arena\, Lawrenceville\, NJ\nBroadcast: ESPN+ (streami
+ ng)
+LOCATION:Canastra Hammer Arena\, Lawrenceville\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919436@open-sports-cal
@@ -351,7 +357,7 @@ LOCATION:Hammel Court\, North Andover\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -360,13 +366,13 @@ DTSTART:20270211T230000Z
 DTEND:20270212T020000Z
 SUMMARY:Mount St. Mary's Mountaineers @ Rider Broncs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMount St. Mary's Mountaineers 
- @ Rider Broncs\nAlumni Gymnasium (Rider)\, Lawrenceville\, NJ\nBroadcast: 
- Broadcast not announced
-LOCATION:Alumni Gymnasium (Rider)\, Lawrenceville\, NJ
+ @ Rider Broncs\nCanastra Hammer Arena\, Lawrenceville\, NJ\nBroadcast: Bro
+ adcast not announced
+LOCATION:Canastra Hammer Arena\, Lawrenceville\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -380,7 +386,7 @@ LOCATION:Draddy Gymnasium\, Riverdale\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -388,14 +394,14 @@ UID:ncaa-women-401919437@open-sports-cal
 DTSTART:20270218T230000Z
 DTEND:20270219T020000Z
 SUMMARY:Siena Saints @ Rider Broncs
-DESCRIPTION:NCAA Women's Basketball 2026-27\nSiena Saints @ Rider Broncs\nA
- lumni Gymnasium (Rider)\, Lawrenceville\, NJ\nBroadcast: Broadcast not ann
- ounced
-LOCATION:Alumni Gymnasium (Rider)\, Lawrenceville\, NJ
+DESCRIPTION:NCAA Women's Basketball 2026-27\nSiena Saints @ Rider Broncs\nC
+ anastra Hammer Arena\, Lawrenceville\, NJ\nBroadcast: Broadcast not announ
+ ced
+LOCATION:Canastra Hammer Arena\, Lawrenceville\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -404,13 +410,13 @@ DTSTART:20270220T190000Z
 DTEND:20270220T220000Z
 SUMMARY:Marist Red Foxes @ Rider Broncs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMarist Red Foxes @ Rider Bronc
- s\nAlumni Gymnasium (Rider)\, Lawrenceville\, NJ\nBroadcast: Broadcast not
-  announced
-LOCATION:Alumni Gymnasium (Rider)\, Lawrenceville\, NJ
+ s\nCanastra Hammer Arena\, Lawrenceville\, NJ\nBroadcast: Broadcast not an
+ nounced
+LOCATION:Canastra Hammer Arena\, Lawrenceville\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -425,7 +431,7 @@ LOCATION:Gallagher Center\, Niagara Falls\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -440,7 +446,7 @@ LOCATION:Koessler Athletic Center\, Buffalo\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

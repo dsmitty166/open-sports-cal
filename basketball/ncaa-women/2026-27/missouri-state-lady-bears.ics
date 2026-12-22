@@ -18,7 +18,7 @@ LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -34,7 +34,7 @@ LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:MW+ (streaming)
 END:VEVENT
@@ -50,7 +50,7 @@ LOCATION:Charles Koch Arena\, Wichita\, KS
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -66,7 +66,7 @@ LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -82,7 +82,7 @@ LOCATION:Chaifetz Arena\, St. Louis\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -93,13 +93,15 @@ DTEND:20261122T200000Z
 SUMMARY:Missouri State Lady Bears @ Kansas City Roos
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMissouri State Lady Bears @ Ka
  nsas City Roos\nT-Mobile Center\, Kansas City\, MO\nNeutral site\nBroadcas
- t: Broadcast not announced
+ t: Summit League Network (streaming) / Midco Sports Plus (streaming)
 LOCATION:T-Mobile Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401903570@open-sports-cal
@@ -108,28 +110,30 @@ DTEND:20261127T023000Z
 SUMMARY:Minnesota Golden Gophers @ Missouri State Lady Bears
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMinnesota Golden Gophers @ Mis
  souri State Lady Bears\nHard Rock Hotel Riviera Maya\, Cancun\, Mexico\nNe
- utral site\nBroadcast: Broadcast not announced
+ utral site\nBroadcast: FloSports (streaming)
 LOCATION:Hard Rock Hotel Riviera Maya\, Cancun\, Mexico
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Cancun
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401903559@open-sports-cal
 DTSTART:20261127T210000Z
 DTEND:20261128T000000Z
-SUMMARY:Missouri State Lady Bears @ Washington State Cougars
-DESCRIPTION:NCAA Women's Basketball 2026-27\nMissouri State Lady Bears @ Wa
- shington State Cougars\nHard Rock Hotel Riviera Maya\, Cancun\, Mexico\nNe
- utral site\nBroadcast: Broadcast not announced
+SUMMARY:Washington State Cougars @ Missouri State Lady Bears
+DESCRIPTION:NCAA Women's Basketball 2026-27\nWashington State Cougars @ Mis
+ souri State Lady Bears\nHard Rock Hotel Riviera Maya\, Cancun\, Mexico\nNe
+ utral site\nBroadcast: FloSports (streaming)
 LOCATION:Hard Rock Hotel Riviera Maya\, Cancun\, Mexico
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Cancun
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401906968@open-sports-cal
@@ -143,7 +147,7 @@ LOCATION:Allen Fieldhouse\, Lawrence\, KS
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -159,7 +163,7 @@ LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -175,7 +179,7 @@ LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -191,7 +195,7 @@ LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -207,7 +211,7 @@ LOCATION:Bud Walton Arena\, Fayetteville\, AR
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -223,7 +227,7 @@ LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -234,13 +238,14 @@ DTEND:20270102T220000Z
 SUMMARY:Sam Houston Bearkats @ Missouri State Lady Bears
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSam Houston Bearkats @ Missour
  i State Lady Bears\nGreat Southern Bank Arena\, Springfield\, MO\nBroadcas
- t: Broadcast not announced
+ t: ESPN+ (streaming)
 LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401905520@open-sports-cal
@@ -249,13 +254,14 @@ DTEND:20270105T033000Z
 SUMMARY:New Mexico State Aggies @ Missouri State Lady Bears
 DESCRIPTION:NCAA Women's Basketball 2026-27\nNew Mexico State Aggies @ Miss
  ouri State Lady Bears\nGreat Southern Bank Arena\, Springfield\, MO\nBroad
- cast: Broadcast not announced
+ cast: ESPN+ (streaming)
 LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401905524@open-sports-cal
@@ -263,14 +269,15 @@ DTSTART:20270109T000000Z
 DTEND:20270109T030000Z
 SUMMARY:Missouri State Lady Bears @ Delaware Blue Hens
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMissouri State Lady Bears @ De
- laware Blue Hens\nBob Carpenter Center\, Newark\, DE\nBroadcast: Broadcast
-  not announced
+ laware Blue Hens\nBob Carpenter Center\, Newark\, DE\nBroadcast: ESPN+ (st
+ reaming)
 LOCATION:Bob Carpenter Center\, Newark\, DE
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401905529@open-sports-cal
@@ -278,14 +285,15 @@ DTSTART:20270110T190000Z
 DTEND:20270110T220000Z
 SUMMARY:Missouri State Lady Bears @ Liberty Flames
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMissouri State Lady Bears @ Li
- berty Flames\nLiberty Arena (VA)\, Lynchburg\, VA\nBroadcast: Broadcast no
- t announced
+ berty Flames\nLiberty Arena (VA)\, Lynchburg\, VA\nBroadcast: ESPN+ (strea
+ ming)
 LOCATION:Liberty Arena (VA)\, Lynchburg\, VA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401905536@open-sports-cal
@@ -294,13 +302,14 @@ DTEND:20270116T200000Z
 SUMMARY:Florida International Panthers @ Missouri State Lady Bears
 DESCRIPTION:NCAA Women's Basketball 2026-27\nFlorida International Panthers
   @ Missouri State Lady Bears\nGreat Southern Bank Arena\, Springfield\, MO
- \nBroadcast: Broadcast not announced
+ \nBroadcast: ESPN+ (streaming)
 LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401905543@open-sports-cal
@@ -309,13 +318,14 @@ DTEND:20270122T033000Z
 SUMMARY:Western Kentucky Lady Toppers @ Missouri State Lady Bears
 DESCRIPTION:NCAA Women's Basketball 2026-27\nWestern Kentucky Lady Toppers 
  @ Missouri State Lady Bears\nGreat Southern Bank Arena\, Springfield\, MO\
- nBroadcast: Broadcast not announced
+ nBroadcast: ESPN+ (streaming)
 LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401905546@open-sports-cal
@@ -324,13 +334,14 @@ DTEND:20270123T220000Z
 SUMMARY:Middle Tennessee Blue Raiders @ Missouri State Lady Bears
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMiddle Tennessee Blue Raiders 
  @ Missouri State Lady Bears\nGreat Southern Bank Arena\, Springfield\, MO\
- nBroadcast: Broadcast not announced
+ nBroadcast: ESPN+ (streaming)
 LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401905552@open-sports-cal
@@ -338,14 +349,15 @@ DTSTART:20270128T230000Z
 DTEND:20270129T020000Z
 SUMMARY:Missouri State Lady Bears @ Kennesaw State Owls
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMissouri State Lady Bears @ Ke
- nnesaw State Owls\nVyStar Arena\, Kennesaw\, GA\nBroadcast: Broadcast not 
- announced
+ nnesaw State Owls\nVyStar Arena\, Kennesaw\, GA\nBroadcast: ESPN+ (streami
+ ng)
 LOCATION:VyStar Arena\, Kennesaw\, GA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401905556@open-sports-cal
@@ -354,13 +366,14 @@ DTEND:20270130T200000Z
 SUMMARY:Missouri State Lady Bears @ Jacksonville State Gamecocks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMissouri State Lady Bears @ Ja
  cksonville State Gamecocks\nPete Mathews Coliseum\, Jacksonville\, AL\nBro
- adcast: Broadcast not announced
+ adcast: ESPN+ (streaming)
 LOCATION:Pete Mathews Coliseum\, Jacksonville\, AL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401905559@open-sports-cal
@@ -374,7 +387,7 @@ LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -389,7 +402,7 @@ LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -404,7 +417,7 @@ LOCATION:Ocean Bank Convocation Center\, Miami\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -419,7 +432,7 @@ LOCATION:Murphy Center\, Murfreesboro\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -434,7 +447,7 @@ LOCATION:E.A. Diddle Arena\, Bowling Green\, KY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -449,7 +462,7 @@ LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -464,7 +477,7 @@ LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -479,7 +492,7 @@ LOCATION:Pan American Center\, Las Cruces\, NM
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -494,7 +507,7 @@ LOCATION:Bernard G. Johnson Coliseum\, Huntsville\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

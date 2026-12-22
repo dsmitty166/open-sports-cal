@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMaryville (MO) Saints @ Southern
 LOCATION:Banterra Center\, Carbondale\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouthern Illinois Salukis @ Kans
 LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
  g)
@@ -48,7 +48,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRichmond Spiders @ Southern Illi
 LOCATION:Banterra Center\, Carbondale\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -63,7 +63,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLiberty Flames @ Southern Illino
 LOCATION:Curry Arena\, Charlotte\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -79,7 +79,39 @@ LOCATION:Elridge Blake Sports and Fitness Center\, Charlotte Amalie\, Virgi
  n Islands
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/St_Thomas
+X-BROADCAST:ESPN+ (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-men-401920570@open-sports-cal
+DTSTART:20261121T223000Z
+DTEND:20261122T013000Z
+SUMMARY:Southern Illinois Salukis @ East Carolina Pirates
+DESCRIPTION:NCAA Men's Basketball 2026-27\nSouthern Illinois Salukis @ East
+  Carolina Pirates\nElridge Blake Sports and Fitness Center\, Charlotte Ama
+ lie\, Virgin Islands\nNeutral site\nBroadcast: ESPN+ (streaming)
+LOCATION:Elridge Blake Sports and Fitness Center\, Charlotte Amalie\, Virgi
+ n Islands
+CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/St_Thomas
+X-BROADCAST:ESPN+ (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-men-401921207@open-sports-cal
+DTSTART:20261123T202000Z
+DTEND:20261123T232000Z
+SUMMARY:Middle Tennessee Blue Raiders @ Southern Illinois Salukis
+DESCRIPTION:NCAA Men's Basketball 2026-27\nMiddle Tennessee Blue Raiders @ 
+ Southern Illinois Salukis\nElridge Blake Sports and Fitness Center\, Charl
+ otte Amalie\, Virgin Islands\nNeutral site\nBroadcast: ESPN+ (streaming)
+LOCATION:Elridge Blake Sports and Fitness Center\, Charlotte Amalie\, Virgi
+ n Islands
+CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/St_Thomas
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -94,7 +126,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPortland State Vikings @ Souther
 LOCATION:Banterra Center\, Carbondale\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -109,7 +141,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWashington State Cougars @ South
 LOCATION:Banterra Center\, Carbondale\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -124,7 +156,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSoutheast Missouri State Redhawk
 LOCATION:Banterra Center\, Carbondale\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -139,7 +171,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouthern Illinois Salukis @ Litt
 LOCATION:Jack Stephens Center\, Little Rock\, AR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -154,7 +186,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthern Iowa Panthers @ Souther
 LOCATION:Banterra Center\, Carbondale\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -168,7 +200,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouthern Illinois Salukis @ Drak
 LOCATION:Knapp Center\, Des Moines\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -183,7 +215,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouthern Illinois Salukis @ Ariz
 LOCATION:Desert Financial Arena\, Tempe\, AZ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Phoenix
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -194,12 +226,13 @@ DTEND:20270102T230000Z
 SUMMARY:Southern Illinois Salukis @ Valparaiso Beacons
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSouthern Illinois Salukis @ Valp
  araiso Beacons\nAthletics-Recreation Center\, Valparaiso\, IN\nBroadcast: 
- Broadcast not announced
+ ESPN+ (streaming)
 LOCATION:Athletics-Recreation Center\, Valparaiso\, IN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922533@open-sports-cal
@@ -207,13 +240,13 @@ DTSTART:20270106T000000Z
 DTEND:20270106T030000Z
 SUMMARY:Southern Illinois Salukis @ UIC Flames
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSouthern Illinois Salukis @ UIC 
- Flames\nCredit Union 1 Arena\, Chicago\, IL\nBroadcast: Broadcast not anno
- unced
+ Flames\nCredit Union 1 Arena\, Chicago\, IL\nBroadcast: ESPN+ (streaming)
 LOCATION:Credit Union 1 Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922540@open-sports-cal
@@ -221,13 +254,14 @@ DTSTART:20270110T000000Z
 DTEND:20270110T030000Z
 SUMMARY:Bradley Braves @ Southern Illinois Salukis
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBradley Braves @ Southern Illino
- is Salukis\nBanterra Center\, Carbondale\, IL\nBroadcast: Broadcast not an
- nounced
+ is Salukis\nBanterra Center\, Carbondale\, IL\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:Banterra Center\, Carbondale\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922545@open-sports-cal
@@ -236,11 +270,12 @@ DTEND;VALUE=DATE:20270113
 SUMMARY:Murray State Racers @ Southern Illinois Salukis
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMurray State Racers @ Southern I
  llinois Salukis\nBanterra Center\, Carbondale\, IL\nStart time TBD\nBroadc
- ast: Broadcast not announced
+ ast: ESPN+ (streaming)
 LOCATION:Banterra Center\, Carbondale\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922546@open-sports-cal
@@ -248,13 +283,14 @@ DTSTART:20270116T220000Z
 DTEND:20270117T010000Z
 SUMMARY:Southern Illinois Salukis @ Belmont Bruins
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSouthern Illinois Salukis @ Belm
- ont Bruins\nCurb Event Center Arena\, Nashville\, TN\nBroadcast: Broadcast
-  not announced
+ ont Bruins\nCurb Event Center Arena\, Nashville\, TN\nBroadcast: ESPN+ (st
+ reaming)
 LOCATION:Curb Event Center Arena\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922553@open-sports-cal
@@ -262,26 +298,29 @@ DTSTART:20270119T010000Z
 DTEND:20270119T040000Z
 SUMMARY:Evansville Purple Aces @ Southern Illinois Salukis
 DESCRIPTION:NCAA Men's Basketball 2026-27\nEvansville Purple Aces @ Souther
- n Illinois Salukis\nBanterra Center\, Carbondale\, IL\nBroadcast: Broadcas
- t not announced
+ n Illinois Salukis\nBanterra Center\, Carbondale\, IL\nBroadcast: ESPN+ (s
+ treaming)
 LOCATION:Banterra Center\, Carbondale\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922559@open-sports-cal
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270122
+DTSTART:20270122T000000Z
+DTEND:20270122T030000Z
 SUMMARY:Southern Illinois Salukis @ Indiana State Sycamores
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSouthern Illinois Salukis @ Indi
- ana State Sycamores\nHulman Center\, Terre Haute\, IN\nStart time TBD\nBro
- adcast: Broadcast not announced
+ ana State Sycamores\nHulman Center\, Terre Haute\, IN\nBroadcast: ESPN+ (s
+ treaming)
 LOCATION:Hulman Center\, Terre Haute\, IN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922565@open-sports-cal
@@ -290,11 +329,12 @@ DTEND;VALUE=DATE:20270125
 SUMMARY:Valparaiso Beacons @ Southern Illinois Salukis
 DESCRIPTION:NCAA Men's Basketball 2026-27\nValparaiso Beacons @ Southern Il
  linois Salukis\nBanterra Center\, Carbondale\, IL\nStart time TBD\nBroadca
- st: Broadcast not announced
+ st: ESPN+ (streaming)
 LOCATION:Banterra Center\, Carbondale\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922569@open-sports-cal
@@ -302,13 +342,14 @@ DTSTART:20270128T000000Z
 DTEND:20270128T030000Z
 SUMMARY:Southern Illinois Salukis @ Illinois State Redbirds
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSouthern Illinois Salukis @ Illi
- nois State Redbirds\nCEFCU Arena\, Normal\, IL\nBroadcast: Broadcast not a
- nnounced
+ nois State Redbirds\nCEFCU Arena\, Normal\, IL\nBroadcast: ESPN+ (streamin
+ g)
 LOCATION:CEFCU Arena\, Normal\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922571@open-sports-cal
@@ -317,11 +358,12 @@ DTEND;VALUE=DATE:20270131
 SUMMARY:Belmont Bruins @ Southern Illinois Salukis
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBelmont Bruins @ Southern Illino
  is Salukis\nBanterra Center\, Carbondale\, IL\nStart time TBD\nBroadcast: 
- Broadcast not announced
+ ESPN+ (streaming)
 LOCATION:Banterra Center\, Carbondale\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922579@open-sports-cal
@@ -334,7 +376,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIndiana State Sycamores @ Southe
 LOCATION:Banterra Center\, Carbondale\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922585@open-sports-cal
@@ -347,7 +389,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouthern Illinois Salukis @ Nort
 LOCATION:McLeod Center\, Cedar Falls\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922589@open-sports-cal
@@ -360,7 +402,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDrake Bulldogs @ Southern Illino
 LOCATION:Banterra Center\, Carbondale\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922599@open-sports-cal
@@ -373,7 +415,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouthern Illinois Salukis @ Murr
 LOCATION:CFSB Center\, Murray\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922604@open-sports-cal
@@ -386,7 +428,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIllinois State Redbirds @ Southe
 LOCATION:Banterra Center\, Carbondale\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -400,7 +442,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouthern Illinois Salukis @ Brad
 LOCATION:Carver Arena\, Peoria\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922611@open-sports-cal
@@ -413,7 +455,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUIC Flames @ Southern Illinois S
 LOCATION:Banterra Center\, Carbondale\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -427,7 +469,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouthern Illinois Salukis @ Evan
 LOCATION:Ford Center\, Evansville\, IN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

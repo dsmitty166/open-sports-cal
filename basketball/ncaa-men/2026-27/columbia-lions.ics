@@ -16,7 +16,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nElon Phoenix @ Columbia Lions\nL
 LOCATION:Levien Gymnasium\, New York\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSUNY Old Westbury Panthers @ Col
 LOCATION:Levien Gymnasium\, New York\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -45,7 +45,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStonehill Skyhawks @ Columbia Li
 LOCATION:Levien Gymnasium\, New York\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -59,7 +59,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nColumbia Lions @ Bucknell Bison\
 LOCATION:Sojka Pavilion\, Lewisburg\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -73,7 +73,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nColumbia Lions @ Northwestern Wi
 LOCATION:Welsh-Ryan Arena\, Evanston\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:B1G+ (streaming)
 END:VEVENT
@@ -83,13 +83,14 @@ DTSTART:20261121T170000Z
 DTEND:20261121T200000Z
 SUMMARY:Columbia Lions @ Boston University Terriers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nColumbia Lions @ Boston Universi
- ty Terriers\nCase Gym\, Boston\, MA\nBroadcast: ESPN+ (streaming)
+ ty Terriers\nCase Gym\, Boston\, MA\nBroadcast: ESPN+ (streaming) / Patrio
+ t League TV (streaming)
 LOCATION:Case Gym\, Boston\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924705@open-sports-cal
@@ -101,7 +102,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSaint Peter's Peacocks @ Columbi
 LOCATION:Levien Gymnasium\, New York\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -115,7 +116,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Florida Ospreys @ Columbia
 LOCATION:Levien Gymnasium\, New York\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -129,7 +130,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nColumbia Lions @ St. John's Red
 LOCATION:Carnesecca Arena\, Queens\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -139,13 +140,14 @@ DTSTART:20261204T230000Z
 DTEND:20261205T020000Z
 SUMMARY:Columbia Lions @ New Haven Chargers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nColumbia Lions @ New Haven Charg
- ers\nJeffery P. Hazell Athletics Center\, West Haven\, CT\nBroadcast: Broa
- dcast not announced
+ ers\nJeffery P. Hazell Athletics Center\, West Haven\, CT\nBroadcast: NEC 
+ Front Row
 LOCATION:Jeffery P. Hazell Athletics Center\, West Haven\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:NEC Front Row
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924707@open-sports-cal
@@ -153,12 +155,13 @@ DTSTART:20261209T000000Z
 DTEND:20261209T030000Z
 SUMMARY:Hofstra Pride @ Columbia Lions
 DESCRIPTION:NCAA Men's Basketball 2026-27\nHofstra Pride @ Columbia Lions\n
- Levien Gymnasium\, New York\, NY\nBroadcast: Broadcast not announced
+ Levien Gymnasium\, New York\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Levien Gymnasium\, New York\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401912236@open-sports-cal
@@ -166,12 +169,13 @@ DTSTART:20261212T000000Z
 DTEND:20261212T030000Z
 SUMMARY:Army Black Knights @ Columbia Lions
 DESCRIPTION:NCAA Men's Basketball 2026-27\nArmy Black Knights @ Columbia Li
- ons\nLevien Gymnasium\, New York\, NY\nBroadcast: Broadcast not announced
+ ons\nLevien Gymnasium\, New York\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Levien Gymnasium\, New York\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924708@open-sports-cal
@@ -183,7 +187,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorfolk State Spartans @ Columbi
 LOCATION:Levien Gymnasium\, New York\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -193,12 +197,13 @@ DTSTART:20261229T233000Z
 DTEND:20261230T023000Z
 SUMMARY:Columbia Lions @ UAlbany Great Danes
 DESCRIPTION:NCAA Men's Basketball 2026-27\nColumbia Lions @ UAlbany Great D
- anes\nBroadview Center\, Albany\, NY\nBroadcast: Broadcast not announced
+ anes\nBroadview Center\, Albany\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Broadview Center\, Albany\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924709@open-sports-cal
@@ -206,13 +211,13 @@ DTSTART:20261231T180000Z
 DTEND:20261231T210000Z
 SUMMARY:Sarah Lawrence Gryphons @ Columbia Lions
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSarah Lawrence Gryphons @ Columb
- ia Lions\nLevien Gymnasium\, New York\, NY\nBroadcast: Broadcast not annou
- nced
+ ia Lions\nLevien Gymnasium\, New York\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Levien Gymnasium\, New York\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924710@open-sports-cal
@@ -224,7 +229,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCornell Big Red @ Columbia Lions
 LOCATION:Levien Gymnasium\, New York\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -234,12 +239,13 @@ DTSTART:20270109T190000Z
 DTEND:20270109T220000Z
 SUMMARY:Columbia Lions @ Harvard Crimson
 DESCRIPTION:NCAA Men's Basketball 2026-27\nColumbia Lions @ Harvard Crimson
- \nLavietes Pavilion\, Cambridge\, MA\nBroadcast: Broadcast not announced
+ \nLavietes Pavilion\, Cambridge\, MA\nBroadcast: ESPN+ (streaming)
 LOCATION:Lavietes Pavilion\, Cambridge\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924711@open-sports-cal
@@ -247,12 +253,13 @@ DTSTART:20270116T000000Z
 DTEND:20270116T030000Z
 SUMMARY:Yale Bulldogs @ Columbia Lions
 DESCRIPTION:NCAA Men's Basketball 2026-27\nYale Bulldogs @ Columbia Lions\n
- Levien Gymnasium\, New York\, NY\nBroadcast: Broadcast not announced
+ Levien Gymnasium\, New York\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Levien Gymnasium\, New York\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911322@open-sports-cal
@@ -260,12 +267,13 @@ DTSTART:20270118T190000Z
 DTEND:20270118T220000Z
 SUMMARY:Brown Bears @ Columbia Lions
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBrown Bears @ Columbia Lions\nLe
- vien Gymnasium\, New York\, NY\nBroadcast: Broadcast not announced
+ vien Gymnasium\, New York\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Levien Gymnasium\, New York\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924712@open-sports-cal
@@ -273,12 +281,13 @@ DTSTART:20270123T190000Z
 DTEND:20270123T220000Z
 SUMMARY:Dartmouth Big Green @ Columbia Lions
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDartmouth Big Green @ Columbia L
- ions\nLevien Gymnasium\, New York\, NY\nBroadcast: Broadcast not announced
+ ions\nLevien Gymnasium\, New York\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Levien Gymnasium\, New York\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924713@open-sports-cal
@@ -290,22 +299,22 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nColumbia Lions @ Princeton Tiger
 LOCATION:Jadwin Gymnasium\, Princeton\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911415@open-sports-cal
-DTSTART:20270130T230000Z
-DTEND:20270131T020000Z
+DTSTART:20270131T010000Z
+DTEND:20270131T040000Z
 SUMMARY:Columbia Lions @ Pennsylvania Quakers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nColumbia Lions @ Pennsylvania Qu
- akers\nThe Palestra\, Philadelphia\, PA\nBroadcast: Broadcast not announce
- d
+ akers\nThe Palestra\, Philadelphia\, PA\nBroadcast: ESPNU
 LOCATION:The Palestra\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPNU
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924714@open-sports-cal
@@ -317,7 +326,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nColumbia Lions @ Cornell Big Red
 LOCATION:Newman Arena\, Ithaca\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -331,7 +340,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPrinceton Tigers @ Columbia Lion
 LOCATION:Levien Gymnasium\, New York\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -345,7 +354,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPennsylvania Quakers @ Columbia
 LOCATION:Levien Gymnasium\, New York\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -358,7 +367,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nColumbia Lions @ Dartmouth Big G
 LOCATION:Leede Arena\, Hanover\, NH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -372,7 +381,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nColumbia Lions @ Yale Bulldogs\n
 LOCATION:John J. Lee Amphitheater\, New Haven\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -386,7 +395,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nColumbia Lions @ Brown Bears\nPi
 LOCATION:Pizzitola Sports Center\, Providence\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -399,7 +408,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHarvard Crimson @ Columbia Lions
 LOCATION:Levien Gymnasium\, New York\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

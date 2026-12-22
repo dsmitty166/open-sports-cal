@@ -18,7 +18,7 @@ LOCATION:Hinkle Fieldhouse\, Indianapolis\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -34,7 +34,7 @@ LOCATION:Hooper Eblen Center\, Cookeville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -50,7 +50,7 @@ LOCATION:Mizzou Arena\, Columbia\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -66,7 +66,7 @@ LOCATION:Murphy Center\, Murfreesboro\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -82,7 +82,7 @@ LOCATION:Hooper Eblen Center\, Cookeville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -98,7 +98,7 @@ LOCATION:Allen Arena\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -115,7 +115,24 @@ LOCATION:Elridge Blake Sports and Fitness Center\, Charlotte Amalie\, Virgi
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/St_Thomas
+X-BROADCAST:ESPN+ (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-women-401921211@open-sports-cal
+DTSTART:20261127T173000Z
+DTEND:20261127T203000Z
+SUMMARY:Tennessee Tech Golden Eagles @ Grambling Lady Tigers
+DESCRIPTION:NCAA Women's Basketball 2026-27\nTennessee Tech Golden Eagles @
+  Grambling Lady Tigers\nElridge Blake Sports and Fitness Center\, Charlott
+ e Amalie\, Virgin Islands\nNeutral site\nBroadcast: ESPN+ (streaming)
+LOCATION:Elridge Blake Sports and Fitness Center\, Charlotte Amalie\, Virgi
+ n Islands
+CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
+ 27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/St_Thomas
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -131,7 +148,7 @@ LOCATION:Hooper Eblen Center\, Cookeville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -147,7 +164,7 @@ LOCATION:Hooper Eblen Center\, Cookeville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -163,7 +180,7 @@ LOCATION:Hooper Eblen Center\, Cookeville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -179,7 +196,7 @@ LOCATION:Paul Porter Arena\, Boiling Springs\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -195,7 +212,7 @@ LOCATION:Hooper Eblen Center\, Cookeville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -211,7 +228,7 @@ LOCATION:Brooks Gymnasium\, Johnson City\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -222,13 +239,14 @@ DTEND:20270106T020000Z
 SUMMARY:Tennessee Tech Golden Eagles @ Wofford Terriers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nTennessee Tech Golden Eagles @
   Wofford Terriers\nJerry Richardson Indoor Stadium\, Spartanburg\, SC\nBro
- adcast: Broadcast not announced
+ adcast: ESPN+ (streaming)
 LOCATION:Jerry Richardson Indoor Stadium\, Spartanburg\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401914151@open-sports-cal
@@ -236,14 +254,15 @@ DTSTART:20270109T190000Z
 DTEND:20270109T220000Z
 SUMMARY:Chattanooga Mocs @ Tennessee Tech Golden Eagles
 DESCRIPTION:NCAA Women's Basketball 2026-27\nChattanooga Mocs @ Tennessee T
- ech Golden Eagles\nHooper Eblen Center\, Cookeville\, TN\nBroadcast: Broad
- cast not announced
+ ech Golden Eagles\nHooper Eblen Center\, Cookeville\, TN\nBroadcast: ESPN+
+  (streaming)
 LOCATION:Hooper Eblen Center\, Cookeville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401914155@open-sports-cal
@@ -251,14 +270,14 @@ DTSTART:20270113T000000Z
 DTEND:20270113T030000Z
 SUMMARY:Tennessee Tech Golden Eagles @ Mercer Bears
 DESCRIPTION:NCAA Women's Basketball 2026-27\nTennessee Tech Golden Eagles @
-  Mercer Bears\nHawkins Arena\, Macon\, GA\nBroadcast: Broadcast not announ
- ced
+  Mercer Bears\nHawkins Arena\, Macon\, GA\nBroadcast: ESPN+ (streaming)
 LOCATION:Hawkins Arena\, Macon\, GA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401914157@open-sports-cal
@@ -267,13 +286,14 @@ DTEND:20270117T010000Z
 SUMMARY:East Tennessee State Buccaneers @ Tennessee Tech Golden Eagles
 DESCRIPTION:NCAA Women's Basketball 2026-27\nEast Tennessee State Buccaneer
  s @ Tennessee Tech Golden Eagles\nHooper Eblen Center\, Cookeville\, TN\nB
- roadcast: Broadcast not announced
+ roadcast: ESPN+ (streaming)
 LOCATION:Hooper Eblen Center\, Cookeville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401914162@open-sports-cal
@@ -281,14 +301,15 @@ DTSTART:20270120T003000Z
 DTEND:20270120T033000Z
 SUMMARY:Furman Paladins @ Tennessee Tech Golden Eagles
 DESCRIPTION:NCAA Women's Basketball 2026-27\nFurman Paladins @ Tennessee Te
- ch Golden Eagles\nHooper Eblen Center\, Cookeville\, TN\nBroadcast: Broadc
- ast not announced
+ ch Golden Eagles\nHooper Eblen Center\, Cookeville\, TN\nBroadcast: ESPN+ 
+ (streaming)
 LOCATION:Hooper Eblen Center\, Cookeville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401914167@open-sports-cal
@@ -296,14 +317,15 @@ DTSTART:20270123T190000Z
 DTEND:20270123T220000Z
 SUMMARY:Tennessee Tech Golden Eagles @ UNC Greensboro Spartans
 DESCRIPTION:NCAA Women's Basketball 2026-27\nTennessee Tech Golden Eagles @
-  UNC Greensboro Spartans\nBodford Arena\, Greensboro\, NC\nBroadcast: Broa
- dcast not announced
+  UNC Greensboro Spartans\nBodford Arena\, Greensboro\, NC\nBroadcast: ESPN
+ + (streaming)
 LOCATION:Bodford Arena\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401914176@open-sports-cal
@@ -311,14 +333,15 @@ DTSTART:20270130T190000Z
 DTEND:20270130T220000Z
 SUMMARY:Tennessee Tech Golden Eagles @ Western Carolina Catamounts
 DESCRIPTION:NCAA Women's Basketball 2026-27\nTennessee Tech Golden Eagles @
-  Western Carolina Catamounts\nRamsey Center\, Cullowhee\, NC\nBroadcast: B
- roadcast not announced
+  Western Carolina Catamounts\nRamsey Center\, Cullowhee\, NC\nBroadcast: E
+ SPN+ (streaming)
 LOCATION:Ramsey Center\, Cullowhee\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401914180@open-sports-cal
@@ -332,7 +355,7 @@ LOCATION:Hooper Eblen Center\, Cookeville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -347,7 +370,7 @@ LOCATION:McKenzie Arena\, Chattanooga\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -362,7 +385,7 @@ LOCATION:Hooper Eblen Center\, Cookeville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -377,7 +400,7 @@ LOCATION:Timmons Arena\, Greenville\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -392,7 +415,7 @@ LOCATION:Hooper Eblen Center\, Cookeville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -407,7 +430,7 @@ LOCATION:Hooper Eblen Center\, Cookeville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -422,7 +445,7 @@ LOCATION:Pete Hanna Center\, Homewood\, AL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -437,7 +460,7 @@ LOCATION:Hooper Eblen Center\, Cookeville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

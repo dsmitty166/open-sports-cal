@@ -16,7 +16,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMercyhurst Lakers @ Marquette Go
 LOCATION:Fiserv Forum\, Milwaukee\, WI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDetroit Mercy Titans @ Marquette
 LOCATION:Fiserv Forum\, Milwaukee\, WI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -45,7 +45,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMarquette Golden Eagles @ Michig
 LOCATION:Crisler Center\, Ann Arbor\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FS1
 END:VEVENT
@@ -53,14 +53,14 @@ BEGIN:VEVENT
 UID:ncaa-men-401909525@open-sports-cal
 DTSTART:20261115T193000Z
 DTEND:20261115T223000Z
-SUMMARY:Missouri Tigers @ Marquette Golden Eagles
-DESCRIPTION:NCAA Men's Basketball 2026-27\nMissouri Tigers @ Marquette Gold
- en Eagles\nUnited Center\, Chicago\, IL\nNeutral site\nBroadcast: Peacock 
+SUMMARY:Marquette Golden Eagles @ Missouri Tigers
+DESCRIPTION:NCAA Men's Basketball 2026-27\nMarquette Golden Eagles @ Missou
+ ri Tigers\nUnited Center\, Chicago\, IL\nNeutral site\nBroadcast: Peacock 
  (streaming)
 LOCATION:United Center\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:Peacock (streaming)
 END:VEVENT
@@ -75,7 +75,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthern Illinois Huskies @ Marq
 LOCATION:Fiserv Forum\, Milwaukee\, WI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -90,7 +90,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nChicago State Cougars @ Marquett
 LOCATION:Fiserv Forum\, Milwaukee\, WI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -101,13 +101,13 @@ DTEND:20261125T200000Z
 SUMMARY:Virginia Cavaliers @ Marquette Golden Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nVirginia Cavaliers @ Marquette G
  olden Eagles\nImperial Arena\, Nassau\, Bahamas\nNeutral site\nBroadcast: 
- ESPN
+ ESPN2
 LOCATION:Imperial Arena\, Nassau\, Bahamas
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Nassau
-X-BROADCAST:ESPN
+X-BROADCAST:ESPN2
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920810@open-sports-cal
@@ -120,7 +120,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMarquette Golden Eagles @ Texas
 LOCATION:Imperial Arena\, Nassau\, Bahamas
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Nassau
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -134,7 +134,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWagner Seahawks @ Marquette Gold
 LOCATION:Fiserv Forum\, Milwaukee\, WI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -144,13 +144,13 @@ DTSTART:20261205T190000Z
 DTEND:20261205T220000Z
 SUMMARY:Wisconsin Badgers @ Marquette Golden Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWisconsin Badgers @ Marquette Go
- lden Eagles\nFiserv Forum\, Milwaukee\, WI\nBroadcast: Peacock (streaming)
+ lden Eagles\nFiserv Forum\, Milwaukee\, WI\nBroadcast: NBCSN
 LOCATION:Fiserv Forum\, Milwaukee\, WI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
-X-BROADCAST:Peacock (streaming)
+X-BROADCAST:NBCSN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401909530@open-sports-cal
@@ -163,7 +163,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Hampshire Wildcats @ Marquet
 LOCATION:Fiserv Forum\, Milwaukee\, WI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -177,7 +177,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMississippi State Bulldogs @ Mar
 LOCATION:Fiserv Forum\, Milwaukee\, WI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:FS1
 END:VEVENT
@@ -187,13 +187,13 @@ DTSTART:20261219T233000Z
 DTEND:20261220T023000Z
 SUMMARY:Xavier Musketeers @ Marquette Golden Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nXavier Musketeers @ Marquette Go
- lden Eagles\nFiserv Forum\, Milwaukee\, WI\nBroadcast: Peacock (streaming)
+ lden Eagles\nFiserv Forum\, Milwaukee\, WI\nBroadcast: NBCSN
 LOCATION:Fiserv Forum\, Milwaukee\, WI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
-X-BROADCAST:Peacock (streaming)
+X-BROADCAST:NBCSN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920576@open-sports-cal
@@ -205,7 +205,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMarquette Golden Eagles @ Butler
 LOCATION:Hinkle Fieldhouse\, Indianapolis\, IN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FS1
 END:VEVENT
@@ -215,14 +215,13 @@ DTSTART:20261231T220000Z
 DTEND:20270101T010000Z
 SUMMARY:Marquette Golden Eagles @ Creighton Bluejays
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMarquette Golden Eagles @ Creigh
- ton Bluejays\nCHI Health Center Omaha\, Omaha\, NE\nBroadcast: Peacock (st
- reaming)
+ ton Bluejays\nCHI Health Center Omaha\, Omaha\, NE\nBroadcast: NBCSN
 LOCATION:CHI Health Center Omaha\, Omaha\, NE
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
-X-BROADCAST:Peacock (streaming)
+X-BROADCAST:NBCSN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920589@open-sports-cal
@@ -230,13 +229,13 @@ DTSTART:20270106T010000Z
 DTEND:20270106T040000Z
 SUMMARY:Providence Friars @ Marquette Golden Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nProvidence Friars @ Marquette Go
- lden Eagles\nFiserv Forum\, Milwaukee\, WI\nBroadcast: Peacock (streaming)
+ lden Eagles\nFiserv Forum\, Milwaukee\, WI\nBroadcast: NBCSN
 LOCATION:Fiserv Forum\, Milwaukee\, WI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
-X-BROADCAST:Peacock (streaming)
+X-BROADCAST:NBCSN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920597@open-sports-cal
@@ -249,7 +248,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMarquette Golden Eagles @ Villan
 LOCATION:Finneran Pavilion\, Villanova\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:Peacock (streaming)
 END:VEVENT
@@ -263,7 +262,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMarquette Golden Eagles @ UConn
 LOCATION:M&T Bank Center at Gampel Pavilion\, Storrs\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:TNT
 END:VEVENT
@@ -277,7 +276,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDePaul Blue Demons @ Marquette G
 LOCATION:Fiserv Forum\, Milwaukee\, WI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:TNT
 END:VEVENT
@@ -291,7 +290,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCreighton Bluejays @ Marquette G
 LOCATION:Fiserv Forum\, Milwaukee\, WI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:FS1
 END:VEVENT
@@ -305,7 +304,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMarquette Golden Eagles @ Xavier
 LOCATION:Cintas Center\, Cincinnati\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:TNT
 END:VEVENT
@@ -319,7 +318,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMarquette Golden Eagles @ Seton
 LOCATION:Prudential Center\, Newark\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FS1
 END:VEVENT
@@ -333,7 +332,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nButler Bulldogs @ Marquette Gold
 LOCATION:Fiserv Forum\, Milwaukee\, WI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:TNT
 END:VEVENT
@@ -347,7 +346,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSt. John's Red Storm @ Marquette
 LOCATION:Fiserv Forum\, Milwaukee\, WI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:TNT
 END:VEVENT
@@ -361,7 +360,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nGeorgetown Hoyas @ Marquette Gol
 LOCATION:Fiserv Forum\, Milwaukee\, WI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:TNT
 END:VEVENT
@@ -376,7 +375,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMarquette Golden Eagles @ Provid
 LOCATION:Amica Mutual Pavilion\, Providence\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:Peacock (streaming)
 END:VEVENT
@@ -391,7 +390,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMarquette Golden Eagles @ St. Jo
 LOCATION:Madison Square Garden\, New York\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:Peacock (streaming)
 END:VEVENT
@@ -405,7 +404,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUConn Huskies @ Marquette Golden
 LOCATION:Fiserv Forum\, Milwaukee\, WI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:Fox
 END:VEVENT
@@ -419,7 +418,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSeton Hall Pirates @ Marquette G
 LOCATION:Fiserv Forum\, Milwaukee\, WI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:TNT
 END:VEVENT
@@ -433,7 +432,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nVillanova Wildcats @ Marquette G
 LOCATION:Fiserv Forum\, Milwaukee\, WI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:FS1
 END:VEVENT
@@ -447,7 +446,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMarquette Golden Eagles @ George
 LOCATION:Capital One Arena\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FS1
 END:VEVENT
@@ -462,7 +461,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMarquette Golden Eagles @ DePaul
 LOCATION:Wintrust Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:Peacock (streaming)
 END:VEVENT

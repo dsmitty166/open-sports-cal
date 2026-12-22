@@ -17,7 +17,7 @@ DESCRIPTION:NCAA FBS Football 2026\nWest Georgia Wolves @ Kennesaw State Ow
 LOCATION:Walens Family Field at Fifth Third Stadium\, Kennesaw\, GA
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ DESCRIPTION:NCAA FBS Football 2026\nGeorgia State Panthers @ Kennesaw State
 LOCATION:Walens Family Field at Fifth Third Stadium\, Kennesaw\, GA
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -46,7 +46,7 @@ DESCRIPTION:NCAA FBS Football 2026\nKennesaw State Owls @ Tennessee Volunte
 LOCATION:Neyland Stadium\, Knoxville\, TN
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -61,7 +61,7 @@ DESCRIPTION:NCAA FBS Football 2026\nKennesaw State Owls @ Arkansas State Re
 LOCATION:Centennial Bank Stadium\, Jonesboro\, AR
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -76,7 +76,7 @@ DESCRIPTION:NCAA FBS Football 2026\nJacksonville State Gamecocks @ Kennesaw
 LOCATION:Walens Family Field at Fifth Third Stadium\, Kennesaw\, GA
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:CBSSN
 END:VEVENT
@@ -90,7 +90,7 @@ DESCRIPTION:NCAA FBS Football 2026\nKennesaw State Owls @ Missouri State Be
 LOCATION:Robert W. Plaster Stadium\, Springfield\, MO
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:CBSSN
 END:VEVENT
@@ -105,7 +105,7 @@ DESCRIPTION:NCAA FBS Football 2026\nLiberty Flames @ Kennesaw State Owls\nW
 LOCATION:Walens Family Field at Fifth Third Stadium\, Kennesaw\, GA
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:CBSSN
 END:VEVENT
@@ -120,7 +120,7 @@ DESCRIPTION:NCAA FBS Football 2026\nKennesaw State Owls @ Middle Tennessee
 LOCATION:Johnny "Red" Floyd Stadium\, Murfreesboro\, TN
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:CBSSN
 END:VEVENT
@@ -135,7 +135,7 @@ DESCRIPTION:NCAA FBS Football 2026\nDelaware Blue Hens @ Kennesaw State Owl
 LOCATION:Walens Family Field at Fifth Third Stadium\, Kennesaw\, GA
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -150,7 +150,7 @@ DESCRIPTION:NCAA FBS Football 2026\nKennesaw State Owls @ Sam Houston Beark
 LOCATION:Elliott T. Bowers Stadium\, Huntsville\, TX
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -161,12 +161,13 @@ DTEND:20261121T230000Z
 SUMMARY:Florida International Panthers @ Kennesaw State Owls
 DESCRIPTION:NCAA FBS Football 2026\nFlorida International Panthers @ Kennes
  aw State Owls\nWalens Family Field at Fifth Third Stadium\, Kennesaw\, GA\
- nBroadcast: Broadcast not announced
+ nBroadcast: ESPN+ (streaming)
 LOCATION:Walens Family Field at Fifth Third Stadium\, Kennesaw\, GA
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-fbs-401870804@open-sports-cal
@@ -175,11 +176,12 @@ DTEND:20261128T210000Z
 SUMMARY:Kennesaw State Owls @ Western Kentucky Hilltoppers
 DESCRIPTION:NCAA FBS Football 2026\nKennesaw State Owls @ Western Kentucky 
  Hilltoppers\nHouchens Industries-L.T. Smith Stadium\, Bowling Green\, KY\n
- Broadcast: Broadcast not announced
+ Broadcast: ESPN+ (streaming)
 LOCATION:Houchens Industries-L.T. Smith Stadium\, Bowling Green\, KY
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 END:VCALENDAR

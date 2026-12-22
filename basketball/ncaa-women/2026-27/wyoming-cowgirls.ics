@@ -17,7 +17,7 @@ LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:MW+ (streaming)
 END:VEVENT
@@ -33,7 +33,7 @@ LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:MW+ (streaming)
 END:VEVENT
@@ -48,7 +48,7 @@ LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:MW+ (streaming)
 END:VEVENT
@@ -63,7 +63,7 @@ LOCATION:Moby Arena\, Fort Collins\, CO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:YouTube (streaming)
 END:VEVENT
@@ -74,13 +74,15 @@ DTEND:20261119T040000Z
 SUMMARY:Wyoming Cowgirls @ South Dakota State Jackrabbits
 DESCRIPTION:NCAA Women's Basketball 2026-27\nWyoming Cowgirls @ South Dakot
  a State Jackrabbits\nFirst Bank & Trust Arena\, Brookings\, SD\nBroadcast:
-  Broadcast not announced
+  Summit League Network (streaming) / Midco Sports Plus (streaming)
 LOCATION:First Bank & Trust Arena\, Brookings\, SD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913861@open-sports-cal
@@ -88,42 +90,43 @@ DTSTART:20261122T210000Z
 DTEND:20261123T000000Z
 SUMMARY:Harvard Crimson @ Wyoming Cowgirls
 DESCRIPTION:NCAA Women's Basketball 2026-27\nHarvard Crimson @ Wyoming Cowg
- irls\nArena-Auditorium\, Laramie\, WY\nBroadcast: Broadcast not announced
+ irls\nArena-Auditorium\, Laramie\, WY\nBroadcast: MW+ (streaming)
 LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401920500@open-sports-cal
 DTSTART:20261128T003000Z
 DTEND:20261128T033000Z
-SUMMARY:Utah State Aggies @ Wyoming Cowgirls
-DESCRIPTION:NCAA Women's Basketball 2026-27\nUtah State Aggies @ Wyoming Co
- wgirls\nBren Events Center\, Irvine\, CA\nNeutral site\nBroadcast: Broadca
+SUMMARY:Wyoming Cowgirls @ Utah State Aggies
+DESCRIPTION:NCAA Women's Basketball 2026-27\nWyoming Cowgirls @ Utah State 
+ Aggies\nBren Events Center\, Irvine\, CA\nNeutral site\nBroadcast: Broadca
  st not announced
 LOCATION:Bren Events Center\, Irvine\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401920501@open-sports-cal
 DTSTART:20261128T220000Z
 DTEND:20261129T010000Z
-SUMMARY:Jacksonville State Gamecocks @ Wyoming Cowgirls
-DESCRIPTION:NCAA Women's Basketball 2026-27\nJacksonville State Gamecocks @
-  Wyoming Cowgirls\nBren Events Center\, Irvine\, CA\nNeutral site\nBroadca
+SUMMARY:Wyoming Cowgirls @ Jacksonville State Gamecocks
+DESCRIPTION:NCAA Women's Basketball 2026-27\nWyoming Cowgirls @ Jacksonvill
+ e State Gamecocks\nBren Events Center\, Irvine\, CA\nNeutral site\nBroadca
  st: Broadcast not announced
 LOCATION:Bren Events Center\, Irvine\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -132,14 +135,15 @@ DTSTART:20261202T180000Z
 DTEND:20261202T210000Z
 SUMMARY:Regis University REGIS UNIVERSITY @ Wyoming Cowgirls
 DESCRIPTION:NCAA Women's Basketball 2026-27\nRegis University REGIS UNIVERS
- ITY @ Wyoming Cowgirls\nArena-Auditorium\, Laramie\, WY\nBroadcast: Broadc
- ast not announced
+ ITY @ Wyoming Cowgirls\nArena-Auditorium\, Laramie\, WY\nBroadcast: MW+ (s
+ treaming)
 LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401920503@open-sports-cal
@@ -152,7 +156,7 @@ LOCATION:CU Events Center\, Boulder\, CO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -162,13 +166,14 @@ DTSTART:20261212T200000Z
 DTEND:20261212T230000Z
 SUMMARY:Idaho Vandals @ Wyoming Cowgirls
 DESCRIPTION:NCAA Women's Basketball 2026-27\nIdaho Vandals @ Wyoming Cowgir
- ls\nArena-Auditorium\, Laramie\, WY\nBroadcast: Broadcast not announced
+ ls\nArena-Auditorium\, Laramie\, WY\nBroadcast: MW+ (streaming)
 LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401917762@open-sports-cal
@@ -181,7 +186,7 @@ LOCATION:Chiles Center\, Portland\, OR
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -196,7 +201,7 @@ LOCATION:Hamilton Gymnasium\, Denver\, CO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -206,14 +211,14 @@ DTSTART:20261231T013000Z
 DTEND:20261231T043000Z
 SUMMARY:Wyoming Cowgirls @ Air Force Falcons
 DESCRIPTION:NCAA Women's Basketball 2026-27\nWyoming Cowgirls @ Air Force F
- alcons\nClune Arena\, Colorado Springs\, CO\nBroadcast: Broadcast not anno
- unced
+ alcons\nClune Arena\, Colorado Springs\, CO\nBroadcast: MW+ (streaming)
 LOCATION:Clune Arena\, Colorado Springs\, CO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401928450@open-sports-cal
@@ -227,7 +232,7 @@ LOCATION:Lawlor Events Center\, Reno\, NV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -242,7 +247,7 @@ LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -251,13 +256,14 @@ DTSTART:20270109T210000Z
 DTEND:20270110T000000Z
 SUMMARY:UNLV Lady Rebels @ Wyoming Cowgirls
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUNLV Lady Rebels @ Wyoming Cow
- girls\nArena-Auditorium\, Laramie\, WY\nBroadcast: Broadcast not announced
+ girls\nArena-Auditorium\, Laramie\, WY\nBroadcast: ESPN Unlmtd (streaming)
 LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:ESPN Unlmtd (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401920477@open-sports-cal
@@ -271,7 +277,7 @@ LOCATION:University Credit Union Center\, Davis\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -286,7 +292,7 @@ LOCATION:Global Credit Union Arena\, Phoenix\, AZ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Phoenix
 END:VEVENT
 BEGIN:VEVENT
@@ -300,7 +306,7 @@ LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -314,7 +320,7 @@ LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -329,7 +335,7 @@ LOCATION:Provident Credit Union Event Center\, San Jose\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -343,7 +349,7 @@ LOCATION:The Pavilion\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -357,7 +363,7 @@ LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -371,7 +377,7 @@ LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -385,7 +391,7 @@ LOCATION:Don Haskins Center\, El Paso\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -399,7 +405,7 @@ LOCATION:The Pit\, Albuquerque\, NM
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -414,7 +420,7 @@ LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -429,7 +435,7 @@ LOCATION:Stan Sheriff Center\, Honolulu\, HI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:Pacific/Honolulu
 END:VEVENT
 BEGIN:VEVENT
@@ -444,7 +450,7 @@ LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -459,7 +465,7 @@ LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 END:VCALENDAR

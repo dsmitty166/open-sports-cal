@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMiami (OH) RedHawks @ James Madi
 LOCATION:Atlantic Union Bank Center\, Harrisonburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nJames Madison Dukes @ Kentucky W
 LOCATION:Rupp Arena\, Lexington\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -45,7 +45,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nJames Madison Dukes @ Delaware B
 LOCATION:Bob Carpenter Center\, Newark\, DE
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -60,7 +60,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMercyhurst Lakers @ James Madiso
 LOCATION:Atlantic Union Bank Center\, Harrisonburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -70,12 +70,13 @@ DTSTART:20261119T000000Z
 DTEND:20261119T030000Z
 SUMMARY:James Madison Dukes @ Towson Tigers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nJames Madison Dukes @ Towson Tig
- ers\nSECU Arena\, Towson\, MD\nBroadcast: Broadcast not announced
+ ers\nSECU Arena\, Towson\, MD\nBroadcast: FloSports (streaming)
 LOCATION:SECU Arena\, Towson\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401929452@open-sports-cal
@@ -88,7 +89,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nVirginia Lynchburg Dragons @ Jam
 LOCATION:Atlantic Union Bank Center\, Harrisonburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -103,7 +104,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCharleston Southern Buccaneers @
 LOCATION:Atlantic Union Bank Center\, Harrisonburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -118,7 +119,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWilliam & Mary Tribe @ James Mad
 LOCATION:Atlantic Union Bank Center\, Harrisonburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -128,12 +129,13 @@ DTSTART:20261204T000000Z
 DTEND:20261204T030000Z
 SUMMARY:James Madison Dukes @ Elon Phoenix
 DESCRIPTION:NCAA Men's Basketball 2026-27\nJames Madison Dukes @ Elon Phoen
- ix\nSchar Center\, Elon\, NC\nBroadcast: Broadcast not announced
+ ix\nSchar Center\, Elon\, NC\nBroadcast: FloSports (streaming)
 LOCATION:Schar Center\, Elon\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922050@open-sports-cal
@@ -146,7 +148,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLongwood Lancers @ James Madison
 LOCATION:Atlantic Union Bank Center\, Harrisonburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -156,13 +158,14 @@ DTSTART:20261210T000000Z
 DTEND:20261210T030000Z
 SUMMARY:James Madison Dukes @ North Carolina A&T Aggies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nJames Madison Dukes @ North Caro
- lina A&T Aggies\nCorbett Sports Center\, Greensboro\, NC\nBroadcast: Broad
- cast not announced
-LOCATION:Corbett Sports Center\, Greensboro\, NC
+ lina A&T Aggies\nEllis Corbett Sports Center\, Greensboro\, NC\nBroadcast:
+  FloSports (streaming)
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911946@open-sports-cal
@@ -175,7 +178,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nGeorgia State Panthers @ James M
 LOCATION:Atlantic Union Bank Center\, Harrisonburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -190,7 +193,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nJames Madison Dukes @ Southern M
 LOCATION:Reed Green Coliseum\, Hattiesburg\, MS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -205,7 +208,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCoppin State Eagles @ James Madi
 LOCATION:Atlantic Union Bank Center\, Harrisonburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -220,7 +223,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNotre Dame (MD) Gators @ James M
 LOCATION:Atlantic Union Bank Center\, Harrisonburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -235,7 +238,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nArkansas State Red Wolves @ Jame
 LOCATION:Atlantic Union Bank Center\, Harrisonburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -245,13 +248,14 @@ DTSTART:20270102T190000Z
 DTEND:20270102T220000Z
 SUMMARY:Troy Trojans @ James Madison Dukes
 DESCRIPTION:NCAA Men's Basketball 2026-27\nTroy Trojans @ James Madison Duk
- es\nAtlantic Union Bank Center\, Harrisonburg\, VA\nBroadcast: Broadcast n
- ot announced
+ es\nAtlantic Union Bank Center\, Harrisonburg\, VA\nBroadcast: ESPN+ (stre
+ aming)
 LOCATION:Atlantic Union Bank Center\, Harrisonburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911975@open-sports-cal
@@ -259,13 +263,14 @@ DTSTART:20270108T003000Z
 DTEND:20270108T033000Z
 SUMMARY:James Madison Dukes @ Louisiana Tech Bulldogs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nJames Madison Dukes @ Louisiana 
- Tech Bulldogs\nThomas Assembly Center\, Ruston\, LA\nBroadcast: Broadcast 
- not announced
+ Tech Bulldogs\nThomas Assembly Center\, Ruston\, LA\nBroadcast: ESPN+ (str
+ eaming)
 LOCATION:Thomas Assembly Center\, Ruston\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911982@open-sports-cal
@@ -273,13 +278,13 @@ DTSTART:20270109T210000Z
 DTEND:20270110T000000Z
 SUMMARY:James Madison Dukes @ Louisiana Ragin' Cajuns
 DESCRIPTION:NCAA Men's Basketball 2026-27\nJames Madison Dukes @ Louisiana 
- Ragin' Cajuns\nCajundome\, Lafayette\, LA\nBroadcast: Broadcast not announ
- ced
+ Ragin' Cajuns\nCajundome\, Lafayette\, LA\nBroadcast: ESPN+ (streaming)
 LOCATION:Cajundome\, Lafayette\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911986@open-sports-cal
@@ -288,12 +293,13 @@ DTEND:20270114T030000Z
 SUMMARY:James Madison Dukes @ Georgia Southern Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nJames Madison Dukes @ Georgia So
  uthern Eagles\nJack and Ruth Ann Hill Convocation Center\, Statesboro\, GA
- \nBroadcast: Broadcast not announced
+ \nBroadcast: ESPN+ (streaming)
 LOCATION:Jack and Ruth Ann Hill Convocation Center\, Statesboro\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911994@open-sports-cal
@@ -301,13 +307,14 @@ DTSTART:20270116T190000Z
 DTEND:20270116T220000Z
 SUMMARY:Old Dominion Monarchs @ James Madison Dukes
 DESCRIPTION:NCAA Men's Basketball 2026-27\nOld Dominion Monarchs @ James Ma
- dison Dukes\nAtlantic Union Bank Center\, Harrisonburg\, VA\nBroadcast: Br
- oadcast not announced
+ dison Dukes\nAtlantic Union Bank Center\, Harrisonburg\, VA\nBroadcast: ES
+ PN+ (streaming)
 LOCATION:Atlantic Union Bank Center\, Harrisonburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401912001@open-sports-cal
@@ -316,12 +323,13 @@ DTEND:20270122T030000Z
 SUMMARY:Marshall Thundering Herd @ James Madison Dukes
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMarshall Thundering Herd @ James
   Madison Dukes\nAtlantic Union Bank Center\, Harrisonburg\, VA\nBroadcast:
-  Broadcast not announced
+  ESPN+ (streaming)
 LOCATION:Atlantic Union Bank Center\, Harrisonburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401912006@open-sports-cal
@@ -329,13 +337,14 @@ DTSTART:20270123T200000Z
 DTEND:20270123T230000Z
 SUMMARY:James Madison Dukes @ Georgia State Panthers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nJames Madison Dukes @ Georgia St
- ate Panthers\nGSU Convocation Center\, Atlanta\, GA\nBroadcast: Broadcast 
- not announced
+ ate Panthers\nGSU Convocation Center\, Atlanta\, GA\nBroadcast: ESPN+ (str
+ eaming)
 LOCATION:GSU Convocation Center\, Atlanta\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401912020@open-sports-cal
@@ -343,13 +352,14 @@ DTSTART:20270130T220000Z
 DTEND:20270131T010000Z
 SUMMARY:UL Monroe Warhawks @ James Madison Dukes
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUL Monroe Warhawks @ James Madis
- on Dukes\nAtlantic Union Bank Center\, Harrisonburg\, VA\nBroadcast: Broad
- cast not announced
+ on Dukes\nAtlantic Union Bank Center\, Harrisonburg\, VA\nBroadcast: ESPN+
+  (streaming)
 LOCATION:Atlantic Union Bank Center\, Harrisonburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401912024@open-sports-cal
@@ -362,7 +372,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nJames Madison Dukes @ Coastal Ca
 LOCATION:The HTC Center\, Conway\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -376,7 +386,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nApp State Mountaineers @ James M
 LOCATION:Atlantic Union Bank Center\, Harrisonburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -390,7 +400,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nJames Madison Dukes @ Marshall T
 LOCATION:Cam Henderson Center\, Huntington\, WV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -404,7 +414,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nJames Madison Dukes @ Old Domini
 LOCATION:Chartway Arena\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -418,7 +428,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCoastal Carolina Chanticleers @
 LOCATION:Atlantic Union Bank Center\, Harrisonburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -432,7 +442,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nGeorgia Southern Eagles @ James
 LOCATION:Atlantic Union Bank Center\, Harrisonburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -446,7 +456,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nJames Madison Dukes @ App State
 LOCATION:Holmes Convocation Center\, Boone\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

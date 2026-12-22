@@ -18,7 +18,7 @@ LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:Midco Sports Plus (streaming)
 END:VEVENT
@@ -34,7 +34,7 @@ LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
  g)
@@ -51,7 +51,7 @@ LOCATION:Bud Walton Arena\, Fayetteville\, AR
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -67,7 +67,7 @@ LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
  g)
@@ -84,7 +84,7 @@ LOCATION:Pan American Center\, Las Cruces\, NM
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -94,13 +94,14 @@ DTSTART:20261118T183000Z
 DTEND:20261118T213000Z
 SUMMARY:Kansas City Roos @ UTEP Miners
 DESCRIPTION:NCAA Women's Basketball 2026-27\nKansas City Roos @ UTEP Miners
- \nDon Haskins Center\, El Paso\, TX\nBroadcast: Broadcast not announced
+ \nDon Haskins Center\, El Paso\, TX\nBroadcast: MW+ (streaming)
 LOCATION:Don Haskins Center\, El Paso\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918820@open-sports-cal
@@ -109,13 +110,15 @@ DTEND:20261122T200000Z
 SUMMARY:Missouri State Lady Bears @ Kansas City Roos
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMissouri State Lady Bears @ Ka
  nsas City Roos\nT-Mobile Center\, Kansas City\, MO\nNeutral site\nBroadcas
- t: Broadcast not announced
+ t: Summit League Network (streaming) / Midco Sports Plus (streaming)
 LOCATION:T-Mobile Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401921437@open-sports-cal
@@ -123,29 +126,31 @@ DTSTART:20261125T010000Z
 DTEND:20261125T040000Z
 SUMMARY:Kansas City Roos @ Nebraska Cornhuskers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nKansas City Roos @ Nebraska Co
- rnhuskers\nPinnacle Bank Arena\, Lincoln\, NE\nBroadcast: Broadcast not an
- nounced
+ rnhuskers\nPinnacle Bank Arena\, Lincoln\, NE\nBroadcast: B1G+ (streaming)
 LOCATION:Pinnacle Bank Arena\, Lincoln\, NE
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918822@open-sports-cal
-DTSTART:20261129T200000Z
-DTEND:20261129T230000Z
+DTSTART:20261129T190000Z
+DTEND:20261129T220000Z
 SUMMARY:Park (MO) Pirates @ Kansas City Roos
 DESCRIPTION:NCAA Women's Basketball 2026-27\nPark (MO) Pirates @ Kansas Cit
- y Roos\nSwinney Center\, Kansas City\, MO\nBroadcast: Broadcast not announ
- ced
+ y Roos\nSwinney Center\, Kansas City\, MO\nBroadcast: Summit League Networ
+ k (streaming) / Midco Sports Plus (streaming)
 LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918533@open-sports-cal
@@ -159,7 +164,7 @@ LOCATION:F&M Bank Arena\, Clarksville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -174,7 +179,7 @@ LOCATION:Allen Fieldhouse\, Lawrence\, KS
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -184,14 +189,14 @@ DTSTART:20261210T013000Z
 DTEND:20261210T043000Z
 SUMMARY:Kansas City Roos @ Air Force Falcons
 DESCRIPTION:NCAA Women's Basketball 2026-27\nKansas City Roos @ Air Force F
- alcons\nClune Arena\, Colorado Springs\, CO\nBroadcast: Broadcast not anno
- unced
+ alcons\nClune Arena\, Colorado Springs\, CO\nBroadcast: MW+ (streaming)
 LOCATION:Clune Arena\, Colorado Springs\, CO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918824@open-sports-cal
@@ -200,14 +205,15 @@ DTEND:20261212T230000Z
 SUMMARY:Kansas City Roos @ Minnesota Golden Gophers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nKansas City Roos @ Minnesota G
  olden Gophers\nThe Barn by Blue Cross and Blue Shield of Minnesota\, Minne
- apolis\, MN\nBroadcast: Broadcast not announced
+ apolis\, MN\nBroadcast: B1G+ (streaming)
 LOCATION:The Barn by Blue Cross and Blue Shield of Minnesota\, Minneapolis\
  , MN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918825@open-sports-cal
@@ -215,14 +221,16 @@ DTSTART:20261218T010000Z
 DTEND:20261218T040000Z
 SUMMARY:Denver Pioneers @ Kansas City Roos
 DESCRIPTION:NCAA Women's Basketball 2026-27\nDenver Pioneers @ Kansas City 
- Roos\nSwinney Center\, Kansas City\, MO\nBroadcast: Broadcast not announce
- d
+ Roos\nSwinney Center\, Kansas City\, MO\nBroadcast: Summit League Network 
+ (streaming) / Midco Sports Plus (streaming)
 LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918826@open-sports-cal
@@ -230,14 +238,16 @@ DTSTART:20261222T200000Z
 DTEND:20261222T230000Z
 SUMMARY:Lindenwood Lions @ Kansas City Roos
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLindenwood Lions @ Kansas City
-  Roos\nSwinney Center\, Kansas City\, MO\nBroadcast: Broadcast not announc
- ed
+  Roos\nSwinney Center\, Kansas City\, MO\nBroadcast: Summit League Network
+  (streaming) / Midco Sports Plus (streaming)
 LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918827@open-sports-cal
@@ -245,14 +255,16 @@ DTSTART:20261230T233000Z
 DTEND:20261231T023000Z
 SUMMARY:Saint Mary (KS) Spires @ Kansas City Roos
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSaint Mary (KS) Spires @ Kansa
- s City Roos\nSwinney Center\, Kansas City\, MO\nBroadcast: Broadcast not a
- nnounced
+ s City Roos\nSwinney Center\, Kansas City\, MO\nBroadcast: Summit League N
+ etwork (streaming) / Midco Sports Plus (streaming)
 LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401905756@open-sports-cal
@@ -266,7 +278,7 @@ LOCATION:First Bank & Trust Arena\, Brookings\, SD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -281,7 +293,7 @@ LOCATION:Sanford Coyote Sports Center\, Vermillion\, SD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -296,7 +308,7 @@ LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -311,7 +323,7 @@ LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -325,7 +337,7 @@ LOCATION:Baxter Arena\, Omaha\, NE
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -340,7 +352,7 @@ LOCATION:Lee & Penny Anderson Arena\, Saint Paul\, MN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -355,7 +367,7 @@ LOCATION:Mabee Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -370,7 +382,7 @@ LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -385,7 +397,7 @@ LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -400,7 +412,7 @@ LOCATION:Betty Engelstad Sioux Center\, Grand Forks\, ND
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -415,7 +427,7 @@ LOCATION:Scheels Center\, Fargo\, ND
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -430,7 +442,7 @@ LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -445,7 +457,7 @@ LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -460,7 +472,7 @@ LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

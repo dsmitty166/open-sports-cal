@@ -18,7 +18,7 @@ LOCATION:Schollmaier Arena\, Fort Worth\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -34,7 +34,7 @@ LOCATION:Mabee Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -49,7 +49,7 @@ LOCATION:Mabee Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -64,7 +64,7 @@ LOCATION:Allen Fieldhouse\, Lawrence\, KS
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -80,7 +80,7 @@ LOCATION:Lloyd Noble Center\, Norman\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -90,14 +90,15 @@ DTSTART:20261118T010000Z
 DTEND:20261118T040000Z
 SUMMARY:Wichita State Shockers @ Oral Roberts Golden Eagles
 DESCRIPTION:NCAA Women's Basketball 2026-27\nWichita State Shockers @ Oral 
- Roberts Golden Eagles\nMabee Center\, Tulsa\, OK\nBroadcast: Broadcast not
-  announced
+ Roberts Golden Eagles\nMabee Center\, Tulsa\, OK\nBroadcast: Midco Sports 
+ Plus (streaming)
 LOCATION:Mabee Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Midco Sports Plus (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918774@open-sports-cal
@@ -105,14 +106,15 @@ DTSTART:20261121T010000Z
 DTEND:20261121T040000Z
 SUMMARY:LSU New Orleans Privateers @ Oral Roberts Golden Eagles
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLSU New Orleans Privateers @ O
- ral Roberts Golden Eagles\nMabee Center\, Tulsa\, OK\nBroadcast: Broadcast
-  not announced
+ ral Roberts Golden Eagles\nMabee Center\, Tulsa\, OK\nBroadcast: Midco Spo
+ rts Plus (streaming)
 LOCATION:Mabee Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Midco Sports Plus (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918775@open-sports-cal
@@ -121,27 +123,28 @@ DTEND:20261126T013000Z
 SUMMARY:Oral Roberts Golden Eagles @ Butler Bulldogs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nOral Roberts Golden Eagles @ B
  utler Bulldogs\nThomas & Mack Center\, Las Vegas\, NV\nNeutral site\nBroad
- cast: Broadcast not announced
+ cast: MW+ (streaming)
 LOCATION:Thomas & Mack Center\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401917726@open-sports-cal
 DTSTART:20261127T200000Z
 DTEND:20261127T230000Z
-SUMMARY:Loyola Marymount Lions @ Oral Roberts Golden Eagles
-DESCRIPTION:NCAA Women's Basketball 2026-27\nLoyola Marymount Lions @ Oral 
- Roberts Golden Eagles\nThe Pavilion\, Las Vegas\, NV\nNeutral site\nBroadc
+SUMMARY:Oral Roberts Golden Eagles @ Loyola Marymount Lions
+DESCRIPTION:NCAA Women's Basketball 2026-27\nOral Roberts Golden Eagles @ L
+ oyola Marymount Lions\nThe Pavilion\, Las Vegas\, NV\nNeutral site\nBroadc
  ast: Broadcast not announced
 LOCATION:The Pavilion\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -156,7 +159,7 @@ LOCATION:Gallagher-Iba Arena\, Stillwater\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -172,7 +175,7 @@ LOCATION:Reynolds Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -188,24 +191,25 @@ LOCATION:Jenny Craig Pavilion\, San Diego\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918777@open-sports-cal
-DTSTART:20261213T170000Z
-DTEND:20261213T200000Z
-SUMMARY:Oral Roberts Golden Eagles @ Troy Trojans
-DESCRIPTION:NCAA Women's Basketball 2026-27\nOral Roberts Golden Eagles @ T
- roy Trojans\nJenny Craig Pavilion\, San Diego\, CA\nNeutral site\nBroadcas
- t: Broadcast not announced
+DTSTART:20261213T190000Z
+DTEND:20261213T220000Z
+SUMMARY:Troy Trojans @ Oral Roberts Golden Eagles
+DESCRIPTION:NCAA Women's Basketball 2026-27\nTroy Trojans @ Oral Roberts Go
+ lden Eagles\nJenny Craig Pavilion\, San Diego\, CA\nNeutral site\nBroadcas
+ t: BallerTV (streaming)
 LOCATION:Jenny Craig Pavilion\, San Diego\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:BallerTV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918778@open-sports-cal
@@ -213,14 +217,15 @@ DTSTART:20261219T190000Z
 DTEND:20261219T220000Z
 SUMMARY:Oral Roberts Golden Eagles @ Texas Southern Tigers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nOral Roberts Golden Eagles @ T
- exas Southern Tigers\nH&PE Arena\, Houston\, TX\nBroadcast: Broadcast not 
- announced
+ exas Southern Tigers\nH&PE Arena\, Houston\, TX\nBroadcast: SWAC TV (strea
+ ming)
 LOCATION:H&PE Arena\, Houston\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:SWAC TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918779@open-sports-cal
@@ -228,14 +233,16 @@ DTSTART:20261231T010000Z
 DTEND:20261231T040000Z
 SUMMARY:Oklahoma Wesleyan Eagles @ Oral Roberts Golden Eagles
 DESCRIPTION:NCAA Women's Basketball 2026-27\nOklahoma Wesleyan Eagles @ Ora
- l Roberts Golden Eagles\nMabee Center\, Tulsa\, OK\nBroadcast: Broadcast n
- ot announced
+ l Roberts Golden Eagles\nMabee Center\, Tulsa\, OK\nBroadcast: Summit Leag
+ ue Network (streaming) / Midco Sports Plus (streaming)
 LOCATION:Mabee Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918780@open-sports-cal
@@ -243,14 +250,15 @@ DTSTART:20270102T200000Z
 DTEND:20270102T230000Z
 SUMMARY:Mid America Christian Evangels @ Oral Roberts Golden Eagles
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMid America Christian Evangels
-  @ Oral Roberts Golden Eagles\nMabee Center\, Tulsa\, OK\nBroadcast: Broad
- cast not announced
+  @ Oral Roberts Golden Eagles\nMabee Center\, Tulsa\, OK\nBroadcast: Summi
+ t League Network (streaming)
 LOCATION:Mabee Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401905755@open-sports-cal
@@ -264,7 +272,7 @@ LOCATION:Sanford Coyote Sports Center\, Vermillion\, SD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -279,7 +287,7 @@ LOCATION:First Bank & Trust Arena\, Brookings\, SD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -294,7 +302,7 @@ LOCATION:Mabee Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -309,7 +317,7 @@ LOCATION:Mabee Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -324,7 +332,7 @@ LOCATION:Lee & Penny Anderson Arena\, Saint Paul\, MN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -339,7 +347,7 @@ LOCATION:Baxter Arena\, Omaha\, NE
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -354,7 +362,7 @@ LOCATION:Mabee Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -369,7 +377,7 @@ LOCATION:Mabee Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -384,7 +392,7 @@ LOCATION:Mabee Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -399,7 +407,7 @@ LOCATION:Scheels Center\, Fargo\, ND
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -414,7 +422,7 @@ LOCATION:Betty Engelstad Sioux Center\, Grand Forks\, ND
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -429,7 +437,7 @@ LOCATION:Mabee Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -444,7 +452,7 @@ LOCATION:Mabee Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -459,7 +467,7 @@ LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

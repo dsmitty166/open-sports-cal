@@ -16,7 +16,7 @@ DESCRIPTION:NCAA FBS Football 2026\nBoston College Eagles @ Cincinnati Bear
 LOCATION:Nippert Stadium\, Cincinnati\, OH
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:Fox
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA FBS Football 2026\nRutgers Scarlet Knights @ Boston Colleg
 LOCATION:Alumni Stadium (Chestnut Hill\, MA)\, Chestnut Hill\, MA
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -46,7 +46,7 @@ DESCRIPTION:NCAA FBS Football 2026\nMaine Black Bears @ Boston College Eagl
 LOCATION:Alumni Stadium (Chestnut Hill\, MA)\, Chestnut Hill\, MA
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -61,7 +61,7 @@ DESCRIPTION:NCAA FBS Football 2026\nVirginia Tech Hokies @ Boston College E
 LOCATION:Alumni Stadium (Chestnut Hill\, MA)\, Chestnut Hill\, MA
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACC Network
 END:VEVENT
@@ -76,7 +76,7 @@ DESCRIPTION:NCAA FBS Football 2026\nBoston College Eagles @ SMU Mustangs\nG
 LOCATION:Gerald J. Ford Stadium\, Dallas\, TX
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:CW / ESPN Unlmtd (streaming)
 END:VEVENT
@@ -91,7 +91,7 @@ DESCRIPTION:NCAA FBS Football 2026\nPittsburgh Panthers @ Boston College Ea
 LOCATION:Alumni Stadium (Chestnut Hill\, MA)\, Chestnut Hill\, MA
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -105,7 +105,7 @@ DESCRIPTION:NCAA FBS Football 2026\nBoston College Eagles @ Georgia Tech Ye
 LOCATION:Bobby Dodd Stadium\, Atlanta\, GA
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACC Network
 END:VEVENT
@@ -119,7 +119,7 @@ DESCRIPTION:NCAA FBS Football 2026\nBoston College Eagles @ Duke Blue Devil
 LOCATION:Wallace Wade Stadium\, Durham\, NC
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:CW
 END:VEVENT
@@ -134,7 +134,7 @@ DESCRIPTION:NCAA FBS Football 2026\nFlorida State Seminoles @ Boston Colleg
 LOCATION:Alumni Stadium (Chestnut Hill\, MA)\, Chestnut Hill\, MA
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACC Network
 END:VEVENT
@@ -148,34 +148,37 @@ DESCRIPTION:NCAA FBS Football 2026\nBoston College Eagles @ Notre Dame Figh
 LOCATION:Notre Dame Stadium\, Notre Dame\, IN
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:NBC
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-fbs-401858309@open-sports-cal
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
+DTSTART:20261121T170000Z
+DTEND:20261121T200000Z
 SUMMARY:Syracuse Orange @ Boston College Eagles
 DESCRIPTION:NCAA FBS Football 2026\nSyracuse Orange @ Boston College Eagles
- \nAlumni Stadium (Chestnut Hill\, MA)\, Chestnut Hill\, MA\nStart time TBD
- \nBroadcast: Broadcast not announced
+ \nAlumni Stadium (Chestnut Hill\, MA)\, Chestnut Hill\, MA\nBroadcast: ACC
+  Network
 LOCATION:Alumni Stadium (Chestnut Hill\, MA)\, Chestnut Hill\, MA
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
+X-BROADCAST:ACC Network
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-fbs-401858311@open-sports-cal
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTART:20261128T170000Z
+DTEND:20261128T200000Z
 SUMMARY:Boston College Eagles @ Miami Hurricanes
 DESCRIPTION:NCAA FBS Football 2026\nBoston College Eagles @ Miami Hurricane
- s\nHard Rock Stadium\, Miami Gardens\, FL\nStart time TBD\nBroadcast: Broa
- dcast not announced
+ s\nHard Rock Stadium\, Miami Gardens\, FL\nBroadcast: ESPN
 LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN
 END:VEVENT
 END:VCALENDAR

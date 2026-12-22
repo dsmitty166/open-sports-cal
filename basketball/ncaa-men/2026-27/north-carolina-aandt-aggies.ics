@@ -12,12 +12,12 @@ DTSTART:20261104T000000Z
 DTEND:20261104T030000Z
 SUMMARY:Warren Wilson Owls @ North Carolina A&T Aggies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWarren Wilson Owls @ North Carol
- ina A&T Aggies\nCorbett Sports Center\, Greensboro\, NC\nBroadcast: FloSpo
- rts (streaming)
-LOCATION:Corbett Sports Center\, Greensboro\, NC
+ ina A&T Aggies\nEllis Corbett Sports Center\, Greensboro\, NC\nBroadcast: 
+ FloSports (streaming)
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FloSports (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Carolina A&T Aggies @ Ohio
 LOCATION:Convocation Center (OH)\, Athens\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -47,7 +47,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Carolina A&T Aggies @ East
 LOCATION:Williams Arena at Minges Coliseum\, Greenville\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -57,12 +57,12 @@ DTSTART:20261114T190000Z
 DTEND:20261114T220000Z
 SUMMARY:Cheyney (PA) Wolves @ North Carolina A&T Aggies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCheyney (PA) Wolves @ North Caro
- lina A&T Aggies\nCorbett Sports Center\, Greensboro\, NC\nBroadcast: FloSp
- orts (streaming)
-LOCATION:Corbett Sports Center\, Greensboro\, NC
+ lina A&T Aggies\nEllis Corbett Sports Center\, Greensboro\, NC\nBroadcast:
+  FloSports (streaming)
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FloSports (streaming)
 END:VEVENT
@@ -72,13 +72,14 @@ DTSTART:20261119T000000Z
 DTEND:20261119T030000Z
 SUMMARY:Morgan State Bears @ North Carolina A&T Aggies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMorgan State Bears @ North Carol
- ina A&T Aggies\nCorbett Sports Center\, Greensboro\, NC\nBroadcast: Broadc
- ast not announced
-LOCATION:Corbett Sports Center\, Greensboro\, NC
+ ina A&T Aggies\nEllis Corbett Sports Center\, Greensboro\, NC\nBroadcast: 
+ FloSports (streaming)
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921157@open-sports-cal
@@ -91,7 +92,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Carolina A&T Aggies @ Sout
 LOCATION:Smith-Hammond-Middleton Memorial Center\, Orangeburg\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -100,12 +101,12 @@ DTSTART:20261128T190000Z
 DTEND:20261128T220000Z
 SUMMARY:Delaware State Hornets @ North Carolina A&T Aggies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDelaware State Hornets @ North C
- arolina A&T Aggies\nCorbett Sports Center\, Greensboro\, NC\nBroadcast: Br
- oadcast not announced
-LOCATION:Corbett Sports Center\, Greensboro\, NC
+ arolina A&T Aggies\nEllis Corbett Sports Center\, Greensboro\, NC\nBroadca
+ st: Broadcast not announced
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -114,13 +115,14 @@ DTSTART:20261201T210000Z
 DTEND:20261202T000000Z
 SUMMARY:Washington Adventist Shock @ North Carolina A&T Aggies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWashington Adventist Shock @ Nor
- th Carolina A&T Aggies\nCorbett Sports Center\, Greensboro\, NC\nBroadcast
- : Broadcast not announced
-LOCATION:Corbett Sports Center\, Greensboro\, NC
+ th Carolina A&T Aggies\nEllis Corbett Sports Center\, Greensboro\, NC\nBro
+ adcast: FloSports (streaming)
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921160@open-sports-cal
@@ -128,13 +130,14 @@ DTSTART:20261205T190000Z
 DTEND:20261205T220000Z
 SUMMARY:North Carolina A&T Aggies @ Maryland Eastern Shore Hawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Carolina A&T Aggies @ Mary
- land Eastern Shore Hawks\nHytche Center\, Princess Anne\, MD\nBroadcast: B
- roadcast not announced
+ land Eastern Shore Hawks\nHytche Center\, Princess Anne\, MD\nBroadcast: M
+ EAC Network (streaming)
 LOCATION:Hytche Center\, Princess Anne\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:MEAC Network (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921161@open-sports-cal
@@ -142,13 +145,14 @@ DTSTART:20261210T000000Z
 DTEND:20261210T030000Z
 SUMMARY:James Madison Dukes @ North Carolina A&T Aggies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nJames Madison Dukes @ North Caro
- lina A&T Aggies\nCorbett Sports Center\, Greensboro\, NC\nBroadcast: Broad
- cast not announced
-LOCATION:Corbett Sports Center\, Greensboro\, NC
+ lina A&T Aggies\nEllis Corbett Sports Center\, Greensboro\, NC\nBroadcast:
+  FloSports (streaming)
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921162@open-sports-cal
@@ -160,7 +164,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Carolina A&T Aggies @ Furm
 LOCATION:Timmons Arena\, Greenville\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -170,13 +174,13 @@ DTSTART:20261218T010000Z
 DTEND:20261218T040000Z
 SUMMARY:North Carolina A&T Aggies @ Howard Bison
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Carolina A&T Aggies @ Howa
- rd Bison\nBurr Gymnasium\, Washington\, DC\nBroadcast: Broadcast not annou
- nced
+ rd Bison\nBurr Gymnasium\, Washington\, DC\nBroadcast: BET
 LOCATION:Burr Gymnasium\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:BET
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921164@open-sports-cal
@@ -188,7 +192,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Carolina A&T Aggies @ Char
 LOCATION:Halton Arena\, Charlotte\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -198,12 +202,13 @@ DTSTART:20261231T190000Z
 DTEND:20261231T220000Z
 SUMMARY:North Carolina A&T Aggies @ Elon Phoenix
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Carolina A&T Aggies @ Elon
-  Phoenix\nSchar Center\, Elon\, NC\nBroadcast: Broadcast not announced
+  Phoenix\nSchar Center\, Elon\, NC\nBroadcast: FloSports (streaming)
 LOCATION:Schar Center\, Elon\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905220@open-sports-cal
@@ -211,13 +216,14 @@ DTSTART:20270102T210000Z
 DTEND:20270103T000000Z
 SUMMARY:North Carolina A&T Aggies @ Charleston Cougars
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Carolina A&T Aggies @ Char
- leston Cougars\nTD Arena\, Charleston\, SC\nBroadcast: Broadcast not annou
- nced
+ leston Cougars\nTD Arena\, Charleston\, SC\nBroadcast: FloSports (streamin
+ g)
 LOCATION:TD Arena\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905226@open-sports-cal
@@ -225,12 +231,12 @@ DTSTART:20270108T000000Z
 DTEND:20270108T030000Z
 SUMMARY:UNC Wilmington Seahawks @ North Carolina A&T Aggies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUNC Wilmington Seahawks @ North 
- Carolina A&T Aggies\nCorbett Sports Center\, Greensboro\, NC\nBroadcast: B
- roadcast not announced
-LOCATION:Corbett Sports Center\, Greensboro\, NC
+ Carolina A&T Aggies\nEllis Corbett Sports Center\, Greensboro\, NC\nBroadc
+ ast: Broadcast not announced
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -244,7 +250,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Carolina A&T Aggies @ Camp
 LOCATION:John W. Pope Jr. Convocation Center\, Buies Creek\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -253,12 +259,12 @@ DTSTART:20270115T000000Z
 DTEND:20270115T030000Z
 SUMMARY:Stony Brook Seawolves @ North Carolina A&T Aggies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nStony Brook Seawolves @ North Ca
- rolina A&T Aggies\nCorbett Sports Center\, Greensboro\, NC\nBroadcast: Bro
- adcast not announced
-LOCATION:Corbett Sports Center\, Greensboro\, NC
+ rolina A&T Aggies\nEllis Corbett Sports Center\, Greensboro\, NC\nBroadcas
+ t: Broadcast not announced
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -267,12 +273,12 @@ DTSTART:20270116T190000Z
 DTEND:20270116T220000Z
 SUMMARY:Charleston Cougars @ North Carolina A&T Aggies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCharleston Cougars @ North Carol
- ina A&T Aggies\nCorbett Sports Center\, Greensboro\, NC\nBroadcast: Broadc
- ast not announced
-LOCATION:Corbett Sports Center\, Greensboro\, NC
+ ina A&T Aggies\nEllis Corbett Sports Center\, Greensboro\, NC\nBroadcast: 
+ Broadcast not announced
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -281,12 +287,12 @@ DTSTART:20270119T020000Z
 DTEND:20270119T050000Z
 SUMMARY:Hampton Pirates @ North Carolina A&T Aggies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nHampton Pirates @ North Carolina
-  A&T Aggies\nCorbett Sports Center\, Greensboro\, NC\nBroadcast: Broadcast
-  not announced
-LOCATION:Corbett Sports Center\, Greensboro\, NC
+  A&T Aggies\nEllis Corbett Sports Center\, Greensboro\, NC\nBroadcast: Bro
+ adcast not announced
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -299,7 +305,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Carolina A&T Aggies @ Tows
 LOCATION:SECU Arena\, Towson\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -313,7 +319,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Carolina A&T Aggies @ Drex
 LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -322,12 +328,12 @@ DTSTART:20270129T000000Z
 DTEND:20270129T030000Z
 SUMMARY:Monmouth Hawks @ North Carolina A&T Aggies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMonmouth Hawks @ North Carolina 
- A&T Aggies\nCorbett Sports Center\, Greensboro\, NC\nBroadcast: Broadcast 
- not announced
-LOCATION:Corbett Sports Center\, Greensboro\, NC
+ A&T Aggies\nEllis Corbett Sports Center\, Greensboro\, NC\nBroadcast: Broa
+ dcast not announced
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -341,7 +347,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Carolina A&T Aggies @ Hofs
 LOCATION:David S. Mack Sports and Exhibition Complex\, Hempstead\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -355,7 +361,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Carolina A&T Aggies @ Nort
 LOCATION:Cabot Center\, Boston\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -364,12 +370,12 @@ DTSTART:20270212T000000Z
 DTEND:20270212T030000Z
 SUMMARY:Elon Phoenix @ North Carolina A&T Aggies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nElon Phoenix @ North Carolina A&
- T Aggies\nCorbett Sports Center\, Greensboro\, NC\nBroadcast: Broadcast no
- t announced
-LOCATION:Corbett Sports Center\, Greensboro\, NC
+ T Aggies\nEllis Corbett Sports Center\, Greensboro\, NC\nBroadcast: Broadc
+ ast not announced
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -378,12 +384,12 @@ DTSTART:20270213T190000Z
 DTEND:20270213T220000Z
 SUMMARY:Drexel Dragons @ North Carolina A&T Aggies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDrexel Dragons @ North Carolina 
- A&T Aggies\nCorbett Sports Center\, Greensboro\, NC\nBroadcast: Broadcast 
- not announced
-LOCATION:Corbett Sports Center\, Greensboro\, NC
+ A&T Aggies\nEllis Corbett Sports Center\, Greensboro\, NC\nBroadcast: Broa
+ dcast not announced
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -397,7 +403,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Carolina A&T Aggies @ Hamp
 LOCATION:Convocation Center (VA)\, Hampton\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -406,12 +412,12 @@ DTSTART:20270220T190000Z
 DTEND:20270220T220000Z
 SUMMARY:William & Mary Tribe @ North Carolina A&T Aggies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWilliam & Mary Tribe @ North Car
- olina A&T Aggies\nCorbett Sports Center\, Greensboro\, NC\nBroadcast: Broa
- dcast not announced
-LOCATION:Corbett Sports Center\, Greensboro\, NC
+ olina A&T Aggies\nEllis Corbett Sports Center\, Greensboro\, NC\nBroadcast
+ : Broadcast not announced
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -425,7 +431,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Carolina A&T Aggies @ UNC
 LOCATION:Trask Coliseum\, Wilmington\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -434,12 +440,12 @@ DTSTART:20270227T190000Z
 DTEND:20270227T220000Z
 SUMMARY:Campbell Fighting Camels @ North Carolina A&T Aggies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCampbell Fighting Camels @ North
-  Carolina A&T Aggies\nCorbett Sports Center\, Greensboro\, NC\nBroadcast: 
- Broadcast not announced
-LOCATION:Corbett Sports Center\, Greensboro\, NC
+  Carolina A&T Aggies\nEllis Corbett Sports Center\, Greensboro\, NC\nBroad
+ cast: Broadcast not announced
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

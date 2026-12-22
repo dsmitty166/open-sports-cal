@@ -18,7 +18,7 @@ LOCATION:Adidas Arena\, Paris\, France
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:Europe/Paris
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -34,7 +34,7 @@ LOCATION:Lloyd Noble Center\, Norman\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -50,7 +50,7 @@ LOCATION:Lloyd Noble Center\, Norman\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -66,22 +66,7 @@ LOCATION:Lloyd Noble Center\, Norman\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
-X-TIMEZONE:America/Chicago
-X-BROADCAST:SECN+ (streaming)
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaa-women-401929063@open-sports-cal
-DTSTART:20261115T190000Z
-DTEND:20261115T220000Z
-SUMMARY:Southern Jaguars @ Oklahoma Sooners
-DESCRIPTION:NCAA Women's Basketball 2026-27\nSouthern Jaguars @ Oklahoma So
- oners\nLloyd Noble Center\, Norman\, OK\nBroadcast: SECN+ (streaming)
-LOCATION:Lloyd Noble Center\, Norman\, OK
-CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
- 27
-STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -96,7 +81,7 @@ LOCATION:Lloyd Noble Center\, Norman\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -112,7 +97,7 @@ LOCATION:Lloyd Noble Center\, Norman\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -128,7 +113,7 @@ LOCATION:The Reef\, Jacksonville\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -137,14 +122,15 @@ DTSTART:20261124T210000Z
 DTEND:20261125T000000Z
 SUMMARY:Oklahoma Sooners @ Montana State Bobcats
 DESCRIPTION:NCAA Women's Basketball 2026-27\nOklahoma Sooners @ Montana Sta
- te Bobcats\nThe Reef\, Jacksonville\, FL\nNeutral site\nBroadcast: Broadca
- st not announced
+ te Bobcats\nThe Reef\, Jacksonville\, FL\nNeutral site\nBroadcast: Spiideo
+  (streaming)
 LOCATION:The Reef\, Jacksonville\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:Spiideo (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401921392@open-sports-cal
@@ -157,24 +143,23 @@ LOCATION:JMA Wireless Dome\, Syracuse\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPNU
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927072@open-sports-cal
-DTSTART:20261205T070000Z
-DTEND:20261205T100000Z
-SUMMARY:Michigan Wolverines @ Oklahoma Sooners
-DESCRIPTION:NCAA Women's Basketball 2026-27\nMichigan Wolverines @ Oklahoma
-  Sooners\nBarclaycard Center\, Madrid\, Spain\nNeutral site\nBroadcast: Fo
- x
-LOCATION:Barclaycard Center\, Madrid\, Spain
+DTSTART:20261205T190000Z
+DTEND:20261205T220000Z
+SUMMARY:Oklahoma Sooners @ Michigan Wolverines
+DESCRIPTION:NCAA Women's Basketball 2026-27\nOklahoma Sooners @ Michigan Wo
+ lverines\nBarclays Center\, Brooklyn\, NY\nNeutral site\nBroadcast: Fox
+LOCATION:Barclays Center\, Brooklyn\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
-X-TIMEZONE:Europe/Madrid
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
 X-BROADCAST:Fox
 END:VEVENT
 BEGIN:VEVENT
@@ -188,7 +173,7 @@ LOCATION:Lloyd Noble Center\, Norman\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -204,9 +189,24 @@ LOCATION:Paycom Center\, Oklahoma City\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN2
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-women-401929063@open-sports-cal
+DTSTART:20261217T230000Z
+DTEND:20261218T020000Z
+SUMMARY:Southern Jaguars @ Oklahoma Sooners
+DESCRIPTION:NCAA Women's Basketball 2026-27\nSouthern Jaguars @ Oklahoma So
+ oners\nLloyd Noble Center\, Norman\, OK\nBroadcast: SECN+ (streaming)
+LOCATION:Lloyd Noble Center\, Norman\, OK
+CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
+ 27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Chicago
+X-BROADCAST:SECN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918653@open-sports-cal
@@ -219,7 +219,7 @@ LOCATION:Lloyd Noble Center\, Norman\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -235,7 +235,7 @@ LOCATION:The Sandy and John Black Pavilion at Ole Miss\, Oxford\, MS
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -250,7 +250,7 @@ LOCATION:Lloyd Noble Center\, Norman\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -260,14 +260,14 @@ DTSTART:20270108T000000Z
 DTEND:20270108T030000Z
 SUMMARY:Georgia Lady Bulldogs @ Oklahoma Sooners
 DESCRIPTION:NCAA Women's Basketball 2026-27\nGeorgia Lady Bulldogs @ Oklaho
- ma Sooners\nLloyd Noble Center\, Norman\, OK\nBroadcast: Broadcast not ann
- ounced
+ ma Sooners\nLloyd Noble Center\, Norman\, OK\nBroadcast: SECN+ (streaming)
 LOCATION:Lloyd Noble Center\, Norman\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:SECN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401912853@open-sports-cal
@@ -280,7 +280,7 @@ LOCATION:Food City Center\, Knoxville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN
 END:VEVENT
@@ -295,7 +295,7 @@ LOCATION:Colonial Life Arena\, Columbia\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN
 END:VEVENT
@@ -310,7 +310,7 @@ LOCATION:Prudential Center\, Newark\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:Fox
 END:VEVENT
@@ -320,14 +320,15 @@ DTSTART:20270122T003000Z
 DTEND:20270122T033000Z
 SUMMARY:Oklahoma Sooners @ Mississippi State Bulldogs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nOklahoma Sooners @ Mississippi
-  State Bulldogs\nHumphrey Coliseum\, Starkville\, MS\nBroadcast: Broadcast
-  not announced
+  State Bulldogs\nHumphrey Coliseum\, Starkville\, MS\nBroadcast: SECN+ (st
+ reaming)
 LOCATION:Humphrey Coliseum\, Starkville\, MS
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:SECN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401912879@open-sports-cal
@@ -341,7 +342,7 @@ LOCATION:Lloyd Noble Center\, Norman\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -355,7 +356,7 @@ LOCATION:Lloyd Noble Center\, Norman\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -370,7 +371,7 @@ LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -386,7 +387,7 @@ LOCATION:Lloyd Noble Center\, Norman\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -400,7 +401,7 @@ LOCATION:Lloyd Noble Center\, Norman\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -416,7 +417,7 @@ LOCATION:Bud Walton Arena\, Fayetteville\, AR
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -425,13 +426,12 @@ DTSTART:20270214T170000Z
 DTEND:20270214T200000Z
 SUMMARY:Oklahoma Sooners @ Florida Gators
 DESCRIPTION:NCAA Women's Basketball 2026-27\nOklahoma Sooners @ Florida Gat
- ors\nStephen C. O'Connell Center\, Gainesville\, FL\nBroadcast: SEC Networ
- k
-LOCATION:Stephen C. O'Connell Center\, Gainesville\, FL
+ ors\nTower Hill Arena\, Gainesville\, FL\nBroadcast: SEC Network
+LOCATION:Tower Hill Arena\, Gainesville\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -446,7 +446,7 @@ LOCATION:Lloyd Noble Center\, Norman\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -460,7 +460,7 @@ LOCATION:Lloyd Noble Center\, Norman\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -476,7 +476,7 @@ LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

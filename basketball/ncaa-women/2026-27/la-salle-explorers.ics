@@ -18,7 +18,7 @@ LOCATION:Jersey Mike’s Arena\, Piscataway\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:B1G+ (streaming)
 END:VEVENT
@@ -34,7 +34,7 @@ LOCATION:John Glaser Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
@@ -49,7 +49,7 @@ LOCATION:John Glaser Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -65,7 +65,7 @@ LOCATION:Cassell Coliseum\, Blacksburg\, VA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -80,14 +80,14 @@ LOCATION:John Glaser Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919467@open-sports-cal
-DTSTART:20261121T180000Z
-DTEND:20261121T210000Z
+DTSTART:20261121T190000Z
+DTEND:20261121T220000Z
 SUMMARY:La Salle Explorers @ American University Eagles
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLa Salle Explorers @ American 
  University Eagles\nBender Arena\, Washington\, DC\nBroadcast: ESPN+ (strea
@@ -96,7 +96,7 @@ LOCATION:Bender Arena\, Washington\, DC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -112,7 +112,7 @@ LOCATION:Finneran Pavilion\, Villanova\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -122,29 +122,47 @@ DTSTART:20261202T233000Z
 DTEND:20261203T023000Z
 SUMMARY:George Mason Patriots @ La Salle Explorers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nGeorge Mason Patriots @ La Sal
- le Explorers\nJohn Glaser Arena\, Philadelphia\, PA\nBroadcast: Broadcast 
- not announced
+ le Explorers\nJohn Glaser Arena\, Philadelphia\, PA\nBroadcast: ESPN+ (str
+ eaming)
 LOCATION:John Glaser Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-women-401930981@open-sports-cal
+DTSTART:20261206T170000Z
+DTEND:20261206T200000Z
+SUMMARY:La Salle Explorers @ Drexel Dragons
+DESCRIPTION:NCAA Women's Basketball 2026-27\nLa Salle Explorers @ Drexel Dr
+ agons\nThe Palestra\, Philadelphia\, PA\nNeutral site\nBroadcast: ESPN+ (s
+ treaming) / NBC Sports Phil +
+LOCATION:The Palestra\, Philadelphia\, PA
+CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
+ 27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming) / NBC Sports Phil +
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401915673@open-sports-cal
-DTSTART:20261212T180000Z
-DTEND:20261212T210000Z
+DTSTART:20261212T190000Z
+DTEND:20261212T220000Z
 SUMMARY:La Salle Explorers @ Iona Gaels
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLa Salle Explorers @ Iona Gael
- s\nHynes Athletics Center\, New Rochelle\, NY\nBroadcast: Broadcast not an
- nounced
+ s\nHynes Athletics Center\, New Rochelle\, NY\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:Hynes Athletics Center\, New Rochelle\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919630@open-sports-cal
@@ -158,23 +176,39 @@ LOCATION:John Glaser Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401921152@open-sports-cal
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:UC San Diego Tritons @ La Salle Explorers
-DESCRIPTION:NCAA Women's Basketball 2026-27\nUC San Diego Tritons @ La Sall
- e Explorers\nBogota Savings Bank Center\, Hackensack\, NJ\nNeutral site\nS
- tart time TBD\nBroadcast: Broadcast not announced
+DTSTART:20261219T190000Z
+DTEND:20261219T220000Z
+SUMMARY:La Salle Explorers @ UC San Diego Tritons
+DESCRIPTION:NCAA Women's Basketball 2026-27\nLa Salle Explorers @ UC San Di
+ ego Tritons\nBogota Savings Bank Center\, Hackensack\, NJ\nNeutral site\nB
+ roadcast: Broadcast not announced
 LOCATION:Bogota Savings Bank Center\, Hackensack\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-women-401929634@open-sports-cal
+DTSTART:20261220T213000Z
+DTEND:20261221T003000Z
+SUMMARY:La Salle Explorers @ Fairleigh Dickinson Knights
+DESCRIPTION:NCAA Women's Basketball 2026-27\nLa Salle Explorers @ Fairleigh
+  Dickinson Knights\nBogota Savings Bank Center\, Hackensack\, NJ\nNeutral 
+ site\nBroadcast: Broadcast not announced
+LOCATION:Bogota Savings Bank Center\, Hackensack\, NJ
+CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
+ 27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401928878@open-sports-cal
@@ -188,7 +222,7 @@ LOCATION:John Glaser Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -198,13 +232,14 @@ DTSTART:20270102T200000Z
 DTEND:20270102T230000Z
 SUMMARY:La Salle Explorers @ Fordham Rams
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLa Salle Explorers @ Fordham R
- ams\nRose Hill Gym\, Bronx\, NY\nBroadcast: Broadcast not announced
+ ams\nRose Hill Gym\, Bronx\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Rose Hill Gym\, Bronx\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401928892@open-sports-cal
@@ -212,14 +247,15 @@ DTSTART:20270107T000000Z
 DTEND:20270107T030000Z
 SUMMARY:La Salle Explorers @ Saint Joseph's Hawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLa Salle Explorers @ Saint Jos
- eph's Hawks\nMichael J. Hagan '85 Arena\, Philadelphia\, PA\nBroadcast: Br
- oadcast not announced
+ eph's Hawks\nMichael J. Hagan '85 Arena\, Philadelphia\, PA\nBroadcast: ES
+ PN+ (streaming)
 LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401928898@open-sports-cal
@@ -233,7 +269,7 @@ LOCATION:John Glaser Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -242,14 +278,14 @@ DTSTART:20270114T000000Z
 DTEND:20270114T030000Z
 SUMMARY:La Salle Explorers @ Davidson Wildcats
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLa Salle Explorers @ Davidson 
- Wildcats\nJohn M. Belk Arena\, Davidson\, NC\nBroadcast: Broadcast not ann
- ounced
+ Wildcats\nJohn M. Belk Arena\, Davidson\, NC\nBroadcast: ESPN+ (streaming)
 LOCATION:John M. Belk Arena\, Davidson\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401928910@open-sports-cal
@@ -257,14 +293,15 @@ DTSTART:20270116T190000Z
 DTEND:20270116T220000Z
 SUMMARY:St. Bonaventure Bonnies @ La Salle Explorers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSt. Bonaventure Bonnies @ La S
- alle Explorers\nJohn Glaser Arena\, Philadelphia\, PA\nBroadcast: Broadcas
- t not announced
+ alle Explorers\nJohn Glaser Arena\, Philadelphia\, PA\nBroadcast: ESPN+ (s
+ treaming)
 LOCATION:John Glaser Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401928917@open-sports-cal
@@ -272,13 +309,14 @@ DTSTART:20270121T000000Z
 DTEND:20270121T030000Z
 SUMMARY:La Salle Explorers @ Dayton Flyers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLa Salle Explorers @ Dayton Fl
- yers\nUD Arena\, Dayton\, OH\nBroadcast: Broadcast not announced
+ yers\nUD Arena\, Dayton\, OH\nBroadcast: ESPN+ (streaming)
 LOCATION:UD Arena\, Dayton\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401928924@open-sports-cal
@@ -286,13 +324,14 @@ DTSTART:20270123T190000Z
 DTEND:20270123T220000Z
 SUMMARY:La Salle Explorers @ VCU Rams
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLa Salle Explorers @ VCU Rams\
- nSiegel Center\, Richmond\, VA\nBroadcast: Broadcast not announced
+ nSiegel Center\, Richmond\, VA\nBroadcast: ESPN+ (streaming)
 LOCATION:Siegel Center\, Richmond\, VA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401928931@open-sports-cal
@@ -300,14 +339,15 @@ DTSTART:20270127T160000Z
 DTEND:20270127T190000Z
 SUMMARY:Loyola Chicago Ramblers @ La Salle Explorers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLoyola Chicago Ramblers @ La S
- alle Explorers\nJohn Glaser Arena\, Philadelphia\, PA\nBroadcast: Broadcas
- t not announced
+ alle Explorers\nJohn Glaser Arena\, Philadelphia\, PA\nBroadcast: ESPN+ (s
+ treaming)
 LOCATION:John Glaser Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401928936@open-sports-cal
@@ -316,13 +356,14 @@ DTEND:20270130T220000Z
 SUMMARY:La Salle Explorers @ George Washington Revolutionaries
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLa Salle Explorers @ George Wa
  shington Revolutionaries\nCharles E. Smith Center\, Washington\, DC\nBroad
- cast: Broadcast not announced
+ cast: ESPN+ (streaming)
 LOCATION:Charles E. Smith Center\, Washington\, DC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401928943@open-sports-cal
@@ -336,7 +377,7 @@ LOCATION:John Glaser Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -351,7 +392,7 @@ LOCATION:John Glaser Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -366,7 +407,7 @@ LOCATION:Chaifetz Arena\, St. Louis\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401928965@open-sports-cal
@@ -380,7 +421,7 @@ LOCATION:Gentile Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -395,7 +436,7 @@ LOCATION:John Glaser Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -410,7 +451,7 @@ LOCATION:John Glaser Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -425,7 +466,7 @@ LOCATION:Thomas M. Ryan Center\, Kingston\, RI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

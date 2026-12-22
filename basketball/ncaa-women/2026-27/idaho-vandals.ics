@@ -17,7 +17,7 @@ LOCATION:ICCU Arena\, Moscow\, ID
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -33,7 +33,7 @@ LOCATION:McCarthey Athletic Center\, Spokane\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:YouTube (streaming)
 END:VEVENT
@@ -49,7 +49,7 @@ LOCATION:Beasley Coliseum\, Pullman\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -63,7 +63,7 @@ LOCATION:ICCU Arena\, Moscow\, ID
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -73,13 +73,14 @@ DTSTART:20261121T020000Z
 DTEND:20261121T050000Z
 SUMMARY:Idaho Vandals @ Nevada Wolf Pack
 DESCRIPTION:NCAA Women's Basketball 2026-27\nIdaho Vandals @ Nevada Wolf Pa
- ck\nLawlor Events Center\, Reno\, NV\nBroadcast: Broadcast not announced
+ ck\nLawlor Events Center\, Reno\, NV\nBroadcast: MW+ (streaming)
 LOCATION:Lawlor Events Center\, Reno\, NV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401926980@open-sports-cal
@@ -87,14 +88,13 @@ DTSTART:20261122T220000Z
 DTEND:20261123T010000Z
 SUMMARY:Northwest Indian Eagles @ Idaho Vandals
 DESCRIPTION:NCAA Women's Basketball 2026-27\nNorthwest Indian Eagles @ Idah
- o Vandals\nICCU Arena\, Moscow\, ID\nBroadcast: ESPN+ (streaming)
+ o Vandals\nICCU Arena\, Moscow\, ID\nBroadcast: Broadcast not announced
 LOCATION:ICCU Arena\, Moscow\, ID
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
-X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401921580@open-sports-cal
@@ -108,7 +108,7 @@ LOCATION:Dale E. and Sarah Ann Fowler Events Center\, Riverside\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -119,13 +119,14 @@ DTEND:20261129T013000Z
 SUMMARY:Idaho Vandals @ Cal State Northridge Matadors
 DESCRIPTION:NCAA Women's Basketball 2026-27\nIdaho Vandals @ Cal State Nort
  hridge Matadors\nDale E. and Sarah Ann Fowler Events Center\, Riverside\, 
- CA\nNeutral site\nBroadcast: Broadcast not announced
+ CA\nNeutral site\nBroadcast: ESPN+ (streaming)
 LOCATION:Dale E. and Sarah Ann Fowler Events Center\, Riverside\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401914330@open-sports-cal
@@ -138,7 +139,7 @@ LOCATION:ICCU Arena\, Moscow\, ID
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -153,7 +154,7 @@ LOCATION:ICCU Arena\, Moscow\, ID
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -169,7 +170,7 @@ LOCATION:LBS Financial Credit Union Pyramid\, Long Beach\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -179,18 +180,19 @@ DTSTART:20261212T200000Z
 DTEND:20261212T230000Z
 SUMMARY:Idaho Vandals @ Wyoming Cowgirls
 DESCRIPTION:NCAA Women's Basketball 2026-27\nIdaho Vandals @ Wyoming Cowgir
- ls\nArena-Auditorium\, Laramie\, WY\nBroadcast: Broadcast not announced
+ ls\nArena-Auditorium\, Laramie\, WY\nBroadcast: MW+ (streaming)
 LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401926982@open-sports-cal
-DTSTART:20261217T010000Z
-DTEND:20261217T040000Z
+DTSTART:20261217T020000Z
+DTEND:20261217T050000Z
 SUMMARY:Utah State Aggies @ Idaho Vandals
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUtah State Aggies @ Idaho Vand
  als\nICCU Arena\, Moscow\, ID\nBroadcast: ESPN+ (streaming)
@@ -198,7 +200,7 @@ LOCATION:ICCU Arena\, Moscow\, ID
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -213,7 +215,7 @@ LOCATION:ICCU Arena\, Moscow\, ID
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -228,7 +230,7 @@ LOCATION:Burns Arena\, St. George\, UT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -238,14 +240,15 @@ DTSTART:20270102T210000Z
 DTEND:20270103T000000Z
 SUMMARY:Idaho Vandals @ Southern Utah Thunderbirds
 DESCRIPTION:NCAA Women's Basketball 2026-27\nIdaho Vandals @ Southern Utah 
- Thunderbirds\nAmerica First Event Center\, Cedar City\, UT\nBroadcast: Bro
- adcast not announced
+ Thunderbirds\nAmerica First Event Center\, Cedar City\, UT\nBroadcast: ESP
+ N+ (streaming)
 LOCATION:America First Event Center\, Cedar City\, UT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401914374@open-sports-cal
@@ -253,14 +256,15 @@ DTSTART:20270109T210000Z
 DTEND:20270110T000000Z
 SUMMARY:Idaho Vandals @ Northern Arizona Lumberjacks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nIdaho Vandals @ Northern Arizo
- na Lumberjacks\nJ. Lawrence Walkup Skydome\, Flagstaff\, AZ\nBroadcast: Br
- oadcast not announced
-LOCATION:J. Lawrence Walkup Skydome\, Flagstaff\, AZ
+ na Lumberjacks\nRolle Activity Center\, Flagstaff\, AZ\nBroadcast: ESPN+ (
+ streaming)
+LOCATION:Rolle Activity Center\, Flagstaff\, AZ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Phoenix
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401914380@open-sports-cal
@@ -268,13 +272,14 @@ DTSTART:20270115T020000Z
 DTEND:20270115T050000Z
 SUMMARY:Montana Lady Griz @ Idaho Vandals
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMontana Lady Griz @ Idaho Vand
- als\nICCU Arena\, Moscow\, ID\nBroadcast: Broadcast not announced
+ als\nICCU Arena\, Moscow\, ID\nBroadcast: ESPN+ (streaming)
 LOCATION:ICCU Arena\, Moscow\, ID
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401914385@open-sports-cal
@@ -282,13 +287,14 @@ DTSTART:20270116T210000Z
 DTEND:20270117T000000Z
 SUMMARY:Montana State Bobcats @ Idaho Vandals
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMontana State Bobcats @ Idaho 
- Vandals\nICCU Arena\, Moscow\, ID\nBroadcast: Broadcast not announced
+ Vandals\nICCU Arena\, Moscow\, ID\nBroadcast: ESPN+ (streaming)
 LOCATION:ICCU Arena\, Moscow\, ID
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401914390@open-sports-cal
@@ -296,13 +302,14 @@ DTSTART:20270119T020000Z
 DTEND:20270119T050000Z
 SUMMARY:Weber State Wildcats @ Idaho Vandals
 DESCRIPTION:NCAA Women's Basketball 2026-27\nWeber State Wildcats @ Idaho V
- andals\nICCU Arena\, Moscow\, ID\nBroadcast: Broadcast not announced
+ andals\nICCU Arena\, Moscow\, ID\nBroadcast: ESPN+ (streaming)
 LOCATION:ICCU Arena\, Moscow\, ID
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401914394@open-sports-cal
@@ -310,13 +317,14 @@ DTSTART:20270123T220000Z
 DTEND:20270124T010000Z
 SUMMARY:Idaho Vandals @ Eastern Washington Eagles
 DESCRIPTION:NCAA Women's Basketball 2026-27\nIdaho Vandals @ Eastern Washin
- gton Eagles\nReese Court\, Cheney\, WA\nBroadcast: Broadcast not announced
+ gton Eagles\nReese Court\, Cheney\, WA\nBroadcast: ESPN+ (streaming)
 LOCATION:Reese Court\, Cheney\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401914399@open-sports-cal
@@ -324,13 +332,14 @@ DTSTART:20270126T020000Z
 DTEND:20270126T050000Z
 SUMMARY:Idaho Vandals @ Idaho State Bengals
 DESCRIPTION:NCAA Women's Basketball 2026-27\nIdaho Vandals @ Idaho State Be
- ngals\nReed Gym\, Pocatello\, ID\nBroadcast: Broadcast not announced
+ ngals\nReed Gym\, Pocatello\, ID\nBroadcast: ESPN+ (streaming)
 LOCATION:Reed Gym\, Pocatello\, ID
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401914404@open-sports-cal
@@ -338,14 +347,14 @@ DTSTART:20270129T030000Z
 DTEND:20270129T060000Z
 SUMMARY:Idaho Vandals @ Portland State Vikings
 DESCRIPTION:NCAA Women's Basketball 2026-27\nIdaho Vandals @ Portland State
-  Vikings\nViking Pavilion\, Portland\, OR\nBroadcast: Broadcast not announ
- ced
+  Vikings\nViking Pavilion\, Portland\, OR\nBroadcast: ESPN+ (streaming)
 LOCATION:Viking Pavilion\, Portland\, OR
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401914409@open-sports-cal
@@ -353,14 +362,15 @@ DTSTART:20270130T210000Z
 DTEND:20270131T000000Z
 SUMMARY:Idaho Vandals @ Northern Colorado Bears
 DESCRIPTION:NCAA Women's Basketball 2026-27\nIdaho Vandals @ Northern Color
- ado Bears\nBank of Colorado Arena\, Greeley\, CO\nBroadcast: Broadcast not
-  announced
+ ado Bears\nBank of Colorado Arena\, Greeley\, CO\nBroadcast: ESPN+ (stream
+ ing)
 LOCATION:Bank of Colorado Arena\, Greeley\, CO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401914414@open-sports-cal
@@ -373,7 +383,7 @@ LOCATION:ICCU Arena\, Moscow\, ID
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -387,7 +397,7 @@ LOCATION:ICCU Arena\, Moscow\, ID
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -402,7 +412,7 @@ LOCATION:Worthington Arena\, Bozeman\, MT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -416,7 +426,7 @@ LOCATION:Dahlberg Arena\, Missoula\, MT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -431,7 +441,7 @@ LOCATION:ICCU Arena\, Moscow\, ID
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -445,7 +455,7 @@ LOCATION:Dee Events Center\, Ogden\, UT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -459,7 +469,7 @@ LOCATION:ICCU Arena\, Moscow\, ID
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -473,7 +483,7 @@ LOCATION:ICCU Arena\, Moscow\, ID
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 END:VCALENDAR

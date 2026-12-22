@@ -16,7 +16,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWillamette Bearcats @ Portland P
 LOCATION:Chiles Center\, Portland\, OR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUT Arlington Mavericks @ Portlan
 LOCATION:Stan Sheriff Center\, Honolulu\, HI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:Pacific/Honolulu
 END:VEVENT
 BEGIN:VEVENT
@@ -45,7 +45,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPortland Pilots @ Bethesda Flame
 LOCATION:Stan Sheriff Center\, Honolulu\, HI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:Pacific/Honolulu
 END:VEVENT
 BEGIN:VEVENT
@@ -59,7 +59,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPortland Pilots @ Hawai'i Rainbo
 LOCATION:Stan Sheriff Center\, Honolulu\, HI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:Pacific/Honolulu
 X-BROADCAST:MW+ (streaming)
 END:VEVENT
@@ -73,7 +73,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEast Texas A&M Lions @ Portland
 LOCATION:Chiles Center\, Portland\, OR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -87,7 +87,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPortland Pilots @ Colorado Buffa
 LOCATION:CU Events Center\, Boulder\, CO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -97,27 +97,29 @@ DTSTART:20261121T190000Z
 DTEND:20261121T220000Z
 SUMMARY:Fordham Rams @ Portland Pilots
 DESCRIPTION:NCAA Men's Basketball 2026-27\nFordham Rams @ Portland Pilots\n
- Acrisure Arena\, Palm Springs\, CA\nNeutral site\nBroadcast: Broadcast not
-  announced
+ Acrisure Arena\, Palm Springs\, CA\nNeutral site\nBroadcast: FloSports (st
+ reaming)
 LOCATION:Acrisure Arena\, Palm Springs\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917541@open-sports-cal
 DTSTART:20261123T000000Z
 DTEND:20261123T030000Z
-SUMMARY:California Baptist Lancers @ Portland Pilots
-DESCRIPTION:NCAA Men's Basketball 2026-27\nCalifornia Baptist Lancers @ Por
- tland Pilots\nAcrisure Arena\, Palm Springs\, CA\nNeutral site\nBroadcast:
-  Broadcast not announced
+SUMMARY:Portland Pilots @ California Baptist Lancers
+DESCRIPTION:NCAA Men's Basketball 2026-27\nPortland Pilots @ California Bap
+ tist Lancers\nAcrisure Arena\, Palm Springs\, CA\nNeutral site\nBroadcast:
+  FloSports (streaming)
 LOCATION:Acrisure Arena\, Palm Springs\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917552@open-sports-cal
@@ -129,7 +131,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPortland Pilots @ Stanford Cardi
 LOCATION:Maples Pavilion\, Stanford\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -139,41 +141,41 @@ DTSTART:20261202T020000Z
 DTEND:20261202T050000Z
 SUMMARY:Portland Pilots @ UC Davis Aggies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nPortland Pilots @ UC Davis Aggie
- s\nUniversity Credit Union Center\, Davis\, CA\nBroadcast: Broadcast not a
- nnounced
+ s\nUniversity Credit Union Center\, Davis\, CA\nBroadcast: MW+ (streaming)
 LOCATION:University Credit Union Center\, Davis\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917565@open-sports-cal
-DTSTART:20261210T190000Z
-DTEND:20261210T220000Z
+DTSTART:20261210T210000Z
+DTEND:20261211T000000Z
 SUMMARY:Lamar Cardinals @ Portland Pilots
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLamar Cardinals @ Portland Pilot
  s\nChiles Center\, Portland\, OR\nBroadcast: ESPN+ (streaming)
 LOCATION:Chiles Center\, Portland\, OR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917572@open-sports-cal
-DTSTART:20261213T220000Z
-DTEND:20261214T010000Z
+DTSTART:20261213T210000Z
+DTEND:20261214T000000Z
 SUMMARY:Eastern Washington Eagles @ Portland Pilots
 DESCRIPTION:NCAA Men's Basketball 2026-27\nEastern Washington Eagles @ Port
- land Pilots\nChiles Center\, Portland\, OR\nBroadcast: Broadcast not annou
- nced
+ land Pilots\nChiles Center\, Portland\, OR\nBroadcast: ESPN+ (streaming)
 LOCATION:Chiles Center\, Portland\, OR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917576@open-sports-cal
@@ -185,7 +187,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPortland Pilots @ Utah Utes\nJon
 LOCATION:Jon M. Huntsman Center\, Salt Lake City\, UT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -195,12 +197,13 @@ DTSTART:20261220T010000Z
 DTEND:20261220T040000Z
 SUMMARY:Wyoming Cowboys @ Portland Pilots
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWyoming Cowboys @ Portland Pilot
- s\nChiles Center\, Portland\, OR\nBroadcast: Broadcast not announced
+ s\nChiles Center\, Portland\, OR\nBroadcast: ESPN+ (streaming)
 LOCATION:Chiles Center\, Portland\, OR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917587@open-sports-cal
@@ -213,7 +216,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPortland Pilots @ Long Beach Sta
 LOCATION:LBS Financial Credit Union Pyramid\, Long Beach\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -227,48 +230,51 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEvergreen State Geoducks @ Portl
 LOCATION:Chiles Center\, Portland\, OR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917598@open-sports-cal
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
+DTSTART:20270103T010000Z
+DTEND:20270103T040000Z
 SUMMARY:Pepperdine Waves @ Portland Pilots
 DESCRIPTION:NCAA Men's Basketball 2026-27\nPepperdine Waves @ Portland Pilo
- ts\nChiles Center\, Portland\, OR\nStart time TBD\nBroadcast: Broadcast no
- t announced
+ ts\nChiles Center\, Portland\, OR\nBroadcast: ESPN+ (streaming)
 LOCATION:Chiles Center\, Portland\, OR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917603@open-sports-cal
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270107
+DTSTART:20270107T030000Z
+DTEND:20270107T060000Z
 SUMMARY:Pacific Tigers @ Portland Pilots
 DESCRIPTION:NCAA Men's Basketball 2026-27\nPacific Tigers @ Portland Pilots
- \nChiles Center\, Portland\, OR\nStart time TBD\nBroadcast: Broadcast not 
- announced
+ \nChiles Center\, Portland\, OR\nBroadcast: ESPN+ (streaming)
 LOCATION:Chiles Center\, Portland\, OR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917605@open-sports-cal
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
+DTSTART:20270109T210000Z
+DTEND:20270110T000000Z
 SUMMARY:Portland Pilots @ San Diego Toreros
 DESCRIPTION:NCAA Men's Basketball 2026-27\nPortland Pilots @ San Diego Tore
- ros\nJenny Craig Pavilion\, San Diego\, CA\nStart time TBD\nBroadcast: Bro
- adcast not announced
+ ros\nJenny Craig Pavilion\, San Diego\, CA\nBroadcast: ESPN+ (streaming)
 LOCATION:Jenny Craig Pavilion\, San Diego\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917612@open-sports-cal
@@ -276,39 +282,42 @@ DTSTART:20270114T030000Z
 DTEND:20270114T060000Z
 SUMMARY:Portland Pilots @ Saint Mary's Gaels
 DESCRIPTION:NCAA Men's Basketball 2026-27\nPortland Pilots @ Saint Mary's G
- aels\nUniversity Credit Union Pavilion\, Moraga\, CA\nBroadcast: Broadcast
-  not announced
+ aels\nUniversity Credit Union Pavilion\, Moraga\, CA\nBroadcast: ESPN+ (st
+ reaming)
 LOCATION:University Credit Union Pavilion\, Moraga\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917617@open-sports-cal
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270117
+DTSTART:20270117T010000Z
+DTEND:20270117T040000Z
 SUMMARY:San Francisco Dons @ Portland Pilots
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSan Francisco Dons @ Portland Pi
- lots\nChiles Center\, Portland\, OR\nStart time TBD\nBroadcast: Broadcast 
- not announced
+ lots\nChiles Center\, Portland\, OR\nBroadcast: ESPN+ (streaming)
 LOCATION:Chiles Center\, Portland\, OR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917618@open-sports-cal
-DTSTART;VALUE=DATE:20270120
-DTEND;VALUE=DATE:20270121
+DTSTART:20270121T020000Z
+DTEND:20270121T050000Z
 SUMMARY:Portland Pilots @ Denver Pioneers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nPortland Pilots @ Denver Pioneer
- s\nHamilton Gymnasium\, Denver\, CO\nStart time TBD\nBroadcast: Broadcast 
- not announced
+ s\nHamilton Gymnasium\, Denver\, CO\nBroadcast: ESPN+ (streaming)
 LOCATION:Hamilton Gymnasium\, Denver\, CO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Denver
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917622@open-sports-cal
@@ -316,25 +325,27 @@ DTSTART:20270124T030000Z
 DTEND:20270124T060000Z
 SUMMARY:Portland Pilots @ Seattle U Redhawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nPortland Pilots @ Seattle U Redh
- awks\nRedhawk Center\, Seattle\, WA\nBroadcast: Broadcast not announced
+ awks\nRedhawk Center\, Seattle\, WA\nBroadcast: ESPN+ (streaming)
 LOCATION:Redhawk Center\, Seattle\, WA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917626@open-sports-cal
-DTSTART;VALUE=DATE:20270127
-DTEND;VALUE=DATE:20270128
+DTSTART:20270128T030000Z
+DTEND:20270128T060000Z
 SUMMARY:Santa Clara Broncos @ Portland Pilots
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSanta Clara Broncos @ Portland P
- ilots\nChiles Center\, Portland\, OR\nStart time TBD\nBroadcast: Broadcast
-  not announced
+ ilots\nChiles Center\, Portland\, OR\nBroadcast: ESPN+ (streaming)
 LOCATION:Chiles Center\, Portland\, OR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917636@open-sports-cal
@@ -346,7 +357,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSaint Mary's Gaels @ Portland Pi
 LOCATION:Chiles Center\, Portland\, OR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -360,20 +371,21 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLoyola Marymount Lions @ Portlan
 LOCATION:Chiles Center\, Portland\, OR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917646@open-sports-cal
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270211
+DTSTART:20270211T030000Z
+DTEND:20270211T060000Z
 SUMMARY:Portland Pilots @ Pacific Tigers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nPortland Pilots @ Pacific Tigers
- \nAlex G. Spanos Center\, Stockton\, CA\nStart time TBD\nBroadcast: Broadc
- ast not announced
+ \nAlex G. Spanos Center\, Stockton\, CA\nBroadcast: Broadcast not announce
+ d
 LOCATION:Alex G. Spanos Center\, Stockton\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917650@open-sports-cal
@@ -386,7 +398,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPortland Pilots @ San Francisco
 LOCATION:The Sobrato Center\, San Francisco\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -400,7 +412,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDenver Pioneers @ Portland Pilot
 LOCATION:Chiles Center\, Portland\, OR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917657@open-sports-cal
@@ -413,7 +425,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSan Diego Toreros @ Portland Pil
 LOCATION:Chiles Center\, Portland\, OR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917663@open-sports-cal
@@ -421,11 +433,12 @@ DTSTART:20270225T023000Z
 DTEND:20270225T053000Z
 SUMMARY:Portland Pilots @ Pepperdine Waves
 DESCRIPTION:NCAA Men's Basketball 2026-27\nPortland Pilots @ Pepperdine Wav
- es\nFirestone Fieldhouse\, Malibu\, CA\nBroadcast: Broadcast not announced
-LOCATION:Firestone Fieldhouse\, Malibu\, CA
+ es\nThe Mountain at Mullin Park\, Malibu\, CA\nBroadcast: Broadcast not an
+ nounced
+LOCATION:The Mountain at Mullin Park\, Malibu\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -439,7 +452,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPortland Pilots @ Loyola Marymou
 LOCATION:Gersten Pavilion\, Los Angeles\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 END:VCALENDAR

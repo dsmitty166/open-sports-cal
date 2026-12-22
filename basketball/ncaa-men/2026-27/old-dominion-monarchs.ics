@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Michigan Broncos @ Old D
 LOCATION:Chartway Arena\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRegent Regent Royals @ Old Domin
 LOCATION:Chartway Arena\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -45,7 +45,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOld Dominion Monarchs @ Bucknell
 LOCATION:Sojka Pavilion\, Lewisburg\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -60,7 +60,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOld Dominion Monarchs @ Norfolk
 LOCATION:Joseph G. Echols Hall\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -73,7 +73,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLongwood Lancers @ Old Dominion
 LOCATION:Chartway Arena\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -88,7 +88,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOld Dominion Monarchs @ Virginia
 LOCATION:John Paul Jones Arena\, Charlottesville\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACC Network
 END:VEVENT
@@ -102,7 +102,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHampton Pirates @ Old Dominion M
 LOCATION:Chartway Arena\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -117,7 +117,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOld Dominion Monarchs @ Virginia
 LOCATION:Cassell Coliseum\, Blacksburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -127,12 +127,13 @@ DTSTART:20261202T000000Z
 DTEND:20261202T030000Z
 SUMMARY:Drexel Dragons @ Old Dominion Monarchs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDrexel Dragons @ Old Dominion Mo
- narchs\nChartway Arena\, Norfolk\, VA\nBroadcast: Broadcast not announced
+ narchs\nChartway Arena\, Norfolk\, VA\nBroadcast: ESPN+ (streaming)
 LOCATION:Chartway Arena\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911244@open-sports-cal
@@ -140,13 +141,13 @@ DTSTART:20261205T190000Z
 DTEND:20261205T220000Z
 SUMMARY:Richmond Spiders @ Old Dominion Monarchs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nRichmond Spiders @ Old Dominion 
- Monarchs\nChartway Arena\, Norfolk\, VA\nBroadcast: Broadcast not announce
- d
+ Monarchs\nChartway Arena\, Norfolk\, VA\nBroadcast: ESPN+ (streaming)
 LOCATION:Chartway Arena\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920080@open-sports-cal
@@ -154,13 +155,13 @@ DTSTART:20261212T173000Z
 DTEND:20261212T203000Z
 SUMMARY:Old Dominion Monarchs @ George Mason Patriots
 DESCRIPTION:NCAA Men's Basketball 2026-27\nOld Dominion Monarchs @ George M
- ason Patriots\nEagleBank Arena\, Fairfax\, VA\nBroadcast: Broadcast not an
- nounced
+ ason Patriots\nEagleBank Arena\, Fairfax\, VA\nBroadcast: USA Net
 LOCATION:EagleBank Arena\, Fairfax\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:USA Net
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911947@open-sports-cal
@@ -173,7 +174,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOld Dominion Monarchs @ Marshall
 LOCATION:Cam Henderson Center\, Huntington\, WV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -183,13 +184,13 @@ DTSTART:20261219T223000Z
 DTEND:20261220T013000Z
 SUMMARY:Old Dominion Monarchs @ South Alabama Jaguars
 DESCRIPTION:NCAA Men's Basketball 2026-27\nOld Dominion Monarchs @ South Al
- abama Jaguars\nMitchell Center\, Mobile\, AL\nBroadcast: Broadcast not ann
- ounced
+ abama Jaguars\nMitchell Center\, Mobile\, AL\nBroadcast: ESPN+ (streaming)
 LOCATION:Mitchell Center\, Mobile\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401929453@open-sports-cal
@@ -202,7 +203,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nApprentice School Builders @ Old
 LOCATION:Chartway Arena\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -217,7 +218,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCharleston Southern Buccaneers @
 LOCATION:Chartway Arena\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -231,7 +232,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUL Monroe Warhawks @ Old Dominio
 LOCATION:Chartway Arena\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -241,13 +242,14 @@ DTSTART:20270102T190000Z
 DTEND:20270102T220000Z
 SUMMARY:Louisiana Tech Bulldogs @ Old Dominion Monarchs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLouisiana Tech Bulldogs @ Old Do
- minion Monarchs\nChartway Arena\, Norfolk\, VA\nBroadcast: Broadcast not a
- nnounced
+ minion Monarchs\nChartway Arena\, Norfolk\, VA\nBroadcast: ESPN+ (streamin
+ g)
 LOCATION:Chartway Arena\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911977@open-sports-cal
@@ -255,13 +257,13 @@ DTSTART:20270108T010000Z
 DTEND:20270108T040000Z
 SUMMARY:Old Dominion Monarchs @ Louisiana Ragin' Cajuns
 DESCRIPTION:NCAA Men's Basketball 2026-27\nOld Dominion Monarchs @ Louisian
- a Ragin' Cajuns\nCajundome\, Lafayette\, LA\nBroadcast: Broadcast not anno
- unced
+ a Ragin' Cajuns\nCajundome\, Lafayette\, LA\nBroadcast: ESPN+ (streaming)
 LOCATION:Cajundome\, Lafayette\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911984@open-sports-cal
@@ -269,13 +271,14 @@ DTSTART:20270109T200000Z
 DTEND:20270109T230000Z
 SUMMARY:Old Dominion Monarchs @ Southern Miss Golden Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nOld Dominion Monarchs @ Southern
-  Miss Golden Eagles\nReed Green Coliseum\, Hattiesburg\, MS\nBroadcast: Br
- oadcast not announced
+  Miss Golden Eagles\nReed Green Coliseum\, Hattiesburg\, MS\nBroadcast: ES
+ PN+ (streaming)
 LOCATION:Reed Green Coliseum\, Hattiesburg\, MS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911985@open-sports-cal
@@ -288,7 +291,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nApp State Mountaineers @ Old Dom
 LOCATION:Chartway Arena\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -297,13 +300,14 @@ DTSTART:20270116T190000Z
 DTEND:20270116T220000Z
 SUMMARY:Old Dominion Monarchs @ James Madison Dukes
 DESCRIPTION:NCAA Men's Basketball 2026-27\nOld Dominion Monarchs @ James Ma
- dison Dukes\nAtlantic Union Bank Center\, Harrisonburg\, VA\nBroadcast: Br
- oadcast not announced
+ dison Dukes\nAtlantic Union Bank Center\, Harrisonburg\, VA\nBroadcast: ES
+ PN+ (streaming)
 LOCATION:Atlantic Union Bank Center\, Harrisonburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401912007@open-sports-cal
@@ -311,13 +315,14 @@ DTSTART:20270124T000000Z
 DTEND:20270124T030000Z
 SUMMARY:Arkansas State Red Wolves @ Old Dominion Monarchs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nArkansas State Red Wolves @ Old 
- Dominion Monarchs\nChartway Arena\, Norfolk\, VA\nBroadcast: Broadcast not
-  announced
+ Dominion Monarchs\nChartway Arena\, Norfolk\, VA\nBroadcast: ESPN+ (stream
+ ing)
 LOCATION:Chartway Arena\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401912011@open-sports-cal
@@ -330,7 +335,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOld Dominion Monarchs @ App Stat
 LOCATION:Holmes Convocation Center\, Boone\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -340,12 +345,13 @@ DTEND:20270130T230000Z
 SUMMARY:Old Dominion Monarchs @ Georgia Southern Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nOld Dominion Monarchs @ Georgia 
  Southern Eagles\nJack and Ruth Ann Hill Convocation Center\, Statesboro\, 
- GA\nBroadcast: Broadcast not announced
+ GA\nBroadcast: ESPN+ (streaming)
 LOCATION:Jack and Ruth Ann Hill Convocation Center\, Statesboro\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401912026@open-sports-cal
@@ -358,7 +364,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nGeorgia State Panthers @ Old Dom
 LOCATION:Chartway Arena\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -372,7 +378,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nGeorgia Southern Eagles @ Old Do
 LOCATION:Chartway Arena\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -386,7 +392,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOld Dominion Monarchs @ Coastal
 LOCATION:The HTC Center\, Conway\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -400,7 +406,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nJames Madison Dukes @ Old Domini
 LOCATION:Chartway Arena\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -414,7 +420,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMarshall Thundering Herd @ Old D
 LOCATION:Chartway Arena\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -428,7 +434,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOld Dominion Monarchs @ Georgia
 LOCATION:GSU Convocation Center\, Atlanta\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -442,7 +448,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCoastal Carolina Chanticleers @
 LOCATION:Chartway Arena\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

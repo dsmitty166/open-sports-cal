@@ -18,7 +18,7 @@ LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -28,13 +28,13 @@ DTSTART:20261111T233000Z
 DTEND:20261112T023000Z
 SUMMARY:Saint Joseph's Hawks @ Cincinnati Bearcats
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSaint Joseph's Hawks @ Cincinn
- ati Bearcats\nFifth Third Arena\, Cincinnati\, OH\nBroadcast: ESPN+ (strea
- ming)
-LOCATION:Fifth Third Arena\, Cincinnati\, OH
+ ati Bearcats\nFifth Third Arena (OH)\, Cincinnati\, OH\nBroadcast: ESPN+ (
+ streaming)
+LOCATION:Fifth Third Arena (OH)\, Cincinnati\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -50,7 +50,7 @@ LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FloSports (streaming)
 END:VEVENT
@@ -66,7 +66,7 @@ LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -76,29 +76,31 @@ DTSTART:20261122T180000Z
 DTEND:20261122T210000Z
 SUMMARY:Saint Joseph's Hawks @ Penn State Lady Lions
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSaint Joseph's Hawks @ Penn St
- ate Lady Lions\nRec Hall\, University Park\, PA\nBroadcast: Broadcast not 
- announced
+ ate Lady Lions\nRec Hall\, University Park\, PA\nBroadcast: B1G+ (streamin
+ g)
 LOCATION:Rec Hall\, University Park\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401921243@open-sports-cal
 DTSTART:20261127T183000Z
 DTEND:20261127T213000Z
-SUMMARY:USC Trojans @ Saint Joseph's Hawks
-DESCRIPTION:NCAA Women's Basketball 2026-27\nUSC Trojans @ Saint Joseph's H
- awks\nBaha Mar Convention Center\, Nassau\, Bahamas\nNeutral site\nBroadca
- st: Broadcast not announced
+SUMMARY:Saint Joseph's Hawks @ USC Trojans
+DESCRIPTION:NCAA Women's Basketball 2026-27\nSaint Joseph's Hawks @ USC Tro
+ jans\nBaha Mar Convention Center\, Nassau\, Bahamas\nNeutral site\nBroadca
+ st: BDG Sports Live (streaming)
 LOCATION:Baha Mar Convention Center\, Nassau\, Bahamas
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Nassau
+X-BROADCAST:BDG Sports Live (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401921244@open-sports-cal
@@ -107,13 +109,14 @@ DTEND:20261129T190000Z
 SUMMARY:Illinois Fighting Illini @ Saint Joseph's Hawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nIllinois Fighting Illini @ Sai
  nt Joseph's Hawks\nBaha Mar Convention Center\, Nassau\, Bahamas\nNeutral 
- site\nBroadcast: Broadcast not announced
+ site\nBroadcast: BDG Sports Live (streaming)
 LOCATION:Baha Mar Convention Center\, Nassau\, Bahamas
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Nassau
+X-BROADCAST:BDG Sports Live (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401928874@open-sports-cal
@@ -127,9 +130,25 @@ LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-women-401930983@open-sports-cal
+DTSTART:20261206T191500Z
+DTEND:20261206T221500Z
+SUMMARY:Villanova Wildcats @ Saint Joseph's Hawks
+DESCRIPTION:NCAA Women's Basketball 2026-27\nVillanova Wildcats @ Saint Jos
+ eph's Hawks\nThe Palestra\, Philadelphia\, PA\nNeutral site\nBroadcast: ES
+ PN+ (streaming) / NBC Sports Phil +
+LOCATION:The Palestra\, Philadelphia\, PA
+CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
+ 27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming) / NBC Sports Phil +
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919328@open-sports-cal
@@ -143,7 +162,7 @@ LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -159,7 +178,23 @@ LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-women-401930118@open-sports-cal
+DTSTART:20261221T182500Z
+DTEND:20261221T212500Z
+SUMMARY:Liberty Flames @ Saint Joseph's Hawks
+DESCRIPTION:NCAA Women's Basketball 2026-27\nLiberty Flames @ Saint Joseph'
+ s Hawks\nMichael J. Hagan '85 Arena\, Philadelphia\, PA\nBroadcast: ESPN+ 
+ (streaming)
+LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
+CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
+ 27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -175,7 +210,7 @@ LOCATION:Chaifetz Arena\, St. Louis\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -186,13 +221,14 @@ DTEND:20270103T220000Z
 SUMMARY:George Washington Revolutionaries @ Saint Joseph's Hawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nGeorge Washington Revolutionar
  ies @ Saint Joseph's Hawks\nMichael J. Hagan '85 Arena\, Philadelphia\, PA
- \nBroadcast: Broadcast not announced
+ \nBroadcast: CBSSN
 LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:CBSSN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401928892@open-sports-cal
@@ -200,14 +236,15 @@ DTSTART:20270107T000000Z
 DTEND:20270107T030000Z
 SUMMARY:La Salle Explorers @ Saint Joseph's Hawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLa Salle Explorers @ Saint Jos
- eph's Hawks\nMichael J. Hagan '85 Arena\, Philadelphia\, PA\nBroadcast: Br
- oadcast not announced
+ eph's Hawks\nMichael J. Hagan '85 Arena\, Philadelphia\, PA\nBroadcast: ES
+ PN+ (streaming)
 LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401928902@open-sports-cal
@@ -221,7 +258,7 @@ LOCATION:Robins Center\, Richmond\, VA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -236,7 +273,7 @@ LOCATION:UPMC Cooper Fieldhouse\, Pittsburgh\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -245,14 +282,15 @@ DTSTART:20270117T170000Z
 DTEND:20270117T200000Z
 SUMMARY:Davidson Wildcats @ Saint Joseph's Hawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nDavidson Wildcats @ Saint Jose
- ph's Hawks\nMichael J. Hagan '85 Arena\, Philadelphia\, PA\nBroadcast: Bro
- adcast not announced
+ ph's Hawks\nMichael J. Hagan '85 Arena\, Philadelphia\, PA\nBroadcast: ESP
+ N+ (streaming)
 LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401928916@open-sports-cal
@@ -260,14 +298,15 @@ DTSTART:20270121T000000Z
 DTEND:20270121T030000Z
 SUMMARY:Fordham Rams @ Saint Joseph's Hawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nFordham Rams @ Saint Joseph's 
- Hawks\nMichael J. Hagan '85 Arena\, Philadelphia\, PA\nBroadcast: Broadcas
- t not announced
+ Hawks\nMichael J. Hagan '85 Arena\, Philadelphia\, PA\nBroadcast: ESPN+ (s
+ treaming)
 LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401928927@open-sports-cal
@@ -275,13 +314,14 @@ DTSTART:20270123T180000Z
 DTEND:20270123T210000Z
 SUMMARY:Saint Joseph's Hawks @ Dayton Flyers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSaint Joseph's Hawks @ Dayton 
- Flyers\nUD Arena\, Dayton\, OH\nBroadcast: Broadcast not announced
+ Flyers\nUD Arena\, Dayton\, OH\nBroadcast: ESPN+ (streaming)
 LOCATION:UD Arena\, Dayton\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401928932@open-sports-cal
@@ -289,14 +329,15 @@ DTSTART:20270127T230000Z
 DTEND:20270128T020000Z
 SUMMARY:Saint Joseph's Hawks @ St. Bonaventure Bonnies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSaint Joseph's Hawks @ St. Bon
- aventure Bonnies\nReilly Center\, Saint Bonaventure\, NY\nBroadcast: Broad
- cast not announced
+ aventure Bonnies\nReilly Center\, Saint Bonaventure\, NY\nBroadcast: ESPN+
+  (streaming)
 LOCATION:Reilly Center\, Saint Bonaventure\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401928937@open-sports-cal
@@ -305,13 +346,14 @@ DTEND:20270130T220000Z
 SUMMARY:Loyola Chicago Ramblers @ Saint Joseph's Hawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLoyola Chicago Ramblers @ Sain
  t Joseph's Hawks\nMichael J. Hagan '85 Arena\, Philadelphia\, PA\nBroadcas
- t: Broadcast not announced
+ t: ESPN+ (streaming)
 LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401928948@open-sports-cal
@@ -325,7 +367,7 @@ LOCATION:John Glaser Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -340,7 +382,7 @@ LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -355,7 +397,7 @@ LOCATION:Charles E. Smith Center\, Washington\, DC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -369,7 +411,7 @@ LOCATION:Siegel Center\, Richmond\, VA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -384,7 +426,7 @@ LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -399,7 +441,7 @@ LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -414,7 +456,7 @@ LOCATION:EagleBank Arena\, Fairfax\, VA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

@@ -17,7 +17,7 @@ LOCATION:Yuengling Center\, Tampa\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -33,7 +33,7 @@ LOCATION:Curb Event Center Arena\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -49,7 +49,7 @@ LOCATION:Curb Event Center Arena\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -59,13 +59,12 @@ DTSTART:20261112T230000Z
 DTEND:20261113T020000Z
 SUMMARY:South Florida Bulls @ Florida Gators
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSouth Florida Bulls @ Florida 
- Gators\nStephen C. O'Connell Center\, Gainesville\, FL\nBroadcast: SECN+ (
- streaming)
-LOCATION:Stephen C. O'Connell Center\, Gainesville\, FL
+ Gators\nTower Hill Arena\, Gainesville\, FL\nBroadcast: SECN+ (streaming)
+LOCATION:Tower Hill Arena\, Gainesville\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -81,7 +80,7 @@ LOCATION:Yuengling Center\, Tampa\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -96,7 +95,7 @@ LOCATION:Yuengling Center\, Tampa\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -112,7 +111,7 @@ LOCATION:State Farm Field House\, Kissimmee\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -129,7 +128,24 @@ LOCATION:Elridge Blake Sports and Fitness Center\, Charlotte Amalie\, Virgi
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/St_Thomas
+X-BROADCAST:ESPN+ (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-women-401921213@open-sports-cal
+DTSTART:20261128T223000Z
+DTEND:20261129T013000Z
+SUMMARY:Penn State Lady Lions @ South Florida Bulls
+DESCRIPTION:NCAA Women's Basketball 2026-27\nPenn State Lady Lions @ South 
+ Florida Bulls\nElridge Blake Sports and Fitness Center\, Charlotte Amalie\
+ , Virgin Islands\nNeutral site\nBroadcast: ESPN+ (streaming)
+LOCATION:Elridge Blake Sports and Fitness Center\, Charlotte Amalie\, Virgi
+ n Islands
+CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
+ 27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/St_Thomas
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -145,7 +161,7 @@ LOCATION:Yuengling Center\, Tampa\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -161,7 +177,7 @@ LOCATION:Yuengling Center\, Tampa\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -176,7 +192,7 @@ LOCATION:Yuengling Center\, Tampa\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -184,16 +200,17 @@ BEGIN:VEVENT
 UID:ncaa-women-401913871@open-sports-cal
 DTSTART:20261221T020000Z
 DTEND:20261221T050000Z
-SUMMARY:Auburn Tigers @ South Florida Bulls
-DESCRIPTION:NCAA Women's Basketball 2026-27\nAuburn Tigers @ South Florida 
- Bulls\nHarrah's Cherokee Center\, Asheville\, NC\nNeutral site\nBroadcast:
-  Broadcast not announced
+SUMMARY:South Florida Bulls @ Auburn Tigers
+DESCRIPTION:NCAA Women's Basketball 2026-27\nSouth Florida Bulls @ Auburn T
+ igers\nHarrah's Cherokee Center\, Asheville\, NC\nNeutral site\nBroadcast:
+  WSN (streaming)
 LOCATION:Harrah's Cherokee Center\, Asheville\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:WSN (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913872@open-sports-cal
@@ -202,13 +219,14 @@ DTEND:20261222T023000Z
 SUMMARY:Middle Tennessee Blue Raiders @ South Florida Bulls
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMiddle Tennessee Blue Raiders 
  @ South Florida Bulls\nHarrah's Cherokee Center\, Asheville\, NC\nNeutral 
- site\nBroadcast: Broadcast not announced
+ site\nBroadcast: WSN (streaming)
 LOCATION:Harrah's Cherokee Center\, Asheville\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:WSN (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927631@open-sports-cal
@@ -221,7 +239,7 @@ LOCATION:The Super Pit\, Denton\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -231,14 +249,14 @@ DTSTART:20270102T190000Z
 DTEND:20270102T220000Z
 SUMMARY:UTSA Roadrunners @ South Florida Bulls
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUTSA Roadrunners @ South Flori
- da Bulls\nYuengling Center\, Tampa\, FL\nBroadcast: Broadcast not announce
- d
+ da Bulls\nYuengling Center\, Tampa\, FL\nBroadcast: ESPN+ (streaming)
 LOCATION:Yuengling Center\, Tampa\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927529@open-sports-cal
@@ -246,14 +264,15 @@ DTSTART:20270107T000000Z
 DTEND:20270107T030000Z
 SUMMARY:Tulsa Golden Hurricane @ South Florida Bulls
 DESCRIPTION:NCAA Women's Basketball 2026-27\nTulsa Golden Hurricane @ South
-  Florida Bulls\nYuengling Center\, Tampa\, FL\nBroadcast: Broadcast not an
- nounced
+  Florida Bulls\nYuengling Center\, Tampa\, FL\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:Yuengling Center\, Tampa\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927543@open-sports-cal
@@ -261,13 +280,14 @@ DTSTART:20270115T000000Z
 DTEND:20270115T030000Z
 SUMMARY:South Florida Bulls @ Charlotte 49ers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSouth Florida Bulls @ Charlott
- e 49ers\nHalton Arena\, Charlotte\, NC\nBroadcast: Broadcast not announced
+ e 49ers\nHalton Arena\, Charlotte\, NC\nBroadcast: ESPN+ (streaming)
 LOCATION:Halton Arena\, Charlotte\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927549@open-sports-cal
@@ -276,13 +296,14 @@ DTEND:20270117T220000Z
 SUMMARY:South Florida Bulls @ East Carolina Pirates
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSouth Florida Bulls @ East Car
  olina Pirates\nWilliams Arena at Minges Coliseum\, Greenville\, NC\nBroadc
- ast: Broadcast not announced
+ ast: ESPN+ (streaming)
 LOCATION:Williams Arena at Minges Coliseum\, Greenville\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927552@open-sports-cal
@@ -290,13 +311,14 @@ DTSTART:20270121T000000Z
 DTEND:20270121T030000Z
 SUMMARY:Temple Owls @ South Florida Bulls
 DESCRIPTION:NCAA Women's Basketball 2026-27\nTemple Owls @ South Florida Bu
- lls\nYuengling Center\, Tampa\, FL\nBroadcast: Broadcast not announced
+ lls\nYuengling Center\, Tampa\, FL\nBroadcast: ESPN+ (streaming)
 LOCATION:Yuengling Center\, Tampa\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927559@open-sports-cal
@@ -304,14 +326,14 @@ DTSTART:20270124T190000Z
 DTEND:20270124T220000Z
 SUMMARY:Florida Atlantic Owls @ South Florida Bulls
 DESCRIPTION:NCAA Women's Basketball 2026-27\nFlorida Atlantic Owls @ South 
- Florida Bulls\nYuengling Center\, Tampa\, FL\nBroadcast: Broadcast not ann
- ounced
+ Florida Bulls\nYuengling Center\, Tampa\, FL\nBroadcast: ESPN+ (streaming)
 LOCATION:Yuengling Center\, Tampa\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927565@open-sports-cal
@@ -319,14 +341,15 @@ DTSTART:20270128T000000Z
 DTEND:20270128T030000Z
 SUMMARY:South Florida Bulls @ Wichita State Shockers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSouth Florida Bulls @ Wichita 
- State Shockers\nCharles Koch Arena\, Wichita\, KS\nBroadcast: Broadcast no
- t announced
+ State Shockers\nCharles Koch Arena\, Wichita\, KS\nBroadcast: ESPN+ (strea
+ ming)
 LOCATION:Charles Koch Arena\, Wichita\, KS
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927570@open-sports-cal
@@ -334,14 +357,14 @@ DTSTART:20270130T170000Z
 DTEND:20270130T200000Z
 SUMMARY:South Florida Bulls @ Tulsa Golden Hurricane
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSouth Florida Bulls @ Tulsa Go
- lden Hurricane\nReynolds Center\, Tulsa\, OK\nBroadcast: Broadcast not ann
- ounced
+ lden Hurricane\nReynolds Center\, Tulsa\, OK\nBroadcast: ESPNU
 LOCATION:Reynolds Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPNU
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927574@open-sports-cal
@@ -355,7 +378,7 @@ LOCATION:Yuengling Center\, Tampa\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927581@open-sports-cal
@@ -369,7 +392,7 @@ LOCATION:Yuengling Center\, Tampa\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -383,7 +406,7 @@ LOCATION:Yuengling Center\, Tampa\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -398,7 +421,7 @@ LOCATION:UTSA Convocation Center\, San Antonio\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -412,7 +435,7 @@ LOCATION:Yuengling Center\, Tampa\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -427,7 +450,7 @@ LOCATION:Abessinio Court at Eleanor R. Baldwin Arena\, Boca Raton\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -442,7 +465,7 @@ LOCATION:Liacouras Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -456,7 +479,7 @@ LOCATION:Yuengling Center\, Tampa\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -470,7 +493,7 @@ LOCATION:Tudor Fieldhouse\, Houston\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

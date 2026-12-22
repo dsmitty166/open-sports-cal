@@ -18,7 +18,7 @@ LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -33,7 +33,7 @@ LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -48,7 +48,7 @@ LOCATION:John Paul Jones Arena\, Charlottesville\, VA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -64,7 +64,7 @@ LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FloSports (streaming)
 END:VEVENT
@@ -80,7 +80,7 @@ LOCATION:Bender Arena\, Washington\, DC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -90,14 +90,15 @@ DTSTART:20261122T180000Z
 DTEND:20261122T210000Z
 SUMMARY:Drexel Dragons @ Loyola Maryland Greyhounds
 DESCRIPTION:NCAA Women's Basketball 2026-27\nDrexel Dragons @ Loyola Maryla
- nd Greyhounds\nReitz Arena\, Baltimore\, MD\nBroadcast: ESPN+ (streaming)
+ nd Greyhounds\nReitz Arena\, Baltimore\, MD\nBroadcast: ESPN+ (streaming) 
+ / Patriot League TV (streaming)
 LOCATION:Reitz Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927517@open-sports-cal
@@ -111,7 +112,22 @@ LOCATION:Hynes Athletics Center\, New Rochelle\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-women-401930115@open-sports-cal
+DTSTART:20261128T160000Z
+DTEND:20261128T190000Z
+SUMMARY:Drexel Dragons @ Iona Gaels
+DESCRIPTION:NCAA Women's Basketball 2026-27\nDrexel Dragons @ Iona Gaels\nH
+ ynes Athletics Center\, New Rochelle\, NY\nBroadcast: ESPN+ (streaming)
+LOCATION:Hynes Athletics Center\, New Rochelle\, NY
+CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
+ 27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -121,14 +137,31 @@ DTSTART:20261203T230000Z
 DTEND:20261204T020000Z
 SUMMARY:Arcadia Knights @ Drexel Dragons
 DESCRIPTION:NCAA Women's Basketball 2026-27\nArcadia Knights @ Drexel Drago
- ns\nDaskalakis Athletic Center\, Philadelphia\, PA\nBroadcast: Broadcast n
- ot announced
+ ns\nDaskalakis Athletic Center\, Philadelphia\, PA\nBroadcast: FloSports (
+ streaming)
 LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-women-401930981@open-sports-cal
+DTSTART:20261206T170000Z
+DTEND:20261206T200000Z
+SUMMARY:La Salle Explorers @ Drexel Dragons
+DESCRIPTION:NCAA Women's Basketball 2026-27\nLa Salle Explorers @ Drexel Dr
+ agons\nThe Palestra\, Philadelphia\, PA\nNeutral site\nBroadcast: ESPN+ (s
+ treaming) / NBC Sports Phil +
+LOCATION:The Palestra\, Philadelphia\, PA
+CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
+ 27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming) / NBC Sports Phil +
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401926004@open-sports-cal
@@ -136,14 +169,14 @@ DTSTART:20261213T170000Z
 DTEND:20261213T200000Z
 SUMMARY:Drexel Dragons @ Vermont Catamounts
 DESCRIPTION:NCAA Women's Basketball 2026-27\nDrexel Dragons @ Vermont Catam
- ounts\nPatrick Gymnasium\, Burlington\, VT\nBroadcast: Broadcast not annou
- nced
+ ounts\nPatrick Gymnasium\, Burlington\, VT\nBroadcast: ESPN+ (streaming)
 LOCATION:Patrick Gymnasium\, Burlington\, VT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927923@open-sports-cal
@@ -151,14 +184,15 @@ DTSTART:20261216T230000Z
 DTEND:20261217T020000Z
 SUMMARY:Delaware Valley Aggies @ Drexel Dragons
 DESCRIPTION:NCAA Women's Basketball 2026-27\nDelaware Valley Aggies @ Drexe
- l Dragons\nDaskalakis Athletic Center\, Philadelphia\, PA\nBroadcast: Broa
- dcast not announced
+ l Dragons\nDaskalakis Athletic Center\, Philadelphia\, PA\nBroadcast: FloS
+ ports (streaming)
 LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927924@open-sports-cal
@@ -166,14 +200,15 @@ DTSTART:20261221T180000Z
 DTEND:20261221T210000Z
 SUMMARY:Buffalo Bulls @ Drexel Dragons
 DESCRIPTION:NCAA Women's Basketball 2026-27\nBuffalo Bulls @ Drexel Dragons
- \nDaskalakis Athletic Center\, Philadelphia\, PA\nBroadcast: Broadcast not
-  announced
+ \nDaskalakis Athletic Center\, Philadelphia\, PA\nBroadcast: FloSports (st
+ reaming)
 LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913796@open-sports-cal
@@ -181,14 +216,15 @@ DTSTART:20261228T193000Z
 DTEND:20261228T223000Z
 SUMMARY:NJIT Highlanders @ Drexel Dragons
 DESCRIPTION:NCAA Women's Basketball 2026-27\nNJIT Highlanders @ Drexel Drag
- ons\nDaskalakis Athletic Center\, Philadelphia\, PA\nBroadcast: Broadcast 
- not announced
+ ons\nDaskalakis Athletic Center\, Philadelphia\, PA\nBroadcast: FloSports 
+ (streaming)
 LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401903582@open-sports-cal
@@ -196,14 +232,15 @@ DTSTART:20270101T180000Z
 DTEND:20270101T210000Z
 SUMMARY:Elon Phoenix @ Drexel Dragons
 DESCRIPTION:NCAA Women's Basketball 2026-27\nElon Phoenix @ Drexel Dragons\
- nDaskalakis Athletic Center\, Philadelphia\, PA\nBroadcast: Broadcast not 
- announced
+ nDaskalakis Athletic Center\, Philadelphia\, PA\nBroadcast: FloSports (str
+ eaming)
 LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401903589@open-sports-cal
@@ -211,13 +248,14 @@ DTSTART:20270103T180000Z
 DTEND:20270103T210000Z
 SUMMARY:Drexel Dragons @ Northeastern Huskies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nDrexel Dragons @ Northeastern 
- Huskies\nCabot Center\, Boston\, MA\nBroadcast: Broadcast not announced
+ Huskies\nCabot Center\, Boston\, MA\nBroadcast: FloSports (streaming)
 LOCATION:Cabot Center\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401903594@open-sports-cal
@@ -231,7 +269,7 @@ LOCATION:John W. Pope Jr. Convocation Center\, Buies Creek\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -240,13 +278,13 @@ DTSTART:20270110T180000Z
 DTEND:20270110T210000Z
 SUMMARY:Drexel Dragons @ North Carolina A&T Aggies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nDrexel Dragons @ North Carolin
- a A&T Aggies\nCorbett Sports Center\, Greensboro\, NC\nBroadcast: Broadcas
- t not announced
-LOCATION:Corbett Sports Center\, Greensboro\, NC
+ a A&T Aggies\nEllis Corbett Sports Center\, Greensboro\, NC\nBroadcast: Br
+ oadcast not announced
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -261,7 +299,7 @@ LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -276,7 +314,7 @@ LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -291,7 +329,7 @@ LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -306,7 +344,7 @@ LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -321,7 +359,7 @@ LOCATION:Stony Brook Arena\, Stony Brook\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -336,7 +374,7 @@ LOCATION:David S. Mack Sports and Exhibition Complex\, Hempstead\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -351,7 +389,7 @@ LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -366,7 +404,7 @@ LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -381,7 +419,7 @@ LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -395,7 +433,7 @@ LOCATION:Schar Center\, Elon\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -410,7 +448,7 @@ LOCATION:Convocation Center (VA)\, Hampton\, VA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -425,7 +463,7 @@ LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -440,7 +478,7 @@ LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -454,7 +492,7 @@ LOCATION:SECU Arena\, Towson\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

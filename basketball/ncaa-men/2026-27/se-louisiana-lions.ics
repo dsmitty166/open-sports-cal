@@ -16,7 +16,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSE Louisiana Lions @ Auburn Tige
 LOCATION:Neville Arena\, Auburn\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSE Louisiana Lions @ Little Rock
 LOCATION:Jack Stephens Center\, Little Rock\, AR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -46,7 +46,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSE Louisiana Lions @ Ole Miss Re
 LOCATION:The Sandy and John Black Pavilion at Ole Miss\, Oxford\, MS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -60,7 +60,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSE Louisiana Lions @ Texas A&M A
 LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -74,7 +74,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSE Louisiana Lions @ Kennesaw St
 LOCATION:VyStar Arena\, Kennesaw\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -85,12 +85,28 @@ DTEND:20261124T203000Z
 SUMMARY:SE Louisiana Lions @ Northern Colorado Bears
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSE Louisiana Lions @ Northern Co
  lorado Bears\nHard Rock Hotel Riviera Maya\, Cancun\, Mexico\nNeutral site
- \nBroadcast: Broadcast not announced
+ \nBroadcast: FloSports (streaming)
 LOCATION:Hard Rock Hotel Riviera Maya\, Cancun\, Mexico
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Cancun
+X-BROADCAST:FloSports (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-men-401920548@open-sports-cal
+DTSTART:20261125T200000Z
+DTEND:20261125T230000Z
+SUMMARY:SE Louisiana Lions @ North Dakota Fighting Hawks
+DESCRIPTION:NCAA Men's Basketball 2026-27\nSE Louisiana Lions @ North Dakot
+ a Fighting Hawks\nHard Rock Hotel Riviera Maya\, Cancun\, Mexico\nNeutral 
+ site\nBroadcast: FloHoops (streaming)
+LOCATION:Hard Rock Hotel Riviera Maya\, Cancun\, Mexico
+CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Cancun
+X-BROADCAST:FloHoops (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911213@open-sports-cal
@@ -103,7 +119,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSE Louisiana Lions @ George Wash
 LOCATION:Charles E. Smith Center\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -118,7 +134,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIncarnate Word Cardinals @ SE Lo
 LOCATION:University Center\, Hammond\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -133,7 +149,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHouston Christian Huskies @ SE L
 LOCATION:University Center\, Hammond\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -147,7 +163,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSE Louisiana Lions @ California
 LOCATION:Haas Pavilion\, Berkeley\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -157,13 +173,14 @@ DTSTART:20261213T045900Z
 DTEND:20261213T075900Z
 SUMMARY:SE Louisiana Lions @ Hawai'i Rainbow Warriors
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSE Louisiana Lions @ Hawai'i Rai
- nbow Warriors\nStan Sheriff Center\, Honolulu\, HI\nBroadcast: Broadcast n
- ot announced
+ nbow Warriors\nStan Sheriff Center\, Honolulu\, HI\nBroadcast: MW+ (stream
+ ing)
 LOCATION:Stan Sheriff Center\, Honolulu\, HI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:Pacific/Honolulu
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920822@open-sports-cal
@@ -175,7 +192,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSE Louisiana Lions @ East Texas
 LOCATION:The Field House\, Commerce\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -190,7 +207,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSE Louisiana Lions @ Northwester
 LOCATION:Prather Coliseum\, Natchitoches\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -204,7 +221,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSE Louisiana Lions @ Dayton Flye
 LOCATION:UD Arena\, Dayton\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -215,12 +232,13 @@ DTEND:20270103T013000Z
 SUMMARY:SE Louisiana Lions @ Stephen F. Austin Lumberjacks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSE Louisiana Lions @ Stephen F. 
  Austin Lumberjacks\nWilliam R. Johnson Coliseum\, Nacogdoches\, TX\nBroadc
- ast: Broadcast not announced
+ ast: ESPN+ (streaming)
 LOCATION:William R. Johnson Coliseum\, Nacogdoches\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920825@open-sports-cal
@@ -228,12 +246,13 @@ DTSTART:20270105T000000Z
 DTEND:20270105T030000Z
 SUMMARY:SE Louisiana Lions @ Lamar Cardinals
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSE Louisiana Lions @ Lamar Cardi
- nals\nMontagne Center\, Beaumont\, TX\nBroadcast: Broadcast not announced
+ nals\nMontagne Center\, Beaumont\, TX\nBroadcast: ESPN+ (streaming)
 LOCATION:Montagne Center\, Beaumont\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920826@open-sports-cal
@@ -241,12 +260,13 @@ DTSTART:20270109T213000Z
 DTEND:20270110T003000Z
 SUMMARY:McNeese Cowboys @ SE Louisiana Lions
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMcNeese Cowboys @ SE Louisiana L
- ions\nUniversity Center\, Hammond\, LA\nBroadcast: Broadcast not announced
+ ions\nUniversity Center\, Hammond\, LA\nBroadcast: ESPN+ (streaming)
 LOCATION:University Center\, Hammond\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920827@open-sports-cal
@@ -254,13 +274,14 @@ DTSTART:20270112T003000Z
 DTEND:20270112T033000Z
 SUMMARY:SE Louisiana Lions @ LSU New Orleans Privateers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSE Louisiana Lions @ LSU New Orl
- eans Privateers\nLakefront Arena\, New Orleans\, LA\nBroadcast: Broadcast 
- not announced
+ eans Privateers\nLakefront Arena\, New Orleans\, LA\nBroadcast: ESPN+ (str
+ eaming)
 LOCATION:Lakefront Arena\, New Orleans\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920828@open-sports-cal
@@ -268,13 +289,14 @@ DTSTART:20270116T213000Z
 DTEND:20270117T003000Z
 SUMMARY:Texas A&M-Corpus Christi Islanders @ SE Louisiana Lions
 DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M-Corpus Christi Islande
- rs @ SE Louisiana Lions\nUniversity Center\, Hammond\, LA\nBroadcast: Broa
- dcast not announced
+ rs @ SE Louisiana Lions\nUniversity Center\, Hammond\, LA\nBroadcast: ESPN
+ + (streaming)
 LOCATION:University Center\, Hammond\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920829@open-sports-cal
@@ -282,13 +304,14 @@ DTSTART:20270119T000000Z
 DTEND:20270119T030000Z
 SUMMARY:UT Rio Grande Valley Vaqueros @ SE Louisiana Lions
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUT Rio Grande Valley Vaqueros @ 
- SE Louisiana Lions\nUniversity Center\, Hammond\, LA\nBroadcast: Broadcast
-  not announced
+ SE Louisiana Lions\nUniversity Center\, Hammond\, LA\nBroadcast: ESPN+ (st
+ reaming)
 LOCATION:University Center\, Hammond\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920830@open-sports-cal
@@ -296,12 +319,13 @@ DTSTART:20270123T213000Z
 DTEND:20270124T003000Z
 SUMMARY:Lamar Cardinals @ SE Louisiana Lions
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLamar Cardinals @ SE Louisiana L
- ions\nUniversity Center\, Hammond\, LA\nBroadcast: Broadcast not announced
+ ions\nUniversity Center\, Hammond\, LA\nBroadcast: ESPN+ (streaming)
 LOCATION:University Center\, Hammond\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920831@open-sports-cal
@@ -309,13 +333,14 @@ DTSTART:20270127T000000Z
 DTEND:20270127T030000Z
 SUMMARY:Stephen F. Austin Lumberjacks @ SE Louisiana Lions
 DESCRIPTION:NCAA Men's Basketball 2026-27\nStephen F. Austin Lumberjacks @ 
- SE Louisiana Lions\nUniversity Center\, Hammond\, LA\nBroadcast: Broadcast
-  not announced
+ SE Louisiana Lions\nUniversity Center\, Hammond\, LA\nBroadcast: ESPN+ (st
+ reaming)
 LOCATION:University Center\, Hammond\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920832@open-sports-cal
@@ -323,13 +348,13 @@ DTSTART:20270130T220000Z
 DTEND:20270131T010000Z
 SUMMARY:SE Louisiana Lions @ McNeese Cowboys
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSE Louisiana Lions @ McNeese Cow
- boys\nTownsley Law Arena\, Lake Charles\, LA\nBroadcast: Broadcast not ann
- ounced
+ boys\nTownsley Law Arena\, Lake Charles\, LA\nBroadcast: ESPN+ (streaming)
 LOCATION:Townsley Law Arena\, Lake Charles\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920833@open-sports-cal
@@ -342,7 +367,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNicholls Colonels @ SE Louisiana
 LOCATION:University Center\, Hammond\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -356,7 +381,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSE Louisiana Lions @ Houston Chr
 LOCATION:Sharp Gymnasium\, Houston\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -370,7 +395,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSE Louisiana Lions @ Incarnate W
 LOCATION:McDermott Center\, San Antonio\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -384,7 +409,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthwestern State Demons @ SE L
 LOCATION:University Center\, Hammond\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -398,7 +423,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEast Texas A&M Lions @ SE Louisi
 LOCATION:University Center\, Hammond\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -412,7 +437,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSE Louisiana Lions @ UT Rio Gran
 LOCATION:UTRGV Fieldhouse\, Edinburg\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -426,7 +451,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSE Louisiana Lions @ Texas A&M-C
 LOCATION:Hilliard Center\, Corpus Christi\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -440,7 +465,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLSU New Orleans Privateers @ SE
 LOCATION:University Center\, Hammond\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -454,7 +479,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSE Louisiana Lions @ Nicholls Co
 LOCATION:David R. Stopher Gymnasium\, Thibodaux\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

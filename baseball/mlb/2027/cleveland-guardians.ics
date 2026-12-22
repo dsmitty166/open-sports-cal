@@ -15,7 +15,7 @@ DESCRIPTION:MLB 2027\nCleveland Guardians @ Chicago Cubs\nWrigley Field\nStart t
 LOCATION:Wrigley Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-03-27-cleveland-guardians-vs-chicago-cubs@open-sports-cal
@@ -26,7 +26,7 @@ DESCRIPTION:MLB 2027\nCleveland Guardians @ Chicago Cubs\nWrigley Field\nStart t
 LOCATION:Wrigley Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-03-28-cleveland-guardians-vs-chicago-cubs@open-sports-cal
@@ -37,40 +37,43 @@ DESCRIPTION:MLB 2027\nCleveland Guardians @ Chicago Cubs\nWrigley Field\nStart t
 LOCATION:Wrigley Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-03-29-cleveland-guardians-vs-detroit-tigers@open-sports-cal
-DTSTART;VALUE=DATE:20270329
-DTEND;VALUE=DATE:20270330
+DTSTART:20270329T171000Z
+DTEND:20270329T201000Z
 SUMMARY:Cleveland Guardians @ Detroit Tigers
-DESCRIPTION:MLB 2027\nCleveland Guardians @ Detroit Tigers\nComerica Park\nStart time TBD
+DESCRIPTION:MLB 2027\nCleveland Guardians @ Detroit Tigers\nComerica Park
 LOCATION:Comerica Park
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
+X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-03-30-cleveland-guardians-vs-detroit-tigers@open-sports-cal
-DTSTART;VALUE=DATE:20270330
-DTEND;VALUE=DATE:20270331
+DTSTART:20270330T171000Z
+DTEND:20270330T201000Z
 SUMMARY:Cleveland Guardians @ Detroit Tigers
-DESCRIPTION:MLB 2027\nCleveland Guardians @ Detroit Tigers\nComerica Park\nStart time TBD
+DESCRIPTION:MLB 2027\nCleveland Guardians @ Detroit Tigers\nComerica Park
 LOCATION:Comerica Park
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
+X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-03-31-cleveland-guardians-vs-detroit-tigers@open-sports-cal
-DTSTART;VALUE=DATE:20270331
-DTEND;VALUE=DATE:20270401
+DTSTART:20270331T171000Z
+DTEND:20270331T201000Z
 SUMMARY:Cleveland Guardians @ Detroit Tigers
-DESCRIPTION:MLB 2027\nCleveland Guardians @ Detroit Tigers\nComerica Park\nStart time TBD
+DESCRIPTION:MLB 2027\nCleveland Guardians @ Detroit Tigers\nComerica Park
 LOCATION:Comerica Park
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
+X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-04-01-new-york-yankees-vs-cleveland-guardians@open-sports-cal
@@ -81,7 +84,7 @@ DESCRIPTION:MLB 2027\nNew York Yankees @ Cleveland Guardians\nProgressive Field\
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-04-02-new-york-yankees-vs-cleveland-guardians@open-sports-cal
@@ -92,7 +95,7 @@ DESCRIPTION:MLB 2027\nNew York Yankees @ Cleveland Guardians\nProgressive Field\
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-04-03-new-york-yankees-vs-cleveland-guardians@open-sports-cal
@@ -103,7 +106,7 @@ DESCRIPTION:MLB 2027\nNew York Yankees @ Cleveland Guardians\nProgressive Field\
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-04-04-new-york-yankees-vs-cleveland-guardians@open-sports-cal
@@ -114,7 +117,7 @@ DESCRIPTION:MLB 2027\nNew York Yankees @ Cleveland Guardians\nProgressive Field\
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-04-05-seattle-mariners-vs-cleveland-guardians@open-sports-cal
@@ -125,7 +128,7 @@ DESCRIPTION:MLB 2027\nSeattle Mariners @ Cleveland Guardians\nProgressive Field\
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-04-06-seattle-mariners-vs-cleveland-guardians@open-sports-cal
@@ -136,7 +139,7 @@ DESCRIPTION:MLB 2027\nSeattle Mariners @ Cleveland Guardians\nProgressive Field\
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-04-07-seattle-mariners-vs-cleveland-guardians@open-sports-cal
@@ -147,40 +150,43 @@ DESCRIPTION:MLB 2027\nSeattle Mariners @ Cleveland Guardians\nProgressive Field\
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-04-09-cleveland-guardians-vs-houston-astros@open-sports-cal
-DTSTART;VALUE=DATE:20270409
-DTEND;VALUE=DATE:20270410
+DTSTART:20270410T001000Z
+DTEND:20270410T031000Z
 SUMMARY:Cleveland Guardians @ Houston Astros
-DESCRIPTION:MLB 2027\nCleveland Guardians @ Houston Astros\nDaikin Park\nStart time TBD
+DESCRIPTION:MLB 2027\nCleveland Guardians @ Houston Astros\nDaikin Park
 LOCATION:Daikin Park
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
+X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-04-10-cleveland-guardians-vs-houston-astros@open-sports-cal
-DTSTART;VALUE=DATE:20270410
-DTEND;VALUE=DATE:20270411
+DTSTART:20270410T231000Z
+DTEND:20270411T021000Z
 SUMMARY:Cleveland Guardians @ Houston Astros
-DESCRIPTION:MLB 2027\nCleveland Guardians @ Houston Astros\nDaikin Park\nStart time TBD
+DESCRIPTION:MLB 2027\nCleveland Guardians @ Houston Astros\nDaikin Park
 LOCATION:Daikin Park
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
+X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-04-11-cleveland-guardians-vs-houston-astros@open-sports-cal
-DTSTART;VALUE=DATE:20270411
-DTEND;VALUE=DATE:20270412
+DTSTART:20270411T181000Z
+DTEND:20270411T211000Z
 SUMMARY:Cleveland Guardians @ Houston Astros
-DESCRIPTION:MLB 2027\nCleveland Guardians @ Houston Astros\nDaikin Park\nStart time TBD
+DESCRIPTION:MLB 2027\nCleveland Guardians @ Houston Astros\nDaikin Park
 LOCATION:Daikin Park
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
+X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-04-13-minnesota-twins-vs-cleveland-guardians@open-sports-cal
@@ -191,7 +197,7 @@ DESCRIPTION:MLB 2027\nMinnesota Twins @ Cleveland Guardians\nProgressive Field\n
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-04-14-minnesota-twins-vs-cleveland-guardians@open-sports-cal
@@ -202,7 +208,7 @@ DESCRIPTION:MLB 2027\nMinnesota Twins @ Cleveland Guardians\nProgressive Field\n
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-04-15-minnesota-twins-vs-cleveland-guardians@open-sports-cal
@@ -213,7 +219,7 @@ DESCRIPTION:MLB 2027\nMinnesota Twins @ Cleveland Guardians\nProgressive Field\n
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-04-16-cleveland-guardians-vs-boston-red-sox@open-sports-cal
@@ -224,7 +230,7 @@ DESCRIPTION:MLB 2027\nCleveland Guardians @ Boston Red Sox\nFenway Park\nStart t
 LOCATION:Fenway Park
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-04-17-cleveland-guardians-vs-boston-red-sox@open-sports-cal
@@ -235,7 +241,7 @@ DESCRIPTION:MLB 2027\nCleveland Guardians @ Boston Red Sox\nFenway Park\nStart t
 LOCATION:Fenway Park
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-04-18-cleveland-guardians-vs-boston-red-sox@open-sports-cal
@@ -246,7 +252,7 @@ DESCRIPTION:MLB 2027\nCleveland Guardians @ Boston Red Sox\nFenway Park\nStart t
 LOCATION:Fenway Park
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-04-19-cleveland-guardians-vs-boston-red-sox@open-sports-cal
@@ -257,40 +263,43 @@ DESCRIPTION:MLB 2027\nCleveland Guardians @ Boston Red Sox\nFenway Park\nStart t
 LOCATION:Fenway Park
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-04-20-cleveland-guardians-vs-toronto-blue-jays@open-sports-cal
-DTSTART;VALUE=DATE:20270420
-DTEND;VALUE=DATE:20270421
+DTSTART:20270420T230700Z
+DTEND:20270421T020700Z
 SUMMARY:Cleveland Guardians @ Toronto Blue Jays
-DESCRIPTION:MLB 2027\nCleveland Guardians @ Toronto Blue Jays\nRogers Centre\nStart time TBD
+DESCRIPTION:MLB 2027\nCleveland Guardians @ Toronto Blue Jays\nRogers Centre
 LOCATION:Rogers Centre
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
+X-TIMEZONE:America/Toronto
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-04-21-cleveland-guardians-vs-toronto-blue-jays@open-sports-cal
-DTSTART;VALUE=DATE:20270421
-DTEND;VALUE=DATE:20270422
+DTSTART:20270421T230700Z
+DTEND:20270422T020700Z
 SUMMARY:Cleveland Guardians @ Toronto Blue Jays
-DESCRIPTION:MLB 2027\nCleveland Guardians @ Toronto Blue Jays\nRogers Centre\nStart time TBD
+DESCRIPTION:MLB 2027\nCleveland Guardians @ Toronto Blue Jays\nRogers Centre
 LOCATION:Rogers Centre
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
+X-TIMEZONE:America/Toronto
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-04-22-cleveland-guardians-vs-toronto-blue-jays@open-sports-cal
-DTSTART;VALUE=DATE:20270422
-DTEND;VALUE=DATE:20270423
+DTSTART:20270422T170700Z
+DTEND:20270422T200700Z
 SUMMARY:Cleveland Guardians @ Toronto Blue Jays
-DESCRIPTION:MLB 2027\nCleveland Guardians @ Toronto Blue Jays\nRogers Centre\nStart time TBD
+DESCRIPTION:MLB 2027\nCleveland Guardians @ Toronto Blue Jays\nRogers Centre
 LOCATION:Rogers Centre
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
+X-TIMEZONE:America/Toronto
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-04-23-kansas-city-royals-vs-cleveland-guardians@open-sports-cal
@@ -301,7 +310,7 @@ DESCRIPTION:MLB 2027\nKansas City Royals @ Cleveland Guardians\nProgressive Fiel
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-04-24-kansas-city-royals-vs-cleveland-guardians@open-sports-cal
@@ -312,7 +321,7 @@ DESCRIPTION:MLB 2027\nKansas City Royals @ Cleveland Guardians\nProgressive Fiel
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-04-25-kansas-city-royals-vs-cleveland-guardians@open-sports-cal
@@ -323,7 +332,7 @@ DESCRIPTION:MLB 2027\nKansas City Royals @ Cleveland Guardians\nProgressive Fiel
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-04-26-colorado-rockies-vs-cleveland-guardians@open-sports-cal
@@ -334,7 +343,7 @@ DESCRIPTION:MLB 2027\nColorado Rockies @ Cleveland Guardians\nProgressive Field\
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-04-27-colorado-rockies-vs-cleveland-guardians@open-sports-cal
@@ -345,7 +354,7 @@ DESCRIPTION:MLB 2027\nColorado Rockies @ Cleveland Guardians\nProgressive Field\
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-04-28-colorado-rockies-vs-cleveland-guardians@open-sports-cal
@@ -356,73 +365,79 @@ DESCRIPTION:MLB 2027\nColorado Rockies @ Cleveland Guardians\nProgressive Field\
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-04-30-cleveland-guardians-vs-arizona-diamondbacks@open-sports-cal
-DTSTART;VALUE=DATE:20270430
-DTEND;VALUE=DATE:20270501
+DTSTART:20270501T014000Z
+DTEND:20270501T044000Z
 SUMMARY:Cleveland Guardians @ Arizona Diamondbacks
-DESCRIPTION:MLB 2027\nCleveland Guardians @ Arizona Diamondbacks\nChase Field\nStart time TBD
+DESCRIPTION:MLB 2027\nCleveland Guardians @ Arizona Diamondbacks\nChase Field
 LOCATION:Chase Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
+X-TIMEZONE:America/Phoenix
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-05-01-cleveland-guardians-vs-arizona-diamondbacks@open-sports-cal
-DTSTART;VALUE=DATE:20270501
-DTEND;VALUE=DATE:20270502
+DTSTART:20270502T001000Z
+DTEND:20270502T031000Z
 SUMMARY:Cleveland Guardians @ Arizona Diamondbacks
-DESCRIPTION:MLB 2027\nCleveland Guardians @ Arizona Diamondbacks\nChase Field\nStart time TBD
+DESCRIPTION:MLB 2027\nCleveland Guardians @ Arizona Diamondbacks\nChase Field
 LOCATION:Chase Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
+X-TIMEZONE:America/Phoenix
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-05-02-cleveland-guardians-vs-arizona-diamondbacks@open-sports-cal
-DTSTART;VALUE=DATE:20270502
-DTEND;VALUE=DATE:20270503
+DTSTART:20270502T201000Z
+DTEND:20270502T231000Z
 SUMMARY:Cleveland Guardians @ Arizona Diamondbacks
-DESCRIPTION:MLB 2027\nCleveland Guardians @ Arizona Diamondbacks\nChase Field\nStart time TBD
+DESCRIPTION:MLB 2027\nCleveland Guardians @ Arizona Diamondbacks\nChase Field
 LOCATION:Chase Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
+X-TIMEZONE:America/Phoenix
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-05-03-cleveland-guardians-vs-athletics@open-sports-cal
-DTSTART;VALUE=DATE:20270503
-DTEND;VALUE=DATE:20270504
+DTSTART:20270504T014000Z
+DTEND:20270504T044000Z
 SUMMARY:Cleveland Guardians @ Athletics
-DESCRIPTION:MLB 2027\nCleveland Guardians @ Athletics\nSutter Health Park\nStart time TBD
+DESCRIPTION:MLB 2027\nCleveland Guardians @ Athletics\nSutter Health Park
 LOCATION:Sutter Health Park
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
+X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-05-04-cleveland-guardians-vs-athletics@open-sports-cal
-DTSTART;VALUE=DATE:20270504
-DTEND;VALUE=DATE:20270505
+DTSTART:20270505T014000Z
+DTEND:20270505T044000Z
 SUMMARY:Cleveland Guardians @ Athletics
-DESCRIPTION:MLB 2027\nCleveland Guardians @ Athletics\nSutter Health Park\nStart time TBD
+DESCRIPTION:MLB 2027\nCleveland Guardians @ Athletics\nSutter Health Park
 LOCATION:Sutter Health Park
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
+X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-05-05-cleveland-guardians-vs-athletics@open-sports-cal
-DTSTART;VALUE=DATE:20270505
-DTEND;VALUE=DATE:20270506
+DTSTART:20270505T193500Z
+DTEND:20270505T223500Z
 SUMMARY:Cleveland Guardians @ Athletics
-DESCRIPTION:MLB 2027\nCleveland Guardians @ Athletics\nSutter Health Park\nStart time TBD
+DESCRIPTION:MLB 2027\nCleveland Guardians @ Athletics\nSutter Health Park
 LOCATION:Sutter Health Park
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
+X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-05-07-boston-red-sox-vs-cleveland-guardians@open-sports-cal
@@ -433,7 +448,7 @@ DESCRIPTION:MLB 2027\nBoston Red Sox @ Cleveland Guardians\nProgressive Field\nS
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-05-08-boston-red-sox-vs-cleveland-guardians@open-sports-cal
@@ -444,7 +459,7 @@ DESCRIPTION:MLB 2027\nBoston Red Sox @ Cleveland Guardians\nProgressive Field\nS
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-05-09-boston-red-sox-vs-cleveland-guardians@open-sports-cal
@@ -455,7 +470,7 @@ DESCRIPTION:MLB 2027\nBoston Red Sox @ Cleveland Guardians\nProgressive Field\nS
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-05-11-los-angeles-dodgers-vs-cleveland-guardians@open-sports-cal
@@ -466,7 +481,7 @@ DESCRIPTION:MLB 2027\nLos Angeles Dodgers @ Cleveland Guardians\nProgressive Fie
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-05-12-los-angeles-dodgers-vs-cleveland-guardians@open-sports-cal
@@ -477,7 +492,7 @@ DESCRIPTION:MLB 2027\nLos Angeles Dodgers @ Cleveland Guardians\nProgressive Fie
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-05-13-los-angeles-dodgers-vs-cleveland-guardians@open-sports-cal
@@ -488,7 +503,7 @@ DESCRIPTION:MLB 2027\nLos Angeles Dodgers @ Cleveland Guardians\nProgressive Fie
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-05-14-cleveland-guardians-vs-washington-nationals@open-sports-cal
@@ -499,7 +514,7 @@ DESCRIPTION:MLB 2027\nCleveland Guardians @ Washington Nationals\nNationals Park
 LOCATION:Nationals Park
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -511,7 +526,7 @@ DESCRIPTION:MLB 2027\nCleveland Guardians @ Washington Nationals\nNationals Park
 LOCATION:Nationals Park
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -523,7 +538,7 @@ DESCRIPTION:MLB 2027\nCleveland Guardians @ Washington Nationals\nNationals Park
 LOCATION:Nationals Park
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -535,7 +550,7 @@ DESCRIPTION:MLB 2027\nCleveland Guardians @ Chicago White Sox\nRate Field\nStart
 LOCATION:Rate Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-05-18-cleveland-guardians-vs-chicago-white-sox@open-sports-cal
@@ -546,7 +561,7 @@ DESCRIPTION:MLB 2027\nCleveland Guardians @ Chicago White Sox\nRate Field\nStart
 LOCATION:Rate Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-05-19-cleveland-guardians-vs-chicago-white-sox@open-sports-cal
@@ -557,7 +572,7 @@ DESCRIPTION:MLB 2027\nCleveland Guardians @ Chicago White Sox\nRate Field\nStart
 LOCATION:Rate Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-05-21-baltimore-orioles-vs-cleveland-guardians@open-sports-cal
@@ -568,7 +583,7 @@ DESCRIPTION:MLB 2027\nBaltimore Orioles @ Cleveland Guardians\nProgressive Field
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-05-22-baltimore-orioles-vs-cleveland-guardians@open-sports-cal
@@ -579,7 +594,7 @@ DESCRIPTION:MLB 2027\nBaltimore Orioles @ Cleveland Guardians\nProgressive Field
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-05-23-baltimore-orioles-vs-cleveland-guardians@open-sports-cal
@@ -590,7 +605,7 @@ DESCRIPTION:MLB 2027\nBaltimore Orioles @ Cleveland Guardians\nProgressive Field
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-05-24-los-angeles-angels-vs-cleveland-guardians@open-sports-cal
@@ -601,7 +616,7 @@ DESCRIPTION:MLB 2027\nLos Angeles Angels @ Cleveland Guardians\nProgressive Fiel
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-05-25-los-angeles-angels-vs-cleveland-guardians@open-sports-cal
@@ -612,7 +627,7 @@ DESCRIPTION:MLB 2027\nLos Angeles Angels @ Cleveland Guardians\nProgressive Fiel
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-05-26-los-angeles-angels-vs-cleveland-guardians@open-sports-cal
@@ -623,40 +638,43 @@ DESCRIPTION:MLB 2027\nLos Angeles Angels @ Cleveland Guardians\nProgressive Fiel
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-05-28-cleveland-guardians-vs-tampa-bay-rays@open-sports-cal
-DTSTART;VALUE=DATE:20270528
-DTEND;VALUE=DATE:20270529
+DTSTART:20270528T224000Z
+DTEND:20270529T014000Z
 SUMMARY:Cleveland Guardians @ Tampa Bay Rays
-DESCRIPTION:MLB 2027\nCleveland Guardians @ Tampa Bay Rays\nTropicana Field\nStart time TBD
+DESCRIPTION:MLB 2027\nCleveland Guardians @ Tampa Bay Rays\nTropicana Field
 LOCATION:Tropicana Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
+X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-05-29-cleveland-guardians-vs-tampa-bay-rays@open-sports-cal
-DTSTART;VALUE=DATE:20270529
-DTEND;VALUE=DATE:20270530
+DTSTART:20270529T201000Z
+DTEND:20270529T231000Z
 SUMMARY:Cleveland Guardians @ Tampa Bay Rays
-DESCRIPTION:MLB 2027\nCleveland Guardians @ Tampa Bay Rays\nTropicana Field\nStart time TBD
+DESCRIPTION:MLB 2027\nCleveland Guardians @ Tampa Bay Rays\nTropicana Field
 LOCATION:Tropicana Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
+X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-05-30-cleveland-guardians-vs-tampa-bay-rays@open-sports-cal
-DTSTART;VALUE=DATE:20270530
-DTEND;VALUE=DATE:20270531
+DTSTART:20270530T174000Z
+DTEND:20270530T204000Z
 SUMMARY:Cleveland Guardians @ Tampa Bay Rays
-DESCRIPTION:MLB 2027\nCleveland Guardians @ Tampa Bay Rays\nTropicana Field\nStart time TBD
+DESCRIPTION:MLB 2027\nCleveland Guardians @ Tampa Bay Rays\nTropicana Field
 LOCATION:Tropicana Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
+X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-05-31-cleveland-guardians-vs-texas-rangers@open-sports-cal
@@ -667,7 +685,7 @@ DESCRIPTION:MLB 2027\nCleveland Guardians @ Texas Rangers\nGlobe Life Field
 LOCATION:Globe Life Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -679,19 +697,19 @@ DESCRIPTION:MLB 2027\nCleveland Guardians @ Texas Rangers\nGlobe Life Field
 LOCATION:Globe Life Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-06-02-cleveland-guardians-vs-texas-rangers@open-sports-cal
-DTSTART:20270603T001000Z
-DTEND:20270603T031000Z
+DTSTART:20270602T234000Z
+DTEND:20270603T024000Z
 SUMMARY:Cleveland Guardians @ Texas Rangers
 DESCRIPTION:MLB 2027\nCleveland Guardians @ Texas Rangers\nGlobe Life Field
 LOCATION:Globe Life Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -703,7 +721,7 @@ DESCRIPTION:MLB 2027\nChicago White Sox @ Cleveland Guardians\nProgressive Field
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-06-05-chicago-white-sox-vs-cleveland-guardians@open-sports-cal
@@ -714,7 +732,7 @@ DESCRIPTION:MLB 2027\nChicago White Sox @ Cleveland Guardians\nProgressive Field
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-06-06-chicago-white-sox-vs-cleveland-guardians@open-sports-cal
@@ -725,7 +743,7 @@ DESCRIPTION:MLB 2027\nChicago White Sox @ Cleveland Guardians\nProgressive Field
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-06-07-detroit-tigers-vs-cleveland-guardians@open-sports-cal
@@ -736,7 +754,7 @@ DESCRIPTION:MLB 2027\nDetroit Tigers @ Cleveland Guardians\nProgressive Field\nS
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-06-08-detroit-tigers-vs-cleveland-guardians@open-sports-cal
@@ -747,7 +765,7 @@ DESCRIPTION:MLB 2027\nDetroit Tigers @ Cleveland Guardians\nProgressive Field\nS
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-06-09-detroit-tigers-vs-cleveland-guardians@open-sports-cal
@@ -758,7 +776,7 @@ DESCRIPTION:MLB 2027\nDetroit Tigers @ Cleveland Guardians\nProgressive Field\nS
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-06-10-detroit-tigers-vs-cleveland-guardians@open-sports-cal
@@ -769,40 +787,43 @@ DESCRIPTION:MLB 2027\nDetroit Tigers @ Cleveland Guardians\nProgressive Field\nS
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-06-11-cleveland-guardians-vs-kansas-city-royals@open-sports-cal
-DTSTART;VALUE=DATE:20270611
-DTEND;VALUE=DATE:20270612
+DTSTART:20270612T001000Z
+DTEND:20270612T031000Z
 SUMMARY:Cleveland Guardians @ Kansas City Royals
-DESCRIPTION:MLB 2027\nCleveland Guardians @ Kansas City Royals\nKauffman Stadium\nStart time TBD
+DESCRIPTION:MLB 2027\nCleveland Guardians @ Kansas City Royals\nKauffman Stadium
 LOCATION:Kauffman Stadium
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
+X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-06-12-cleveland-guardians-vs-kansas-city-royals@open-sports-cal
-DTSTART;VALUE=DATE:20270612
-DTEND;VALUE=DATE:20270613
+DTSTART:20270612T201000Z
+DTEND:20270612T231000Z
 SUMMARY:Cleveland Guardians @ Kansas City Royals
-DESCRIPTION:MLB 2027\nCleveland Guardians @ Kansas City Royals\nKauffman Stadium\nStart time TBD
+DESCRIPTION:MLB 2027\nCleveland Guardians @ Kansas City Royals\nKauffman Stadium
 LOCATION:Kauffman Stadium
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
+X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-06-13-cleveland-guardians-vs-kansas-city-royals@open-sports-cal
-DTSTART;VALUE=DATE:20270613
-DTEND;VALUE=DATE:20270614
+DTSTART:20270613T181000Z
+DTEND:20270613T211000Z
 SUMMARY:Cleveland Guardians @ Kansas City Royals
-DESCRIPTION:MLB 2027\nCleveland Guardians @ Kansas City Royals\nKauffman Stadium\nStart time TBD
+DESCRIPTION:MLB 2027\nCleveland Guardians @ Kansas City Royals\nKauffman Stadium
 LOCATION:Kauffman Stadium
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
+X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-06-15-cleveland-guardians-vs-baltimore-orioles@open-sports-cal
@@ -813,19 +834,19 @@ DESCRIPTION:MLB 2027\nCleveland Guardians @ Baltimore Orioles\nOriole Park at Ca
 LOCATION:Oriole Park at Camden Yards
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-06-16-cleveland-guardians-vs-baltimore-orioles@open-sports-cal
-DTSTART:20270616T223500Z
-DTEND:20270617T013500Z
+DTSTART:20270616T231000Z
+DTEND:20270617T021000Z
 SUMMARY:Cleveland Guardians @ Baltimore Orioles
 DESCRIPTION:MLB 2027\nCleveland Guardians @ Baltimore Orioles\nOriole Park at Camden Yards
 LOCATION:Oriole Park at Camden Yards
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -837,7 +858,7 @@ DESCRIPTION:MLB 2027\nCleveland Guardians @ Baltimore Orioles\nOriole Park at Ca
 LOCATION:Oriole Park at Camden Yards
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -849,7 +870,7 @@ DESCRIPTION:MLB 2027\nAthletics @ Cleveland Guardians\nProgressive Field\nStart 
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-06-19-athletics-vs-cleveland-guardians@open-sports-cal
@@ -860,7 +881,7 @@ DESCRIPTION:MLB 2027\nAthletics @ Cleveland Guardians\nProgressive Field\nStart 
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-06-20-athletics-vs-cleveland-guardians@open-sports-cal
@@ -871,7 +892,7 @@ DESCRIPTION:MLB 2027\nAthletics @ Cleveland Guardians\nProgressive Field\nStart 
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-06-21-houston-astros-vs-cleveland-guardians@open-sports-cal
@@ -882,7 +903,7 @@ DESCRIPTION:MLB 2027\nHouston Astros @ Cleveland Guardians\nProgressive Field\nS
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-06-22-houston-astros-vs-cleveland-guardians@open-sports-cal
@@ -893,7 +914,7 @@ DESCRIPTION:MLB 2027\nHouston Astros @ Cleveland Guardians\nProgressive Field\nS
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-06-23-houston-astros-vs-cleveland-guardians@open-sports-cal
@@ -904,7 +925,7 @@ DESCRIPTION:MLB 2027\nHouston Astros @ Cleveland Guardians\nProgressive Field\nS
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-06-24-cleveland-guardians-vs-minnesota-twins@open-sports-cal
@@ -915,7 +936,7 @@ DESCRIPTION:MLB 2027\nCleveland Guardians @ Minnesota Twins\nTarget Field
 LOCATION:Target Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -927,7 +948,7 @@ DESCRIPTION:MLB 2027\nCleveland Guardians @ Minnesota Twins\nTarget Field
 LOCATION:Target Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -939,7 +960,7 @@ DESCRIPTION:MLB 2027\nCleveland Guardians @ Minnesota Twins\nTarget Field
 LOCATION:Target Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -951,41 +972,44 @@ DESCRIPTION:MLB 2027\nCleveland Guardians @ Minnesota Twins\nTarget Field
 LOCATION:Target Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-06-29-cleveland-guardians-vs-detroit-tigers@open-sports-cal
-DTSTART;VALUE=DATE:20270629
-DTEND;VALUE=DATE:20270630
+DTSTART:20270629T224000Z
+DTEND:20270630T014000Z
 SUMMARY:Cleveland Guardians @ Detroit Tigers
-DESCRIPTION:MLB 2027\nCleveland Guardians @ Detroit Tigers\nComerica Park\nStart time TBD
+DESCRIPTION:MLB 2027\nCleveland Guardians @ Detroit Tigers\nComerica Park
 LOCATION:Comerica Park
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
+X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-06-30-cleveland-guardians-vs-detroit-tigers@open-sports-cal
-DTSTART;VALUE=DATE:20270630
-DTEND;VALUE=DATE:20270701
+DTSTART:20270630T224000Z
+DTEND:20270701T014000Z
 SUMMARY:Cleveland Guardians @ Detroit Tigers
-DESCRIPTION:MLB 2027\nCleveland Guardians @ Detroit Tigers\nComerica Park\nStart time TBD
+DESCRIPTION:MLB 2027\nCleveland Guardians @ Detroit Tigers\nComerica Park
 LOCATION:Comerica Park
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
+X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-07-01-cleveland-guardians-vs-detroit-tigers@open-sports-cal
-DTSTART;VALUE=DATE:20270701
-DTEND;VALUE=DATE:20270702
+DTSTART:20270701T171000Z
+DTEND:20270701T201000Z
 SUMMARY:Cleveland Guardians @ Detroit Tigers
-DESCRIPTION:MLB 2027\nCleveland Guardians @ Detroit Tigers\nComerica Park\nStart time TBD
+DESCRIPTION:MLB 2027\nCleveland Guardians @ Detroit Tigers\nComerica Park
 LOCATION:Comerica Park
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
+X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-07-02-minnesota-twins-vs-cleveland-guardians@open-sports-cal
@@ -996,7 +1020,7 @@ DESCRIPTION:MLB 2027\nMinnesota Twins @ Cleveland Guardians\nProgressive Field\n
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-07-03-minnesota-twins-vs-cleveland-guardians@open-sports-cal
@@ -1007,7 +1031,7 @@ DESCRIPTION:MLB 2027\nMinnesota Twins @ Cleveland Guardians\nProgressive Field\n
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-07-04-minnesota-twins-vs-cleveland-guardians@open-sports-cal
@@ -1018,7 +1042,7 @@ DESCRIPTION:MLB 2027\nMinnesota Twins @ Cleveland Guardians\nProgressive Field\n
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-07-05-philadelphia-phillies-vs-cleveland-guardians@open-sports-cal
@@ -1029,7 +1053,7 @@ DESCRIPTION:MLB 2027\nPhiladelphia Phillies @ Cleveland Guardians\nProgressive F
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-07-06-philadelphia-phillies-vs-cleveland-guardians@open-sports-cal
@@ -1040,7 +1064,7 @@ DESCRIPTION:MLB 2027\nPhiladelphia Phillies @ Cleveland Guardians\nProgressive F
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-07-07-philadelphia-phillies-vs-cleveland-guardians@open-sports-cal
@@ -1051,7 +1075,7 @@ DESCRIPTION:MLB 2027\nPhiladelphia Phillies @ Cleveland Guardians\nProgressive F
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-07-09-milwaukee-brewers-vs-cleveland-guardians@open-sports-cal
@@ -1062,7 +1086,7 @@ DESCRIPTION:MLB 2027\nMilwaukee Brewers @ Cleveland Guardians\nProgressive Field
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-07-10-milwaukee-brewers-vs-cleveland-guardians@open-sports-cal
@@ -1073,7 +1097,7 @@ DESCRIPTION:MLB 2027\nMilwaukee Brewers @ Cleveland Guardians\nProgressive Field
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-07-11-milwaukee-brewers-vs-cleveland-guardians@open-sports-cal
@@ -1084,7 +1108,7 @@ DESCRIPTION:MLB 2027\nMilwaukee Brewers @ Cleveland Guardians\nProgressive Field
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-07-16-cleveland-guardians-vs-cincinnati-reds@open-sports-cal
@@ -1095,19 +1119,19 @@ DESCRIPTION:MLB 2027\nCleveland Guardians @ Cincinnati Reds\nGreat American Ball
 LOCATION:Great American Ball Park
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-07-17-cleveland-guardians-vs-cincinnati-reds@open-sports-cal
-DTSTART:20270717T231000Z
-DTEND:20270718T021000Z
+DTSTART:20270717T231500Z
+DTEND:20270718T021500Z
 SUMMARY:Cleveland Guardians @ Cincinnati Reds
 DESCRIPTION:MLB 2027\nCleveland Guardians @ Cincinnati Reds\nGreat American Ball Park
 LOCATION:Great American Ball Park
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -1119,7 +1143,7 @@ DESCRIPTION:MLB 2027\nCleveland Guardians @ Cincinnati Reds\nGreat American Ball
 LOCATION:Great American Ball Park
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -1131,7 +1155,7 @@ DESCRIPTION:MLB 2027\nCleveland Guardians @ New York Yankees\nYankee Stadium
 LOCATION:Yankee Stadium
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -1143,7 +1167,7 @@ DESCRIPTION:MLB 2027\nCleveland Guardians @ New York Yankees\nYankee Stadium
 LOCATION:Yankee Stadium
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -1155,7 +1179,7 @@ DESCRIPTION:MLB 2027\nCleveland Guardians @ New York Yankees\nYankee Stadium
 LOCATION:Yankee Stadium
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -1167,7 +1191,7 @@ DESCRIPTION:MLB 2027\nCleveland Guardians @ Chicago White Sox\nRate Field\nStart
 LOCATION:Rate Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-07-24-cleveland-guardians-vs-chicago-white-sox@open-sports-cal
@@ -1178,7 +1202,7 @@ DESCRIPTION:MLB 2027\nCleveland Guardians @ Chicago White Sox\nRate Field\nStart
 LOCATION:Rate Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-07-25-cleveland-guardians-vs-chicago-white-sox@open-sports-cal
@@ -1189,7 +1213,7 @@ DESCRIPTION:MLB 2027\nCleveland Guardians @ Chicago White Sox\nRate Field\nStart
 LOCATION:Rate Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-07-26-miami-marlins-vs-cleveland-guardians@open-sports-cal
@@ -1200,7 +1224,7 @@ DESCRIPTION:MLB 2027\nMiami Marlins @ Cleveland Guardians\nProgressive Field\nSt
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-07-27-miami-marlins-vs-cleveland-guardians@open-sports-cal
@@ -1211,7 +1235,7 @@ DESCRIPTION:MLB 2027\nMiami Marlins @ Cleveland Guardians\nProgressive Field\nSt
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-07-28-miami-marlins-vs-cleveland-guardians@open-sports-cal
@@ -1222,7 +1246,7 @@ DESCRIPTION:MLB 2027\nMiami Marlins @ Cleveland Guardians\nProgressive Field\nSt
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-07-29-chicago-white-sox-vs-cleveland-guardians@open-sports-cal
@@ -1233,7 +1257,7 @@ DESCRIPTION:MLB 2027\nChicago White Sox @ Cleveland Guardians\nProgressive Field
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-07-30-chicago-white-sox-vs-cleveland-guardians@open-sports-cal
@@ -1244,7 +1268,7 @@ DESCRIPTION:MLB 2027\nChicago White Sox @ Cleveland Guardians\nProgressive Field
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-07-31-chicago-white-sox-vs-cleveland-guardians@open-sports-cal
@@ -1255,7 +1279,7 @@ DESCRIPTION:MLB 2027\nChicago White Sox @ Cleveland Guardians\nProgressive Field
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-08-01-chicago-white-sox-vs-cleveland-guardians@open-sports-cal
@@ -1266,7 +1290,7 @@ DESCRIPTION:MLB 2027\nChicago White Sox @ Cleveland Guardians\nProgressive Field
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-08-03-texas-rangers-vs-cleveland-guardians@open-sports-cal
@@ -1277,7 +1301,7 @@ DESCRIPTION:MLB 2027\nTexas Rangers @ Cleveland Guardians\nProgressive Field\nSt
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-08-04-texas-rangers-vs-cleveland-guardians@open-sports-cal
@@ -1288,7 +1312,7 @@ DESCRIPTION:MLB 2027\nTexas Rangers @ Cleveland Guardians\nProgressive Field\nSt
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-08-05-texas-rangers-vs-cleveland-guardians@open-sports-cal
@@ -1299,7 +1323,7 @@ DESCRIPTION:MLB 2027\nTexas Rangers @ Cleveland Guardians\nProgressive Field\nSt
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-08-06-cleveland-guardians-vs-minnesota-twins@open-sports-cal
@@ -1310,7 +1334,7 @@ DESCRIPTION:MLB 2027\nCleveland Guardians @ Minnesota Twins\nTarget Field
 LOCATION:Target Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -1322,53 +1346,56 @@ DESCRIPTION:MLB 2027\nCleveland Guardians @ Minnesota Twins\nTarget Field
 LOCATION:Target Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-08-08-cleveland-guardians-vs-minnesota-twins@open-sports-cal
-DTSTART:20270808T181000Z
-DTEND:20270808T211000Z
+DTSTART:20270808T171500Z
+DTEND:20270808T201500Z
 SUMMARY:Cleveland Guardians @ Minnesota Twins
 DESCRIPTION:MLB 2027\nCleveland Guardians @ Minnesota Twins\nTarget Field
 LOCATION:Target Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-08-09-cleveland-guardians-vs-seattle-mariners@open-sports-cal
-DTSTART;VALUE=DATE:20270809
-DTEND;VALUE=DATE:20270810
+DTSTART:20270810T014000Z
+DTEND:20270810T044000Z
 SUMMARY:Cleveland Guardians @ Seattle Mariners
-DESCRIPTION:MLB 2027\nCleveland Guardians @ Seattle Mariners\nT-Mobile Park\nStart time TBD
+DESCRIPTION:MLB 2027\nCleveland Guardians @ Seattle Mariners\nT-Mobile Park
 LOCATION:T-Mobile Park
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
+X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-08-10-cleveland-guardians-vs-seattle-mariners@open-sports-cal
-DTSTART;VALUE=DATE:20270810
-DTEND;VALUE=DATE:20270811
+DTSTART:20270811T014000Z
+DTEND:20270811T044000Z
 SUMMARY:Cleveland Guardians @ Seattle Mariners
-DESCRIPTION:MLB 2027\nCleveland Guardians @ Seattle Mariners\nT-Mobile Park\nStart time TBD
+DESCRIPTION:MLB 2027\nCleveland Guardians @ Seattle Mariners\nT-Mobile Park
 LOCATION:T-Mobile Park
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
+X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-08-11-cleveland-guardians-vs-seattle-mariners@open-sports-cal
-DTSTART;VALUE=DATE:20270811
-DTEND;VALUE=DATE:20270812
+DTSTART:20270811T201000Z
+DTEND:20270811T231000Z
 SUMMARY:Cleveland Guardians @ Seattle Mariners
-DESCRIPTION:MLB 2027\nCleveland Guardians @ Seattle Mariners\nT-Mobile Park\nStart time TBD
+DESCRIPTION:MLB 2027\nCleveland Guardians @ Seattle Mariners\nT-Mobile Park
 LOCATION:T-Mobile Park
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
+X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-08-13-toronto-blue-jays-vs-cleveland-guardians@open-sports-cal
@@ -1379,7 +1406,7 @@ DESCRIPTION:MLB 2027\nToronto Blue Jays @ Cleveland Guardians\nProgressive Field
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-08-14-toronto-blue-jays-vs-cleveland-guardians@open-sports-cal
@@ -1390,7 +1417,7 @@ DESCRIPTION:MLB 2027\nToronto Blue Jays @ Cleveland Guardians\nProgressive Field
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-08-15-toronto-blue-jays-vs-cleveland-guardians@open-sports-cal
@@ -1401,7 +1428,7 @@ DESCRIPTION:MLB 2027\nToronto Blue Jays @ Cleveland Guardians\nProgressive Field
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-08-16-st-louis-cardinals-vs-cleveland-guardians@open-sports-cal
@@ -1412,7 +1439,7 @@ DESCRIPTION:MLB 2027\nSt. Louis Cardinals @ Cleveland Guardians\nProgressive Fie
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-08-17-st-louis-cardinals-vs-cleveland-guardians@open-sports-cal
@@ -1423,7 +1450,7 @@ DESCRIPTION:MLB 2027\nSt. Louis Cardinals @ Cleveland Guardians\nProgressive Fie
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-08-18-st-louis-cardinals-vs-cleveland-guardians@open-sports-cal
@@ -1434,7 +1461,7 @@ DESCRIPTION:MLB 2027\nSt. Louis Cardinals @ Cleveland Guardians\nProgressive Fie
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-08-20-tampa-bay-rays-vs-cleveland-guardians@open-sports-cal
@@ -1445,7 +1472,7 @@ DESCRIPTION:MLB 2027\nTampa Bay Rays @ Cleveland Guardians\nProgressive Field\nS
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-08-21-tampa-bay-rays-vs-cleveland-guardians@open-sports-cal
@@ -1456,7 +1483,7 @@ DESCRIPTION:MLB 2027\nTampa Bay Rays @ Cleveland Guardians\nProgressive Field\nS
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-08-22-tampa-bay-rays-vs-cleveland-guardians@open-sports-cal
@@ -1467,7 +1494,7 @@ DESCRIPTION:MLB 2027\nTampa Bay Rays @ Cleveland Guardians\nProgressive Field\nS
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-08-23-cleveland-guardians-vs-san-diego-padres@open-sports-cal
@@ -1478,7 +1505,7 @@ DESCRIPTION:MLB 2027\nCleveland Guardians @ San Diego Padres\nPetco Park
 LOCATION:Petco Park
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -1490,7 +1517,7 @@ DESCRIPTION:MLB 2027\nCleveland Guardians @ San Diego Padres\nPetco Park
 LOCATION:Petco Park
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -1502,7 +1529,7 @@ DESCRIPTION:MLB 2027\nCleveland Guardians @ San Diego Padres\nPetco Park
 LOCATION:Petco Park
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -1514,7 +1541,7 @@ DESCRIPTION:MLB 2027\nCleveland Guardians @ Los Angeles Angels\nAngel Stadium
 LOCATION:Angel Stadium
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -1526,53 +1553,56 @@ DESCRIPTION:MLB 2027\nCleveland Guardians @ Los Angeles Angels\nAngel Stadium
 LOCATION:Angel Stadium
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-08-29-cleveland-guardians-vs-los-angeles-angels@open-sports-cal
-DTSTART:20270829T200700Z
-DTEND:20270829T230700Z
+DTSTART:20270830T021000Z
+DTEND:20270830T051000Z
 SUMMARY:Cleveland Guardians @ Los Angeles Angels
 DESCRIPTION:MLB 2027\nCleveland Guardians @ Los Angeles Angels\nAngel Stadium
 LOCATION:Angel Stadium
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-08-30-cleveland-guardians-vs-san-francisco-giants@open-sports-cal
-DTSTART;VALUE=DATE:20270830
-DTEND;VALUE=DATE:20270831
+DTSTART:20270831T014500Z
+DTEND:20270831T044500Z
 SUMMARY:Cleveland Guardians @ San Francisco Giants
-DESCRIPTION:MLB 2027\nCleveland Guardians @ San Francisco Giants\nOracle Park\nStart time TBD
+DESCRIPTION:MLB 2027\nCleveland Guardians @ San Francisco Giants\nOracle Park
 LOCATION:Oracle Park
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
+X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-08-31-cleveland-guardians-vs-san-francisco-giants@open-sports-cal
-DTSTART;VALUE=DATE:20270831
-DTEND;VALUE=DATE:20270901
+DTSTART:20270901T014500Z
+DTEND:20270901T044500Z
 SUMMARY:Cleveland Guardians @ San Francisco Giants
-DESCRIPTION:MLB 2027\nCleveland Guardians @ San Francisco Giants\nOracle Park\nStart time TBD
+DESCRIPTION:MLB 2027\nCleveland Guardians @ San Francisco Giants\nOracle Park
 LOCATION:Oracle Park
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
+X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-09-01-cleveland-guardians-vs-san-francisco-giants@open-sports-cal
-DTSTART;VALUE=DATE:20270901
-DTEND;VALUE=DATE:20270902
+DTSTART:20270901T194500Z
+DTEND:20270901T224500Z
 SUMMARY:Cleveland Guardians @ San Francisco Giants
-DESCRIPTION:MLB 2027\nCleveland Guardians @ San Francisco Giants\nOracle Park\nStart time TBD
+DESCRIPTION:MLB 2027\nCleveland Guardians @ San Francisco Giants\nOracle Park
 LOCATION:Oracle Park
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
+X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-09-03-atlanta-braves-vs-cleveland-guardians@open-sports-cal
@@ -1583,7 +1613,7 @@ DESCRIPTION:MLB 2027\nAtlanta Braves @ Cleveland Guardians\nProgressive Field\nS
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-09-04-atlanta-braves-vs-cleveland-guardians@open-sports-cal
@@ -1594,7 +1624,7 @@ DESCRIPTION:MLB 2027\nAtlanta Braves @ Cleveland Guardians\nProgressive Field\nS
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-09-05-atlanta-braves-vs-cleveland-guardians@open-sports-cal
@@ -1605,7 +1635,7 @@ DESCRIPTION:MLB 2027\nAtlanta Braves @ Cleveland Guardians\nProgressive Field\nS
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-09-06-detroit-tigers-vs-cleveland-guardians@open-sports-cal
@@ -1616,7 +1646,7 @@ DESCRIPTION:MLB 2027\nDetroit Tigers @ Cleveland Guardians\nProgressive Field\nS
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-09-07-detroit-tigers-vs-cleveland-guardians@open-sports-cal
@@ -1627,7 +1657,7 @@ DESCRIPTION:MLB 2027\nDetroit Tigers @ Cleveland Guardians\nProgressive Field\nS
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-09-08-detroit-tigers-vs-cleveland-guardians@open-sports-cal
@@ -1638,7 +1668,7 @@ DESCRIPTION:MLB 2027\nDetroit Tigers @ Cleveland Guardians\nProgressive Field\nS
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-09-10-cleveland-guardians-vs-new-york-mets@open-sports-cal
@@ -1649,7 +1679,7 @@ DESCRIPTION:MLB 2027\nCleveland Guardians @ New York Mets\nCiti Field
 LOCATION:Citi Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -1661,7 +1691,7 @@ DESCRIPTION:MLB 2027\nCleveland Guardians @ New York Mets\nCiti Field
 LOCATION:Citi Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -1673,85 +1703,92 @@ DESCRIPTION:MLB 2027\nCleveland Guardians @ New York Mets\nCiti Field
 LOCATION:Citi Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-09-13-cleveland-guardians-vs-kansas-city-royals@open-sports-cal
-DTSTART;VALUE=DATE:20270913
-DTEND;VALUE=DATE:20270914
+DTSTART:20270913T234000Z
+DTEND:20270914T024000Z
 SUMMARY:Cleveland Guardians @ Kansas City Royals
-DESCRIPTION:MLB 2027\nCleveland Guardians @ Kansas City Royals\nKauffman Stadium\nStart time TBD
+DESCRIPTION:MLB 2027\nCleveland Guardians @ Kansas City Royals\nKauffman Stadium
 LOCATION:Kauffman Stadium
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
+X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-09-14-cleveland-guardians-vs-kansas-city-royals@open-sports-cal
-DTSTART;VALUE=DATE:20270914
-DTEND;VALUE=DATE:20270915
+DTSTART:20270914T234000Z
+DTEND:20270915T024000Z
 SUMMARY:Cleveland Guardians @ Kansas City Royals
-DESCRIPTION:MLB 2027\nCleveland Guardians @ Kansas City Royals\nKauffman Stadium\nStart time TBD
+DESCRIPTION:MLB 2027\nCleveland Guardians @ Kansas City Royals\nKauffman Stadium
 LOCATION:Kauffman Stadium
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
+X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-09-15-cleveland-guardians-vs-kansas-city-royals@open-sports-cal
-DTSTART;VALUE=DATE:20270915
-DTEND;VALUE=DATE:20270916
+DTSTART:20270915T234000Z
+DTEND:20270916T024000Z
 SUMMARY:Cleveland Guardians @ Kansas City Royals
-DESCRIPTION:MLB 2027\nCleveland Guardians @ Kansas City Royals\nKauffman Stadium\nStart time TBD
+DESCRIPTION:MLB 2027\nCleveland Guardians @ Kansas City Royals\nKauffman Stadium
 LOCATION:Kauffman Stadium
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
+X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-09-16-cleveland-guardians-vs-kansas-city-royals@open-sports-cal
-DTSTART;VALUE=DATE:20270916
-DTEND;VALUE=DATE:20270917
+DTSTART:20270916T181000Z
+DTEND:20270916T211000Z
 SUMMARY:Cleveland Guardians @ Kansas City Royals
-DESCRIPTION:MLB 2027\nCleveland Guardians @ Kansas City Royals\nKauffman Stadium\nStart time TBD
+DESCRIPTION:MLB 2027\nCleveland Guardians @ Kansas City Royals\nKauffman Stadium
 LOCATION:Kauffman Stadium
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
+X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-09-17-cleveland-guardians-vs-pittsburgh-pirates@open-sports-cal
-DTSTART;VALUE=DATE:20270917
-DTEND;VALUE=DATE:20270918
+DTSTART:20270917T224000Z
+DTEND:20270918T014000Z
 SUMMARY:Cleveland Guardians @ Pittsburgh Pirates
-DESCRIPTION:MLB 2027\nCleveland Guardians @ Pittsburgh Pirates\nPNC Park\nStart time TBD
+DESCRIPTION:MLB 2027\nCleveland Guardians @ Pittsburgh Pirates\nPNC Park
 LOCATION:PNC Park
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
+X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-09-18-cleveland-guardians-vs-pittsburgh-pirates@open-sports-cal
-DTSTART;VALUE=DATE:20270918
-DTEND;VALUE=DATE:20270919
+DTSTART:20270918T224000Z
+DTEND:20270919T014000Z
 SUMMARY:Cleveland Guardians @ Pittsburgh Pirates
-DESCRIPTION:MLB 2027\nCleveland Guardians @ Pittsburgh Pirates\nPNC Park\nStart time TBD
+DESCRIPTION:MLB 2027\nCleveland Guardians @ Pittsburgh Pirates\nPNC Park
 LOCATION:PNC Park
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
+X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-09-19-cleveland-guardians-vs-pittsburgh-pirates@open-sports-cal
-DTSTART;VALUE=DATE:20270919
-DTEND;VALUE=DATE:20270920
+DTSTART:20270919T173500Z
+DTEND:20270919T203500Z
 SUMMARY:Cleveland Guardians @ Pittsburgh Pirates
-DESCRIPTION:MLB 2027\nCleveland Guardians @ Pittsburgh Pirates\nPNC Park\nStart time TBD
+DESCRIPTION:MLB 2027\nCleveland Guardians @ Pittsburgh Pirates\nPNC Park
 LOCATION:PNC Park
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
+X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-09-21-kansas-city-royals-vs-cleveland-guardians@open-sports-cal
@@ -1762,7 +1799,7 @@ DESCRIPTION:MLB 2027\nKansas City Royals @ Cleveland Guardians\nProgressive Fiel
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-09-22-kansas-city-royals-vs-cleveland-guardians@open-sports-cal
@@ -1773,7 +1810,7 @@ DESCRIPTION:MLB 2027\nKansas City Royals @ Cleveland Guardians\nProgressive Fiel
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-09-23-kansas-city-royals-vs-cleveland-guardians@open-sports-cal
@@ -1784,7 +1821,7 @@ DESCRIPTION:MLB 2027\nKansas City Royals @ Cleveland Guardians\nProgressive Fiel
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-09-24-cincinnati-reds-vs-cleveland-guardians@open-sports-cal
@@ -1795,7 +1832,7 @@ DESCRIPTION:MLB 2027\nCincinnati Reds @ Cleveland Guardians\nProgressive Field\n
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-09-25-cincinnati-reds-vs-cleveland-guardians@open-sports-cal
@@ -1806,7 +1843,7 @@ DESCRIPTION:MLB 2027\nCincinnati Reds @ Cleveland Guardians\nProgressive Field\n
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-2027-2027-09-26-cincinnati-reds-vs-cleveland-guardians@open-sports-cal
@@ -1817,6 +1854,6 @@ DESCRIPTION:MLB 2027\nCincinnati Reds @ Cleveland Guardians\nProgressive Field\n
 LOCATION:Progressive Field
 CATEGORIES:Baseball,MLB,MLB 2027
 STATUS:CONFIRMED
-DTSTAMP:20261109T145021Z
+DTSTAMP:20261222T183648Z
 END:VEVENT
 END:VCALENDAR

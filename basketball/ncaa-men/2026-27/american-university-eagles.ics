@@ -12,12 +12,12 @@ DTSTART:20261103T000000Z
 DTEND:20261103T030000Z
 SUMMARY:American University Eagles @ Cincinnati Bearcats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nAmerican University Eagles @ Cin
- cinnati Bearcats\nFifth Third Arena\, Cincinnati\, OH\nBroadcast: ESPN+ (s
- treaming)
-LOCATION:Fifth Third Arena\, Cincinnati\, OH
+ cinnati Bearcats\nFifth Third Arena (OH)\, Cincinnati\, OH\nBroadcast: ESP
+ N+ (streaming)
+LOCATION:Fifth Third Arena (OH)\, Cincinnati\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAmerican University Eagles @ Cle
 LOCATION:Littlejohn Coliseum\, Clemson\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -47,7 +47,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAmerican University Eagles @ Dre
 LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FloSports (streaming)
 END:VEVENT
@@ -61,7 +61,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHarvard Crimson @ American Unive
 LOCATION:Bender Arena\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -76,7 +76,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMary Baldwin Fighting Squirrels
 LOCATION:Bender Arena\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -90,7 +90,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTowson Tigers @ American Univers
 LOCATION:Bender Arena\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -105,7 +105,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRadford Highlanders @ American U
 LOCATION:Bender Arena\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -120,7 +120,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUMass Lowell River Hawks @ Ameri
 LOCATION:Bender Arena\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -134,7 +134,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHampton Pirates @ American Unive
 LOCATION:Bender Arena\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -149,7 +149,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAmerican University Eagles @ Mar
 LOCATION:XFINITY Center\, College Park\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:B1G+ (streaming)
 END:VEVENT
@@ -160,13 +160,13 @@ DTEND:20261206T210000Z
 SUMMARY:American University Eagles @ UCF Knights
 DESCRIPTION:NCAA Men's Basketball 2026-27\nAmerican University Eagles @ UCF
   Knights\nAddition Financial Arena\, Orlando\, FL\nBroadcast: ESPN+ (strea
- ming)
+ ming) / Patriot League TV (streaming)
 LOCATION:Addition Financial Arena\, Orlando\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911214@open-sports-cal
@@ -179,7 +179,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAmerican University Eagles @ Geo
 LOCATION:Charles E. Smith Center\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -190,12 +190,13 @@ DTEND:20261213T220000Z
 SUMMARY:American University Eagles @ Maryland Eastern Shore Hawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nAmerican University Eagles @ Mar
  yland Eastern Shore Hawks\nHytche Center\, Princess Anne\, MD\nBroadcast: 
- Broadcast not announced
+ MEAC Network (streaming)
 LOCATION:Hytche Center\, Princess Anne\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:MEAC Network (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401912219@open-sports-cal
@@ -208,7 +209,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAmerican University Eagles @ Pen
 LOCATION:The Palestra\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -223,7 +224,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAmerican University Eagles @ Leh
 LOCATION:Stabler Arena\, Bethlehem\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -233,13 +234,14 @@ DTSTART:20270102T190000Z
 DTEND:20270102T220000Z
 SUMMARY:Holy Cross Crusaders @ American University Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nHoly Cross Crusaders @ American 
- University Eagles\nBender Arena\, Washington\, DC\nBroadcast: Broadcast no
- t announced
+ University Eagles\nBender Arena\, Washington\, DC\nBroadcast: ESPN+ (strea
+ ming)
 LOCATION:Bender Arena\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920782@open-sports-cal
@@ -247,13 +249,14 @@ DTSTART:20270107T000000Z
 DTEND:20270107T030000Z
 SUMMARY:American University Eagles @ Colgate Raiders
 DESCRIPTION:NCAA Men's Basketball 2026-27\nAmerican University Eagles @ Col
- gate Raiders\nCotterell Court\, Hamilton\, NY\nBroadcast: Broadcast not an
- nounced
+ gate Raiders\nCotterell Court\, Hamilton\, NY\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:Cotterell Court\, Hamilton\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924927@open-sports-cal
@@ -261,13 +264,14 @@ DTSTART:20270109T210000Z
 DTEND:20270110T000000Z
 SUMMARY:Lafayette Leopards @ American University Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLafayette Leopards @ American Un
- iversity Eagles\nBender Arena\, Washington\, DC\nBroadcast: Broadcast not 
- announced
+ iversity Eagles\nBender Arena\, Washington\, DC\nBroadcast: ESPN+ (streami
+ ng)
 LOCATION:Bender Arena\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921275@open-sports-cal
@@ -280,7 +284,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAmerican University Eagles @ Loy
 LOCATION:Reitz Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -289,13 +293,14 @@ DTSTART:20270116T180000Z
 DTEND:20270116T210000Z
 SUMMARY:American University Eagles @ Boston University Terriers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nAmerican University Eagles @ Bos
- ton University Terriers\nCase Gym\, Boston\, MA\nBroadcast: Broadcast not 
- announced
+ ton University Terriers\nCase Gym\, Boston\, MA\nBroadcast: ESPN+ (streami
+ ng)
 LOCATION:Case Gym\, Boston\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921253@open-sports-cal
@@ -303,13 +308,13 @@ DTSTART:20270121T000000Z
 DTEND:20270121T030000Z
 SUMMARY:Navy Midshipmen @ American University Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNavy Midshipmen @ American Unive
- rsity Eagles\nBender Arena\, Washington\, DC\nBroadcast: Broadcast not ann
- ounced
+ rsity Eagles\nBender Arena\, Washington\, DC\nBroadcast: ESPN+ (streaming)
 LOCATION:Bender Arena\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924928@open-sports-cal
@@ -317,13 +322,14 @@ DTSTART:20270123T180000Z
 DTEND:20270123T210000Z
 SUMMARY:American University Eagles @ Lafayette Leopards
 DESCRIPTION:NCAA Men's Basketball 2026-27\nAmerican University Eagles @ Laf
- ayette Leopards\nKirby Sports Center\, Easton\, PA\nBroadcast: Broadcast n
- ot announced
+ ayette Leopards\nKirby Sports Center\, Easton\, PA\nBroadcast: ESPN+ (stre
+ aming)
 LOCATION:Kirby Sports Center\, Easton\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924929@open-sports-cal
@@ -331,13 +337,13 @@ DTSTART:20270128T000000Z
 DTEND:20270128T030000Z
 SUMMARY:Bucknell Bison @ American University Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBucknell Bison @ American Univer
- sity Eagles\nBender Arena\, Washington\, DC\nBroadcast: Broadcast not anno
- unced
+ sity Eagles\nBender Arena\, Washington\, DC\nBroadcast: ESPN+ (streaming)
 LOCATION:Bender Arena\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401923410@open-sports-cal
@@ -345,13 +351,14 @@ DTSTART:20270130T190000Z
 DTEND:20270130T220000Z
 SUMMARY:Boston University Terriers @ American University Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBoston University Terriers @ Ame
- rican University Eagles\nBender Arena\, Washington\, DC\nBroadcast: Broadc
- ast not announced
+ rican University Eagles\nBender Arena\, Washington\, DC\nBroadcast: ESPN+ 
+ (streaming)
 LOCATION:Bender Arena\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924930@open-sports-cal
@@ -364,7 +371,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAmerican University Eagles @ Arm
 LOCATION:Christl Arena\, West Point\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -378,7 +385,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLoyola Maryland Greyhounds @ Ame
 LOCATION:Bender Arena\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -392,7 +399,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLehigh Mountain Hawks @ American
 LOCATION:Bender Arena\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -406,7 +413,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAmerican University Eagles @ Nav
 LOCATION:Alumni Hall (Navy)\, Annapolis\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -420,7 +427,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nArmy Black Knights @ American Un
 LOCATION:Bender Arena\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -434,7 +441,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nColgate Raiders @ American Unive
 LOCATION:Bender Arena\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -448,7 +455,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAmerican University Eagles @ Buc
 LOCATION:Sojka Pavilion\, Lewisburg\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -462,7 +469,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAmerican University Eagles @ Hol
 LOCATION:Hart Center Arena\, Worcester\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRivier Raiders @ UMass Lowell Ri
 LOCATION:Kennedy Family Athletic Complex\, Lowell\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUMass Lowell River Hawks @ Merri
 LOCATION:Lawler Arena\, North Andover\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -47,7 +47,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMarist Red Foxes @ UMass Lowell
 LOCATION:Kennedy Family Athletic Complex\, Lowell\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -62,7 +62,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUMass Lowell River Hawks @ Massa
 LOCATION:Mullins Center\, Amherst\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -77,7 +77,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSaint Peter's Peacocks @ UMass L
 LOCATION:Kennedy Family Athletic Complex\, Lowell\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -87,12 +87,12 @@ DTSTART:20261122T190000Z
 DTEND:20261122T220000Z
 SUMMARY:UMass Lowell River Hawks @ Cincinnati Bearcats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUMass Lowell River Hawks @ Cinci
- nnati Bearcats\nFifth Third Arena\, Cincinnati\, OH\nBroadcast: ESPN+ (str
- eaming)
-LOCATION:Fifth Third Arena\, Cincinnati\, OH
+ nnati Bearcats\nFifth Third Arena (OH)\, Cincinnati\, OH\nBroadcast: ESPN+
+  (streaming)
+LOCATION:Fifth Third Arena (OH)\, Cincinnati\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -100,15 +100,16 @@ BEGIN:VEVENT
 UID:ncaa-men-401921416@open-sports-cal
 DTSTART:20261127T180000Z
 DTEND:20261127T210000Z
-SUMMARY:Hampton Pirates @ UMass Lowell River Hawks
-DESCRIPTION:NCAA Men's Basketball 2026-27\nHampton Pirates @ UMass Lowell R
- iver Hawks\nBender Arena\, Washington\, DC\nNeutral site\nBroadcast: Broad
- cast not announced
+SUMMARY:UMass Lowell River Hawks @ Hampton Pirates
+DESCRIPTION:NCAA Men's Basketball 2026-27\nUMass Lowell River Hawks @ Hampt
+ on Pirates\nBender Arena\, Washington\, DC\nNeutral site\nBroadcast: FloSp
+ orts (streaming)
 LOCATION:Bender Arena\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401912214@open-sports-cal
@@ -121,7 +122,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUMass Lowell River Hawks @ Ameri
 LOCATION:Bender Arena\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -131,13 +132,14 @@ DTSTART:20261129T180000Z
 DTEND:20261129T210000Z
 SUMMARY:Radford Highlanders @ UMass Lowell River Hawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nRadford Highlanders @ UMass Lowe
- ll River Hawks\nBender Arena\, Washington\, DC\nNeutral site\nBroadcast: B
- roadcast not announced
+ ll River Hawks\nBender Arena\, Washington\, DC\nNeutral site\nBroadcast: Y
+ ouTube (streaming)
 LOCATION:Bender Arena\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401909518@open-sports-cal
@@ -150,7 +152,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUMass Lowell River Hawks @ Georg
 LOCATION:Capital One Arena\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -164,7 +166,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUMass Lowell River Hawks @ Bosto
 LOCATION:Conte Forum\, Chestnut Hill\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACC Network
 END:VEVENT
@@ -179,7 +181,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUMass Lowell River Hawks @ Sacre
 LOCATION:William H. Pitt Center\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -194,7 +196,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStonehill Skyhawks @ UMass Lowel
 LOCATION:Kennedy Family Athletic Complex\, Lowell\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -209,7 +211,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFisher Eagles @ UMass Lowell Riv
 LOCATION:Kennedy Family Athletic Complex\, Lowell\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -224,7 +226,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBoston University Terriers @ UMa
 LOCATION:Kennedy Family Athletic Complex\, Lowell\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -239,23 +241,24 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEmerson Lions @ UMass Lowell Riv
 LOCATION:Kennedy Family Athletic Complex\, Lowell\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401913273@open-sports-cal
-DTSTART:20270102T190000Z
-DTEND:20270102T220000Z
+DTSTART:20270102T170000Z
+DTEND:20270102T200000Z
 SUMMARY:New Hampshire Wildcats @ UMass Lowell River Hawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Hampshire Wildcats @ UMass L
  owell River Hawks\nKennedy Family Athletic Complex\, Lowell\, MA\nBroadcas
- t: Broadcast not announced
+ t: ESPNU
 LOCATION:Kennedy Family Athletic Complex\, Lowell\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPNU
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401913278@open-sports-cal
@@ -263,13 +266,14 @@ DTSTART:20270108T000000Z
 DTEND:20270108T030000Z
 SUMMARY:UMass Lowell River Hawks @ Vermont Catamounts
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUMass Lowell River Hawks @ Vermo
- nt Catamounts\nPatrick Gymnasium\, Burlington\, VT\nBroadcast: Broadcast n
- ot announced
+ nt Catamounts\nPatrick Gymnasium\, Burlington\, VT\nBroadcast: ESPN+ (stre
+ aming)
 LOCATION:Patrick Gymnasium\, Burlington\, VT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401913282@open-sports-cal
@@ -277,13 +281,14 @@ DTSTART:20270109T190000Z
 DTEND:20270109T220000Z
 SUMMARY:Bryant Bulldogs @ UMass Lowell River Hawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBryant Bulldogs @ UMass Lowell R
- iver Hawks\nKennedy Family Athletic Complex\, Lowell\, MA\nBroadcast: Broa
- dcast not announced
+ iver Hawks\nKennedy Family Athletic Complex\, Lowell\, MA\nBroadcast: ESPN
+ + (streaming)
 LOCATION:Kennedy Family Athletic Complex\, Lowell\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401913286@open-sports-cal
@@ -292,12 +297,13 @@ DTEND:20270115T020000Z
 SUMMARY:Binghamton Bearcats @ UMass Lowell River Hawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBinghamton Bearcats @ UMass Lowe
  ll River Hawks\nKennedy Family Athletic Complex\, Lowell\, MA\nBroadcast: 
- Broadcast not announced
+ ESPN+ (streaming)
 LOCATION:Kennedy Family Athletic Complex\, Lowell\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401913287@open-sports-cal
@@ -306,12 +312,13 @@ DTEND:20270118T220000Z
 SUMMARY:UMass Lowell River Hawks @ Maine Black Bears
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUMass Lowell River Hawks @ Maine
   Black Bears\nSkip Chappelle Court in Memorial Gymnasium\, Orono\, ME\nBro
- adcast: Broadcast not announced
+ adcast: ESPN+ (streaming)
 LOCATION:Skip Chappelle Court in Memorial Gymnasium\, Orono\, ME
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401913296@open-sports-cal
@@ -320,12 +327,13 @@ DTEND:20270123T210000Z
 SUMMARY:UMass Lowell River Hawks @ UMBC Retrievers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUMass Lowell River Hawks @ UMBC 
  Retrievers\nChesapeake Employers Insurance Arena\, Baltimore\, MD\nBroadca
- st: Broadcast not announced
+ st: ESPN+ (streaming)
 LOCATION:Chesapeake Employers Insurance Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401913301@open-sports-cal
@@ -334,12 +342,13 @@ DTEND:20270129T020000Z
 SUMMARY:UAlbany Great Danes @ UMass Lowell River Hawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUAlbany Great Danes @ UMass Lowe
  ll River Hawks\nKennedy Family Athletic Complex\, Lowell\, MA\nBroadcast: 
- Broadcast not announced
+ ESPN+ (streaming)
 LOCATION:Kennedy Family Athletic Complex\, Lowell\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401913304@open-sports-cal
@@ -348,12 +357,13 @@ DTEND:20270131T000000Z
 SUMMARY:UMass Lowell River Hawks @ NJIT Highlanders
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUMass Lowell River Hawks @ NJIT 
  Highlanders\nJoel & Diane Bloom Wellness and Events Center\, Newark\, NJ\n
- Broadcast: Broadcast not announced
+ Broadcast: ESPN+ (streaming)
 LOCATION:Joel & Diane Bloom Wellness and Events Center\, Newark\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401913308@open-sports-cal
@@ -366,7 +376,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMaine Black Bears @ UMass Lowell
 LOCATION:Kennedy Family Athletic Complex\, Lowell\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -380,7 +390,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUMass Lowell River Hawks @ New H
 LOCATION:Lundholm Gymnasium\, Durham\, NH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -394,7 +404,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUMass Lowell River Hawks @ Bingh
 LOCATION:Events Center (Binghamton)\, Binghamton\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -408,7 +418,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNJIT Highlanders @ UMass Lowell
 LOCATION:Kennedy Family Athletic Complex\, Lowell\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -422,7 +432,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUMBC Retrievers @ UMass Lowell R
 LOCATION:Kennedy Family Athletic Complex\, Lowell\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -436,7 +446,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUMass Lowell River Hawks @ Bryan
 LOCATION:Chace Athletic Center\, Smithfield\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -450,7 +460,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nVermont Catamounts @ UMass Lowel
 LOCATION:Kennedy Family Athletic Complex\, Lowell\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -464,7 +474,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUMass Lowell River Hawks @ UAlba
 LOCATION:Broadview Center\, Albany\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

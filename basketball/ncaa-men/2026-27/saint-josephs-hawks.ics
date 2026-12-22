@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLongwood Lancers @ Saint Joseph'
 LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLafayette Leopards @ Saint Josep
 LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -40,14 +40,14 @@ BEGIN:VEVENT
 UID:ncaa-men-401918992@open-sports-cal
 DTSTART:20261111T200000Z
 DTEND:20261111T230000Z
-SUMMARY:Saint Joseph's Hawks @ South Florida Bulls
-DESCRIPTION:NCAA Men's Basketball 2026-27\nSaint Joseph's Hawks @ South Flo
- rida Bulls\nAlumni Hall (Navy)\, Annapolis\, MD\nNeutral site\nBroadcast: 
+SUMMARY:South Florida Bulls @ Saint Joseph's Hawks
+DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Florida Bulls @ Saint Jose
+ ph's Hawks\nAlumni Hall (Navy)\, Annapolis\, MD\nNeutral site\nBroadcast: 
  CBSSN
 LOCATION:Alumni Hall (Navy)\, Annapolis\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:CBSSN
 END:VEVENT
@@ -62,7 +62,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPennsylvania Quakers @ Saint Jos
 LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -77,7 +77,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWagner Seahawks @ Saint Joseph's
 LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -87,13 +87,14 @@ DTSTART:20261121T000000Z
 DTEND:20261121T030000Z
 SUMMARY:Saint Joseph's Hawks @ Drexel Dragons
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSaint Joseph's Hawks @ Drexel Dr
- agons\nDaskalakis Athletic Center\, Philadelphia\, PA\nBroadcast: Broadcas
- t not announced
+ agons\nDaskalakis Athletic Center\, Philadelphia\, PA\nBroadcast: FloSport
+ s (streaming)
 LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920196@open-sports-cal
@@ -106,23 +107,39 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPenn State Abington Nittany Lion
 LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920197@open-sports-cal
-DTSTART:20261128T220000Z
-DTEND:20261129T010000Z
+DTSTART:20261129T000000Z
+DTEND:20261129T030000Z
 SUMMARY:Saint Joseph's Hawks @ Monmouth Hawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSaint Joseph's Hawks @ Monmouth 
  Hawks\nHackensack Meridian Athletic Center\, West Long Branch\, NJ\nBroadc
- ast: Broadcast not announced
+ ast: NBC Sports Phil / FloSports (streaming)
 LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:NBC Sports Phil / FloSports (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-men-401929280@open-sports-cal
+DTSTART:20261206T003000Z
+DTEND:20261206T033000Z
+SUMMARY:Villanova Wildcats @ Saint Joseph's Hawks
+DESCRIPTION:NCAA Men's Basketball 2026-27\nVillanova Wildcats @ Saint Josep
+ h's Hawks\nXfinity Mobile Arena\, Philadelphia\, PA\nNeutral site\nBroadca
+ st: NBC Sports Phil +
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
+X-BROADCAST:NBC Sports Phil +
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920198@open-sports-cal
@@ -131,13 +148,13 @@ DTEND:20261209T030000Z
 SUMMARY:Boston University Terriers @ Saint Joseph's Hawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBoston University Terriers @ Sai
  nt Joseph's Hawks\nMichael J. Hagan '85 Arena\, Philadelphia\, PA\nBroadca
- st: ESPN+ (streaming)
+ st: ESPN+ (streaming) / Patriot League TV (streaming)
 LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920199@open-sports-cal
@@ -150,7 +167,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMaryland Eastern Shore Hawks @ S
 LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -165,7 +182,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCoppin State Eagles @ Saint Jose
 LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -175,13 +192,14 @@ DTSTART:20261223T000000Z
 DTEND:20261223T030000Z
 SUMMARY:Saint Joseph's Hawks @ Penn State Nittany Lions
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSaint Joseph's Hawks @ Penn Stat
- e Nittany Lions\nGiant Center\, Hershey\, PA\nNeutral site\nBroadcast: Bro
- adcast not announced
+ e Nittany Lions\nGiant Center\, Hershey\, PA\nNeutral site\nBroadcast: B1G
+ + (streaming)
 LOCATION:Giant Center\, Hershey\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927337@open-sports-cal
@@ -194,7 +212,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRhode Island Rams @ Saint Joseph
 LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -205,12 +223,13 @@ DTEND:20270103T000000Z
 SUMMARY:Saint Joseph's Hawks @ George Washington Revolutionaries
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSaint Joseph's Hawks @ George Wa
  shington Revolutionaries\nCharles E. Smith Center\, Washington\, DC\nBroad
- cast: Broadcast not announced
+ cast: ESPN+ (streaming)
 LOCATION:Charles E. Smith Center\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927228@open-sports-cal
@@ -218,13 +237,14 @@ DTSTART:20270107T000000Z
 DTEND:20270107T030000Z
 SUMMARY:Saint Joseph's Hawks @ St. Bonaventure Bonnies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSaint Joseph's Hawks @ St. Bonav
- enture Bonnies\nReilly Center\, Saint Bonaventure\, NY\nBroadcast: Broadca
- st not announced
+ enture Bonnies\nReilly Center\, Saint Bonaventure\, NY\nBroadcast: ESPN+ (
+ streaming)
 LOCATION:Reilly Center\, Saint Bonaventure\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927232@open-sports-cal
@@ -237,7 +257,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nGeorge Mason Patriots @ Saint Jo
 LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -246,12 +266,13 @@ DTSTART:20270114T000000Z
 DTEND:20270114T030000Z
 SUMMARY:Saint Joseph's Hawks @ Fordham Rams
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSaint Joseph's Hawks @ Fordham R
- ams\nRose Hill Gym\, Bronx\, NY\nBroadcast: Broadcast not announced
+ ams\nRose Hill Gym\, Bronx\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Rose Hill Gym\, Bronx\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927248@open-sports-cal
@@ -259,13 +280,14 @@ DTSTART:20270118T200000Z
 DTEND:20270118T230000Z
 SUMMARY:VCU Rams @ Saint Joseph's Hawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nVCU Rams @ Saint Joseph's Hawks\
- nMichael J. Hagan '85 Arena\, Philadelphia\, PA\nBroadcast: Broadcast not 
- announced
+ nMichael J. Hagan '85 Arena\, Philadelphia\, PA\nBroadcast: ESPN+ (streami
+ ng)
 LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927257@open-sports-cal
@@ -273,13 +295,14 @@ DTSTART:20270124T010000Z
 DTEND:20270124T040000Z
 SUMMARY:Saint Louis Billikens @ Saint Joseph's Hawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSaint Louis Billikens @ Saint Jo
- seph's Hawks\nMichael J. Hagan '85 Arena\, Philadelphia\, PA\nBroadcast: B
- roadcast not announced
+ seph's Hawks\nMichael J. Hagan '85 Arena\, Philadelphia\, PA\nBroadcast: E
+ SPN+ (streaming)
 LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927263@open-sports-cal
@@ -287,13 +310,13 @@ DTSTART:20270128T000000Z
 DTEND:20270128T030000Z
 SUMMARY:Saint Joseph's Hawks @ Davidson Wildcats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSaint Joseph's Hawks @ Davidson 
- Wildcats\nJohn M. Belk Arena\, Davidson\, NC\nBroadcast: Broadcast not ann
- ounced
+ Wildcats\nJohn M. Belk Arena\, Davidson\, NC\nBroadcast: ESPN+ (streaming)
 LOCATION:John M. Belk Arena\, Davidson\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927270@open-sports-cal
@@ -306,7 +329,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSaint Joseph's Hawks @ George Ma
 LOCATION:EagleBank Arena\, Fairfax\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -320,7 +343,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLa Salle Explorers @ Saint Josep
 LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -334,7 +357,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFordham Rams @ Saint Joseph's Ha
 LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -348,7 +371,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSaint Joseph's Hawks @ Saint Lou
 LOCATION:Chaifetz Arena\, St. Louis\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -362,7 +385,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLoyola Chicago Ramblers @ Saint
 LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -371,12 +394,13 @@ DTSTART:20270219T220000Z
 DTEND:20270220T010000Z
 SUMMARY:Saint Joseph's Hawks @ Dayton Flyers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSaint Joseph's Hawks @ Dayton Fl
- yers\nUD Arena\, Dayton\, OH\nBroadcast: Broadcast not announced
+ yers\nUD Arena\, Dayton\, OH\nBroadcast: ESPN2
 LOCATION:UD Arena\, Dayton\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN2
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927313@open-sports-cal
@@ -389,7 +413,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSaint Joseph's Hawks @ Duquesne
 LOCATION:UPMC Cooper Fieldhouse\, Pittsburgh\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -403,7 +427,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDavidson Wildcats @ Saint Joseph
 LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -417,7 +441,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRichmond Spiders @ Saint Joseph'
 LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -431,7 +455,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSaint Joseph's Hawks @ La Salle
 LOCATION:John Glaser Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

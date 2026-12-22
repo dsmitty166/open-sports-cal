@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFlorida Gulf Coast Eagles @ UCF
 LOCATION:Addition Financial Arena\, Orlando\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nYale Bulldogs @ UCF Knights\nAdd
 LOCATION:Addition Financial Arena\, Orlando\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -45,7 +45,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Alabama Jaguars @ UCF Knig
 LOCATION:Addition Financial Arena\, Orlando\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -60,7 +60,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nGeorgia Southern Eagles @ UCF Kn
 LOCATION:Addition Financial Arena\, Orlando\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -75,7 +75,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMississippi State Bulldogs @ UCF
 LOCATION:Addition Financial Arena\, Orlando\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -90,7 +90,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUCF Knights @ Vanderbilt Commodo
 LOCATION:Memorial Gymnasium (TN)\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -105,7 +105,21 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBoston College Eagles @ UCF Knig
 LOCATION:State Farm Field House\, Kissimmee\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN2
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-men-401929284@open-sports-cal
+DTSTART:20261128T000000Z
+DTEND:20261128T030000Z
+SUMMARY:UCF Knights @ Georgia Bulldogs
+DESCRIPTION:NCAA Men's Basketball 2026-27\nUCF Knights @ Georgia Bulldogs\n
+ State Farm Field House\, Kissimmee\, FL\nNeutral site\nBroadcast: ESPN2
+LOCATION:State Farm Field House\, Kissimmee\, FL
+CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -119,7 +133,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nJacksonville Dolphins @ UCF Knig
 LOCATION:Addition Financial Arena\, Orlando\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -130,13 +144,13 @@ DTEND:20261206T210000Z
 SUMMARY:American University Eagles @ UCF Knights
 DESCRIPTION:NCAA Men's Basketball 2026-27\nAmerican University Eagles @ UCF
   Knights\nAddition Financial Arena\, Orlando\, FL\nBroadcast: ESPN+ (strea
- ming)
+ ming) / Patriot League TV (streaming)
 LOCATION:Addition Financial Arena\, Orlando\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401916293@open-sports-cal
@@ -148,7 +162,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUCF Knights @ Indiana Hoosiers\n
 LOCATION:Simon Skjodt Assembly Hall\, Bloomington\, IN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FS1
 END:VEVENT
@@ -163,7 +177,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFlorida International Panthers @
 LOCATION:Addition Financial Arena\, Orlando\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -174,12 +188,13 @@ DTEND:20261220T003000Z
 SUMMARY:Virginia Tech Hokies @ UCF Knights
 DESCRIPTION:NCAA Men's Basketball 2026-27\nVirginia Tech Hokies @ UCF Knigh
  ts\nDon Taft University Center\, Fort Lauderdale\, FL\nNeutral site\nBroad
- cast: Broadcast not announced
+ cast: ESPN+ (streaming)
 LOCATION:Don Taft University Center\, Fort Lauderdale\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921759@open-sports-cal
@@ -191,7 +206,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTowson Tigers @ UCF Knights\nAdd
 LOCATION:Addition Financial Arena\, Orlando\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -201,12 +216,13 @@ DTSTART:20270102T210000Z
 DTEND:20270103T000000Z
 SUMMARY:Utah Utes @ UCF Knights
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUtah Utes @ UCF Knights\nAdditio
- n Financial Arena\, Orlando\, FL\nBroadcast: Broadcast not announced
+ n Financial Arena\, Orlando\, FL\nBroadcast: ESPN+ (streaming)
 LOCATION:Addition Financial Arena\, Orlando\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922782@open-sports-cal
@@ -219,7 +235,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUCF Knights @ Arizona Wildcats\n
 LOCATION:McKale Center at ALKEME Arena\, Tucson\, AZ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Phoenix
 X-BROADCAST:Peacock (streaming)
 END:VEVENT
@@ -229,13 +245,13 @@ DTSTART:20270109T210000Z
 DTEND:20270110T000000Z
 SUMMARY:UCF Knights @ Arizona State Sun Devils
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUCF Knights @ Arizona State Sun 
- Devils\nDesert Financial Arena\, Tempe\, AZ\nBroadcast: Broadcast not anno
- unced
+ Devils\nDesert Financial Arena\, Tempe\, AZ\nBroadcast: ESPN+ (streaming)
 LOCATION:Desert Financial Arena\, Tempe\, AZ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Phoenix
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922798@open-sports-cal
@@ -247,7 +263,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBaylor Bears @ UCF Knights\nAddi
 LOCATION:Addition Financial Arena\, Orlando\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:Peacock (streaming)
 END:VEVENT
@@ -261,7 +277,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUCF Knights @ Kansas Jayhawks\nA
 LOCATION:Allen Fieldhouse\, Lawrence\, KS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -270,13 +286,13 @@ DTSTART:20270120T000000Z
 DTEND:20270120T030000Z
 SUMMARY:Colorado Buffaloes @ UCF Knights
 DESCRIPTION:NCAA Men's Basketball 2026-27\nColorado Buffaloes @ UCF Knights
- \nAddition Financial Arena\, Orlando\, FL\nBroadcast: Broadcast not announ
- ced
+ \nAddition Financial Arena\, Orlando\, FL\nBroadcast: ESPN+ (streaming)
 LOCATION:Addition Financial Arena\, Orlando\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922819@open-sports-cal
@@ -289,7 +305,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIowa State Cyclones @ UCF Knight
 LOCATION:Addition Financial Arena\, Orlando\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -303,7 +319,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUCF Knights @ Texas Tech Red Rai
 LOCATION:United Supermarkets Arena\, Lubbock\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -316,7 +332,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Virginia Mountaineers @ UCF
 LOCATION:Addition Financial Arena\, Orlando\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPNU
 END:VEVENT
@@ -330,7 +346,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUCF Knights @ Baylor Bears\nFost
 LOCATION:Foster Pavilion\, Waco\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:TNT
 END:VEVENT
@@ -344,7 +360,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHouston Cougars @ UCF Knights\nA
 LOCATION:Addition Financial Arena\, Orlando\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:Peacock (streaming)
 END:VEVENT
@@ -354,11 +370,12 @@ DTSTART:20270213T190000Z
 DTEND:20270213T220000Z
 SUMMARY:UCF Knights @ Cincinnati Bearcats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUCF Knights @ Cincinnati Bearcat
- s\nFifth Third Arena\, Cincinnati\, OH\nBroadcast: Broadcast not announced
-LOCATION:Fifth Third Arena\, Cincinnati\, OH
+ s\nFifth Third Arena (OH)\, Cincinnati\, OH\nBroadcast: Broadcast not anno
+ unced
+LOCATION:Fifth Third Arena (OH)\, Cincinnati\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -371,7 +388,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUCF Knights @ West Virginia Moun
 LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:TNT
 END:VEVENT
@@ -386,7 +403,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas Tech Red Raiders @ UCF Kni
 LOCATION:Addition Financial Arena\, Orlando\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -399,7 +416,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUCF Knights @ Oklahoma State Cow
 LOCATION:Gallagher-Iba Arena\, Stillwater\, OK
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:CBSSN
 END:VEVENT
@@ -413,7 +430,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBYU Cougars @ UCF Knights\nAddit
 LOCATION:Addition Financial Arena\, Orlando\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -428,7 +445,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKansas State Wildcats @ UCF Knig
 LOCATION:Addition Financial Arena\, Orlando\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -441,7 +458,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUCF Knights @ TCU Horned Frogs\n
 LOCATION:Schollmaier Arena\, Fort Worth\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPNU
 END:VEVENT

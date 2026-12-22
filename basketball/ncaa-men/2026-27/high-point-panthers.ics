@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLiberty Flames @ High Point Pant
 LOCATION:Rock Hill Sports & Event Center\, Rock Hill\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:YouTube (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMaryland Eastern Shore Hawks @ H
 LOCATION:Qubein Center\, High Point\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -47,7 +47,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWashington State Cougars @ High
 LOCATION:Qubein Center\, High Point\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -62,7 +62,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouthern Utah Thunderbirds @ Hig
 LOCATION:Qubein Center\, High Point\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -76,7 +76,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHigh Point Panthers @ Saint Loui
 LOCATION:Chaifetz Arena\, St. Louis\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -90,23 +90,24 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMontana State Bobcats @ High Poi
 LOCATION:Qubein Center\, High Point\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920414@open-sports-cal
-DTSTART:20261125T003000Z
-DTEND:20261125T033000Z
-SUMMARY:High Point Panthers @ Duquesne Dukes
-DESCRIPTION:NCAA Men's Basketball 2026-27\nHigh Point Panthers @ Duquesne D
- ukes\nOcean Center\, Daytona Beach\, FL\nNeutral site\nBroadcast: Broadcas
- t not announced
+DTSTART:20261125T014500Z
+DTEND:20261125T044500Z
+SUMMARY:Duquesne Dukes @ High Point Panthers
+DESCRIPTION:NCAA Men's Basketball 2026-27\nDuquesne Dukes @ High Point Pant
+ hers\nOcean Center\, Daytona Beach\, FL\nNeutral site\nBroadcast: FloSport
+ s (streaming)
 LOCATION:Ocean Center\, Daytona Beach\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920415@open-sports-cal
@@ -118,7 +119,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nThe Citadel Bulldogs @ High Poin
 LOCATION:Qubein Center\, High Point\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -132,7 +133,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nGeorge Mason Patriots @ High Poi
 LOCATION:Qubein Center\, High Point\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -146,7 +147,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWagner Seahawks @ High Point Pan
 LOCATION:Qubein Center\, High Point\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -160,7 +161,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWilliam Peace Pacers @ High Poin
 LOCATION:Qubein Center\, High Point\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -171,12 +172,13 @@ DTEND:20261212T210000Z
 SUMMARY:Miami (OH) RedHawks @ High Point Panthers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMiami (OH) RedHawks @ High Point
   Panthers\nNovant Health Fieldhouse\, Greensboro\, NC\nNeutral site\nBroad
- cast: Broadcast not announced
+ cast: ESPN+ (streaming)
 LOCATION:Novant Health Fieldhouse\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920418@open-sports-cal
@@ -189,7 +191,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Carolina Central Eagles @
 LOCATION:Qubein Center\, High Point\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -204,7 +206,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHigh Point Panthers @ LSU Tigers
 LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -215,13 +217,13 @@ DTEND:20261222T030000Z
 SUMMARY:Loyola Maryland Greyhounds @ High Point Panthers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLoyola Maryland Greyhounds @ Hig
  h Point Panthers\nQubein Center\, High Point\, NC\nBroadcast: ESPN+ (strea
- ming)
+ ming) / Patriot League TV (streaming)
 LOCATION:Qubein Center\, High Point\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920421@open-sports-cal
@@ -233,7 +235,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPfeiffer Falcons @ High Point Pa
 LOCATION:Qubein Center\, High Point\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -243,13 +245,14 @@ DTSTART:20270103T190000Z
 DTEND:20270103T220000Z
 SUMMARY:South Carolina Upstate Spartans @ High Point Panthers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina Upstate Spartans 
- @ High Point Panthers\nQubein Center\, High Point\, NC\nBroadcast: Broadca
- st not announced
+ @ High Point Panthers\nQubein Center\, High Point\, NC\nBroadcast: ESPN+ (
+ streaming)
 LOCATION:Qubein Center\, High Point\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924040@open-sports-cal
@@ -257,13 +260,14 @@ DTSTART:20270107T000000Z
 DTEND:20270107T030000Z
 SUMMARY:High Point Panthers @ Presbyterian Blue Hose
 DESCRIPTION:NCAA Men's Basketball 2026-27\nHigh Point Panthers @ Presbyteri
- an Blue Hose\nTempleton Center\, Clinton\, SC\nBroadcast: Broadcast not an
- nounced
+ an Blue Hose\nTempleton Center\, Clinton\, SC\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:Templeton Center\, Clinton\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924045@open-sports-cal
@@ -271,13 +275,13 @@ DTSTART:20270109T193000Z
 DTEND:20270109T223000Z
 SUMMARY:High Point Panthers @ Radford Highlanders
 DESCRIPTION:NCAA Men's Basketball 2026-27\nHigh Point Panthers @ Radford Hi
- ghlanders\nThe Dedmon Center\, Radford\, VA\nBroadcast: Broadcast not anno
- unced
+ ghlanders\nThe Dedmon Center\, Radford\, VA\nBroadcast: ESPN+ (streaming)
 LOCATION:The Dedmon Center\, Radford\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924048@open-sports-cal
@@ -285,13 +289,14 @@ DTSTART:20270114T000000Z
 DTEND:20270114T030000Z
 SUMMARY:Gardner-Webb Runnin' Bulldogs @ High Point Panthers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nGardner-Webb Runnin' Bulldogs @ 
- High Point Panthers\nQubein Center\, High Point\, NC\nBroadcast: Broadcast
-  not announced
+ High Point Panthers\nQubein Center\, High Point\, NC\nBroadcast: ESPN+ (st
+ reaming)
 LOCATION:Qubein Center\, High Point\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924051@open-sports-cal
@@ -299,13 +304,14 @@ DTSTART:20270116T190000Z
 DTEND:20270116T220000Z
 SUMMARY:High Point Panthers @ Charleston Southern Buccaneers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nHigh Point Panthers @ Charleston
-  Southern Buccaneers\nBuccaneer Fieldhouse\, Charleston\, SC\nBroadcast: B
- roadcast not announced
+  Southern Buccaneers\nBuccaneer Fieldhouse\, Charleston\, SC\nBroadcast: E
+ SPN+ (streaming)
 LOCATION:Buccaneer Fieldhouse\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924056@open-sports-cal
@@ -313,13 +319,13 @@ DTSTART:20270120T233000Z
 DTEND:20270121T023000Z
 SUMMARY:High Point Panthers @ Winthrop Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nHigh Point Panthers @ Winthrop E
- agles\nWinthrop Coliseum\, Rock Hill\, SC\nBroadcast: Broadcast not announ
- ced
+ agles\nWinthrop Coliseum\, Rock Hill\, SC\nBroadcast: ESPN+ (streaming)
 LOCATION:Winthrop Coliseum\, Rock Hill\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924061@open-sports-cal
@@ -327,13 +333,13 @@ DTSTART:20270124T000000Z
 DTEND:20270124T030000Z
 SUMMARY:Longwood Lancers @ High Point Panthers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLongwood Lancers @ High Point Pa
- nthers\nQubein Center\, High Point\, NC\nBroadcast: Broadcast not announce
- d
+ nthers\nQubein Center\, High Point\, NC\nBroadcast: ESPN+ (streaming)
 LOCATION:Qubein Center\, High Point\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924065@open-sports-cal
@@ -341,13 +347,14 @@ DTSTART:20270129T000000Z
 DTEND:20270129T030000Z
 SUMMARY:UNC Asheville Bulldogs @ High Point Panthers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUNC Asheville Bulldogs @ High Po
- int Panthers\nQubein Center\, High Point\, NC\nBroadcast: Broadcast not an
- nounced
+ int Panthers\nQubein Center\, High Point\, NC\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:Qubein Center\, High Point\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924069@open-sports-cal
@@ -355,13 +362,14 @@ DTSTART:20270130T190000Z
 DTEND:20270130T220000Z
 SUMMARY:High Point Panthers @ South Carolina Upstate Spartans
 DESCRIPTION:NCAA Men's Basketball 2026-27\nHigh Point Panthers @ South Caro
- lina Upstate Spartans\nG.B. Hodge Center\, Spartanburg\, SC\nBroadcast: Br
- oadcast not announced
+ lina Upstate Spartans\nG.B. Hodge Center\, Spartanburg\, SC\nBroadcast: ES
+ PN+ (streaming)
 LOCATION:G.B. Hodge Center\, Spartanburg\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924075@open-sports-cal
@@ -374,7 +382,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCharleston Southern Buccaneers @
 LOCATION:Qubein Center\, High Point\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -388,7 +396,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHigh Point Panthers @ UNC Ashevi
 LOCATION:Kimmel Arena\, Asheville\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -402,7 +410,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHigh Point Panthers @ Gardner-We
 LOCATION:Paul Porter Arena\, Boiling Springs\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -415,7 +423,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWinthrop Eagles @ High Point Pan
 LOCATION:Qubein Center\, High Point\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -429,7 +437,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPresbyterian Blue Hose @ High Po
 LOCATION:Qubein Center\, High Point\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -443,7 +451,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHigh Point Panthers @ Longwood L
 LOCATION:Joan Perry Brock Center\, Farmville\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -457,7 +465,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRadford Highlanders @ High Point
 LOCATION:Qubein Center\, High Point\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

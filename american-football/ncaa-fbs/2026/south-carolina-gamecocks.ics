@@ -17,7 +17,7 @@ DESCRIPTION:NCAA FBS Football 2026\nKent State Golden Flashes @ South Carol
 LOCATION:Williams-Brice Stadium\, Columbia\, SC
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA FBS Football 2026\nTowson Tigers @ South Carolina Gamecock
 LOCATION:Williams-Brice Stadium\, Columbia\, SC
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -46,7 +46,7 @@ DESCRIPTION:NCAA FBS Football 2026\nMississippi State Bulldogs @ South Caro
 LOCATION:Williams-Brice Stadium\, Columbia\, SC
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -60,7 +60,7 @@ DESCRIPTION:NCAA FBS Football 2026\nSouth Carolina Gamecocks @ Alabama Crim
 LOCATION:Bryant-Denny Stadium\, Tuscaloosa\, AL
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN
 END:VEVENT
@@ -74,7 +74,7 @@ DESCRIPTION:NCAA FBS Football 2026\nKentucky Wildcats @ South Carolina Game
 LOCATION:Williams-Brice Stadium\, Columbia\, SC
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -88,7 +88,7 @@ DESCRIPTION:NCAA FBS Football 2026\nSouth Carolina Gamecocks @ Florida Gato
 LOCATION:Ben Hill Griffin Stadium\, Gainesville\, FL
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -103,7 +103,7 @@ DESCRIPTION:NCAA FBS Football 2026\nTennessee Volunteers @ South Carolina G
 LOCATION:Williams-Brice Stadium\, Columbia\, SC
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN / Disney+ (streaming)
 END:VEVENT
@@ -117,7 +117,7 @@ DESCRIPTION:NCAA FBS Football 2026\nSouth Carolina Gamecocks @ Oklahoma Soo
 LOCATION:Memorial Stadium (Norman\, OK)\, Norman\, OK
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -131,7 +131,7 @@ DESCRIPTION:NCAA FBS Football 2026\nTexas A&M Aggies @ South Carolina Gamec
 LOCATION:Williams-Brice Stadium\, Columbia\, SC
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN
 END:VEVENT
@@ -146,34 +146,36 @@ DESCRIPTION:NCAA FBS Football 2026\nSouth Carolina Gamecocks @ Arkansas Raz
 LOCATION:Donald W. Reynolds Razorback Stadium\, Fayetteville\, AR
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-fbs-401856753@open-sports-cal
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
+DTSTART:20261122T003000Z
+DTEND:20261122T033000Z
 SUMMARY:Georgia Bulldogs @ South Carolina Gamecocks
 DESCRIPTION:NCAA FBS Football 2026\nGeorgia Bulldogs @ South Carolina Gamec
- ocks\nWilliams-Brice Stadium\, Columbia\, SC\nStart time TBD\nBroadcast: B
- roadcast not announced
+ ocks\nWilliams-Brice Stadium\, Columbia\, SC\nBroadcast: ABC
 LOCATION:Williams-Brice Stadium\, Columbia\, SC
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
+X-BROADCAST:ABC
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-fbs-401856764@open-sports-cal
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTART:20261128T201000Z
+DTEND:20261128T231000Z
 SUMMARY:South Carolina Gamecocks @ Clemson Tigers
 DESCRIPTION:NCAA FBS Football 2026\nSouth Carolina Gamecocks @ Clemson Tige
- rs\nMemorial Stadium (Clemson\, SC)\, Clemson\, SC\nStart time TBD\nBroadc
- ast: Broadcast not announced
+ rs\nMemorial Stadium (Clemson\, SC)\, Clemson\, SC\nBroadcast: ESPN2
 LOCATION:Memorial Stadium (Clemson\, SC)\, Clemson\, SC
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN2
 END:VEVENT
 END:VCALENDAR

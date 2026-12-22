@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUTSA Roadrunners @ San José Sta
 LOCATION:Provident Credit Union Event Center\, San Jose\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:MW+ (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSan José State Spartans @ UC Ir
 LOCATION:Bren Events Center\, Irvine\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -47,7 +47,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Riverside Highlanders @ San J
 LOCATION:Provident Credit Union Event Center\, San Jose\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:MW+ (streaming)
 END:VEVENT
@@ -62,7 +62,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAlabama State Hornets @ San Jos
 LOCATION:Provident Credit Union Event Center\, San Jose\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:MW+ (streaming)
 END:VEVENT
@@ -73,25 +73,41 @@ DTEND:20261119T050000Z
 SUMMARY:Fresno State Bulldogs @ San José State Spartans
 DESCRIPTION:NCAA Men's Basketball 2026-27\nFresno State Bulldogs @ San Jos
  é State Spartans\nProvident Credit Union Event Center\, San Jose\, CA\nBr
- oadcast: Broadcast not announced
+ oadcast: MW+ (streaming)
 LOCATION:Provident Credit Union Event Center\, San Jose\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911233@open-sports-cal
 DTSTART:20261123T045900Z
 DTEND:20261123T075900Z
-SUMMARY:San José State Spartans @ Loyola Chicago Ramblers
-DESCRIPTION:NCAA Men's Basketball 2026-27\nSan José State Spartans @ Loyol
- a Chicago Ramblers\nAcrisure Arena\, Palm Springs\, CA\nNeutral site\nBroa
- dcast: Broadcast not announced
+SUMMARY:Loyola Chicago Ramblers @ San José State Spartans
+DESCRIPTION:NCAA Men's Basketball 2026-27\nLoyola Chicago Ramblers @ San Jo
+ sé State Spartans\nAcrisure Arena\, Palm Springs\, CA\nNeutral site\nBroa
+ dcast: FloSports (streaming)
 LOCATION:Acrisure Arena\, Palm Springs\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:FloSports (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-men-401921664@open-sports-cal
+DTSTART:20261124T045900Z
+DTEND:20261124T075900Z
+SUMMARY:San José State Spartans @ UC San Diego Tritons
+DESCRIPTION:NCAA Men's Basketball 2026-27\nSan José State Spartans @ UC Sa
+ n Diego Tritons\nAcrisure Arena\, Palm Springs\, CA\nNeutral site\nBroadca
+ st: Broadcast not announced
+LOCATION:Acrisure Arena\, Palm Springs\, CA
+CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -104,7 +120,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSan José State Spartans @ Utah
 LOCATION:UCCU Center\, Orem\, UT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -115,12 +131,13 @@ DTEND:20261206T050000Z
 SUMMARY:Seattle U Redhawks @ San José State Spartans
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSeattle U Redhawks @ San José S
  tate Spartans\nProvident Credit Union Event Center\, San Jose\, CA\nBroadc
- ast: Broadcast not announced
+ ast: MW+ (streaming)
 LOCATION:Provident Credit Union Event Center\, San Jose\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911475@open-sports-cal
@@ -129,26 +146,28 @@ DTEND:20261209T060000Z
 SUMMARY:Long Beach State Beach @ San José State Spartans
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLong Beach State Beach @ San Jos
  é State Spartans\nProvident Credit Union Event Center\, San Jose\, CA\nBr
- oadcast: Broadcast not announced
+ oadcast: MW+ (streaming)
 LOCATION:Provident Credit Union Event Center\, San Jose\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911476@open-sports-cal
-DTSTART:20261212T220000Z
-DTEND:20261213T010000Z
+DTSTART:20261213T020000Z
+DTEND:20261213T050000Z
 SUMMARY:Southern Utah Thunderbirds @ San José State Spartans
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSouthern Utah Thunderbirds @ San
   José State Spartans\nProvident Credit Union Event Center\, San Jose\, CA
- \nBroadcast: Broadcast not announced
+ \nBroadcast: MW+ (streaming)
 LOCATION:Provident Credit Union Event Center\, San Jose\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911477@open-sports-cal
@@ -156,13 +175,14 @@ DTSTART:20261219T030000Z
 DTEND:20261219T060000Z
 SUMMARY:San José State Spartans @ Stanford Cardinal
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSan José State Spartans @ Stanf
- ord Cardinal\nMaples Pavilion\, Stanford\, CA\nBroadcast: Broadcast not an
- nounced
+ ord Cardinal\nMaples Pavilion\, Stanford\, CA\nBroadcast: ACCNX (streaming
+ )
 LOCATION:Maples Pavilion\, Stanford\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ACCNX (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911478@open-sports-cal
@@ -171,12 +191,13 @@ DTEND:20261223T033000Z
 SUMMARY:UC San Diego Tritons @ San José State Spartans
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUC San Diego Tritons @ San José
   State Spartans\nProvident Credit Union Event Center\, San Jose\, CA\nBroa
- dcast: Broadcast not announced
+ dcast: MW+ (streaming)
 LOCATION:Provident Credit Union Event Center\, San Jose\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911479@open-sports-cal
@@ -185,12 +206,13 @@ DTEND:20261230T033000Z
 SUMMARY:Lincoln (CA) Oaklanders @ San José State Spartans
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLincoln (CA) Oaklanders @ San Jo
  sé State Spartans\nProvident Credit Union Event Center\, San Jose\, CA\nB
- roadcast: Broadcast not announced
+ roadcast: MW+ (streaming)
 LOCATION:Provident Credit Union Event Center\, San Jose\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911422@open-sports-cal
@@ -199,11 +221,12 @@ DTEND;VALUE=DATE:20270103
 SUMMARY:Hawai'i Rainbow Warriors @ San José State Spartans
 DESCRIPTION:NCAA Men's Basketball 2026-27\nHawai'i Rainbow Warriors @ San J
  osé State Spartans\nProvident Credit Union Event Center\, San Jose\, CA\n
- Start time TBD\nBroadcast: Broadcast not announced
+ Start time TBD\nBroadcast: MW+ (streaming)
 LOCATION:Provident Credit Union Event Center\, San Jose\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911480@open-sports-cal
@@ -211,13 +234,14 @@ DTSTART:20270106T013000Z
 DTEND:20270106T043000Z
 SUMMARY:San José State Spartans @ Air Force Falcons
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSan José State Spartans @ Air F
- orce Falcons\nClune Arena\, Colorado Springs\, CO\nBroadcast: Broadcast no
- t announced
+ orce Falcons\nClune Arena\, Colorado Springs\, CO\nBroadcast: MW+ (streami
+ ng)
 LOCATION:Clune Arena\, Colorado Springs\, CO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911481@open-sports-cal
@@ -230,7 +254,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUNLV Rebels @ San José State Sp
 LOCATION:Provident Credit Union Event Center\, San Jose\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911404@open-sports-cal
@@ -243,7 +267,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nGrand Canyon Lopes @ San José S
 LOCATION:Provident Credit Union Event Center\, San Jose\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -257,7 +281,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSan José State Spartans @ UC Da
 LOCATION:University Credit Union Center\, Davis\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -271,7 +295,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSan José State Spartans @ New M
 LOCATION:The Pit\, Albuquerque\, NM
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -285,7 +309,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNevada Wolf Pack @ San José Sta
 LOCATION:Provident Credit Union Event Center\, San Jose\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911484@open-sports-cal
@@ -298,7 +322,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSan José State Spartans @ UTEP
 LOCATION:Don Haskins Center\, El Paso\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -312,7 +336,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Mexico Lobos @ San José Sta
 LOCATION:Provident Credit Union Event Center\, San Jose\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -326,7 +350,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSan José State Spartans @ UNLV
 LOCATION:Thomas & Mack Center\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -340,7 +364,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Davis Aggies @ San José Stat
 LOCATION:Provident Credit Union Event Center\, San Jose\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -354,20 +378,21 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAir Force Falcons @ San José St
 LOCATION:Provident Credit Union Event Center\, San Jose\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911433@open-sports-cal
-DTSTART;VALUE=DATE:20270216
-DTEND;VALUE=DATE:20270217
+DTSTART:20270217T045900Z
+DTEND:20270217T075900Z
 SUMMARY:San José State Spartans @ Hawai'i Rainbow Warriors
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSan José State Spartans @ Hawai
- 'i Rainbow Warriors\nStan Sheriff Center\, Honolulu\, HI\nStart time TBD\n
- Broadcast: Broadcast not announced
+ 'i Rainbow Warriors\nStan Sheriff Center\, Honolulu\, HI\nBroadcast: Broad
+ cast not announced
 LOCATION:Stan Sheriff Center\, Honolulu\, HI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:Pacific/Honolulu
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911489@open-sports-cal
@@ -380,7 +405,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWyoming Cowboys @ San José Stat
 LOCATION:Provident Credit Union Event Center\, San Jose\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911448@open-sports-cal
@@ -393,7 +418,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSan José State Spartans @ Nevad
 LOCATION:Lawlor Events Center\, Reno\, NV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -407,7 +432,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSan José State Spartans @ Grand
 LOCATION:Global Credit Union Arena\, Phoenix\, AZ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Phoenix
 END:VEVENT
 BEGIN:VEVENT
@@ -421,7 +446,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUTEP Miners @ San José State Sp
 LOCATION:Provident Credit Union Event Center\, San Jose\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911491@open-sports-cal
@@ -434,7 +459,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSan José State Spartans @ Wyomi
 LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 END:VCALENDAR

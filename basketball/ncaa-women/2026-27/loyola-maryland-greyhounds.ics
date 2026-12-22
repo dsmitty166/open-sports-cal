@@ -18,7 +18,7 @@ LOCATION:Reitz Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
@@ -34,7 +34,7 @@ LOCATION:John Glaser Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
@@ -50,7 +50,7 @@ LOCATION:Reitz Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
@@ -66,9 +66,24 @@ LOCATION:Reitz Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-women-401934276@open-sports-cal
+DTSTART:20261115T180000Z
+DTEND:20261115T210000Z
+SUMMARY:Morgan State Lady Bears @ Loyola Maryland Greyhounds
+DESCRIPTION:NCAA Women's Basketball 2026-27\nMorgan State Lady Bears @ Loyo
+ la Maryland Greyhounds\nSECU Arena\, Towson\, MD\nNeutral site\nBroadcast:
+  Broadcast not announced
+LOCATION:SECU Arena\, Towson\, MD
+CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
+ 27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401926016@open-sports-cal
@@ -76,14 +91,15 @@ DTSTART:20261122T180000Z
 DTEND:20261122T210000Z
 SUMMARY:Drexel Dragons @ Loyola Maryland Greyhounds
 DESCRIPTION:NCAA Women's Basketball 2026-27\nDrexel Dragons @ Loyola Maryla
- nd Greyhounds\nReitz Arena\, Baltimore\, MD\nBroadcast: ESPN+ (streaming)
+ nd Greyhounds\nReitz Arena\, Baltimore\, MD\nBroadcast: ESPN+ (streaming) 
+ / Patriot League TV (streaming)
 LOCATION:Reitz Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401926017@open-sports-cal
@@ -92,14 +108,14 @@ DTEND:20261125T210000Z
 SUMMARY:Washington Adventist Shock @ Loyola Maryland Greyhounds
 DESCRIPTION:NCAA Women's Basketball 2026-27\nWashington Adventist Shock @ L
  oyola Maryland Greyhounds\nReitz Arena\, Baltimore\, MD\nBroadcast: ESPN+ 
- (streaming)
+ (streaming) / Patriot League TV (streaming)
 LOCATION:Reitz Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401914494@open-sports-cal
@@ -108,13 +124,14 @@ DTEND:20261128T210000Z
 SUMMARY:Cornell Big Red @ Loyola Maryland Greyhounds
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCornell Big Red @ Loyola Maryl
  and Greyhounds\nReitz Arena\, Baltimore\, MD\nBroadcast: ESPN+ (streaming)
+  / Patriot League TV (streaming)
 LOCATION:Reitz Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401926018@open-sports-cal
@@ -123,14 +140,14 @@ DTEND:20261204T030000Z
 SUMMARY:Loyola Maryland Greyhounds @ Delaware Blue Hens
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLoyola Maryland Greyhounds @ D
  elaware Blue Hens\nBob Carpenter Center\, Newark\, DE\nBroadcast: ESPN+ (s
- treaming)
+ treaming) / Patriot League TV (streaming)
 LOCATION:Bob Carpenter Center\, Newark\, DE
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913671@open-sports-cal
@@ -139,14 +156,14 @@ DTEND:20261209T020000Z
 SUMMARY:Loyola Maryland Greyhounds @ George Washington Revolutionaries
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLoyola Maryland Greyhounds @ G
  eorge Washington Revolutionaries\nCharles E. Smith Center\, Washington\, D
- C\nBroadcast: ESPN+ (streaming)
+ C\nBroadcast: ESPN+ (streaming) / Patriot League TV (streaming)
 LOCATION:Charles E. Smith Center\, Washington\, DC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919072@open-sports-cal
@@ -155,14 +172,14 @@ DTEND:20261213T220000Z
 SUMMARY:Loyola Maryland Greyhounds @ Georgetown Hoyas
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLoyola Maryland Greyhounds @ G
  eorgetown Hoyas\nMcDonough Arena\, Washington\, DC\nBroadcast: ESPN+ (stre
- aming)
+ aming) / Patriot League TV (streaming)
 LOCATION:McDonough Arena\, Washington\, DC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401926019@open-sports-cal
@@ -171,14 +188,14 @@ DTEND:20261220T210000Z
 SUMMARY:William & Mary Tribe @ Loyola Maryland Greyhounds
 DESCRIPTION:NCAA Women's Basketball 2026-27\nWilliam & Mary Tribe @ Loyola 
  Maryland Greyhounds\nReitz Arena\, Baltimore\, MD\nBroadcast: ESPN+ (strea
- ming)
+ ming) / Patriot League TV (streaming)
 LOCATION:Reitz Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919521@open-sports-cal
@@ -187,14 +204,14 @@ DTEND:20261231T020000Z
 SUMMARY:Loyola Maryland Greyhounds @ Boston University Terriers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLoyola Maryland Greyhounds @ B
  oston University Terriers\nCase Gym\, Boston\, MA\nBroadcast: ESPN+ (strea
- ming)
+ ming) / Patriot League TV (streaming)
 LOCATION:Case Gym\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919499@open-sports-cal
@@ -202,14 +219,15 @@ DTSTART:20270102T180000Z
 DTEND:20270102T210000Z
 SUMMARY:Loyola Maryland Greyhounds @ Army Black Knights
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLoyola Maryland Greyhounds @ A
- rmy Black Knights\nChristl Arena\, West Point\, NY\nBroadcast: Broadcast n
- ot announced
+ rmy Black Knights\nChristl Arena\, West Point\, NY\nBroadcast: ESPN+ (stre
+ aming)
 LOCATION:Christl Arena\, West Point\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401926020@open-sports-cal
@@ -217,14 +235,15 @@ DTSTART:20270107T000000Z
 DTEND:20270107T030000Z
 SUMMARY:Lafayette Leopards @ Loyola Maryland Greyhounds
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLafayette Leopards @ Loyola Ma
- ryland Greyhounds\nReitz Arena\, Baltimore\, MD\nBroadcast: Broadcast not 
- announced
+ ryland Greyhounds\nReitz Arena\, Baltimore\, MD\nBroadcast: ESPN+ (streami
+ ng)
 LOCATION:Reitz Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401920148@open-sports-cal
@@ -232,14 +251,15 @@ DTSTART:20270109T190000Z
 DTEND:20270109T220000Z
 SUMMARY:Loyola Maryland Greyhounds @ Holy Cross Crusaders
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLoyola Maryland Greyhounds @ H
- oly Cross Crusaders\nHart Center Arena\, Worcester\, MA\nBroadcast: Broadc
- ast not announced
+ oly Cross Crusaders\nHart Center Arena\, Worcester\, MA\nBroadcast: ESPN+ 
+ (streaming)
 LOCATION:Hart Center Arena\, Worcester\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919475@open-sports-cal
@@ -247,14 +267,15 @@ DTSTART:20270113T230000Z
 DTEND:20270114T020000Z
 SUMMARY:Loyola Maryland Greyhounds @ American University Eagles
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLoyola Maryland Greyhounds @ A
- merican University Eagles\nBender Arena\, Washington\, DC\nBroadcast: Broa
- dcast not announced
+ merican University Eagles\nBender Arena\, Washington\, DC\nBroadcast: ESPN
+ + (streaming)
 LOCATION:Bender Arena\, Washington\, DC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919543@open-sports-cal
@@ -262,14 +283,14 @@ DTSTART:20270116T180000Z
 DTEND:20270116T210000Z
 SUMMARY:Bucknell Bison @ Loyola Maryland Greyhounds
 DESCRIPTION:NCAA Women's Basketball 2026-27\nBucknell Bison @ Loyola Maryla
- nd Greyhounds\nReitz Arena\, Baltimore\, MD\nBroadcast: Broadcast not anno
- unced
+ nd Greyhounds\nReitz Arena\, Baltimore\, MD\nBroadcast: ESPN+ (streaming)
 LOCATION:Reitz Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401926021@open-sports-cal
@@ -277,14 +298,15 @@ DTSTART:20270120T160000Z
 DTEND:20270120T190000Z
 SUMMARY:Loyola Maryland Greyhounds @ Lafayette Leopards
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLoyola Maryland Greyhounds @ L
- afayette Leopards\nKirby Sports Center\, Easton\, PA\nBroadcast: Broadcast
-  not announced
+ afayette Leopards\nKirby Sports Center\, Easton\, PA\nBroadcast: ESPN+ (st
+ reaming)
 LOCATION:Kirby Sports Center\, Easton\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401925873@open-sports-cal
@@ -292,14 +314,15 @@ DTSTART:20270123T190000Z
 DTEND:20270123T220000Z
 SUMMARY:Loyola Maryland Greyhounds @ Lehigh Mountain Hawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLoyola Maryland Greyhounds @ L
- ehigh Mountain Hawks\nStabler Arena\, Bethlehem\, PA\nBroadcast: Broadcast
-  not announced
+ ehigh Mountain Hawks\nStabler Arena\, Bethlehem\, PA\nBroadcast: ESPN+ (st
+ reaming)
 LOCATION:Stabler Arena\, Bethlehem\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401926022@open-sports-cal
@@ -307,14 +330,14 @@ DTSTART:20270128T000000Z
 DTEND:20270128T030000Z
 SUMMARY:Navy Midshipmen @ Loyola Maryland Greyhounds
 DESCRIPTION:NCAA Women's Basketball 2026-27\nNavy Midshipmen @ Loyola Maryl
- and Greyhounds\nReitz Arena\, Baltimore\, MD\nBroadcast: Broadcast not ann
- ounced
+ and Greyhounds\nReitz Arena\, Baltimore\, MD\nBroadcast: ESPN+ (streaming)
 LOCATION:Reitz Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401920150@open-sports-cal
@@ -322,14 +345,15 @@ DTSTART:20270130T180000Z
 DTEND:20270130T210000Z
 SUMMARY:Holy Cross Crusaders @ Loyola Maryland Greyhounds
 DESCRIPTION:NCAA Women's Basketball 2026-27\nHoly Cross Crusaders @ Loyola 
- Maryland Greyhounds\nReitz Arena\, Baltimore\, MD\nBroadcast: Broadcast no
- t announced
+ Maryland Greyhounds\nReitz Arena\, Baltimore\, MD\nBroadcast: ESPN+ (strea
+ ming)
 LOCATION:Reitz Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919563@open-sports-cal
@@ -343,7 +367,7 @@ LOCATION:Cotterell Court\, Hamilton\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -358,7 +382,7 @@ LOCATION:Reitz Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -373,7 +397,7 @@ LOCATION:Alumni Hall (Navy)\, Annapolis\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -388,7 +412,7 @@ LOCATION:Reitz Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -403,7 +427,7 @@ LOCATION:Reitz Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -418,7 +442,7 @@ LOCATION:Sojka Pavilion\, Lewisburg\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -433,7 +457,7 @@ LOCATION:Reitz Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -448,7 +472,7 @@ LOCATION:Reitz Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

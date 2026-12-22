@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Illinois Leathernecks @
 LOCATION:Athletics-Recreation Center\, Valparaiso\, IN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHouston Christian Huskies @ West
 LOCATION:Spoon River College Multi-Purpose Building\, Canton\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -47,7 +47,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSimpson (IA) Storm @ Western Ill
 LOCATION:Western Hall\, Macomb\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -62,7 +62,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCal State Bakersfield Roadrunner
 LOCATION:Western Hall\, Macomb\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -78,7 +78,7 @@ LOCATION:The Barn by Blue Cross and Blue Shield of Minnesota\, Minneapolis\
  , MN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:BTN
 END:VEVENT
@@ -86,29 +86,31 @@ BEGIN:VEVENT
 UID:ncaa-men-401919826@open-sports-cal
 DTSTART:20261120T200000Z
 DTEND:20261120T230000Z
-SUMMARY:Western Illinois Leathernecks @ UAlbany Great Danes
-DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Illinois Leathernecks @ 
- UAlbany Great Danes\nKoessler Athletic Center\, Buffalo\, NY\nNeutral site
- \nBroadcast: Broadcast not announced
+SUMMARY:UAlbany Great Danes @ Western Illinois Leathernecks
+DESCRIPTION:NCAA Men's Basketball 2026-27\nUAlbany Great Danes @ Western Il
+ linois Leathernecks\nKoessler Athletic Center\, Buffalo\, NY\nNeutral site
+ \nBroadcast: ESPN+ (streaming)
 LOCATION:Koessler Athletic Center\, Buffalo\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401919828@open-sports-cal
 DTSTART:20261121T183000Z
 DTEND:20261121T213000Z
-SUMMARY:Mercyhurst Lakers @ Western Illinois Leathernecks
-DESCRIPTION:NCAA Men's Basketball 2026-27\nMercyhurst Lakers @ Western Illi
- nois Leathernecks\nKoessler Athletic Center\, Buffalo\, NY\nNeutral site\n
- Broadcast: Broadcast not announced
+SUMMARY:Western Illinois Leathernecks @ Mercyhurst Lakers
+DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Illinois Leathernecks @ 
+ Mercyhurst Lakers\nKoessler Athletic Center\, Buffalo\, NY\nNeutral site\n
+ Broadcast: ESPN+ (streaming)
 LOCATION:Koessler Athletic Center\, Buffalo\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401929023@open-sports-cal
@@ -121,7 +123,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Illinois Leathernecks @
 LOCATION:Koessler Athletic Center\, Buffalo\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -136,7 +138,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Illinois Leathernecks @
 LOCATION:The HTC Center\, Conway\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -151,7 +153,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Illinois Leathernecks @
 LOCATION:Sharp Gymnasium\, Houston\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -166,7 +168,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Illinois Leathernecks @
 LOCATION:Simon Skjodt Assembly Hall\, Bloomington\, IN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:BTN
 END:VEVENT
@@ -181,7 +183,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSt. Ambrose Fighting Bees @ West
 LOCATION:Western Hall\, Macomb\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -196,7 +198,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTennessee State Tigers @ Western
 LOCATION:Western Hall\, Macomb\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -210,7 +212,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Illinois Leathernecks @
 LOCATION:Carver-Hawkeye Arena\, Iowa City\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:BTN
 END:VEVENT
@@ -225,7 +227,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEast West Phantoms @ Western Ill
 LOCATION:Western Hall\, Macomb\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -240,7 +242,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCulver Stockton Wildcats @ Weste
 LOCATION:Western Hall\, Macomb\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -250,13 +252,14 @@ DTSTART:20270102T213000Z
 DTEND:20270103T003000Z
 SUMMARY:SIU Edwardsville Cougars @ Western Illinois Leathernecks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSIU Edwardsville Cougars @ Weste
- rn Illinois Leathernecks\nWestern Hall\, Macomb\, IL\nBroadcast: Broadcast
-  not announced
+ rn Illinois Leathernecks\nWestern Hall\, Macomb\, IL\nBroadcast: ESPN+ (st
+ reaming)
 LOCATION:Western Hall\, Macomb\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911712@open-sports-cal
@@ -264,13 +267,14 @@ DTSTART:20270108T013000Z
 DTEND:20270108T043000Z
 SUMMARY:Western Illinois Leathernecks @ Tennessee State Tigers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Illinois Leathernecks @ 
- Tennessee State Tigers\nGentry Center\, Nashville\, TN\nBroadcast: Broadca
- st not announced
+ Tennessee State Tigers\nGentry Center\, Nashville\, TN\nBroadcast: ESPN+ (
+ streaming)
 LOCATION:Gentry Center\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911701@open-sports-cal
@@ -279,12 +283,13 @@ DTEND:20270110T003000Z
 SUMMARY:Western Illinois Leathernecks @ Southeast Missouri State Redhawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Illinois Leathernecks @ 
  Southeast Missouri State Redhawks\nShow Me Center\, Cape Girardeau\, MO\nB
- roadcast: Broadcast not announced
+ roadcast: ESPN+ (streaming)
 LOCATION:Show Me Center\, Cape Girardeau\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911550@open-sports-cal
@@ -292,13 +297,14 @@ DTSTART:20270115T013000Z
 DTEND:20270115T043000Z
 SUMMARY:Eastern Illinois Panthers @ Western Illinois Leathernecks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nEastern Illinois Panthers @ West
- ern Illinois Leathernecks\nWestern Hall\, Macomb\, IL\nBroadcast: Broadcas
- t not announced
+ ern Illinois Leathernecks\nWestern Hall\, Macomb\, IL\nBroadcast: ESPN+ (s
+ treaming)
 LOCATION:Western Hall\, Macomb\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911717@open-sports-cal
@@ -306,13 +312,14 @@ DTSTART:20270116T213000Z
 DTEND:20270117T003000Z
 SUMMARY:UT Martin Skyhawks @ Western Illinois Leathernecks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUT Martin Skyhawks @ Western Ill
- inois Leathernecks\nWestern Hall\, Macomb\, IL\nBroadcast: Broadcast not a
- nnounced
+ inois Leathernecks\nWestern Hall\, Macomb\, IL\nBroadcast: ESPN+ (streamin
+ g)
 LOCATION:Western Hall\, Macomb\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911580@open-sports-cal
@@ -321,12 +328,13 @@ DTEND:20270122T034500Z
 SUMMARY:Western Illinois Leathernecks @ Morehead State Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Illinois Leathernecks @ 
  Morehead State Eagles\nEllis T. Johnson Arena\, Morehead\, KY\nBroadcast: 
- Broadcast not announced
+ ESPN+ (streaming)
 LOCATION:Ellis T. Johnson Arena\, Morehead\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401919335@open-sports-cal
@@ -339,7 +347,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Illinois Leathernecks @
 LOCATION:Liberty Arena (IN)\, Evansville\, IN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -349,12 +357,13 @@ DTEND:20270129T043000Z
 SUMMARY:Southeast Missouri State Redhawks @ Western Illinois Leathernecks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSoutheast Missouri State Redhawk
  s @ Western Illinois Leathernecks\nWestern Hall\, Macomb\, IL\nBroadcast: 
- Broadcast not announced
+ ESPN+ (streaming)
 LOCATION:Western Hall\, Macomb\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911695@open-sports-cal
@@ -363,12 +372,13 @@ DTEND:20270131T003000Z
 SUMMARY:Western Illinois Leathernecks @ SIU Edwardsville Cougars
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Illinois Leathernecks @ 
  SIU Edwardsville Cougars\nFirst Community Arena\, Edwardsville\, IL\nBroad
- cast: Broadcast not announced
+ cast: ESPN+ (streaming)
 LOCATION:First Community Arena\, Edwardsville\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911718@open-sports-cal
@@ -381,7 +391,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Illinois Leathernecks @
 LOCATION:Kathleen and Tom Elam Center\, Martin\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -395,7 +405,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLindenwood Lions @ Western Illin
 LOCATION:Western Hall\, Macomb\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -409,7 +419,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMorehead State Eagles @ Western
 LOCATION:Western Hall\, Macomb\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -423,7 +433,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Illinois Leathernecks @
 LOCATION:Groniger Arena\, Charleston\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -437,7 +447,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouthern Indiana Screaming Eagle
 LOCATION:Western Hall\, Macomb\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -451,7 +461,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Illinois Leathernecks @
 LOCATION:Hyland Arena\, Saint Charles\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

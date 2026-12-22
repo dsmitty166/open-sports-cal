@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDetroit Mercy Titans @ Marquette
 LOCATION:Fiserv Forum\, Milwaukee\, WI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDetroit Mercy Titans @ Xavier Mu
 LOCATION:Cintas Center\, Cincinnati\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -45,7 +45,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nToledo Rockets @ Detroit Mercy T
 LOCATION:Calihan Hall\, Detroit\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -60,7 +60,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDetroit Mercy Titans @ Eastern M
 LOCATION:Gervin GameAbove Center\, Ypsilanti\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -74,7 +74,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDetroit Mercy Titans @ Michigan
 LOCATION:Breslin Center\, East Lansing\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:BTN
 END:VEVENT
@@ -85,12 +85,28 @@ DTEND:20261124T230000Z
 SUMMARY:North Dakota Fighting Hawks @ Detroit Mercy Titans
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Dakota Fighting Hawks @ De
  troit Mercy Titans\nHard Rock Hotel Riviera Maya\, Cancun\, Mexico\nNeutra
- l site\nBroadcast: Broadcast not announced
+ l site\nBroadcast: FloSports (streaming)
 LOCATION:Hard Rock Hotel Riviera Maya\, Cancun\, Mexico
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Cancun
+X-BROADCAST:FloSports (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-men-401920547@open-sports-cal
+DTSTART:20261125T173000Z
+DTEND:20261125T203000Z
+SUMMARY:Northern Colorado Bears @ Detroit Mercy Titans
+DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthern Colorado Bears @ Detroi
+ t Mercy Titans\nHard Rock Hotel Riviera Maya\, Cancun\, Mexico\nNeutral si
+ te\nBroadcast: FloSports (streaming)
+LOCATION:Hard Rock Hotel Riviera Maya\, Cancun\, Mexico
+CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Cancun
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401919203@open-sports-cal
@@ -103,7 +119,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDetroit Mercy Titans @ Purdue Fo
 LOCATION:Hilliard Gates Sports Center\, Fort Wayne\, IN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -117,7 +133,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthern Kentucky Norse @ Detroi
 LOCATION:Calihan Hall\, Detroit\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -132,7 +148,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCleary University Cougars @ Detr
 LOCATION:Calihan Hall\, Detroit\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -146,7 +162,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDetroit Mercy Titans @ Michigan
 LOCATION:Crisler Center\, Ann Arbor\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:BTN
 END:VEVENT
@@ -160,7 +176,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMilwaukee Panthers @ Detroit Mer
 LOCATION:Calihan Hall\, Detroit\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -170,12 +186,13 @@ DTSTART:20270103T180000Z
 DTEND:20270103T210000Z
 SUMMARY:Green Bay Phoenix @ Detroit Mercy Titans
 DESCRIPTION:NCAA Men's Basketball 2026-27\nGreen Bay Phoenix @ Detroit Merc
- y Titans\nCalihan Hall\, Detroit\, MI\nBroadcast: Broadcast not announced
+ y Titans\nCalihan Hall\, Detroit\, MI\nBroadcast: ESPN+ (streaming)
 LOCATION:Calihan Hall\, Detroit\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401919227@open-sports-cal
@@ -183,13 +200,14 @@ DTSTART:20270107T000000Z
 DTEND:20270107T030000Z
 SUMMARY:Detroit Mercy Titans @ Robert Morris Colonials
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDetroit Mercy Titans @ Robert Mo
- rris Colonials\nUPMC Events Center\, Moon Township\, PA\nBroadcast: Broadc
- ast not announced
+ rris Colonials\nUPMC Events Center\, Moon Township\, PA\nBroadcast: ESPN+ 
+ (streaming)
 LOCATION:UPMC Events Center\, Moon Township\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401919235@open-sports-cal
@@ -198,12 +216,13 @@ DTEND:20270109T220000Z
 SUMMARY:Detroit Mercy Titans @ Youngstown State Penguins
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDetroit Mercy Titans @ Youngstow
  n State Penguins\nZidian Family Arena at Beeghly Center\, Youngstown\, OH\
- nBroadcast: Broadcast not announced
+ nBroadcast: ESPN+ (streaming)
 LOCATION:Zidian Family Arena at Beeghly Center\, Youngstown\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401919239@open-sports-cal
@@ -211,13 +230,14 @@ DTSTART:20270115T000000Z
 DTEND:20270115T030000Z
 SUMMARY:Northern Illinois Huskies @ Detroit Mercy Titans
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthern Illinois Huskies @ Detr
- oit Mercy Titans\nCalihan Hall\, Detroit\, MI\nBroadcast: Broadcast not an
- nounced
+ oit Mercy Titans\nCalihan Hall\, Detroit\, MI\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:Calihan Hall\, Detroit\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401919245@open-sports-cal
@@ -230,7 +250,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDetroit Mercy Titans @ Oakland G
 LOCATION:OU Credit Union O'rena\, Rochester\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -239,13 +259,13 @@ DTSTART:20270122T000000Z
 DTEND:20270122T030000Z
 SUMMARY:Detroit Mercy Titans @ Wright State Raiders
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDetroit Mercy Titans @ Wright St
- ate Raiders\nNutter Center\, Dayton\, OH\nBroadcast: Broadcast not announc
- ed
+ ate Raiders\nNutter Center\, Dayton\, OH\nBroadcast: ESPN+ (streaming)
 LOCATION:Nutter Center\, Dayton\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401919260@open-sports-cal
@@ -253,13 +273,14 @@ DTSTART:20270123T220000Z
 DTEND:20270124T010000Z
 SUMMARY:Detroit Mercy Titans @ Northern Kentucky Norse
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDetroit Mercy Titans @ Northern 
- Kentucky Norse\nTruist Arena\, Highland Heights\, KY\nBroadcast: Broadcast
-  not announced
+ Kentucky Norse\nTruist Arena\, Highland Heights\, KY\nBroadcast: ESPN+ (st
+ reaming)
 LOCATION:Truist Arena\, Highland Heights\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401919264@open-sports-cal
@@ -267,13 +288,14 @@ DTSTART:20270128T000000Z
 DTEND:20270128T030000Z
 SUMMARY:Youngstown State Penguins @ Detroit Mercy Titans
 DESCRIPTION:NCAA Men's Basketball 2026-27\nYoungstown State Penguins @ Detr
- oit Mercy Titans\nCalihan Hall\, Detroit\, MI\nBroadcast: Broadcast not an
- nounced
+ oit Mercy Titans\nCalihan Hall\, Detroit\, MI\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:Calihan Hall\, Detroit\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401919269@open-sports-cal
@@ -286,7 +308,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIU Indianapolis Jaguars @ Detroi
 LOCATION:Calihan Hall\, Detroit\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -295,12 +317,12 @@ DTSTART:20270205T003000Z
 DTEND:20270205T033000Z
 SUMMARY:Detroit Mercy Titans @ Green Bay Phoenix
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDetroit Mercy Titans @ Green Bay
-  Phoenix\nResch Center\, Ashwaubenon\, WI\nBroadcast: Broadcast not announ
- ced
-LOCATION:Resch Center\, Ashwaubenon\, WI
+  Phoenix\nKress Center\, Green Bay\, WI\nBroadcast: Broadcast not announce
+ d
+LOCATION:Kress Center\, Green Bay\, WI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -314,7 +336,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWright State Raiders @ Detroit M
 LOCATION:Calihan Hall\, Detroit\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -328,7 +350,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRobert Morris Colonials @ Detroi
 LOCATION:Calihan Hall\, Detroit\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -342,7 +364,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDetroit Mercy Titans @ IU Indian
 LOCATION:James T. Morris Arena\, Indianapolis\, IN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -356,7 +378,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDetroit Mercy Titans @ Northern
 LOCATION:NIU Convocation Center\, Dekalb\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -370,7 +392,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOakland Golden Grizzlies @ Detro
 LOCATION:Calihan Hall\, Detroit\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -384,7 +406,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPurdue Fort Wayne Mastodons @ De
 LOCATION:Calihan Hall\, Detroit\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -398,7 +420,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDetroit Mercy Titans @ Cleveland
 LOCATION:Wolstein Center\, Cleveland\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

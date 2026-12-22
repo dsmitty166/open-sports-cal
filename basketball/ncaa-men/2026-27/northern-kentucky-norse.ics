@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUTEP Miners @ Northern Kentucky
 LOCATION:Sanford Pentagon\, Sioux Falls\, SD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:YouTube (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthern Kentucky Norse @ South
 LOCATION:Sanford Coyote Sports Center\, Vermillion\, SD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
  g)
@@ -48,7 +48,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthern Kentucky Norse @ Texas
 LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -63,7 +63,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthern Kentucky Norse @ Saint
 LOCATION:Chaifetz Arena\, St. Louis\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -78,7 +78,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCentral Michigan Chippewas @ Nor
 LOCATION:Truist Arena\, Highland Heights\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -93,7 +93,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBerea Mountaineers @ Northern Ke
 LOCATION:Truist Arena\, Highland Heights\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -104,13 +104,13 @@ DTEND:20261124T030000Z
 SUMMARY:Georgia Southern Eagles @ Northern Kentucky Norse
 DESCRIPTION:NCAA Men's Basketball 2026-27\nGeorgia Southern Eagles @ Northe
  rn Kentucky Norse\nTruist Arena\, Highland Heights\, KY\nBroadcast: ESPN+ 
- (streaming)
+ (streaming) / RESN (streaming)
 LOCATION:Truist Arena\, Highland Heights\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / RESN (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921108@open-sports-cal
@@ -119,13 +119,13 @@ DTEND:20261126T030000Z
 SUMMARY:Bellarmine Knights @ Northern Kentucky Norse
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBellarmine Knights @ Northern Ke
  ntucky Norse\nTruist Arena\, Highland Heights\, KY\nBroadcast: ESPN+ (stre
- aming)
+ aming) / RESN (streaming)
 LOCATION:Truist Arena\, Highland Heights\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / RESN (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401919202@open-sports-cal
@@ -138,7 +138,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthern Kentucky Norse @ Oaklan
 LOCATION:OU Credit Union O'rena\, Rochester\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -152,7 +152,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthern Kentucky Norse @ Detroi
 LOCATION:Calihan Hall\, Detroit\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -167,7 +167,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDefiance Yellow Jackets @ Northe
 LOCATION:Truist Arena\, Highland Heights\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -182,7 +182,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina State Bulldogs @
 LOCATION:Truist Arena\, Highland Heights\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -197,7 +197,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthern Kentucky Norse @ East T
 LOCATION:Freedom Hall (TN)\, Johnson City\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -212,7 +212,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthern Kentucky Norse @ Harvar
 LOCATION:Lavietes Pavilion\, Cambridge\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -227,7 +227,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIU Indianapolis Jaguars @ Northe
 LOCATION:Truist Arena\, Highland Heights\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -237,13 +237,14 @@ DTSTART:20270103T190000Z
 DTEND:20270103T220000Z
 SUMMARY:Cleveland State Vikings @ Northern Kentucky Norse
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCleveland State Vikings @ Northe
- rn Kentucky Norse\nTruist Arena\, Highland Heights\, KY\nBroadcast: Broadc
- ast not announced
+ rn Kentucky Norse\nTruist Arena\, Highland Heights\, KY\nBroadcast: ESPN+ 
+ (streaming)
 LOCATION:Truist Arena\, Highland Heights\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401919230@open-sports-cal
@@ -251,13 +252,13 @@ DTSTART:20270108T003000Z
 DTEND:20270108T033000Z
 SUMMARY:Northern Kentucky Norse @ Green Bay Phoenix
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthern Kentucky Norse @ Green 
- Bay Phoenix\nResch Center\, Ashwaubenon\, WI\nBroadcast: Broadcast not ann
- ounced
-LOCATION:Resch Center\, Ashwaubenon\, WI
+ Bay Phoenix\nKress Center\, Green Bay\, WI\nBroadcast: ESPN+ (streaming)
+LOCATION:Kress Center\, Green Bay\, WI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401919233@open-sports-cal
@@ -265,13 +266,14 @@ DTSTART:20270110T010000Z
 DTEND:20270110T040000Z
 SUMMARY:Northern Kentucky Norse @ Milwaukee Panthers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthern Kentucky Norse @ Milwau
- kee Panthers\nUW-Milwaukee Panther Arena\, Milwaukee\, WI\nBroadcast: Broa
- dcast not announced
+ kee Panthers\nUW-Milwaukee Panther Arena\, Milwaukee\, WI\nBroadcast: ESPN
+ + (streaming)
 LOCATION:UW-Milwaukee Panther Arena\, Milwaukee\, WI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401919240@open-sports-cal
@@ -279,13 +281,14 @@ DTSTART:20270114T233000Z
 DTEND:20270115T023000Z
 SUMMARY:Northern Kentucky Norse @ IU Indianapolis Jaguars
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthern Kentucky Norse @ IU Ind
- ianapolis Jaguars\nJames T. Morris Arena\, Indianapolis\, IN\nBroadcast: B
- roadcast not announced
+ ianapolis Jaguars\nJames T. Morris Arena\, Indianapolis\, IN\nBroadcast: E
+ SPN+ (streaming)
 LOCATION:James T. Morris Arena\, Indianapolis\, IN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401919249@open-sports-cal
@@ -293,13 +296,14 @@ DTSTART:20270117T190000Z
 DTEND:20270117T220000Z
 SUMMARY:Wright State Raiders @ Northern Kentucky Norse
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWright State Raiders @ Northern 
- Kentucky Norse\nTruist Arena\, Highland Heights\, KY\nBroadcast: Broadcast
-  not announced
+ Kentucky Norse\nTruist Arena\, Highland Heights\, KY\nBroadcast: ESPN+ (st
+ reaming)
 LOCATION:Truist Arena\, Highland Heights\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401919254@open-sports-cal
@@ -307,13 +311,14 @@ DTSTART:20270122T000000Z
 DTEND:20270122T030000Z
 SUMMARY:Northern Illinois Huskies @ Northern Kentucky Norse
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthern Illinois Huskies @ Nort
- hern Kentucky Norse\nTruist Arena\, Highland Heights\, KY\nBroadcast: Broa
- dcast not announced
+ hern Kentucky Norse\nTruist Arena\, Highland Heights\, KY\nBroadcast: ESPN
+ + (streaming)
 LOCATION:Truist Arena\, Highland Heights\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401919260@open-sports-cal
@@ -321,13 +326,14 @@ DTSTART:20270123T220000Z
 DTEND:20270124T010000Z
 SUMMARY:Detroit Mercy Titans @ Northern Kentucky Norse
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDetroit Mercy Titans @ Northern 
- Kentucky Norse\nTruist Arena\, Highland Heights\, KY\nBroadcast: Broadcast
-  not announced
+ Kentucky Norse\nTruist Arena\, Highland Heights\, KY\nBroadcast: ESPN+ (st
+ reaming)
 LOCATION:Truist Arena\, Highland Heights\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401919267@open-sports-cal
@@ -336,12 +342,13 @@ DTEND:20270129T020000Z
 SUMMARY:Northern Kentucky Norse @ Purdue Fort Wayne Mastodons
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthern Kentucky Norse @ Purdue
   Fort Wayne Mastodons\nHilliard Gates Sports Center\, Fort Wayne\, IN\nBro
- adcast: Broadcast not announced
+ adcast: ESPN+ (streaming)
 LOCATION:Hilliard Gates Sports Center\, Fort Wayne\, IN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401919272@open-sports-cal
@@ -349,13 +356,14 @@ DTSTART:20270131T203000Z
 DTEND:20270131T233000Z
 SUMMARY:Northern Kentucky Norse @ Cleveland State Vikings
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthern Kentucky Norse @ Clevel
- and State Vikings\nWolstein Center\, Cleveland\, OH\nBroadcast: Broadcast 
- not announced
+ and State Vikings\nWolstein Center\, Cleveland\, OH\nBroadcast: ESPN+ (str
+ eaming)
 LOCATION:Wolstein Center\, Cleveland\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401919279@open-sports-cal
@@ -368,7 +376,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nYoungstown State Penguins @ Nort
 LOCATION:Truist Arena\, Highland Heights\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -382,7 +390,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthern Kentucky Norse @ Northe
 LOCATION:NIU Convocation Center\, Dekalb\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -396,7 +404,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMilwaukee Panthers @ Northern Ke
 LOCATION:Truist Arena\, Highland Heights\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -410,7 +418,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nGreen Bay Phoenix @ Northern Ken
 LOCATION:Truist Arena\, Highland Heights\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -424,7 +432,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthern Kentucky Norse @ Robert
 LOCATION:UPMC Events Center\, Moon Township\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -438,7 +446,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthern Kentucky Norse @ Wright
 LOCATION:Nutter Center\, Dayton\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -452,7 +460,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOakland Golden Grizzlies @ North
 LOCATION:Truist Arena\, Highland Heights\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -466,7 +474,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPurdue Fort Wayne Mastodons @ No
 LOCATION:Truist Arena\, Highland Heights\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

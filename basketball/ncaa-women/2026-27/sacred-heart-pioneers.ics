@@ -17,7 +17,7 @@ LOCATION:JMA Wireless Dome\, Syracuse\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -33,7 +33,7 @@ LOCATION:William H. Pitt Center\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -49,7 +49,7 @@ LOCATION:William H. Pitt Center\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -65,7 +65,7 @@ LOCATION:Stony Brook Arena\, Stony Brook\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FloSports (streaming)
 END:VEVENT
@@ -75,14 +75,15 @@ DTSTART:20261119T233000Z
 DTEND:20261120T023000Z
 SUMMARY:Sacred Heart Pioneers @ Michigan State Spartans
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSacred Heart Pioneers @ Michig
- an State Spartans\nBreslin Center\, East Lansing\, MI\nBroadcast: Broadcas
- t not announced
+ an State Spartans\nBreslin Center\, East Lansing\, MI\nBroadcast: B1G+ (st
+ reaming)
 LOCATION:Breslin Center\, East Lansing\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919439@open-sports-cal
@@ -95,7 +96,7 @@ LOCATION:Calihan Hall\, Detroit\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -106,13 +107,14 @@ DTEND:20261124T220000Z
 SUMMARY:Sacred Heart Pioneers @ New Haven Chargers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSacred Heart Pioneers @ New Ha
  ven Chargers\nJeffery P. Hazell Athletics Center\, West Haven\, CT\nBroadc
- ast: Broadcast not announced
+ ast: NEC Front Row
 LOCATION:Jeffery P. Hazell Athletics Center\, West Haven\, CT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:NEC Front Row
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919441@open-sports-cal
@@ -126,7 +128,7 @@ LOCATION:William H. Pitt Center\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -142,7 +144,7 @@ LOCATION:William H. Pitt Center\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -158,7 +160,7 @@ LOCATION:Petersen Events Center\, Pittsburgh\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -174,14 +176,14 @@ LOCATION:Joel & Diane Bloom Wellness and Events Center\, Newark\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401916104@open-sports-cal
-DTSTART:20261219T190000Z
-DTEND:20261219T220000Z
+DTSTART:20261219T000000Z
+DTEND:20261219T030000Z
 SUMMARY:Marist Red Foxes @ Sacred Heart Pioneers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMarist Red Foxes @ Sacred Hear
  t Pioneers\nWilliam H. Pitt Center\, Fairfield\, CT\nBroadcast: ESPN+ (str
@@ -190,7 +192,7 @@ LOCATION:William H. Pitt Center\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -206,7 +208,7 @@ LOCATION:William H. Pitt Center\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -216,14 +218,15 @@ DTSTART:20270101T180000Z
 DTEND:20270101T210000Z
 SUMMARY:Sacred Heart Pioneers @ Niagara Purple Eagles
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSacred Heart Pioneers @ Niagar
- a Purple Eagles\nGallagher Center\, Niagara Falls\, NY\nBroadcast: Broadca
- st not announced
+ a Purple Eagles\nGallagher Center\, Niagara Falls\, NY\nBroadcast: ESPN+ (
+ streaming)
 LOCATION:Gallagher Center\, Niagara Falls\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401915605@open-sports-cal
@@ -231,14 +234,15 @@ DTSTART:20270103T180000Z
 DTEND:20270103T210000Z
 SUMMARY:Sacred Heart Pioneers @ Canisius Golden Griffins
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSacred Heart Pioneers @ Canisi
- us Golden Griffins\nKoessler Athletic Center\, Buffalo\, NY\nBroadcast: Br
- oadcast not announced
+ us Golden Griffins\nKoessler Athletic Center\, Buffalo\, NY\nBroadcast: ES
+ PN+ (streaming)
 LOCATION:Koessler Athletic Center\, Buffalo\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919444@open-sports-cal
@@ -246,14 +250,15 @@ DTSTART:20270108T000000Z
 DTEND:20270108T030000Z
 SUMMARY:Siena Saints @ Sacred Heart Pioneers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSiena Saints @ Sacred Heart Pi
- oneers\nWilliam H. Pitt Center\, Fairfield\, CT\nBroadcast: Broadcast not 
- announced
+ oneers\nWilliam H. Pitt Center\, Fairfield\, CT\nBroadcast: ESPN+ (streami
+ ng)
 LOCATION:William H. Pitt Center\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401915702@open-sports-cal
@@ -261,14 +266,15 @@ DTSTART:20270109T230000Z
 DTEND:20270110T020000Z
 SUMMARY:Sacred Heart Pioneers @ Manhattan Jaspers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSacred Heart Pioneers @ Manhat
- tan Jaspers\nDraddy Gymnasium\, Riverdale\, NY\nBroadcast: Broadcast not a
- nnounced
+ tan Jaspers\nDraddy Gymnasium\, Riverdale\, NY\nBroadcast: ESPN+ (streamin
+ g)
 LOCATION:Draddy Gymnasium\, Riverdale\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401916174@open-sports-cal
@@ -276,14 +282,15 @@ DTSTART:20270114T000000Z
 DTEND:20270114T030000Z
 SUMMARY:Sacred Heart Pioneers @ Mount St. Mary's Mountaineers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSacred Heart Pioneers @ Mount 
- St. Mary's Mountaineers\nKnott Arena\, Emmitsburg\, MD\nBroadcast: Broadca
- st not announced
+ St. Mary's Mountaineers\nKnott Arena\, Emmitsburg\, MD\nBroadcast: ESPN+ (
+ streaming)
 LOCATION:Knott Arena\, Emmitsburg\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401915680@open-sports-cal
@@ -291,14 +298,15 @@ DTSTART:20270116T190000Z
 DTEND:20270116T220000Z
 SUMMARY:Iona Gaels @ Sacred Heart Pioneers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nIona Gaels @ Sacred Heart Pion
- eers\nWilliam H. Pitt Center\, Fairfield\, CT\nBroadcast: Broadcast not an
- nounced
+ eers\nWilliam H. Pitt Center\, Fairfield\, CT\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:William H. Pitt Center\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401916221@open-sports-cal
@@ -306,14 +314,14 @@ DTSTART:20270118T190000Z
 DTEND:20270118T220000Z
 SUMMARY:Sacred Heart Pioneers @ Quinnipiac Bobcats
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSacred Heart Pioneers @ Quinni
- piac Bobcats\nM&T Bank Arena\, Hamden\, CT\nBroadcast: Broadcast not annou
- nced
+ piac Bobcats\nM&T Bank Arena\, Hamden\, CT\nBroadcast: ESPN+ (streaming)
 LOCATION:M&T Bank Arena\, Hamden\, CT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401915610@open-sports-cal
@@ -321,14 +329,15 @@ DTSTART:20270122T000000Z
 DTEND:20270122T030000Z
 SUMMARY:Canisius Golden Griffins @ Sacred Heart Pioneers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCanisius Golden Griffins @ Sac
- red Heart Pioneers\nWilliam H. Pitt Center\, Fairfield\, CT\nBroadcast: Br
- oadcast not announced
+ red Heart Pioneers\nWilliam H. Pitt Center\, Fairfield\, CT\nBroadcast: ES
+ PN+ (streaming)
 LOCATION:William H. Pitt Center\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401916111@open-sports-cal
@@ -336,29 +345,30 @@ DTSTART:20270124T000000Z
 DTEND:20270124T030000Z
 SUMMARY:Sacred Heart Pioneers @ Marist Red Foxes
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSacred Heart Pioneers @ Marist
-  Red Foxes\nMcCann Arena\, Poughkeepsie\, NY\nBroadcast: Broadcast not ann
- ounced
+  Red Foxes\nMcCann Arena\, Poughkeepsie\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:McCann Arena\, Poughkeepsie\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919435@open-sports-cal
-DTSTART:20270129T000000Z
-DTEND:20270129T030000Z
+DTSTART:20270128T230000Z
+DTEND:20270129T020000Z
 SUMMARY:Rider Broncs @ Sacred Heart Pioneers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nRider Broncs @ Sacred Heart Pi
- oneers\nWilliam H. Pitt Center\, Fairfield\, CT\nBroadcast: Broadcast not 
- announced
+ oneers\nWilliam H. Pitt Center\, Fairfield\, CT\nBroadcast: ESPN+ (streami
+ ng)
 LOCATION:William H. Pitt Center\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401915684@open-sports-cal
@@ -366,14 +376,15 @@ DTSTART:20270130T180000Z
 DTEND:20270130T210000Z
 SUMMARY:Sacred Heart Pioneers @ Iona Gaels
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSacred Heart Pioneers @ Iona G
- aels\nHynes Athletics Center\, New Rochelle\, NY\nBroadcast: Broadcast not
-  announced
+ aels\nHynes Athletics Center\, New Rochelle\, NY\nBroadcast: ESPN+ (stream
+ ing)
 LOCATION:Hynes Athletics Center\, New Rochelle\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401915657@open-sports-cal
@@ -387,7 +398,7 @@ LOCATION:Leo D. Mahoney Arena\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -402,7 +413,7 @@ LOCATION:William H. Pitt Center\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -417,7 +428,7 @@ LOCATION:William H. Pitt Center\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -432,7 +443,7 @@ LOCATION:Yanitelli Center\, Jersey City\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -446,7 +457,7 @@ LOCATION:UHY Center\, Loudonville\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -461,7 +472,7 @@ LOCATION:William H. Pitt Center\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -476,7 +487,7 @@ LOCATION:William H. Pitt Center\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

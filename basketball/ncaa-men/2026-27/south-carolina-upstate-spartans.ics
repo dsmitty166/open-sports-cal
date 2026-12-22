@@ -18,7 +18,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina Upstate Spartans
 LOCATION:Williams Arena at Minges Coliseum\, Greenville\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -33,7 +33,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina State Bulldogs @
 LOCATION:G.B. Hodge Center\, Spartanburg\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -48,7 +48,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina Upstate Spartans
 LOCATION:The HTC Center\, Conway\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -63,7 +63,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBob Jones Bruins @ South Carolin
 LOCATION:G.B. Hodge Center\, Spartanburg\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -78,24 +78,23 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina Upstate Spartans
 LOCATION:John W. Pope Jr. Convocation Center\, Buies Creek\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922283@open-sports-cal
-DTSTART:20261118T233000Z
-DTEND:20261119T023000Z
+DTSTART:20261119T013000Z
+DTEND:20261119T043000Z
 SUMMARY:Samford Bulldogs @ South Carolina Upstate Spartans
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSamford Bulldogs @ South Carolin
- a Upstate Spartans\nG.B. Hodge Center\, Spartanburg\, SC\nBroadcast: ESPN+
-  (streaming)
-LOCATION:G.B. Hodge Center\, Spartanburg\, SC
+ a Upstate Spartans\nTimmons Arena\, Greenville\, SC\nBroadcast: Broadcast 
+ not announced
+LOCATION:Timmons Arena\, Greenville\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922284@open-sports-cal
@@ -108,7 +107,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina Upstate Spartans
 LOCATION:Bodford Arena\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -123,7 +122,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina Upstate Spartans
 LOCATION:McAlister Field House\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -138,7 +137,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouthern Wesleyan Warriors @ Sou
 LOCATION:G.B. Hodge Center\, Spartanburg\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -153,7 +152,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Georgia Wolves @ South Caro
 LOCATION:G.B. Hodge Center\, Spartanburg\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -168,7 +167,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nGeorgia Southern Eagles @ South
 LOCATION:G.B. Hodge Center\, Spartanburg\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -179,12 +178,13 @@ DTEND:20261205T220000Z
 SUMMARY:South Carolina Upstate Spartans @ North Carolina Central Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina Upstate Spartans 
  @ North Carolina Central Eagles\nMcDougald-McLendon Arena\, Durham\, NC\nB
- roadcast: Broadcast not announced
+ roadcast: MEAC Network (streaming)
 LOCATION:McDougald-McLendon Arena\, Durham\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:MEAC Network (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922287@open-sports-cal
@@ -197,7 +197,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina Upstate Spartans
 LOCATION:John M. Belk Arena\, Davidson\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -212,22 +212,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina Upstate Spartans
 LOCATION:Hinkle Fieldhouse\, Indianapolis\, IN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
-X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaa-men-401922288@open-sports-cal
-DTSTART:20261218T220000Z
-DTEND:20261219T010000Z
-SUMMARY:Paine Lions @ South Carolina Upstate Spartans
-DESCRIPTION:NCAA Men's Basketball 2026-27\nPaine Lions @ South Carolina Ups
- tate Spartans\nG.B. Hodge Center\, Spartanburg\, SC\nBroadcast: ESPN+ (str
- eaming)
-LOCATION:G.B. Hodge Center\, Spartanburg\, SC
-CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
-STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -242,7 +227,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina Upstate Spartans
 LOCATION:Watsco Center\, Coral Gables\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -257,7 +242,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nVirginia Lynchburg Dragons @ Sou
 LOCATION:G.B. Hodge Center\, Spartanburg\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -268,12 +253,13 @@ DTEND:20270101T220000Z
 SUMMARY:UNC Asheville Bulldogs @ South Carolina Upstate Spartans
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUNC Asheville Bulldogs @ South C
  arolina Upstate Spartans\nG.B. Hodge Center\, Spartanburg\, SC\nBroadcast:
-  Broadcast not announced
+  ESPN+ (streaming)
 LOCATION:G.B. Hodge Center\, Spartanburg\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924036@open-sports-cal
@@ -281,13 +267,14 @@ DTSTART:20270103T190000Z
 DTEND:20270103T220000Z
 SUMMARY:South Carolina Upstate Spartans @ High Point Panthers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina Upstate Spartans 
- @ High Point Panthers\nQubein Center\, High Point\, NC\nBroadcast: Broadca
- st not announced
+ @ High Point Panthers\nQubein Center\, High Point\, NC\nBroadcast: ESPN+ (
+ streaming)
 LOCATION:Qubein Center\, High Point\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924042@open-sports-cal
@@ -295,13 +282,14 @@ DTSTART:20270106T233000Z
 DTEND:20270107T023000Z
 SUMMARY:Radford Highlanders @ South Carolina Upstate Spartans
 DESCRIPTION:NCAA Men's Basketball 2026-27\nRadford Highlanders @ South Caro
- lina Upstate Spartans\nG.B. Hodge Center\, Spartanburg\, SC\nBroadcast: Br
- oadcast not announced
+ lina Upstate Spartans\nG.B. Hodge Center\, Spartanburg\, SC\nBroadcast: ES
+ PN+ (streaming)
 LOCATION:G.B. Hodge Center\, Spartanburg\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924046@open-sports-cal
@@ -309,13 +297,14 @@ DTSTART:20270109T190000Z
 DTEND:20270109T220000Z
 SUMMARY:Winthrop Eagles @ South Carolina Upstate Spartans
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWinthrop Eagles @ South Carolina
-  Upstate Spartans\nG.B. Hodge Center\, Spartanburg\, SC\nBroadcast: Broadc
- ast not announced
+  Upstate Spartans\nG.B. Hodge Center\, Spartanburg\, SC\nBroadcast: ESPN+ 
+ (streaming)
 LOCATION:G.B. Hodge Center\, Spartanburg\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924047@open-sports-cal
@@ -324,12 +313,13 @@ DTEND:20270114T030000Z
 SUMMARY:South Carolina Upstate Spartans @ Charleston Southern Buccaneers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina Upstate Spartans 
  @ Charleston Southern Buccaneers\nBuccaneer Fieldhouse\, Charleston\, SC\n
- Broadcast: Broadcast not announced
+ Broadcast: ESPN+ (streaming)
 LOCATION:Buccaneer Fieldhouse\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924058@open-sports-cal
@@ -337,13 +327,14 @@ DTSTART:20270121T000000Z
 DTEND:20270121T030000Z
 SUMMARY:South Carolina Upstate Spartans @ Presbyterian Blue Hose
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina Upstate Spartans 
- @ Presbyterian Blue Hose\nTempleton Center\, Clinton\, SC\nBroadcast: Broa
- dcast not announced
+ @ Presbyterian Blue Hose\nTempleton Center\, Clinton\, SC\nBroadcast: ESPN
+ + (streaming)
 LOCATION:Templeton Center\, Clinton\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924060@open-sports-cal
@@ -352,12 +343,13 @@ DTEND:20270123T220000Z
 SUMMARY:Gardner-Webb Runnin' Bulldogs @ South Carolina Upstate Spartans
 DESCRIPTION:NCAA Men's Basketball 2026-27\nGardner-Webb Runnin' Bulldogs @ 
  South Carolina Upstate Spartans\nG.B. Hodge Center\, Spartanburg\, SC\nBro
- adcast: Broadcast not announced
+ adcast: ESPN+ (streaming)
 LOCATION:G.B. Hodge Center\, Spartanburg\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924066@open-sports-cal
@@ -365,13 +357,14 @@ DTSTART:20270129T000000Z
 DTEND:20270129T030000Z
 SUMMARY:South Carolina Upstate Spartans @ Longwood Lancers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina Upstate Spartans 
- @ Longwood Lancers\nJoan Perry Brock Center\, Farmville\, VA\nBroadcast: B
- roadcast not announced
+ @ Longwood Lancers\nJoan Perry Brock Center\, Farmville\, VA\nBroadcast: E
+ SPN+ (streaming)
 LOCATION:Joan Perry Brock Center\, Farmville\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924069@open-sports-cal
@@ -379,13 +372,14 @@ DTSTART:20270130T190000Z
 DTEND:20270130T220000Z
 SUMMARY:High Point Panthers @ South Carolina Upstate Spartans
 DESCRIPTION:NCAA Men's Basketball 2026-27\nHigh Point Panthers @ South Caro
- lina Upstate Spartans\nG.B. Hodge Center\, Spartanburg\, SC\nBroadcast: Br
- oadcast not announced
+ lina Upstate Spartans\nG.B. Hodge Center\, Spartanburg\, SC\nBroadcast: ES
+ PN+ (streaming)
 LOCATION:G.B. Hodge Center\, Spartanburg\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924073@open-sports-cal
@@ -398,7 +392,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPresbyterian Blue Hose @ South C
 LOCATION:G.B. Hodge Center\, Spartanburg\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -412,7 +406,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina Upstate Spartans
 LOCATION:The Dedmon Center\, Radford\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -426,7 +420,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina Upstate Spartans
 LOCATION:Winthrop Coliseum\, Rock Hill\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -440,7 +434,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCharleston Southern Buccaneers @
 LOCATION:G.B. Hodge Center\, Spartanburg\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -454,7 +448,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina Upstate Spartans
 LOCATION:Kimmel Arena\, Asheville\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -468,7 +462,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina Upstate Spartans
 LOCATION:Paul Porter Arena\, Boiling Springs\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -482,7 +476,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLongwood Lancers @ South Carolin
 LOCATION:G.B. Hodge Center\, Spartanburg\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

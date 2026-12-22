@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCentral Connecticut Blue Devils
 LOCATION:Liacouras Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRichmond Spiders @ Temple Owls\n
 LOCATION:The Palestra\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -45,7 +45,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCharleston Cougars @ Temple Owls
 LOCATION:Liacouras Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -59,7 +59,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTemple Owls @ La Salle Explorers
 LOCATION:John Glaser Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -75,7 +75,39 @@ LOCATION:Elridge Blake Sports and Fitness Center\, Charlotte Amalie\, Virgi
  n Islands
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/St_Thomas
+X-BROADCAST:ESPN+ (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-men-401921205@open-sports-cal
+DTSTART:20261122T223000Z
+DTEND:20261123T013000Z
+SUMMARY:Temple Owls @ Stephen F. Austin Lumberjacks
+DESCRIPTION:NCAA Men's Basketball 2026-27\nTemple Owls @ Stephen F. Austin 
+ Lumberjacks\nElridge Blake Sports and Fitness Center\, Charlotte Amalie\, 
+ Virgin Islands\nNeutral site\nBroadcast: ESPN+ (streaming)
+LOCATION:Elridge Blake Sports and Fitness Center\, Charlotte Amalie\, Virgi
+ n Islands
+CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/St_Thomas
+X-BROADCAST:ESPN+ (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-men-401921210@open-sports-cal
+DTSTART:20261123T230000Z
+DTEND:20261124T020000Z
+SUMMARY:Temple Owls @ UT Martin Skyhawks
+DESCRIPTION:NCAA Men's Basketball 2026-27\nTemple Owls @ UT Martin Skyhawks
+ \nElridge Blake Sports and Fitness Center\, Charlotte Amalie\, Virgin Isla
+ nds\nNeutral site\nBroadcast: ESPN+ (streaming)
+LOCATION:Elridge Blake Sports and Fitness Center\, Charlotte Amalie\, Virgi
+ n Islands
+CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/St_Thomas
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -89,9 +121,24 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nVillanova Wildcats @ Temple Owls
 LOCATION:Liacouras Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-men-401929279@open-sports-cal
+DTSTART:20261205T214500Z
+DTEND:20261206T004500Z
+SUMMARY:Temple Owls @ Pennsylvania Quakers
+DESCRIPTION:NCAA Men's Basketball 2026-27\nTemple Owls @ Pennsylvania Quake
+ rs\nXfinity Mobile Arena\, Philadelphia\, PA\nNeutral site\nBroadcast: NBC
+  Sports Phil
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
+X-BROADCAST:NBC Sports Phil
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925859@open-sports-cal
@@ -103,7 +150,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCheyney (PA) Wolves @ Temple Owl
 LOCATION:Liacouras Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -113,13 +160,14 @@ DTSTART:20261212T190000Z
 DTEND:20261212T220000Z
 SUMMARY:St. Bonaventure Bonnies @ Temple Owls
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSt. Bonaventure Bonnies @ Temple
-  Owls\nThe Palestra\, Philadelphia\, PA\nNeutral site\nBroadcast: Broadcas
- t not announced
+  Owls\nThe Palestra\, Philadelphia\, PA\nNeutral site\nBroadcast: PTB Live
+  (streaming)
 LOCATION:The Palestra\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:PTB Live (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920242@open-sports-cal
@@ -131,7 +179,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDartmouth Big Green @ Temple Owl
 LOCATION:Liacouras Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -145,7 +193,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWright State Raiders @ Temple Ow
 LOCATION:Liacouras Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -155,13 +203,14 @@ DTSTART:20261223T000000Z
 DTEND:20261223T030000Z
 SUMMARY:Temple Owls @ Princeton Tigers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nTemple Owls @ Princeton Tigers\n
- Jadwin Gymnasium\, Princeton\, NJ\nBroadcast: ESPN+ (streaming)
+ Jadwin Gymnasium\, Princeton\, NJ\nBroadcast: ESPN+ (streaming) / NBC Spor
+ ts Phil / SNY
 LOCATION:Jadwin Gymnasium\, Princeton\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / NBC Sports Phil / SNY
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927750@open-sports-cal
@@ -173,7 +222,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTemple Owls @ Rice Owls\nTudor F
 LOCATION:Tudor Fieldhouse\, Houston\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -183,12 +232,13 @@ DTSTART:20270102T190000Z
 DTEND:20270102T220000Z
 SUMMARY:UTSA Roadrunners @ Temple Owls
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUTSA Roadrunners @ Temple Owls\n
- Liacouras Center\, Philadelphia\, PA\nBroadcast: Broadcast not announced
+ Liacouras Center\, Philadelphia\, PA\nBroadcast: ESPN+ (streaming)
 LOCATION:Liacouras Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927643@open-sports-cal
@@ -196,12 +246,13 @@ DTSTART:20270105T233000Z
 DTEND:20270106T023000Z
 SUMMARY:UAB Blazers @ Temple Owls
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUAB Blazers @ Temple Owls\nLiaco
- uras Center\, Philadelphia\, PA\nBroadcast: Broadcast not announced
+ uras Center\, Philadelphia\, PA\nBroadcast: ESPN+ (streaming)
 LOCATION:Liacouras Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927650@open-sports-cal
@@ -209,12 +260,13 @@ DTSTART:20270110T210000Z
 DTEND:20270111T000000Z
 SUMMARY:Temple Owls @ Charlotte 49ers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nTemple Owls @ Charlotte 49ers\nH
- alton Arena\, Charlotte\, NC\nBroadcast: Broadcast not announced
+ alton Arena\, Charlotte\, NC\nBroadcast: ESPN+ (streaming)
 LOCATION:Halton Arena\, Charlotte\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927660@open-sports-cal
@@ -222,13 +274,13 @@ DTSTART:20270114T233000Z
 DTEND:20270115T023000Z
 SUMMARY:South Florida Bulls @ Temple Owls
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Florida Bulls @ Temple Owl
- s\nLiacouras Center\, Philadelphia\, PA\nBroadcast: Broadcast not announce
- d
+ s\nLiacouras Center\, Philadelphia\, PA\nBroadcast: ESPN+ (streaming)
 LOCATION:Liacouras Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927664@open-sports-cal
@@ -236,12 +288,13 @@ DTSTART:20270117T190000Z
 DTEND:20270117T220000Z
 SUMMARY:Rice Owls @ Temple Owls
 DESCRIPTION:NCAA Men's Basketball 2026-27\nRice Owls @ Temple Owls\nLiacour
- as Center\, Philadelphia\, PA\nBroadcast: Broadcast not announced
+ as Center\, Philadelphia\, PA\nBroadcast: ESPN+ (streaming)
 LOCATION:Liacouras Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927671@open-sports-cal
@@ -250,13 +303,14 @@ DTEND:20270121T033000Z
 SUMMARY:Temple Owls @ Tulane Green Wave
 DESCRIPTION:NCAA Men's Basketball 2026-27\nTemple Owls @ Tulane Green Wave\
  nAvron B. Fogelman Arena in the Devlin Fieldhouse\, New Orleans\, LA\nBroa
- dcast: Broadcast not announced
+ dcast: ESPN+ (streaming)
 LOCATION:Avron B. Fogelman Arena in the Devlin Fieldhouse\, New Orleans\, L
  A
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927683@open-sports-cal
@@ -264,13 +318,13 @@ DTSTART:20270128T233000Z
 DTEND:20270129T023000Z
 SUMMARY:Tulsa Golden Hurricane @ Temple Owls
 DESCRIPTION:NCAA Men's Basketball 2026-27\nTulsa Golden Hurricane @ Temple 
- Owls\nLiacouras Center\, Philadelphia\, PA\nBroadcast: Broadcast not annou
- nced
+ Owls\nLiacouras Center\, Philadelphia\, PA\nBroadcast: ESPN+ (streaming)
 LOCATION:Liacouras Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927686@open-sports-cal
@@ -278,12 +332,13 @@ DTSTART:20270131T200000Z
 DTEND:20270131T230000Z
 SUMMARY:Temple Owls @ UAB Blazers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nTemple Owls @ UAB Blazers\nBarto
- w Arena\, Birmingham\, AL\nBroadcast: Broadcast not announced
+ w Arena\, Birmingham\, AL\nBroadcast: ESPN+ (streaming)
 LOCATION:Bartow Arena\, Birmingham\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927694@open-sports-cal
@@ -295,7 +350,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTemple Owls @ North Texas Mean G
 LOCATION:The Super Pit\, Denton\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -309,7 +364,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEast Carolina Pirates @ Temple O
 LOCATION:Liacouras Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -323,7 +378,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTemple Owls @ Florida Atlantic O
 LOCATION:Abessinio Court at Eleanor R. Baldwin Arena\, Boca Raton\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -336,7 +391,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTemple Owls @ South Florida Bull
 LOCATION:Yuengling Center\, Tampa\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -350,7 +405,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWichita State Shockers @ Temple
 LOCATION:Liacouras Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -363,7 +418,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTulane Green Wave @ Temple Owls\
 LOCATION:Liacouras Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -377,7 +432,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTemple Owls @ East Carolina Pira
 LOCATION:Williams Arena at Minges Coliseum\, Greenville\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -390,7 +445,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMemphis Tigers @ Temple Owls\nLi
 LOCATION:Liacouras Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -404,7 +459,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTemple Owls @ UTSA Roadrunners\n
 LOCATION:UTSA Convocation Center\, San Antonio\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

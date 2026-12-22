@@ -17,7 +17,7 @@ DESCRIPTION:NCAA FBS Football 2026\nCoastal Carolina Chanticleers @ West Vi
 LOCATION:Milan Puskar Stadium\, Morgantown\, WV
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:TNT
 END:VEVENT
@@ -32,7 +32,7 @@ DESCRIPTION:NCAA FBS Football 2026\nUT Martin Skyhawks @ West Virginia Moun
 LOCATION:Milan Puskar Stadium\, Morgantown\, WV
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -47,7 +47,7 @@ DESCRIPTION:NCAA FBS Football 2026\nWest Virginia Mountaineers @ Virginia C
 LOCATION:Bank of America Stadium\, Charlotte\, NC
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACC Network
 END:VEVENT
@@ -61,7 +61,7 @@ DESCRIPTION:NCAA FBS Football 2026\nOklahoma State Cowboys @ West Virginia
 LOCATION:Milan Puskar Stadium\, Morgantown\, WV
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FS1
 END:VEVENT
@@ -75,7 +75,7 @@ DESCRIPTION:NCAA FBS Football 2026\nWest Virginia Mountaineers @ Iowa State
 LOCATION:Jack Trice Stadium\, Ames\, IA
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:TNT
 END:VEVENT
@@ -89,7 +89,7 @@ DESCRIPTION:NCAA FBS Football 2026\nArizona Wildcats @ West Virginia Mounta
 LOCATION:Milan Puskar Stadium\, Morgantown\, WV
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:TNT
 END:VEVENT
@@ -103,7 +103,7 @@ DESCRIPTION:NCAA FBS Football 2026\nCincinnati Bearcats @ West Virginia Mou
 LOCATION:Milan Puskar Stadium\, Morgantown\, WV
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:TNT
 END:VEVENT
@@ -117,7 +117,7 @@ DESCRIPTION:NCAA FBS Football 2026\nWest Virginia Mountaineers @ TCU Horned
 LOCATION:Amon G. Carter Stadium\, Fort Worth\, TX
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -131,36 +131,37 @@ DESCRIPTION:NCAA FBS Football 2026\nWest Virginia Mountaineers @ Texas Tech
 LOCATION:Galaxy Stadium\, Lubbock\, TX
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-fbs-401856861@open-sports-cal
-DTSTART:20261114T223000Z
-DTEND:20261115T013000Z
+DTSTART:20261114T203000Z
+DTEND:20261114T233000Z
 SUMMARY:Kansas Jayhawks @ West Virginia Mountaineers
 DESCRIPTION:NCAA FBS Football 2026\nKansas Jayhawks @ West Virginia Mountai
- neers\nMilan Puskar Stadium\, Morgantown\, WV\nBroadcast: ESPNU
+ neers\nMilan Puskar Stadium\, Morgantown\, WV\nBroadcast: ESPN2
 LOCATION:Milan Puskar Stadium\, Morgantown\, WV
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPNU
+X-BROADCAST:ESPN2
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-fbs-401856868@open-sports-cal
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
+DTSTART:20261121T180000Z
+DTEND:20261121T210000Z
 SUMMARY:Houston Cougars @ West Virginia Mountaineers
 DESCRIPTION:NCAA FBS Football 2026\nHouston Cougars @ West Virginia Mountai
- neers\nMilan Puskar Stadium\, Morgantown\, WV\nStart time TBD\nBroadcast: 
- Broadcast not announced
+ neers\nMilan Puskar Stadium\, Morgantown\, WV\nBroadcast: TNT
 LOCATION:Milan Puskar Stadium\, Morgantown\, WV
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
+X-BROADCAST:TNT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-fbs-401856880@open-sports-cal
@@ -172,7 +173,7 @@ DESCRIPTION:NCAA FBS Football 2026\nWest Virginia Mountaineers @ Utah Utes\
 LOCATION:Rice-Eccles Stadium\, Salt Lake City\, UT
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:Fox
 END:VEVENT

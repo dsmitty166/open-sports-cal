@@ -12,13 +12,13 @@ DTSTART:20261103T000000Z
 DTEND:20261103T030000Z
 SUMMARY:Wingate Bulldogs @ North Carolina A&T Aggies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nWingate Bulldogs @ North Carol
- ina A&T Aggies\nCorbett Sports Center\, Greensboro\, NC\nBroadcast: FloSpo
- rts (streaming)
-LOCATION:Corbett Sports Center\, Greensboro\, NC
+ ina A&T Aggies\nEllis Corbett Sports Center\, Greensboro\, NC\nBroadcast: 
+ FloSports (streaming)
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FloSports (streaming)
 END:VEVENT
@@ -34,7 +34,7 @@ LOCATION:Cam Henderson Center\, Huntington\, WV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -50,7 +50,7 @@ LOCATION:Pinnacle Bank Arena\, Lincoln\, NE
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:B1G+ (streaming)
 END:VEVENT
@@ -60,13 +60,13 @@ DTSTART:20261113T230000Z
 DTEND:20261114T020000Z
 SUMMARY:Guilford Quakers @ North Carolina A&T Aggies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nGuilford Quakers @ North Carol
- ina A&T Aggies\nCorbett Sports Center\, Greensboro\, NC\nBroadcast: FloSpo
- rts (streaming)
-LOCATION:Corbett Sports Center\, Greensboro\, NC
+ ina A&T Aggies\nEllis Corbett Sports Center\, Greensboro\, NC\nBroadcast: 
+ FloSports (streaming)
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FloSports (streaming)
 END:VEVENT
@@ -76,13 +76,13 @@ DTSTART:20261118T000000Z
 DTEND:20261118T030000Z
 SUMMARY:Liberty Flames @ North Carolina A&T Aggies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLiberty Flames @ North Carolin
- a A&T Aggies\nCorbett Sports Center\, Greensboro\, NC\nBroadcast: FloSport
- s (streaming)
-LOCATION:Corbett Sports Center\, Greensboro\, NC
+ a A&T Aggies\nEllis Corbett Sports Center\, Greensboro\, NC\nBroadcast: Fl
+ oSports (streaming)
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FloSports (streaming)
 END:VEVENT
@@ -93,14 +93,14 @@ DTEND:20261121T020000Z
 SUMMARY:North Carolina A&T Aggies @ Navy Midshipmen
 DESCRIPTION:NCAA Women's Basketball 2026-27\nNorth Carolina A&T Aggies @ Na
  vy Midshipmen\nAlumni Hall (Navy)\, Annapolis\, MD\nBroadcast: ESPN+ (stre
- aming)
+ aming) / Patriot League TV (streaming)
 LOCATION:Alumni Hall (Navy)\, Annapolis\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918544@open-sports-cal
@@ -114,13 +114,13 @@ LOCATION:UNF Arena\, Jacksonville\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927048@open-sports-cal
-DTSTART:20261128T183000Z
-DTEND:20261128T213000Z
+DTSTART:20261128T185200Z
+DTEND:20261128T215200Z
 SUMMARY:North Carolina A&T Aggies @ North Florida Ospreys
 DESCRIPTION:NCAA Women's Basketball 2026-27\nNorth Carolina A&T Aggies @ No
  rth Florida Ospreys\nUNF Arena\, Jacksonville\, FL\nBroadcast: ESPN+ (stre
@@ -129,7 +129,7 @@ LOCATION:UNF Arena\, Jacksonville\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -139,14 +139,15 @@ DTSTART:20261202T000000Z
 DTEND:20261202T030000Z
 SUMMARY:Bowling Green Falcons @ North Carolina A&T Aggies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nBowling Green Falcons @ North 
- Carolina A&T Aggies\nCorbett Sports Center\, Greensboro\, NC\nBroadcast: B
- roadcast not announced
-LOCATION:Corbett Sports Center\, Greensboro\, NC
+ Carolina A&T Aggies\nEllis Corbett Sports Center\, Greensboro\, NC\nBroadc
+ ast: FloSports (streaming)
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927969@open-sports-cal
@@ -154,14 +155,15 @@ DTSTART:20261212T190000Z
 DTEND:20261212T220000Z
 SUMMARY:Kennesaw State Owls @ North Carolina A&T Aggies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nKennesaw State Owls @ North Ca
- rolina A&T Aggies\nCorbett Sports Center\, Greensboro\, NC\nBroadcast: Bro
- adcast not announced
-LOCATION:Corbett Sports Center\, Greensboro\, NC
+ rolina A&T Aggies\nEllis Corbett Sports Center\, Greensboro\, NC\nBroadcas
+ t: FloSports (streaming)
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401925627@open-sports-cal
@@ -170,13 +172,14 @@ DTEND:20261217T020000Z
 SUMMARY:North Carolina A&T Aggies @ North Carolina Central Eagles
 DESCRIPTION:NCAA Women's Basketball 2026-27\nNorth Carolina A&T Aggies @ No
  rth Carolina Central Eagles\nMcDougald-McLendon Arena\, Durham\, NC\nBroad
- cast: Broadcast not announced
+ cast: MEAC Network (streaming)
 LOCATION:McDougald-McLendon Arena\, Durham\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:MEAC Network (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927970@open-sports-cal
@@ -184,14 +187,15 @@ DTSTART:20261219T190000Z
 DTEND:20261219T220000Z
 SUMMARY:Saint Francis Red Wolves @ North Carolina A&T Aggies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSaint Francis Red Wolves @ Nor
- th Carolina A&T Aggies\nCorbett Sports Center\, Greensboro\, NC\nBroadcast
- : Broadcast not announced
-LOCATION:Corbett Sports Center\, Greensboro\, NC
+ th Carolina A&T Aggies\nEllis Corbett Sports Center\, Greensboro\, NC\nBro
+ adcast: FloSports (streaming)
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927971@open-sports-cal
@@ -199,14 +203,15 @@ DTSTART:20261229T190000Z
 DTEND:20261229T220000Z
 SUMMARY:Lander Senators @ North Carolina A&T Aggies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLander Senators @ North Caroli
- na A&T Aggies\nCorbett Sports Center\, Greensboro\, NC\nBroadcast: Broadca
- st not announced
-LOCATION:Corbett Sports Center\, Greensboro\, NC
+ na A&T Aggies\nEllis Corbett Sports Center\, Greensboro\, NC\nBroadcast: F
+ loSports (streaming)
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401903584@open-sports-cal
@@ -214,14 +219,15 @@ DTSTART:20270101T190000Z
 DTEND:20270101T220000Z
 SUMMARY:Hampton Lady Pirates @ North Carolina A&T Aggies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nHampton Lady Pirates @ North C
- arolina A&T Aggies\nCorbett Sports Center\, Greensboro\, NC\nBroadcast: Br
- oadcast not announced
-LOCATION:Corbett Sports Center\, Greensboro\, NC
+ arolina A&T Aggies\nEllis Corbett Sports Center\, Greensboro\, NC\nBroadca
+ st: FloSports (streaming)
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401903586@open-sports-cal
@@ -229,14 +235,15 @@ DTSTART:20270103T180000Z
 DTEND:20270103T210000Z
 SUMMARY:North Carolina A&T Aggies @ UNC Wilmington Seahawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nNorth Carolina A&T Aggies @ UN
- C Wilmington Seahawks\nTrask Coliseum\, Wilmington\, NC\nBroadcast: Broadc
- ast not announced
+ C Wilmington Seahawks\nTrask Coliseum\, Wilmington\, NC\nBroadcast: FloSpo
+ rts (streaming)
 LOCATION:Trask Coliseum\, Wilmington\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401903591@open-sports-cal
@@ -244,13 +251,13 @@ DTSTART:20270109T000000Z
 DTEND:20270109T030000Z
 SUMMARY:Stony Brook Seawolves @ North Carolina A&T Aggies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nStony Brook Seawolves @ North 
- Carolina A&T Aggies\nCorbett Sports Center\, Greensboro\, NC\nBroadcast: B
- roadcast not announced
-LOCATION:Corbett Sports Center\, Greensboro\, NC
+ Carolina A&T Aggies\nEllis Corbett Sports Center\, Greensboro\, NC\nBroadc
+ ast: Broadcast not announced
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -259,13 +266,13 @@ DTSTART:20270110T180000Z
 DTEND:20270110T210000Z
 SUMMARY:Drexel Dragons @ North Carolina A&T Aggies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nDrexel Dragons @ North Carolin
- a A&T Aggies\nCorbett Sports Center\, Greensboro\, NC\nBroadcast: Broadcas
- t not announced
-LOCATION:Corbett Sports Center\, Greensboro\, NC
+ a A&T Aggies\nEllis Corbett Sports Center\, Greensboro\, NC\nBroadcast: Br
+ oadcast not announced
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -280,7 +287,7 @@ LOCATION:TD Arena\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -294,7 +301,7 @@ LOCATION:Schar Center\, Elon\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -309,7 +316,7 @@ LOCATION:Cabot Center\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -318,13 +325,13 @@ DTSTART:20270130T000000Z
 DTEND:20270130T030000Z
 SUMMARY:Monmouth Hawks @ North Carolina A&T Aggies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMonmouth Hawks @ North Carolin
- a A&T Aggies\nCorbett Sports Center\, Greensboro\, NC\nBroadcast: Broadcas
- t not announced
-LOCATION:Corbett Sports Center\, Greensboro\, NC
+ a A&T Aggies\nEllis Corbett Sports Center\, Greensboro\, NC\nBroadcast: Br
+ oadcast not announced
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -333,13 +340,13 @@ DTSTART:20270131T190000Z
 DTEND:20270131T220000Z
 SUMMARY:UNC Wilmington Seahawks @ North Carolina A&T Aggies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUNC Wilmington Seahawks @ Nort
- h Carolina A&T Aggies\nCorbett Sports Center\, Greensboro\, NC\nBroadcast:
-  Broadcast not announced
-LOCATION:Corbett Sports Center\, Greensboro\, NC
+ h Carolina A&T Aggies\nEllis Corbett Sports Center\, Greensboro\, NC\nBroa
+ dcast: Broadcast not announced
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -354,7 +361,7 @@ LOCATION:Convocation Center (VA)\, Hampton\, VA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -369,7 +376,7 @@ LOCATION:Kaplan Arena\, Williamsburg\, VA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -378,13 +385,13 @@ DTSTART:20270213T000000Z
 DTEND:20270213T030000Z
 SUMMARY:Hofstra Pride @ North Carolina A&T Aggies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nHofstra Pride @ North Carolina
-  A&T Aggies\nCorbett Sports Center\, Greensboro\, NC\nBroadcast: Broadcast
-  not announced
-LOCATION:Corbett Sports Center\, Greensboro\, NC
+  A&T Aggies\nEllis Corbett Sports Center\, Greensboro\, NC\nBroadcast: Bro
+ adcast not announced
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -399,7 +406,7 @@ LOCATION:John W. Pope Jr. Convocation Center\, Buies Creek\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -408,13 +415,13 @@ DTSTART:20270221T190000Z
 DTEND:20270221T220000Z
 SUMMARY:William & Mary Tribe @ North Carolina A&T Aggies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nWilliam & Mary Tribe @ North C
- arolina A&T Aggies\nCorbett Sports Center\, Greensboro\, NC\nBroadcast: Br
- oadcast not announced
-LOCATION:Corbett Sports Center\, Greensboro\, NC
+ arolina A&T Aggies\nEllis Corbett Sports Center\, Greensboro\, NC\nBroadca
+ st: Broadcast not announced
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -423,13 +430,13 @@ DTSTART:20270227T000000Z
 DTEND:20270227T030000Z
 SUMMARY:Elon Phoenix @ North Carolina A&T Aggies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nElon Phoenix @ North Carolina 
- A&T Aggies\nCorbett Sports Center\, Greensboro\, NC\nBroadcast: Broadcast 
- not announced
-LOCATION:Corbett Sports Center\, Greensboro\, NC
+ A&T Aggies\nEllis Corbett Sports Center\, Greensboro\, NC\nBroadcast: Broa
+ dcast not announced
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -438,13 +445,13 @@ DTSTART:20270228T190000Z
 DTEND:20270228T220000Z
 SUMMARY:Campbell Fighting Camels @ North Carolina A&T Aggies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCampbell Fighting Camels @ Nor
- th Carolina A&T Aggies\nCorbett Sports Center\, Greensboro\, NC\nBroadcast
- : Broadcast not announced
-LOCATION:Corbett Sports Center\, Greensboro\, NC
+ th Carolina A&T Aggies\nEllis Corbett Sports Center\, Greensboro\, NC\nBro
+ adcast: Broadcast not announced
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -458,7 +465,7 @@ LOCATION:SECU Arena\, Towson\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -473,7 +480,7 @@ LOCATION:David S. Mack Sports and Exhibition Complex\, Hempstead\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

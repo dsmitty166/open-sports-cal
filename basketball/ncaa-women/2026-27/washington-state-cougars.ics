@@ -18,7 +18,7 @@ LOCATION:Haas Pavilion\, Berkeley\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -33,7 +33,7 @@ LOCATION:Matthew Knight Arena\, Eugene\, OR
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:B1G+ (streaming)
 END:VEVENT
@@ -49,7 +49,7 @@ LOCATION:Beasley Coliseum\, Pullman\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -58,14 +58,15 @@ DTSTART:20261114T020000Z
 DTEND:20261114T050000Z
 SUMMARY:Southern Utah Thunderbirds @ Washington State Cougars
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSouthern Utah Thunderbirds @ W
- ashington State Cougars\nBeasley Coliseum\, Pullman\, WA\nBroadcast: Broad
- cast not announced
+ ashington State Cougars\nBeasley Coliseum\, Pullman\, WA\nBroadcast: YouTu
+ be (streaming)
 LOCATION:Beasley Coliseum\, Pullman\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401903557@open-sports-cal
@@ -79,7 +80,7 @@ LOCATION:Beasley Coliseum\, Pullman\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -89,28 +90,30 @@ DTEND:20261127T000000Z
 SUMMARY:Kansas Jayhawks @ Washington State Cougars
 DESCRIPTION:NCAA Women's Basketball 2026-27\nKansas Jayhawks @ Washington S
  tate Cougars\nHard Rock Hotel Riviera Maya\, Cancun\, Mexico\nNeutral site
- \nBroadcast: Broadcast not announced
+ \nBroadcast: FloSports (streaming)
 LOCATION:Hard Rock Hotel Riviera Maya\, Cancun\, Mexico
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Cancun
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401903559@open-sports-cal
 DTSTART:20261127T210000Z
 DTEND:20261128T000000Z
-SUMMARY:Missouri State Lady Bears @ Washington State Cougars
-DESCRIPTION:NCAA Women's Basketball 2026-27\nMissouri State Lady Bears @ Wa
- shington State Cougars\nHard Rock Hotel Riviera Maya\, Cancun\, Mexico\nNe
- utral site\nBroadcast: Broadcast not announced
+SUMMARY:Washington State Cougars @ Missouri State Lady Bears
+DESCRIPTION:NCAA Women's Basketball 2026-27\nWashington State Cougars @ Mis
+ souri State Lady Bears\nHard Rock Hotel Riviera Maya\, Cancun\, Mexico\nNe
+ utral site\nBroadcast: FloSports (streaming)
 LOCATION:Hard Rock Hotel Riviera Maya\, Cancun\, Mexico
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Cancun
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401903560@open-sports-cal
@@ -118,14 +121,15 @@ DTSTART:20261202T020000Z
 DTEND:20261202T050000Z
 SUMMARY:Washington State Cougars @ Nevada Wolf Pack
 DESCRIPTION:NCAA Women's Basketball 2026-27\nWashington State Cougars @ Nev
- ada Wolf Pack\nLawlor Events Center\, Reno\, NV\nBroadcast: Broadcast not 
- announced
+ ada Wolf Pack\nLawlor Events Center\, Reno\, NV\nBroadcast: MW+ (streaming
+ )
 LOCATION:Lawlor Events Center\, Reno\, NV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401903561@open-sports-cal
@@ -139,7 +143,7 @@ LOCATION:Beasley Coliseum\, Pullman\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -148,14 +152,15 @@ DTSTART:20261209T020000Z
 DTEND:20261209T050000Z
 SUMMARY:Eastern Washington Eagles @ Washington State Cougars
 DESCRIPTION:NCAA Women's Basketball 2026-27\nEastern Washington Eagles @ Wa
- shington State Cougars\nBeasley Coliseum\, Pullman\, WA\nBroadcast: Broadc
- ast not announced
+ shington State Cougars\nBeasley Coliseum\, Pullman\, WA\nBroadcast: YouTub
+ e (streaming)
 LOCATION:Beasley Coliseum\, Pullman\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401903563@open-sports-cal
@@ -169,13 +174,13 @@ LOCATION:Jenny Craig Pavilion\, San Diego\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401903564@open-sports-cal
-DTSTART:20261213T211500Z
-DTEND:20261214T001500Z
+DTSTART:20261213T213000Z
+DTEND:20261214T003000Z
 SUMMARY:Washington State Cougars @ San Diego Toreros
 DESCRIPTION:NCAA Women's Basketball 2026-27\nWashington State Cougars @ San
   Diego Toreros\nJenny Craig Pavilion\, San Diego\, CA\nBroadcast: ESPN+ (s
@@ -184,7 +189,7 @@ LOCATION:Jenny Craig Pavilion\, San Diego\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -194,29 +199,47 @@ DTSTART:20261217T020000Z
 DTEND:20261217T050000Z
 SUMMARY:UNLV Lady Rebels @ Washington State Cougars
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUNLV Lady Rebels @ Washington 
- State Cougars\nBeasley Coliseum\, Pullman\, WA\nBroadcast: Broadcast not a
- nnounced
+ State Cougars\nBeasley Coliseum\, Pullman\, WA\nBroadcast: YouTube (stream
+ ing)
 LOCATION:Beasley Coliseum\, Pullman\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401903566@open-sports-cal
-DTSTART:20261220T190000Z
-DTEND:20261220T220000Z
-SUMMARY:Liberty Flames @ Washington State Cougars
-DESCRIPTION:NCAA Women's Basketball 2026-27\nLiberty Flames @ Washington St
- ate Cougars\nMichael J. Hagan '85 Arena\, Philadelphia\, PA\nNeutral site\
- nBroadcast: Broadcast not announced
+DTSTART:20261220T192000Z
+DTEND:20261220T222000Z
+SUMMARY:Washington State Cougars @ Liberty Flames
+DESCRIPTION:NCAA Women's Basketball 2026-27\nWashington State Cougars @ Lib
+ erty Flames\nMichael J. Hagan '85 Arena\, Philadelphia\, PA\nNeutral site\
+ nBroadcast: ESPN+ (streaming)
 LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-women-401930117@open-sports-cal
+DTSTART:20261221T160000Z
+DTEND:20261221T190000Z
+SUMMARY:Washington State Cougars @ Holy Cross Crusaders
+DESCRIPTION:NCAA Women's Basketball 2026-27\nWashington State Cougars @ Hol
+ y Cross Crusaders\nMichael J. Hagan '85 Arena\, Philadelphia\, PA\nNeutral
+  site\nBroadcast: ESPN+ (streaming)
+LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
+CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
+ 27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401903567@open-sports-cal
@@ -230,7 +253,7 @@ LOCATION:Beasley Coliseum\, Pullman\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -245,7 +268,7 @@ LOCATION:Beasley Coliseum\, Pullman\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -260,7 +283,7 @@ LOCATION:ExtraMile Arena\, Boise\, ID
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -274,7 +297,7 @@ LOCATION:Gill Coliseum\, Corvallis\, OR
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:CW
 END:VEVENT
@@ -290,7 +313,7 @@ LOCATION:Beasley Coliseum\, Pullman\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -305,7 +328,7 @@ LOCATION:Dee Glen Smith Spectrum\, Logan\, UT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -320,7 +343,7 @@ LOCATION:Beasley Coliseum\, Pullman\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -335,7 +358,7 @@ LOCATION:Strahan Arena at the University Events Center\, San Marcos\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -350,7 +373,7 @@ LOCATION:Beasley Coliseum\, Pullman\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -364,7 +387,7 @@ LOCATION:Beasley Coliseum\, Pullman\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:CW
 END:VEVENT
@@ -379,7 +402,7 @@ LOCATION:Moby Arena\, Fort Collins\, CO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:CW
 END:VEVENT
@@ -394,7 +417,7 @@ LOCATION:Beasley Coliseum\, Pullman\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:USA Net
 END:VEVENT
@@ -410,7 +433,7 @@ LOCATION:Viejas Arena\, San Diego\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -425,7 +448,7 @@ LOCATION:Save Mart Center\, Fresno\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -439,7 +462,7 @@ LOCATION:Beasley Coliseum\, Pullman\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:CW
 END:VEVENT
@@ -455,7 +478,7 @@ LOCATION:Beasley Coliseum\, Pullman\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -469,7 +492,7 @@ LOCATION:McCarthey Athletic Center\, Spokane\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:CW
 END:VEVENT

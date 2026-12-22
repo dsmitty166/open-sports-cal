@@ -16,7 +16,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWhittier Poets @ UC San Diego Tr
 LOCATION:LionTree Arena\, San Diego\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFresno State Bulldogs @ UC San D
 LOCATION:LionTree Arena\, San Diego\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -45,7 +45,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC San Diego Tritons @ Utah Stat
 LOCATION:Dee Glen Smith Spectrum\, Logan\, UT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:CW
 END:VEVENT
@@ -60,22 +60,37 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas Southern Tigers @ UC San D
 LOCATION:LionTree Arena\, San Diego\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917542@open-sports-cal
-DTSTART:20261123T023000Z
-DTEND:20261123T053000Z
-SUMMARY:Seattle U Redhawks @ UC San Diego Tritons
-DESCRIPTION:NCAA Men's Basketball 2026-27\nSeattle U Redhawks @ UC San Dieg
- o Tritons\nAcrisure Arena\, Palm Springs\, CA\nNeutral site\nBroadcast: Br
- oadcast not announced
+DTSTART:20261123T024500Z
+DTEND:20261123T054500Z
+SUMMARY:UC San Diego Tritons @ Seattle U Redhawks
+DESCRIPTION:NCAA Men's Basketball 2026-27\nUC San Diego Tritons @ Seattle U
+  Redhawks\nAcrisure Arena\, Palm Springs\, CA\nNeutral site\nBroadcast: Fl
+ oSports (streaming)
 LOCATION:Acrisure Arena\, Palm Springs\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:FloSports (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-men-401921664@open-sports-cal
+DTSTART:20261124T045900Z
+DTEND:20261124T075900Z
+SUMMARY:San José State Spartans @ UC San Diego Tritons
+DESCRIPTION:NCAA Men's Basketball 2026-27\nSan José State Spartans @ UC Sa
+ n Diego Tritons\nAcrisure Arena\, Palm Springs\, CA\nNeutral site\nBroadca
+ st: Broadcast not announced
+LOCATION:Acrisure Arena\, Palm Springs\, CA
+CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -89,7 +104,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLoyola Marymount Lions @ UC San
 LOCATION:LionTree Arena\, San Diego\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -104,7 +119,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCalifornia Baptist Lancers @ UC
 LOCATION:LionTree Arena\, San Diego\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -118,7 +133,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC San Diego Tritons @ UC Irvine
 LOCATION:Bren Events Center\, Irvine\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -132,7 +147,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStanton Elks @ UC San Diego Trit
 LOCATION:LionTree Arena\, San Diego\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -142,13 +157,15 @@ DTSTART:20261216T010000Z
 DTEND:20261216T040000Z
 SUMMARY:UC San Diego Tritons @ St. Thomas Tommies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUC San Diego Tritons @ St. Thoma
- s Tommies\nLee & Penny Anderson Arena\, Saint Paul\, MN\nBroadcast: Broadc
- ast not announced
+ s Tommies\nLee & Penny Anderson Arena\, Saint Paul\, MN\nBroadcast: Summit
+  League Network (streaming) / Midco Sports Plus (streaming)
 LOCATION:Lee & Penny Anderson Arena\, Saint Paul\, MN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911478@open-sports-cal
@@ -157,12 +174,13 @@ DTEND:20261223T033000Z
 SUMMARY:UC San Diego Tritons @ San José State Spartans
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUC San Diego Tritons @ San José
   State Spartans\nProvident Credit Union Event Center\, San Jose\, CA\nBroa
- dcast: Broadcast not announced
+ dcast: MW+ (streaming)
 LOCATION:Provident Credit Union Event Center\, San Jose\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917387@open-sports-cal
@@ -175,7 +193,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC San Diego Tritons @ Cal State
 LOCATION:Titan Gym\, Fullerton\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -186,12 +204,13 @@ DTEND:20270103T050000Z
 SUMMARY:UC San Diego Tritons @ Long Beach State Beach
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUC San Diego Tritons @ Long Beac
  h State Beach\nLBS Financial Credit Union Pyramid\, Long Beach\, CA\nBroad
- cast: Broadcast not announced
+ cast: ESPN+ (streaming)
 LOCATION:LBS Financial Credit Union Pyramid\, Long Beach\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917402@open-sports-cal
@@ -199,27 +218,29 @@ DTSTART:20270108T030000Z
 DTEND:20270108T060000Z
 SUMMARY:Utah Valley Wolverines @ UC San Diego Tritons
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUtah Valley Wolverines @ UC San 
- Diego Tritons\nLionTree Arena\, San Diego\, CA\nBroadcast: Broadcast not a
- nnounced
+ Diego Tritons\nLionTree Arena\, San Diego\, CA\nBroadcast: ESPN+ (streamin
+ g)
 LOCATION:LionTree Arena\, San Diego\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917406@open-sports-cal
-DTSTART:20270110T030000Z
-DTEND:20270110T060000Z
+DTSTART:20270110T020000Z
+DTEND:20270110T050000Z
 SUMMARY:Sacramento State Hornets @ UC San Diego Tritons
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSacramento State Hornets @ UC Sa
- n Diego Tritons\nLionTree Arena\, San Diego\, CA\nBroadcast: Broadcast not
-  announced
+ n Diego Tritons\nLionTree Arena\, San Diego\, CA\nBroadcast: ESPN+ (stream
+ ing)
 LOCATION:LionTree Arena\, San Diego\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917413@open-sports-cal
@@ -227,13 +248,13 @@ DTSTART:20270115T030000Z
 DTEND:20270115T060000Z
 SUMMARY:UC San Diego Tritons @ UC Riverside Highlanders
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUC San Diego Tritons @ UC Rivers
- ide Highlanders\nSRC Arena\, Riverside\, CA\nBroadcast: Broadcast not anno
- unced
+ ide Highlanders\nSRC Arena\, Riverside\, CA\nBroadcast: ESPN+ (streaming)
 LOCATION:SRC Arena\, Riverside\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917418@open-sports-cal
@@ -242,12 +263,13 @@ DTEND:20270117T060000Z
 SUMMARY:UC San Diego Tritons @ California Baptist Lancers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUC San Diego Tritons @ Californi
  a Baptist Lancers\nDale E. and Sarah Ann Fowler Events Center\, Riverside\
- , CA\nBroadcast: Broadcast not announced
+ , CA\nBroadcast: ESPN+ (streaming)
 LOCATION:Dale E. and Sarah Ann Fowler Events Center\, Riverside\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917423@open-sports-cal
@@ -255,13 +277,14 @@ DTSTART:20270122T030000Z
 DTEND:20270122T060000Z
 SUMMARY:Long Beach State Beach @ UC San Diego Tritons
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLong Beach State Beach @ UC San 
- Diego Tritons\nLionTree Arena\, San Diego\, CA\nBroadcast: Broadcast not a
- nnounced
+ Diego Tritons\nLionTree Arena\, San Diego\, CA\nBroadcast: ESPN+ (streamin
+ g)
 LOCATION:LionTree Arena\, San Diego\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917430@open-sports-cal
@@ -269,13 +292,14 @@ DTSTART:20270124T020000Z
 DTEND:20270124T050000Z
 SUMMARY:Cal State Fullerton Titans @ UC San Diego Tritons
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCal State Fullerton Titans @ UC 
- San Diego Tritons\nLionTree Arena\, San Diego\, CA\nBroadcast: Broadcast n
- ot announced
+ San Diego Tritons\nLionTree Arena\, San Diego\, CA\nBroadcast: ESPN+ (stre
+ aming)
 LOCATION:LionTree Arena\, San Diego\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917435@open-sports-cal
@@ -283,13 +307,14 @@ DTSTART:20270129T020000Z
 DTEND:20270129T050000Z
 SUMMARY:UC San Diego Tritons @ UC Santa Barbara Gauchos
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUC San Diego Tritons @ UC Santa 
- Barbara Gauchos\nThe Thunderdome\, Santa Barbara\, CA\nBroadcast: Broadcas
- t not announced
+ Barbara Gauchos\nThe Thunderdome\, Santa Barbara\, CA\nBroadcast: ESPN+ (s
+ treaming)
 LOCATION:The Thunderdome\, Santa Barbara\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917443@open-sports-cal
@@ -297,13 +322,14 @@ DTSTART:20270131T000000Z
 DTEND:20270131T030000Z
 SUMMARY:UC San Diego Tritons @ Cal Poly Mustangs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUC San Diego Tritons @ Cal Poly 
- Mustangs\nMott Athletics Center\, San Luis Obispo\, CA\nBroadcast: Broadca
- st not announced
+ Mustangs\nMott Athletics Center\, San Luis Obispo\, CA\nBroadcast: ESPN+ (
+ streaming)
 LOCATION:Mott Athletics Center\, San Luis Obispo\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917451@open-sports-cal
@@ -316,7 +342,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCal State Northridge Matadors @
 LOCATION:LionTree Arena\, San Diego\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -330,7 +356,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCal State Bakersfield Roadrunner
 LOCATION:LionTree Arena\, San Diego\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -344,7 +370,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC San Diego Tritons @ Sacrament
 LOCATION:Hornet Pavilion\, Sacramento\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -357,7 +383,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC San Diego Tritons @ Utah Vall
 LOCATION:UCCU Center\, Orem\, UT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -371,7 +397,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Riverside Highlanders @ UC Sa
 LOCATION:LionTree Arena\, San Diego\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -385,7 +411,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Irvine Anteaters @ UC San Die
 LOCATION:LionTree Arena\, San Diego\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -399,7 +425,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCal Poly Mustangs @ UC San Diego
 LOCATION:LionTree Arena\, San Diego\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -413,7 +439,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Santa Barbara Gauchos @ UC Sa
 LOCATION:LionTree Arena\, San Diego\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -427,7 +453,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC San Diego Tritons @ Cal State
 LOCATION:Icardo Center\, Bakersfield\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -441,7 +467,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC San Diego Tritons @ Cal State
 LOCATION:Premier America Credit Union Arena\, Northridge\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 END:VCALENDAR

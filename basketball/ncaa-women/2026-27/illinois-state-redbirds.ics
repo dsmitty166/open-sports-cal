@@ -17,7 +17,7 @@ LOCATION:CEFCU Arena\, Normal\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ LOCATION:UD Arena\, Dayton\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -48,7 +48,7 @@ LOCATION:CEFCU Arena\, Normal\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -63,7 +63,7 @@ LOCATION:CEFCU Arena\, Normal\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -79,7 +79,7 @@ LOCATION:Chaifetz Arena\, St. Louis\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -95,7 +95,7 @@ LOCATION:CEFCU Arena\, Normal\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -105,14 +105,15 @@ DTSTART:20261122T190000Z
 DTEND:20261122T220000Z
 SUMMARY:Illinois State Redbirds @ Stonehill Skyhawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nIllinois State Redbirds @ Ston
- ehill Skyhawks\nMerkert Gymnasium\, South Easton\, MA\nBroadcast: Broadcas
- t not announced
+ ehill Skyhawks\nMerkert Gymnasium\, South Easton\, MA\nBroadcast: NEC Fron
+ t Row
 LOCATION:Merkert Gymnasium\, South Easton\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:NEC Front Row
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913862@open-sports-cal
@@ -126,24 +127,25 @@ LOCATION:Lavietes Pavilion\, Cambridge\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919695@open-sports-cal
-DTSTART:20261201T010000Z
-DTEND:20261201T040000Z
+DTSTART:20261201T000000Z
+DTEND:20261201T030000Z
 SUMMARY:Illinois State Redbirds @ Northwestern Wildcats
 DESCRIPTION:NCAA Women's Basketball 2026-27\nIllinois State Redbirds @ Nort
- hwestern Wildcats\nWelsh-Ryan Arena\, Evanston\, IL\nBroadcast: Broadcast 
- not announced
+ hwestern Wildcats\nWelsh-Ryan Arena\, Evanston\, IL\nBroadcast: B1G+ (stre
+ aming)
 LOCATION:Welsh-Ryan Arena\, Evanston\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919696@open-sports-cal
@@ -157,7 +159,7 @@ LOCATION:Groniger Arena\, Charleston\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -167,14 +169,15 @@ DTSTART:20261206T200000Z
 DTEND:20261206T230000Z
 SUMMARY:South Dakota State Jackrabbits @ Illinois State Redbirds
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSouth Dakota State Jackrabbits
-  @ Illinois State Redbirds\nCEFCU Arena\, Normal\, IL\nBroadcast: Broadcas
- t not announced
+  @ Illinois State Redbirds\nCEFCU Arena\, Normal\, IL\nBroadcast: ESPN+ (s
+ treaming)
 LOCATION:CEFCU Arena\, Normal\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918930@open-sports-cal
@@ -182,14 +185,15 @@ DTSTART:20261213T190000Z
 DTEND:20261213T220000Z
 SUMMARY:Illinois State Redbirds @ Indiana Hoosiers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nIllinois State Redbirds @ Indi
- ana Hoosiers\nSimon Skjodt Assembly Hall\, Bloomington\, IN\nBroadcast: Br
- oadcast not announced
+ ana Hoosiers\nSimon Skjodt Assembly Hall\, Bloomington\, IN\nBroadcast: B1
+ G+ (streaming)
 LOCATION:Simon Skjodt Assembly Hall\, Bloomington\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922357@open-sports-cal
@@ -202,7 +206,7 @@ LOCATION:CEFCU Arena\, Normal\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -217,7 +221,7 @@ LOCATION:CEFCU Arena\, Normal\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -232,7 +236,7 @@ LOCATION:CFSB Center\, Murray\, KY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -242,14 +246,15 @@ DTSTART:20270103T200000Z
 DTEND:20270103T230000Z
 SUMMARY:Illinois State Redbirds @ Southern Illinois Salukis
 DESCRIPTION:NCAA Women's Basketball 2026-27\nIllinois State Redbirds @ Sout
- hern Illinois Salukis\nBanterra Center\, Carbondale\, IL\nBroadcast: Broad
- cast not announced
+ hern Illinois Salukis\nBanterra Center\, Carbondale\, IL\nBroadcast: ESPN+
+  (streaming)
 LOCATION:Banterra Center\, Carbondale\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922397@open-sports-cal
@@ -257,13 +262,14 @@ DTSTART:20270108T003000Z
 DTEND:20270108T033000Z
 SUMMARY:Drake Bulldogs @ Illinois State Redbirds
 DESCRIPTION:NCAA Women's Basketball 2026-27\nDrake Bulldogs @ Illinois Stat
- e Redbirds\nCEFCU Arena\, Normal\, IL\nBroadcast: Broadcast not announced
+ e Redbirds\nCEFCU Arena\, Normal\, IL\nBroadcast: ESPN+ (streaming)
 LOCATION:CEFCU Arena\, Normal\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922404@open-sports-cal
@@ -271,14 +277,15 @@ DTSTART:20270109T200000Z
 DTEND:20270109T230000Z
 SUMMARY:Northern Iowa Panthers @ Illinois State Redbirds
 DESCRIPTION:NCAA Women's Basketball 2026-27\nNorthern Iowa Panthers @ Illin
- ois State Redbirds\nCEFCU Arena\, Normal\, IL\nBroadcast: Broadcast not an
- nounced
+ ois State Redbirds\nCEFCU Arena\, Normal\, IL\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:CEFCU Arena\, Normal\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922407@open-sports-cal
@@ -286,13 +293,14 @@ DTSTART:20270113T003000Z
 DTEND:20270113T033000Z
 SUMMARY:UIC Flames @ Illinois State Redbirds
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUIC Flames @ Illinois State Re
- dbirds\nCEFCU Arena\, Normal\, IL\nBroadcast: Broadcast not announced
+ dbirds\nCEFCU Arena\, Normal\, IL\nBroadcast: ESPN+ (streaming)
 LOCATION:CEFCU Arena\, Normal\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922412@open-sports-cal
@@ -306,7 +314,7 @@ LOCATION:Hulman Center\, Terre Haute\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -321,7 +329,7 @@ LOCATION:Meeks Family Fieldhouse\, Evansville\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -336,7 +344,7 @@ LOCATION:Renaissance Coliseum\, Peoria\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -345,14 +353,14 @@ DTSTART:20270124T200000Z
 DTEND:20270124T230000Z
 SUMMARY:Murray State Racers @ Illinois State Redbirds
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMurray State Racers @ Illinois
-  State Redbirds\nCEFCU Arena\, Normal\, IL\nBroadcast: Broadcast not annou
- nced
+  State Redbirds\nCEFCU Arena\, Normal\, IL\nBroadcast: ESPN+ (streaming)
 LOCATION:CEFCU Arena\, Normal\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922431@open-sports-cal
@@ -360,14 +368,14 @@ DTSTART:20270129T000000Z
 DTEND:20270129T030000Z
 SUMMARY:Illinois State Redbirds @ Drake Bulldogs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nIllinois State Redbirds @ Drak
- e Bulldogs\nKnapp Center\, Des Moines\, IA\nBroadcast: Broadcast not annou
- nced
+ e Bulldogs\nKnapp Center\, Des Moines\, IA\nBroadcast: ESPN+ (streaming)
 LOCATION:Knapp Center\, Des Moines\, IA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922440@open-sports-cal
@@ -375,14 +383,15 @@ DTSTART:20270131T200000Z
 DTEND:20270131T230000Z
 SUMMARY:Southern Illinois Salukis @ Illinois State Redbirds
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSouthern Illinois Salukis @ Il
- linois State Redbirds\nCEFCU Arena\, Normal\, IL\nBroadcast: Broadcast not
-  announced
+ linois State Redbirds\nCEFCU Arena\, Normal\, IL\nBroadcast: ESPN+ (stream
+ ing)
 LOCATION:CEFCU Arena\, Normal\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922443@open-sports-cal
@@ -396,7 +405,7 @@ LOCATION:Credit Union 1 Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -411,7 +420,7 @@ LOCATION:CEFCU Arena\, Normal\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -426,7 +435,7 @@ LOCATION:Athletics-Recreation Center\, Valparaiso\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -441,7 +450,7 @@ LOCATION:CEFCU Arena\, Normal\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -456,7 +465,7 @@ LOCATION:Curb Event Center Arena\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -471,7 +480,7 @@ LOCATION:McLeod Center\, Cedar Falls\, IA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -485,7 +494,7 @@ LOCATION:CEFCU Arena\, Normal\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

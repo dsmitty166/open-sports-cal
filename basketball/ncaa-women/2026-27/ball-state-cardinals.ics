@@ -18,7 +18,7 @@ LOCATION:Worthen Arena\, Muncie\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -33,7 +33,7 @@ LOCATION:Worthen Arena\, Muncie\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -48,7 +48,7 @@ LOCATION:Worthen Arena\, Muncie\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:CBSSN
 END:VEVENT
@@ -64,14 +64,14 @@ LOCATION:Worthen Arena\, Muncie\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401929143@open-sports-cal
-DTSTART:20261121T200000Z
-DTEND:20261121T230000Z
+DTSTART:20261121T190000Z
+DTEND:20261121T220000Z
 SUMMARY:Ball State Cardinals @ UIC Flames
 DESCRIPTION:NCAA Women's Basketball 2026-27\nBall State Cardinals @ UIC Fla
  mes\nCredit Union 1 Arena\, Chicago\, IL\nBroadcast: ESPN+ (streaming)
@@ -79,7 +79,7 @@ LOCATION:Credit Union 1 Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -94,7 +94,7 @@ LOCATION:Liacouras Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -110,7 +110,7 @@ LOCATION:Worthen Arena\, Muncie\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -120,14 +120,15 @@ DTSTART:20261201T233000Z
 DTEND:20261202T023000Z
 SUMMARY:Ball State Cardinals @ Maryland Terrapins
 DESCRIPTION:NCAA Women's Basketball 2026-27\nBall State Cardinals @ Marylan
- d Terrapins\nXFINITY Center\, College Park\, MD\nBroadcast: Broadcast not 
- announced
+ d Terrapins\nXFINITY Center\, College Park\, MD\nBroadcast: B1G+ (streamin
+ g)
 LOCATION:XFINITY Center\, College Park\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401916191@open-sports-cal
@@ -135,13 +136,13 @@ DTSTART:20261204T233000Z
 DTEND:20261205T023000Z
 SUMMARY:Ball State Cardinals @ Cincinnati Bearcats
 DESCRIPTION:NCAA Women's Basketball 2026-27\nBall State Cardinals @ Cincinn
- ati Bearcats\nFifth Third Arena\, Cincinnati\, OH\nBroadcast: ESPN+ (strea
- ming)
-LOCATION:Fifth Third Arena\, Cincinnati\, OH
+ ati Bearcats\nFifth Third Arena (OH)\, Cincinnati\, OH\nBroadcast: ESPN+ (
+ streaming)
+LOCATION:Fifth Third Arena (OH)\, Cincinnati\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -157,7 +158,7 @@ LOCATION:Worthen Arena\, Muncie\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -167,14 +168,15 @@ DTSTART:20261219T053000Z
 DTEND:20261219T083000Z
 SUMMARY:San Francisco Dons @ Ball State Cardinals
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSan Francisco Dons @ Ball Stat
- e Cardinals\nSeabury Hall\, Makawao\, HI\nNeutral site\nBroadcast: Broadca
- st not announced
+ e Cardinals\nSeabury Hall\, Makawao\, HI\nNeutral site\nBroadcast: YouTube
+  (streaming)
 LOCATION:Seabury Hall\, Makawao\, HI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:Pacific/Honolulu
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401928315@open-sports-cal
@@ -182,14 +184,15 @@ DTSTART:20261220T030000Z
 DTEND:20261220T060000Z
 SUMMARY:Oregon State Beavers @ Ball State Cardinals
 DESCRIPTION:NCAA Women's Basketball 2026-27\nOregon State Beavers @ Ball St
- ate Cardinals\nSeabury Hall\, Makawao\, HI\nNeutral site\nBroadcast: Broad
- cast not announced
+ ate Cardinals\nSeabury Hall\, Makawao\, HI\nNeutral site\nBroadcast: YouTu
+ be (streaming)
 LOCATION:Seabury Hall\, Makawao\, HI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:Pacific/Honolulu
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401928285@open-sports-cal
@@ -202,7 +205,7 @@ LOCATION:Worthen Arena\, Muncie\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -212,14 +215,15 @@ DTSTART:20270102T180000Z
 DTEND:20270102T210000Z
 SUMMARY:Central Michigan Chippewas @ Ball State Cardinals
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCentral Michigan Chippewas @ B
- all State Cardinals\nWorthen Arena\, Muncie\, IN\nBroadcast: Broadcast not
-  announced
+ all State Cardinals\nWorthen Arena\, Muncie\, IN\nBroadcast: ESPN+ (stream
+ ing)
 LOCATION:Worthen Arena\, Muncie\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401909355@open-sports-cal
@@ -227,14 +231,14 @@ DTSTART:20270106T230000Z
 DTEND:20270107T020000Z
 SUMMARY:Ball State Cardinals @ Akron Zips
 DESCRIPTION:NCAA Women's Basketball 2026-27\nBall State Cardinals @ Akron Z
- ips\nJames A. Rhodes Arena\, Akron\, OH\nBroadcast: Broadcast not announce
- d
+ ips\nJames A. Rhodes Arena\, Akron\, OH\nBroadcast: ESPN+ (streaming)
 LOCATION:James A. Rhodes Arena\, Akron\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401909362@open-sports-cal
@@ -242,14 +246,14 @@ DTSTART:20270109T160000Z
 DTEND:20270109T190000Z
 SUMMARY:Miami (OH) RedHawks @ Ball State Cardinals
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMiami (OH) RedHawks @ Ball Sta
- te Cardinals\nWorthen Arena\, Muncie\, IN\nBroadcast: Broadcast not announ
- ced
+ te Cardinals\nWorthen Arena\, Muncie\, IN\nBroadcast: ESPN+ (streaming)
 LOCATION:Worthen Arena\, Muncie\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401909368@open-sports-cal
@@ -257,14 +261,15 @@ DTSTART:20270114T000000Z
 DTEND:20270114T030000Z
 SUMMARY:Ball State Cardinals @ Kent State Golden Flashes
 DESCRIPTION:NCAA Women's Basketball 2026-27\nBall State Cardinals @ Kent St
- ate Golden Flashes\nM.A.C. Center\, Kent\, OH\nBroadcast: Broadcast not an
- nounced
+ ate Golden Flashes\nM.A.C. Center\, Kent\, OH\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:M.A.C. Center\, Kent\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401909374@open-sports-cal
@@ -272,14 +277,14 @@ DTSTART:20270116T180000Z
 DTEND:20270116T210000Z
 SUMMARY:Bowling Green Falcons @ Ball State Cardinals
 DESCRIPTION:NCAA Women's Basketball 2026-27\nBowling Green Falcons @ Ball S
- tate Cardinals\nWorthen Arena\, Muncie\, IN\nBroadcast: Broadcast not anno
- unced
+ tate Cardinals\nWorthen Arena\, Muncie\, IN\nBroadcast: ESPN+ (streaming)
 LOCATION:Worthen Arena\, Muncie\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401909380@open-sports-cal
@@ -287,14 +292,15 @@ DTSTART:20270120T160000Z
 DTEND:20270120T190000Z
 SUMMARY:Ball State Cardinals @ Massachusetts Minutewomen
 DESCRIPTION:NCAA Women's Basketball 2026-27\nBall State Cardinals @ Massach
- usetts Minutewomen\nMullins Center\, Amherst\, MA\nBroadcast: Broadcast no
- t announced
+ usetts Minutewomen\nMullins Center\, Amherst\, MA\nBroadcast: ESPN+ (strea
+ ming)
 LOCATION:Mullins Center\, Amherst\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401909386@open-sports-cal
@@ -302,14 +308,15 @@ DTSTART:20270123T180000Z
 DTEND:20270123T210000Z
 SUMMARY:Ball State Cardinals @ Western Michigan Broncos
 DESCRIPTION:NCAA Women's Basketball 2026-27\nBall State Cardinals @ Western
-  Michigan Broncos\nUniversity Arena (MI)\, Kalamazoo\, MI\nBroadcast: Broa
- dcast not announced
+  Michigan Broncos\nUniversity Arena (MI)\, Kalamazoo\, MI\nBroadcast: ESPN
+ + (streaming)
 LOCATION:University Arena (MI)\, Kalamazoo\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401909392@open-sports-cal
@@ -317,14 +324,15 @@ DTSTART:20270127T233000Z
 DTEND:20270128T023000Z
 SUMMARY:Eastern Michigan Eagles @ Ball State Cardinals
 DESCRIPTION:NCAA Women's Basketball 2026-27\nEastern Michigan Eagles @ Ball
-  State Cardinals\nWorthen Arena\, Muncie\, IN\nBroadcast: Broadcast not an
- nounced
+  State Cardinals\nWorthen Arena\, Muncie\, IN\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:Worthen Arena\, Muncie\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401909398@open-sports-cal
@@ -338,7 +346,7 @@ LOCATION:Millett Hall\, Oxford\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -352,7 +360,7 @@ LOCATION:Worthen Arena\, Muncie\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -367,7 +375,7 @@ LOCATION:Convocation Center (OH)\, Athens\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -381,7 +389,7 @@ LOCATION:Worthen Arena\, Muncie\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -395,7 +403,7 @@ LOCATION:Worthen Arena\, Muncie\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -410,7 +418,7 @@ LOCATION:Stroh Center\, Bowling Green\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -425,7 +433,7 @@ LOCATION:McGuirk Arena\, Mount Pleasant\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -440,7 +448,7 @@ LOCATION:Worthen Arena\, Muncie\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -455,7 +463,7 @@ LOCATION:Worthen Arena\, Muncie\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -469,7 +477,7 @@ LOCATION:Savage Arena\, Toledo\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

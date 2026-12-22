@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWinthrop Eagles @ Queens Univers
 LOCATION:Rock Hill Sports & Event Center\, Rock Hill\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:YouTube (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Dakota Fighting Hawks @ Wi
 LOCATION:Winthrop Coliseum\, Rock Hill\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -46,7 +46,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWinthrop Eagles @ Kennesaw State
 LOCATION:VyStar Arena\, Kennesaw\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -60,7 +60,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nJackson State Tigers @ Winthrop
 LOCATION:Winthrop Coliseum\, Rock Hill\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -74,7 +74,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nChattanooga Mocs @ Winthrop Eagl
 LOCATION:Winthrop Coliseum\, Rock Hill\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -89,7 +89,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWinthrop Eagles @ Wofford Terrie
 LOCATION:Jerry Richardson Indoor Stadium\, Spartanburg\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -103,7 +103,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWinthrop Eagles @ Illinois Fight
 LOCATION:State Farm Center\, Champaign\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:BTN
 END:VEVENT
@@ -117,22 +117,23 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nClinton Golden Bears @ Winthrop
 LOCATION:Winthrop Coliseum\, Rock Hill\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925711@open-sports-cal
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
+DTSTART:20261203T000000Z
+DTEND:20261203T030000Z
 SUMMARY:Winthrop Eagles @ South Carolina State Bulldogs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWinthrop Eagles @ South Carolina
   State Bulldogs\nSmith-Hammond-Middleton Memorial Center\, Orangeburg\, SC
- \nStart time TBD\nBroadcast: Broadcast not announced
+ \nBroadcast: Broadcast not announced
 LOCATION:Smith-Hammond-Middleton Memorial Center\, Orangeburg\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925712@open-sports-cal
@@ -145,7 +146,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWinthrop Eagles @ Coastal Caroli
 LOCATION:The HTC Center\, Conway\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -159,7 +160,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBob Jones Bruins @ Winthrop Eagl
 LOCATION:Winthrop Coliseum\, Rock Hill\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -173,7 +174,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWinthrop Eagles @ Utah State Agg
 LOCATION:Dee Glen Smith Spectrum\, Logan\, UT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:CW
 END:VEVENT
@@ -183,12 +184,13 @@ DTSTART:20261215T013000Z
 DTEND:20261215T043000Z
 SUMMARY:Winthrop Eagles @ Wyoming Cowboys
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWinthrop Eagles @ Wyoming Cowboy
- s\nArena-Auditorium\, Laramie\, WY\nBroadcast: Broadcast not announced
+ s\nArena-Auditorium\, Laramie\, WY\nBroadcast: MW+ (streaming)
 LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925834@open-sports-cal
@@ -200,7 +202,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWinthrop Eagles @ North Texas Me
 LOCATION:The Super Pit\, Denton\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -214,7 +216,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nToccoa Falls Eagles @ Winthrop E
 LOCATION:Winthrop Coliseum\, Rock Hill\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -228,7 +230,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMorris Hornets @ Winthrop Eagles
 LOCATION:Winthrop Coliseum\, Rock Hill\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -238,13 +240,14 @@ DTSTART:20270101T190000Z
 DTEND:20270101T220000Z
 SUMMARY:Gardner-Webb Runnin' Bulldogs @ Winthrop Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nGardner-Webb Runnin' Bulldogs @ 
- Winthrop Eagles\nWinthrop Coliseum\, Rock Hill\, SC\nBroadcast: Broadcast 
- not announced
+ Winthrop Eagles\nWinthrop Coliseum\, Rock Hill\, SC\nBroadcast: ESPN+ (str
+ eaming)
 LOCATION:Winthrop Coliseum\, Rock Hill\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924038@open-sports-cal
@@ -252,13 +255,13 @@ DTSTART:20270103T190000Z
 DTEND:20270103T220000Z
 SUMMARY:Winthrop Eagles @ UNC Asheville Bulldogs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWinthrop Eagles @ UNC Asheville 
- Bulldogs\nKimmel Arena\, Asheville\, NC\nBroadcast: Broadcast not announce
- d
+ Bulldogs\nKimmel Arena\, Asheville\, NC\nBroadcast: ESPN+ (streaming)
 LOCATION:Kimmel Arena\, Asheville\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924041@open-sports-cal
@@ -266,12 +269,13 @@ DTSTART:20270106T233000Z
 DTEND:20270107T023000Z
 SUMMARY:Longwood Lancers @ Winthrop Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLongwood Lancers @ Winthrop Eagl
- es\nWinthrop Coliseum\, Rock Hill\, SC\nBroadcast: Broadcast not announced
+ es\nWinthrop Coliseum\, Rock Hill\, SC\nBroadcast: ESPN+ (streaming)
 LOCATION:Winthrop Coliseum\, Rock Hill\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924046@open-sports-cal
@@ -279,26 +283,28 @@ DTSTART:20270109T190000Z
 DTEND:20270109T220000Z
 SUMMARY:Winthrop Eagles @ South Carolina Upstate Spartans
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWinthrop Eagles @ South Carolina
-  Upstate Spartans\nG.B. Hodge Center\, Spartanburg\, SC\nBroadcast: Broadc
- ast not announced
+  Upstate Spartans\nG.B. Hodge Center\, Spartanburg\, SC\nBroadcast: ESPN+ 
+ (streaming)
 LOCATION:G.B. Hodge Center\, Spartanburg\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924050@open-sports-cal
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
+DTSTART:20270113T233000Z
+DTEND:20270114T023000Z
 SUMMARY:Radford Highlanders @ Winthrop Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nRadford Highlanders @ Winthrop E
- agles\nWinthrop Coliseum\, Rock Hill\, SC\nStart time TBD\nBroadcast: Broa
- dcast not announced
+ agles\nWinthrop Coliseum\, Rock Hill\, SC\nBroadcast: ESPN+ (streaming)
 LOCATION:Winthrop Coliseum\, Rock Hill\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924054@open-sports-cal
@@ -306,13 +312,13 @@ DTSTART:20270116T190000Z
 DTEND:20270116T220000Z
 SUMMARY:Winthrop Eagles @ Presbyterian Blue Hose
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWinthrop Eagles @ Presbyterian B
- lue Hose\nTempleton Center\, Clinton\, SC\nBroadcast: Broadcast not announ
- ced
+ lue Hose\nTempleton Center\, Clinton\, SC\nBroadcast: ESPN+ (streaming)
 LOCATION:Templeton Center\, Clinton\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924056@open-sports-cal
@@ -320,13 +326,13 @@ DTSTART:20270120T233000Z
 DTEND:20270121T023000Z
 SUMMARY:High Point Panthers @ Winthrop Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nHigh Point Panthers @ Winthrop E
- agles\nWinthrop Coliseum\, Rock Hill\, SC\nBroadcast: Broadcast not announ
- ced
+ agles\nWinthrop Coliseum\, Rock Hill\, SC\nBroadcast: ESPN+ (streaming)
 LOCATION:Winthrop Coliseum\, Rock Hill\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924059@open-sports-cal
@@ -334,13 +340,14 @@ DTSTART:20270123T190000Z
 DTEND:20270123T220000Z
 SUMMARY:Charleston Southern Buccaneers @ Winthrop Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCharleston Southern Buccaneers @
-  Winthrop Eagles\nWinthrop Coliseum\, Rock Hill\, SC\nBroadcast: Broadcast
-  not announced
+  Winthrop Eagles\nWinthrop Coliseum\, Rock Hill\, SC\nBroadcast: ESPN+ (st
+ reaming)
 LOCATION:Winthrop Coliseum\, Rock Hill\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924070@open-sports-cal
@@ -348,13 +355,13 @@ DTSTART:20270131T000000Z
 DTEND:20270131T030000Z
 SUMMARY:Winthrop Eagles @ Radford Highlanders
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWinthrop Eagles @ Radford Highla
- nders\nThe Dedmon Center\, Radford\, VA\nBroadcast: Broadcast not announce
- d
+ nders\nThe Dedmon Center\, Radford\, VA\nBroadcast: ESPN+ (streaming)
 LOCATION:The Dedmon Center\, Radford\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924072@open-sports-cal
@@ -367,7 +374,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWinthrop Eagles @ Longwood Lance
 LOCATION:Joan Perry Brock Center\, Farmville\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -381,7 +388,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUNC Asheville Bulldogs @ Winthro
 LOCATION:Winthrop Coliseum\, Rock Hill\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -395,7 +402,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWinthrop Eagles @ Charleston Sou
 LOCATION:Buccaneer Fieldhouse\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -409,7 +416,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina Upstate Spartans
 LOCATION:Winthrop Coliseum\, Rock Hill\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -422,7 +429,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWinthrop Eagles @ High Point Pan
 LOCATION:Qubein Center\, High Point\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -436,7 +443,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWinthrop Eagles @ Gardner-Webb R
 LOCATION:Paul Porter Arena\, Boiling Springs\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -450,7 +457,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPresbyterian Blue Hose @ Winthro
 LOCATION:Winthrop Coliseum\, Rock Hill\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

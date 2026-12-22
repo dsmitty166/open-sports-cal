@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKent State Golden Flashes @ Loui
 LOCATION:Thomas Assembly Center\, Ruston\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRoberts Wesleyan Redhawks @ Kent
 LOCATION:M.A.C. Center\, Kent\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -47,7 +47,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKent State Golden Flashes @ UNC
 LOCATION:Trask Coliseum\, Wilmington\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FloSports (streaming)
 END:VEVENT
@@ -62,7 +62,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEastern Kentucky Colonels @ Kent
 LOCATION:M.A.C. Center\, Kent\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -77,7 +77,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKent State Golden Flashes @ Clev
 LOCATION:Wolstein Center\, Cleveland\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -85,27 +85,28 @@ BEGIN:VEVENT
 UID:ncaa-men-401921707@open-sports-cal
 DTSTART:20261124T223000Z
 DTEND:20261125T013000Z
-SUMMARY:Wyoming Cowboys @ Kent State Golden Flashes
-DESCRIPTION:NCAA Men's Basketball 2026-27\nWyoming Cowboys @ Kent State Gol
- den Flashes\nOcean Center\, Daytona Beach\, FL\nNeutral site\nBroadcast: B
- roadcast not announced
+SUMMARY:Kent State Golden Flashes @ Wyoming Cowboys
+DESCRIPTION:NCAA Men's Basketball 2026-27\nKent State Golden Flashes @ Wyom
+ ing Cowboys\nOcean Center\, Daytona Beach\, FL\nNeutral site\nBroadcast: F
+ loSports (streaming)
 LOCATION:Ocean Center\, Daytona Beach\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401928842@open-sports-cal
-DTSTART:20261129T200000Z
-DTEND:20261129T230000Z
+DTSTART:20261129T204500Z
+DTEND:20261129T234500Z
 SUMMARY:Malone Pioneers @ Kent State Golden Flashes
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMalone Pioneers @ Kent State Gol
  den Flashes\nM.A.C. Center\, Kent\, OH\nBroadcast: Broadcast not announced
 LOCATION:M.A.C. Center\, Kent\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -118,21 +119,21 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBowling Green Falcons @ Kent Sta
 LOCATION:M.A.C. Center\, Kent\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911039@open-sports-cal
-DTSTART:20261205T190000Z
-DTEND:20261205T220000Z
+DTSTART:20261205T230000Z
+DTEND:20261206T020000Z
 SUMMARY:Kent State Golden Flashes @ Toledo Rockets
 DESCRIPTION:NCAA Men's Basketball 2026-27\nKent State Golden Flashes @ Tole
  do Rockets\nSavage Arena\, Toledo\, OH\nBroadcast: ESPN+ (streaming)
 LOCATION:Savage Arena\, Toledo\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -147,7 +148,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKent State Golden Flashes @ Cent
 LOCATION:McGuirk Arena\, Mount Pleasant\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -162,7 +163,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMassachusetts Minutemen @ Kent S
 LOCATION:M.A.C. Center\, Kent\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -170,15 +171,30 @@ BEGIN:VEVENT
 UID:ncaa-men-401929397@open-sports-cal
 DTSTART:20261221T000000Z
 DTEND:20261221T030000Z
-SUMMARY:Omaha Mavericks @ Kent State Golden Flashes
-DESCRIPTION:NCAA Men's Basketball 2026-27\nOmaha Mavericks @ Kent State Gol
- den Flashes\nDon Haskins Center\, El Paso\, TX\nNeutral site\nBroadcast: B
- roadcast not announced
+SUMMARY:Kent State Golden Flashes @ Omaha Mavericks
+DESCRIPTION:NCAA Men's Basketball 2026-27\nKent State Golden Flashes @ Omah
+ a Mavericks\nDon Haskins Center\, El Paso\, TX\nNeutral site\nBroadcast: Y
+ ouTube (streaming)
 LOCATION:Don Haskins Center\, El Paso\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:YouTube (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-men-401932059@open-sports-cal
+DTSTART:20261222T023000Z
+DTEND:20261222T053000Z
+SUMMARY:Kent State Golden Flashes @ UTEP Miners
+DESCRIPTION:NCAA Men's Basketball 2026-27\nKent State Golden Flashes @ UTEP
+  Miners\nDon Haskins Center\, El Paso\, TX\nBroadcast: YouTube (streaming)
+LOCATION:Don Haskins Center\, El Paso\, TX
+CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Denver
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911070@open-sports-cal
@@ -186,12 +202,13 @@ DTSTART:20270102T190000Z
 DTEND:20270102T220000Z
 SUMMARY:Buffalo Bulls @ Kent State Golden Flashes
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBuffalo Bulls @ Kent State Golde
- n Flashes\nM.A.C. Center\, Kent\, OH\nBroadcast: Broadcast not announced
+ n Flashes\nM.A.C. Center\, Kent\, OH\nBroadcast: ESPN+ (streaming)
 LOCATION:M.A.C. Center\, Kent\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911077@open-sports-cal
@@ -199,13 +216,14 @@ DTSTART:20270106T000000Z
 DTEND:20270106T030000Z
 SUMMARY:Kent State Golden Flashes @ Ball State Cardinals
 DESCRIPTION:NCAA Men's Basketball 2026-27\nKent State Golden Flashes @ Ball
-  State Cardinals\nWorthen Arena\, Muncie\, IN\nBroadcast: Broadcast not an
- nounced
+  State Cardinals\nWorthen Arena\, Muncie\, IN\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:Worthen Arena\, Muncie\, IN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911083@open-sports-cal
@@ -213,13 +231,14 @@ DTSTART:20270109T190000Z
 DTEND:20270109T220000Z
 SUMMARY:Kent State Golden Flashes @ Western Michigan Broncos
 DESCRIPTION:NCAA Men's Basketball 2026-27\nKent State Golden Flashes @ West
- ern Michigan Broncos\nUniversity Arena (MI)\, Kalamazoo\, MI\nBroadcast: B
- roadcast not announced
+ ern Michigan Broncos\nUniversity Arena (MI)\, Kalamazoo\, MI\nBroadcast: E
+ SPN+ (streaming)
 LOCATION:University Arena (MI)\, Kalamazoo\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911089@open-sports-cal
@@ -227,12 +246,13 @@ DTSTART:20270113T000000Z
 DTEND:20270113T030000Z
 SUMMARY:Ohio Bobcats @ Kent State Golden Flashes
 DESCRIPTION:NCAA Men's Basketball 2026-27\nOhio Bobcats @ Kent State Golden
-  Flashes\nM.A.C. Center\, Kent\, OH\nBroadcast: Broadcast not announced
+  Flashes\nM.A.C. Center\, Kent\, OH\nBroadcast: ESPN+ (streaming)
 LOCATION:M.A.C. Center\, Kent\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911096@open-sports-cal
@@ -240,13 +260,13 @@ DTSTART:20270116T230000Z
 DTEND:20270117T020000Z
 SUMMARY:Miami (OH) RedHawks @ Kent State Golden Flashes
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMiami (OH) RedHawks @ Kent State
-  Golden Flashes\nM.A.C. Center\, Kent\, OH\nBroadcast: Broadcast not annou
- nced
+  Golden Flashes\nM.A.C. Center\, Kent\, OH\nBroadcast: ESPNU
 LOCATION:M.A.C. Center\, Kent\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPNU
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911101@open-sports-cal
@@ -255,12 +275,13 @@ DTEND:20270120T023000Z
 SUMMARY:Kent State Golden Flashes @ Eastern Michigan Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nKent State Golden Flashes @ East
  ern Michigan Eagles\nGervin GameAbove Center\, Ypsilanti\, MI\nBroadcast: 
- Broadcast not announced
+ ESPN+ (streaming)
 LOCATION:Gervin GameAbove Center\, Ypsilanti\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911106@open-sports-cal
@@ -273,7 +294,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKent State Golden Flashes @ Bowl
 LOCATION:Stroh Center\, Bowling Green\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -282,13 +303,13 @@ DTSTART:20270127T000000Z
 DTEND:20270127T030000Z
 SUMMARY:Ball State Cardinals @ Kent State Golden Flashes
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBall State Cardinals @ Kent Stat
- e Golden Flashes\nM.A.C. Center\, Kent\, OH\nBroadcast: Broadcast not anno
- unced
+ e Golden Flashes\nM.A.C. Center\, Kent\, OH\nBroadcast: ESPN+ (streaming)
 LOCATION:M.A.C. Center\, Kent\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911121@open-sports-cal
@@ -296,13 +317,14 @@ DTSTART:20270130T190000Z
 DTEND:20270130T220000Z
 SUMMARY:Central Michigan Chippewas @ Kent State Golden Flashes
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCentral Michigan Chippewas @ Ken
- t State Golden Flashes\nM.A.C. Center\, Kent\, OH\nBroadcast: Broadcast no
- t announced
+ t State Golden Flashes\nM.A.C. Center\, Kent\, OH\nBroadcast: ESPN+ (strea
+ ming)
 LOCATION:M.A.C. Center\, Kent\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911123@open-sports-cal
@@ -315,7 +337,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKent State Golden Flashes @ Miam
 LOCATION:Millett Hall\, Oxford\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -329,7 +351,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKent State Golden Flashes @ Mass
 LOCATION:Mullins Center\, Amherst\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -343,7 +365,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAkron Zips @ Kent State Golden F
 LOCATION:M.A.C. Center\, Kent\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911142@open-sports-cal
@@ -356,7 +378,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Michigan Broncos @ Kent
 LOCATION:M.A.C. Center\, Kent\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -370,7 +392,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKent State Golden Flashes @ Buff
 LOCATION:Broadview Arena\, Buffalo\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -384,7 +406,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKent State Golden Flashes @ Ohio
 LOCATION:Convocation Center (OH)\, Athens\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -397,7 +419,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nToledo Rockets @ Kent State Gold
 LOCATION:M.A.C. Center\, Kent\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -411,7 +433,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEastern Michigan Eagles @ Kent S
 LOCATION:M.A.C. Center\, Kent\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -425,6 +447,6 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKent State Golden Flashes @ Akro
 LOCATION:James A. Rhodes Arena\, Akron\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 END:VCALENDAR

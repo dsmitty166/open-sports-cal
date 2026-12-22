@@ -18,7 +18,7 @@ LOCATION:Mott Athletics Center\, San Luis Obispo\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -34,7 +34,7 @@ LOCATION:Mott Athletics Center\, San Luis Obispo\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -49,7 +49,7 @@ LOCATION:Reed Gym\, Pocatello\, ID
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -65,7 +65,7 @@ LOCATION:Mott Athletics Center\, San Luis Obispo\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -75,13 +75,14 @@ DTSTART:20261120T030000Z
 DTEND:20261120T060000Z
 SUMMARY:Cal Poly Mustangs @ UCLA Bruins
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCal Poly Mustangs @ UCLA Bruin
- s\nPauley Pavilion\, Los Angeles\, CA\nBroadcast: Broadcast not announced
+ s\nPauley Pavilion\, Los Angeles\, CA\nBroadcast: B1G+ (streaming)
 LOCATION:Pauley Pavilion\, Los Angeles\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401921465@open-sports-cal
@@ -89,14 +90,15 @@ DTSTART:20261122T220000Z
 DTEND:20261123T010000Z
 SUMMARY:Cal Poly Mustangs @ Washington Huskies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCal Poly Mustangs @ Washington
-  Huskies\nAlaska Airlines Arena\, Seattle\, WA\nBroadcast: Broadcast not a
- nnounced
+  Huskies\nAlaska Airlines Arena\, Seattle\, WA\nBroadcast: B1G+ (streaming
+ )
 LOCATION:Alaska Airlines Arena\, Seattle\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401921466@open-sports-cal
@@ -110,7 +112,7 @@ LOCATION:Mott Athletics Center\, San Luis Obispo\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -126,7 +128,7 @@ LOCATION:Mott Athletics Center\, San Luis Obispo\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -142,7 +144,7 @@ LOCATION:Mott Athletics Center\, San Luis Obispo\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -157,7 +159,7 @@ LOCATION:Burns Arena\, St. George\, UT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -167,14 +169,14 @@ DTSTART:20261228T220000Z
 DTEND:20261229T010000Z
 SUMMARY:Cal Poly Mustangs @ Stanford Cardinal
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCal Poly Mustangs @ Stanford C
- ardinal\nMaples Pavilion\, Stanford\, CA\nBroadcast: Broadcast not announc
- ed
+ ardinal\nMaples Pavilion\, Stanford\, CA\nBroadcast: ACCNX (streaming)
 LOCATION:Maples Pavilion\, Stanford\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ACCNX (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401921470@open-sports-cal
@@ -188,7 +190,7 @@ LOCATION:Mott Athletics Center\, San Luis Obispo\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -199,13 +201,14 @@ DTEND:20270103T010000Z
 SUMMARY:California Baptist Lancers @ Cal Poly Mustangs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCalifornia Baptist Lancers @ C
  al Poly Mustangs\nMott Athletics Center\, San Luis Obispo\, CA\nBroadcast:
-  Broadcast not announced
+  ESPN+ (streaming)
 LOCATION:Mott Athletics Center\, San Luis Obispo\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401921472@open-sports-cal
@@ -214,13 +217,14 @@ DTEND:20270108T050000Z
 SUMMARY:Cal Poly Mustangs @ Long Beach State Beach
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCal Poly Mustangs @ Long Beach
   State Beach\nLBS Financial Credit Union Pyramid\, Long Beach\, CA\nBroadc
- ast: Broadcast not announced
+ ast: ESPN+ (streaming)
 LOCATION:LBS Financial Credit Union Pyramid\, Long Beach\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401921473@open-sports-cal
@@ -228,14 +232,14 @@ DTSTART:20270109T220000Z
 DTEND:20270110T010000Z
 SUMMARY:Cal Poly Mustangs @ Cal State Fullerton Titans
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCal Poly Mustangs @ Cal State 
- Fullerton Titans\nTitan Gym\, Fullerton\, CA\nBroadcast: Broadcast not ann
- ounced
+ Fullerton Titans\nTitan Gym\, Fullerton\, CA\nBroadcast: ESPN+ (streaming)
 LOCATION:Titan Gym\, Fullerton\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401921474@open-sports-cal
@@ -243,14 +247,15 @@ DTSTART:20270115T020000Z
 DTEND:20270115T050000Z
 SUMMARY:Sacramento State Hornets @ Cal Poly Mustangs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSacramento State Hornets @ Cal
-  Poly Mustangs\nMott Athletics Center\, San Luis Obispo\, CA\nBroadcast: B
- roadcast not announced
+  Poly Mustangs\nMott Athletics Center\, San Luis Obispo\, CA\nBroadcast: E
+ SPN+ (streaming)
 LOCATION:Mott Athletics Center\, San Luis Obispo\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401921475@open-sports-cal
@@ -258,14 +263,15 @@ DTSTART:20270116T220000Z
 DTEND:20270117T010000Z
 SUMMARY:Utah Valley Wolverines @ Cal Poly Mustangs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUtah Valley Wolverines @ Cal P
- oly Mustangs\nMott Athletics Center\, San Luis Obispo\, CA\nBroadcast: Bro
- adcast not announced
+ oly Mustangs\nMott Athletics Center\, San Luis Obispo\, CA\nBroadcast: ESP
+ N+ (streaming)
 LOCATION:Mott Athletics Center\, San Luis Obispo\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401921476@open-sports-cal
@@ -273,14 +279,15 @@ DTSTART:20270122T023000Z
 DTEND:20270122T053000Z
 SUMMARY:Cal Poly Mustangs @ Cal State Bakersfield Roadrunners
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCal Poly Mustangs @ Cal State 
- Bakersfield Roadrunners\nIcardo Center\, Bakersfield\, CA\nBroadcast: Broa
- dcast not announced
+ Bakersfield Roadrunners\nIcardo Center\, Bakersfield\, CA\nBroadcast: ESPN
+ + (streaming)
 LOCATION:Icardo Center\, Bakersfield\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401921477@open-sports-cal
@@ -289,13 +296,14 @@ DTEND:20270124T000000Z
 SUMMARY:Cal Poly Mustangs @ Cal State Northridge Matadors
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCal Poly Mustangs @ Cal State 
  Northridge Matadors\nPremier America Credit Union Arena\, Northridge\, CA\
- nBroadcast: Broadcast not announced
+ nBroadcast: ESPN+ (streaming)
 LOCATION:Premier America Credit Union Arena\, Northridge\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401921478@open-sports-cal
@@ -303,14 +311,14 @@ DTSTART:20270129T020000Z
 DTEND:20270129T050000Z
 SUMMARY:Cal Poly Mustangs @ UC Irvine Anteaters
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCal Poly Mustangs @ UC Irvine 
- Anteaters\nBren Events Center\, Irvine\, CA\nBroadcast: Broadcast not anno
- unced
+ Anteaters\nBren Events Center\, Irvine\, CA\nBroadcast: ESPN+ (streaming)
 LOCATION:Bren Events Center\, Irvine\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401921479@open-sports-cal
@@ -318,14 +326,14 @@ DTSTART:20270131T000000Z
 DTEND:20270131T030000Z
 SUMMARY:Cal Poly Mustangs @ UC San Diego Tritons
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCal Poly Mustangs @ UC San Die
- go Tritons\nLionTree Arena\, San Diego\, CA\nBroadcast: Broadcast not anno
- unced
+ go Tritons\nLionTree Arena\, San Diego\, CA\nBroadcast: ESPN+ (streaming)
 LOCATION:LionTree Arena\, San Diego\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401921480@open-sports-cal
@@ -339,7 +347,7 @@ LOCATION:Mott Athletics Center\, San Luis Obispo\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -354,7 +362,7 @@ LOCATION:Mott Athletics Center\, San Luis Obispo\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -369,7 +377,7 @@ LOCATION:Dale E. and Sarah Ann Fowler Events Center\, Riverside\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -384,7 +392,7 @@ LOCATION:SRC Arena\, Riverside\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -399,7 +407,7 @@ LOCATION:Mott Athletics Center\, San Luis Obispo\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -414,7 +422,7 @@ LOCATION:The Thunderdome\, Santa Barbara\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -429,7 +437,7 @@ LOCATION:Mott Athletics Center\, San Luis Obispo\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -444,7 +452,7 @@ LOCATION:Mott Athletics Center\, San Luis Obispo\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -458,7 +466,7 @@ LOCATION:UCCU Center\, Orem\, UT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -473,7 +481,7 @@ LOCATION:Hornet Pavilion\, Sacramento\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 END:VCALENDAR

@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth American Stallions @ Nicho
 LOCATION:David R. Stopher Gymnasium\, Thibodaux\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNicholls Colonels @ UAB Blazers\
 LOCATION:Bartow Arena\, Birmingham\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -47,7 +47,7 @@ LOCATION:Avron B. Fogelman Arena in the Devlin Fieldhouse\, New Orleans\, L
  A
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -62,7 +62,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLouisiana Tech Bulldogs @ Nichol
 LOCATION:David R. Stopher Gymnasium\, Thibodaux\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -77,7 +77,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNicholls Colonels @ Ole Miss Reb
 LOCATION:The Sandy and John Black Pavilion at Ole Miss\, Oxford\, MS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -88,12 +88,13 @@ DTEND:20261122T010000Z
 SUMMARY:Southern Miss Golden Eagles @ Nicholls Colonels
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSouthern Miss Golden Eagles @ Ni
  cholls Colonels\nPensacola Bay Center\, Pensacola\, FL\nNeutral site\nBroa
- dcast: Broadcast not announced
+ dcast: YouTube (streaming)
 LOCATION:Pensacola Bay Center\, Pensacola\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925066@open-sports-cal
@@ -101,13 +102,14 @@ DTSTART:20261122T200000Z
 DTEND:20261122T230000Z
 SUMMARY:Troy Trojans @ Nicholls Colonels
 DESCRIPTION:NCAA Men's Basketball 2026-27\nTroy Trojans @ Nicholls Colonels
- \nPensacola Bay Center\, Pensacola\, FL\nNeutral site\nBroadcast: Broadcas
- t not announced
+ \nPensacola Bay Center\, Pensacola\, FL\nNeutral site\nBroadcast: YouTube 
+ (streaming)
 LOCATION:Pensacola Bay Center\, Pensacola\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925067@open-sports-cal
@@ -116,12 +118,13 @@ DTEND:20261130T010000Z
 SUMMARY:Nicholls Colonels @ Texas State Bobcats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNicholls Colonels @ Texas State 
  Bobcats\nStrahan Arena at the University Events Center\, San Marcos\, TX\n
- Broadcast: Broadcast not announced
+ Broadcast: YouTube (streaming)
 LOCATION:Strahan Arena at the University Events Center\, San Marcos\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925068@open-sports-cal
@@ -134,7 +137,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUT Rio Grande Valley Vaqueros @
 LOCATION:David R. Stopher Gymnasium\, Thibodaux\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -149,7 +152,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M-Corpus Christi Islande
 LOCATION:David R. Stopher Gymnasium\, Thibodaux\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -159,12 +162,13 @@ DTSTART:20261211T010000Z
 DTEND:20261211T040000Z
 SUMMARY:Nicholls Colonels @ Rice Owls
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNicholls Colonels @ Rice Owls\nT
- udor Fieldhouse\, Houston\, TX\nBroadcast: Broadcast not announced
+ udor Fieldhouse\, Houston\, TX\nBroadcast: ESPN+ (streaming)
 LOCATION:Tudor Fieldhouse\, Houston\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924957@open-sports-cal
@@ -177,7 +181,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNicholls Colonels @ Houston Chri
 LOCATION:Sharp Gymnasium\, Houston\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -192,7 +196,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNicholls Colonels @ Incarnate Wo
 LOCATION:McDermott Center\, San Antonio\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -203,12 +207,13 @@ DTEND:20261230T023000Z
 SUMMARY:College of Biblical Studies Ambassadors @ Nicholls Colonels
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCollege of Biblical Studies Amba
  ssadors @ Nicholls Colonels\nDavid R. Stopher Gymnasium\, Thibodaux\, LA\n
- Broadcast: Broadcast not announced
+ Broadcast: ESPN+ (streaming)
 LOCATION:David R. Stopher Gymnasium\, Thibodaux\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920988@open-sports-cal
@@ -216,13 +221,13 @@ DTSTART:20270102T230000Z
 DTEND:20270103T020000Z
 SUMMARY:Nicholls Colonels @ East Texas A&M Lions
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNicholls Colonels @ East Texas A
- &M Lions\nThe Field House\, Commerce\, TX\nBroadcast: Broadcast not announ
- ced
+ &M Lions\nThe Field House\, Commerce\, TX\nBroadcast: ESPN+ (streaming)
 LOCATION:The Field House\, Commerce\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925071@open-sports-cal
@@ -230,13 +235,14 @@ DTSTART:20270105T003000Z
 DTEND:20270105T033000Z
 SUMMARY:Northwestern State Demons @ Nicholls Colonels
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthwestern State Demons @ Nich
- olls Colonels\nDavid R. Stopher Gymnasium\, Thibodaux\, LA\nBroadcast: Bro
- adcast not announced
+ olls Colonels\nDavid R. Stopher Gymnasium\, Thibodaux\, LA\nBroadcast: ESP
+ N+ (streaming)
 LOCATION:David R. Stopher Gymnasium\, Thibodaux\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925055@open-sports-cal
@@ -249,7 +255,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNicholls Colonels @ LSU New Orle
 LOCATION:Lakefront Arena\, New Orleans\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -263,7 +269,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMcNeese Cowboys @ Nicholls Colon
 LOCATION:David R. Stopher Gymnasium\, Thibodaux\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -272,12 +278,13 @@ DTSTART:20270117T000000Z
 DTEND:20270117T030000Z
 SUMMARY:Nicholls Colonels @ Lamar Cardinals
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNicholls Colonels @ Lamar Cardin
- als\nMontagne Center\, Beaumont\, TX\nBroadcast: Broadcast not announced
+ als\nMontagne Center\, Beaumont\, TX\nBroadcast: ESPN+ (streaming)
 LOCATION:Montagne Center\, Beaumont\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925072@open-sports-cal
@@ -286,12 +293,13 @@ DTEND:20270119T033000Z
 SUMMARY:Nicholls Colonels @ Stephen F. Austin Lumberjacks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNicholls Colonels @ Stephen F. A
  ustin Lumberjacks\nWilliam R. Johnson Coliseum\, Nacogdoches\, TX\nBroadca
- st: Broadcast not announced
+ st: ESPN+ (streaming)
 LOCATION:William R. Johnson Coliseum\, Nacogdoches\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925073@open-sports-cal
@@ -304,7 +312,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNicholls Colonels @ Northwestern
 LOCATION:Prather Coliseum\, Natchitoches\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -318,7 +326,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEast Texas A&M Lions @ Nicholls
 LOCATION:David R. Stopher Gymnasium\, Thibodaux\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -332,7 +340,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLSU New Orleans Privateers @ Nic
 LOCATION:David R. Stopher Gymnasium\, Thibodaux\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -346,7 +354,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNicholls Colonels @ SE Louisiana
 LOCATION:University Center\, Hammond\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -360,7 +368,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNicholls Colonels @ Texas A&M-Co
 LOCATION:Hilliard Center\, Corpus Christi\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -374,7 +382,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNicholls Colonels @ UT Rio Grand
 LOCATION:UTRGV Fieldhouse\, Edinburg\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -388,7 +396,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIncarnate Word Cardinals @ Nicho
 LOCATION:David R. Stopher Gymnasium\, Thibodaux\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -402,7 +410,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHouston Christian Huskies @ Nich
 LOCATION:David R. Stopher Gymnasium\, Thibodaux\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -416,7 +424,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStephen F. Austin Lumberjacks @
 LOCATION:David R. Stopher Gymnasium\, Thibodaux\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -430,7 +438,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLamar Cardinals @ Nicholls Colon
 LOCATION:David R. Stopher Gymnasium\, Thibodaux\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -444,7 +452,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNicholls Colonels @ McNeese Cowb
 LOCATION:Townsley Law Arena\, Lake Charles\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -458,7 +466,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSE Louisiana Lions @ Nicholls Co
 LOCATION:David R. Stopher Gymnasium\, Thibodaux\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPfeiffer Falcons @ Longwood Lanc
 LOCATION:Joan Perry Brock Center\, Farmville\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLongwood Lancers @ Saint Joseph'
 LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -47,7 +47,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Carolina Central Eagles @
 LOCATION:Joan Perry Brock Center\, Farmville\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -62,7 +62,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSt. Mary's (MD) Seahawks @ Longw
 LOCATION:Joan Perry Brock Center\, Farmville\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -76,7 +76,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLongwood Lancers @ Old Dominion
 LOCATION:Chartway Arena\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -90,7 +90,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nVMI Keydets @ Longwood Lancers\n
 LOCATION:Joan Perry Brock Center\, Farmville\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -105,7 +105,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLongwood Lancers @ East Tennesse
 LOCATION:Freedom Hall (TN)\, Johnson City\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -119,7 +119,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLongwood Lancers @ George Mason
 LOCATION:EagleBank Arena\, Fairfax\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -134,7 +134,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMaryland Eastern Shore Hawks @ L
 LOCATION:Joan Perry Brock Center\, Farmville\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -149,7 +149,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCampbell Fighting Camels @ Longw
 LOCATION:Joan Perry Brock Center\, Farmville\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -164,7 +164,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLongwood Lancers @ James Madison
 LOCATION:Atlantic Union Bank Center\, Harrisonburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -174,13 +174,14 @@ DTSTART:20261212T190000Z
 DTEND:20261212T220000Z
 SUMMARY:Longwood Lancers @ Delaware State Hornets
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLongwood Lancers @ Delaware Stat
- e Hornets\nMemorial Hall (DE)\, Dover\, DE\nBroadcast: Broadcast not annou
- nced
+ e Hornets\nMemorial Hall (DE)\, Dover\, DE\nBroadcast: MEAC Network (strea
+ ming)
 LOCATION:Memorial Hall (DE)\, Dover\, DE
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:MEAC Network (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921145@open-sports-cal
@@ -188,12 +189,13 @@ DTSTART:20261217T000000Z
 DTEND:20261217T030000Z
 SUMMARY:Longwood Lancers @ Elon Phoenix
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLongwood Lancers @ Elon Phoenix\
- nSchar Center\, Elon\, NC\nBroadcast: Broadcast not announced
+ nSchar Center\, Elon\, NC\nBroadcast: FloSports (streaming)
 LOCATION:Schar Center\, Elon\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922052@open-sports-cal
@@ -206,7 +208,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMorgan State Bears @ Longwood La
 LOCATION:Joan Perry Brock Center\, Farmville\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -221,7 +223,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLongwood Lancers @ Georgia Tech
 LOCATION:McCamish Pavilion\, Atlanta\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -236,7 +238,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLynchburg Hornets @ Longwood Lan
 LOCATION:Joan Perry Brock Center\, Farmville\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -246,13 +248,14 @@ DTSTART:20270101T220000Z
 DTEND:20270102T010000Z
 SUMMARY:Charleston Southern Buccaneers @ Longwood Lancers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCharleston Southern Buccaneers @
-  Longwood Lancers\nJoan Perry Brock Center\, Farmville\, VA\nBroadcast: Br
- oadcast not announced
+  Longwood Lancers\nJoan Perry Brock Center\, Farmville\, VA\nBroadcast: ES
+ PN+ (streaming)
 LOCATION:Joan Perry Brock Center\, Farmville\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924037@open-sports-cal
@@ -260,13 +263,14 @@ DTSTART:20270103T200000Z
 DTEND:20270103T230000Z
 SUMMARY:Presbyterian Blue Hose @ Longwood Lancers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nPresbyterian Blue Hose @ Longwoo
- d Lancers\nJoan Perry Brock Center\, Farmville\, VA\nBroadcast: Broadcast 
- not announced
+ d Lancers\nJoan Perry Brock Center\, Farmville\, VA\nBroadcast: ESPN+ (str
+ eaming)
 LOCATION:Joan Perry Brock Center\, Farmville\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924041@open-sports-cal
@@ -274,12 +278,13 @@ DTSTART:20270106T233000Z
 DTEND:20270107T023000Z
 SUMMARY:Longwood Lancers @ Winthrop Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLongwood Lancers @ Winthrop Eagl
- es\nWinthrop Coliseum\, Rock Hill\, SC\nBroadcast: Broadcast not announced
+ es\nWinthrop Coliseum\, Rock Hill\, SC\nBroadcast: ESPN+ (streaming)
 LOCATION:Winthrop Coliseum\, Rock Hill\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924049@open-sports-cal
@@ -287,13 +292,13 @@ DTSTART:20270113T233000Z
 DTEND:20270114T023000Z
 SUMMARY:Longwood Lancers @ UNC Asheville Bulldogs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLongwood Lancers @ UNC Asheville
-  Bulldogs\nKimmel Arena\, Asheville\, NC\nBroadcast: Broadcast not announc
- ed
+  Bulldogs\nKimmel Arena\, Asheville\, NC\nBroadcast: ESPN+ (streaming)
 LOCATION:Kimmel Arena\, Asheville\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924052@open-sports-cal
@@ -301,13 +306,14 @@ DTSTART:20270116T200000Z
 DTEND:20270116T230000Z
 SUMMARY:Radford Highlanders @ Longwood Lancers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nRadford Highlanders @ Longwood L
- ancers\nJoan Perry Brock Center\, Farmville\, VA\nBroadcast: Broadcast not
-  announced
+ ancers\nJoan Perry Brock Center\, Farmville\, VA\nBroadcast: ESPN+ (stream
+ ing)
 LOCATION:Joan Perry Brock Center\, Farmville\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924055@open-sports-cal
@@ -315,13 +321,14 @@ DTSTART:20270121T000000Z
 DTEND:20270121T030000Z
 SUMMARY:Gardner-Webb Runnin' Bulldogs @ Longwood Lancers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nGardner-Webb Runnin' Bulldogs @ 
- Longwood Lancers\nJoan Perry Brock Center\, Farmville\, VA\nBroadcast: Bro
- adcast not announced
+ Longwood Lancers\nJoan Perry Brock Center\, Farmville\, VA\nBroadcast: ESP
+ N+ (streaming)
 LOCATION:Joan Perry Brock Center\, Farmville\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924061@open-sports-cal
@@ -329,13 +336,13 @@ DTSTART:20270124T000000Z
 DTEND:20270124T030000Z
 SUMMARY:Longwood Lancers @ High Point Panthers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLongwood Lancers @ High Point Pa
- nthers\nQubein Center\, High Point\, NC\nBroadcast: Broadcast not announce
- d
+ nthers\nQubein Center\, High Point\, NC\nBroadcast: ESPN+ (streaming)
 LOCATION:Qubein Center\, High Point\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924066@open-sports-cal
@@ -343,13 +350,14 @@ DTSTART:20270129T000000Z
 DTEND:20270129T030000Z
 SUMMARY:South Carolina Upstate Spartans @ Longwood Lancers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina Upstate Spartans 
- @ Longwood Lancers\nJoan Perry Brock Center\, Farmville\, VA\nBroadcast: B
- roadcast not announced
+ @ Longwood Lancers\nJoan Perry Brock Center\, Farmville\, VA\nBroadcast: E
+ SPN+ (streaming)
 LOCATION:Joan Perry Brock Center\, Farmville\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924067@open-sports-cal
@@ -357,13 +365,14 @@ DTSTART:20270130T190000Z
 DTEND:20270130T220000Z
 SUMMARY:Longwood Lancers @ Charleston Southern Buccaneers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLongwood Lancers @ Charleston So
- uthern Buccaneers\nBuccaneer Fieldhouse\, Charleston\, SC\nBroadcast: Broa
- dcast not announced
+ uthern Buccaneers\nBuccaneer Fieldhouse\, Charleston\, SC\nBroadcast: ESPN
+ + (streaming)
 LOCATION:Buccaneer Fieldhouse\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924072@open-sports-cal
@@ -376,7 +385,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWinthrop Eagles @ Longwood Lance
 LOCATION:Joan Perry Brock Center\, Farmville\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -390,7 +399,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLongwood Lancers @ Presbyterian
 LOCATION:Templeton Center\, Clinton\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -404,7 +413,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLongwood Lancers @ Gardner-Webb
 LOCATION:Paul Porter Arena\, Boiling Springs\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -418,7 +427,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUNC Asheville Bulldogs @ Longwoo
 LOCATION:Joan Perry Brock Center\, Farmville\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -432,7 +441,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLongwood Lancers @ Radford Highl
 LOCATION:The Dedmon Center\, Radford\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -446,7 +455,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHigh Point Panthers @ Longwood L
 LOCATION:Joan Perry Brock Center\, Farmville\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -460,7 +469,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLongwood Lancers @ South Carolin
 LOCATION:G.B. Hodge Center\, Spartanburg\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

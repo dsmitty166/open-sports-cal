@@ -16,7 +16,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSt. Thomas Tommies @ Presbyteria
 LOCATION:Templeton Center\, Clinton\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ LOCATION:The Barn by Blue Cross and Blue Shield of Minnesota\, Minneapolis\
  , MN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:Peacock (streaming)
 END:VEVENT
@@ -47,7 +47,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nGreen Bay Phoenix @ St. Thomas T
 LOCATION:Lee & Penny Anderson Arena\, Saint Paul\, MN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
  g)
@@ -63,7 +63,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMacalester Scots @ St. Thomas To
 LOCATION:Lee & Penny Anderson Arena\, Saint Paul\, MN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
  g)
@@ -78,7 +78,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSt. Thomas Tommies @ Army Black
 LOCATION:Christl Arena\, West Point\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -93,7 +93,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSt. Thomas Tommies @ Long Island
 LOCATION:Brooklyn Athletic Center\, Brooklyn\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:NEC Front Row
 END:VEVENT
@@ -104,12 +104,14 @@ DTEND:20261120T040000Z
 SUMMARY:Southeast Missouri State Redhawks @ St. Thomas Tommies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSoutheast Missouri State Redhawk
  s @ St. Thomas Tommies\nLee & Penny Anderson Arena\, Saint Paul\, MN\nBroa
- dcast: Broadcast not announced
+ dcast: Summit League Network (streaming) / Midco Sports Plus (streaming)
 LOCATION:Lee & Penny Anderson Arena\, Saint Paul\, MN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920846@open-sports-cal
@@ -122,7 +124,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSt. Thomas Tommies @ Milwaukee P
 LOCATION:UW-Milwaukee Panther Arena\, Milwaukee\, WI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -132,40 +134,42 @@ DTSTART:20261126T000000Z
 DTEND:20261126T030000Z
 SUMMARY:St. Thomas Tommies @ UNC Wilmington Seahawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSt. Thomas Tommies @ UNC Wilming
- ton Seahawks\nTrask Coliseum\, Wilmington\, NC\nBroadcast: Broadcast not a
- nnounced
+ ton Seahawks\nTrask Coliseum\, Wilmington\, NC\nBroadcast: FloSports (stre
+ aming)
 LOCATION:Trask Coliseum\, Wilmington\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920848@open-sports-cal
 DTSTART:20261127T170000Z
 DTEND:20261127T200000Z
-SUMMARY:Liberty Flames @ St. Thomas Tommies
-DESCRIPTION:NCAA Men's Basketball 2026-27\nLiberty Flames @ St. Thomas Tomm
- ies\nTrask Coliseum\, Wilmington\, NC\nNeutral site\nBroadcast: Broadcast 
+SUMMARY:St. Thomas Tommies @ Liberty Flames
+DESCRIPTION:NCAA Men's Basketball 2026-27\nSt. Thomas Tommies @ Liberty Fla
+ mes\nTrask Coliseum\, Wilmington\, NC\nNeutral site\nBroadcast: Broadcast 
  not announced
 LOCATION:Trask Coliseum\, Wilmington\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920849@open-sports-cal
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Princeton Tigers @ St. Thomas Tommies
-DESCRIPTION:NCAA Men's Basketball 2026-27\nPrinceton Tigers @ St. Thomas To
- mmies\nTrask Coliseum\, Wilmington\, NC\nNeutral site\nStart time TBD\nBro
- adcast: Broadcast not announced
+DTSTART:20261128T170000Z
+DTEND:20261128T200000Z
+SUMMARY:St. Thomas Tommies @ Princeton Tigers
+DESCRIPTION:NCAA Men's Basketball 2026-27\nSt. Thomas Tommies @ Princeton T
+ igers\nTrask Coliseum\, Wilmington\, NC\nNeutral site\nBroadcast: Broadcas
+ t not announced
 LOCATION:Trask Coliseum\, Wilmington\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920850@open-sports-cal
@@ -173,13 +177,15 @@ DTSTART:20261204T010000Z
 DTEND:20261204T040000Z
 SUMMARY:North Central (MN) Rams @ St. Thomas Tommies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Central (MN) Rams @ St. Th
- omas Tommies\nLee & Penny Anderson Arena\, Saint Paul\, MN\nBroadcast: Bro
- adcast not announced
+ omas Tommies\nLee & Penny Anderson Arena\, Saint Paul\, MN\nBroadcast: Sum
+ mit League Network (streaming) / Midco Sports Plus (streaming)
 LOCATION:Lee & Penny Anderson Arena\, Saint Paul\, MN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920851@open-sports-cal
@@ -191,7 +197,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSt. Thomas Tommies @ Bucknell Bi
 LOCATION:Sojka Pavilion\, Lewisburg\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -201,13 +207,15 @@ DTSTART:20261211T010000Z
 DTEND:20261211T040000Z
 SUMMARY:UNC Asheville Bulldogs @ St. Thomas Tommies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUNC Asheville Bulldogs @ St. Tho
- mas Tommies\nLee & Penny Anderson Arena\, Saint Paul\, MN\nBroadcast: Broa
- dcast not announced
+ mas Tommies\nLee & Penny Anderson Arena\, Saint Paul\, MN\nBroadcast: Summ
+ it League Network (streaming) / Midco Sports Plus (streaming)
 LOCATION:Lee & Penny Anderson Arena\, Saint Paul\, MN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920853@open-sports-cal
@@ -215,13 +223,15 @@ DTSTART:20261212T200000Z
 DTEND:20261212T230000Z
 SUMMARY:Arkansas State Red Wolves @ St. Thomas Tommies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nArkansas State Red Wolves @ St. 
- Thomas Tommies\nLee & Penny Anderson Arena\, Saint Paul\, MN\nBroadcast: B
- roadcast not announced
+ Thomas Tommies\nLee & Penny Anderson Arena\, Saint Paul\, MN\nBroadcast: S
+ ummit League Network (streaming) / Midco Sports Plus (streaming)
 LOCATION:Lee & Penny Anderson Arena\, Saint Paul\, MN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920375@open-sports-cal
@@ -229,13 +239,15 @@ DTSTART:20261216T010000Z
 DTEND:20261216T040000Z
 SUMMARY:UC San Diego Tritons @ St. Thomas Tommies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUC San Diego Tritons @ St. Thoma
- s Tommies\nLee & Penny Anderson Arena\, Saint Paul\, MN\nBroadcast: Broadc
- ast not announced
+ s Tommies\nLee & Penny Anderson Arena\, Saint Paul\, MN\nBroadcast: Summit
+  League Network (streaming) / Midco Sports Plus (streaming)
 LOCATION:Lee & Penny Anderson Arena\, Saint Paul\, MN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920854@open-sports-cal
@@ -243,13 +255,13 @@ DTSTART:20261223T010000Z
 DTEND:20261223T040000Z
 SUMMARY:St. Thomas Tommies @ Stanford Cardinal
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSt. Thomas Tommies @ Stanford Ca
- rdinal\nMaples Pavilion\, Stanford\, CA\nBroadcast: Broadcast not announce
- d
+ rdinal\nMaples Pavilion\, Stanford\, CA\nBroadcast: ACCNX (streaming)
 LOCATION:Maples Pavilion\, Stanford\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ACCNX (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920855@open-sports-cal
@@ -257,13 +269,14 @@ DTSTART:20270102T200000Z
 DTEND:20270102T230000Z
 SUMMARY:St. Olaf Oles @ St. Thomas Tommies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSt. Olaf Oles @ St. Thomas Tommi
- es\nLee & Penny Anderson Arena\, Saint Paul\, MN\nBroadcast: Broadcast not
-  announced
+ es\nLee & Penny Anderson Arena\, Saint Paul\, MN\nBroadcast: Summit League
+  Network (streaming)
 LOCATION:Lee & Penny Anderson Arena\, Saint Paul\, MN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905698@open-sports-cal
@@ -276,7 +289,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Dakota State Bison @ St. T
 LOCATION:Lee & Penny Anderson Arena\, Saint Paul\, MN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -290,7 +303,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Dakota Fighting Hawks @ St
 LOCATION:Lee & Penny Anderson Arena\, Saint Paul\, MN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -304,7 +317,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOmaha Mavericks @ St. Thomas Tom
 LOCATION:Lee & Penny Anderson Arena\, Saint Paul\, MN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -318,7 +331,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSt. Thomas Tommies @ Oral Robert
 LOCATION:Mabee Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -332,7 +345,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSt. Thomas Tommies @ Kansas City
 LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -346,7 +359,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Dakota State Jackrabbits @
 LOCATION:Lee & Penny Anderson Arena\, Saint Paul\, MN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -360,7 +373,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Dakota Coyotes @ St. Thoma
 LOCATION:Lee & Penny Anderson Arena\, Saint Paul\, MN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -374,7 +387,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSt. Thomas Tommies @ North Dakot
 LOCATION:Betty Engelstad Sioux Center\, Grand Forks\, ND
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -388,7 +401,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSt. Thomas Tommies @ North Dakot
 LOCATION:Scheels Center\, Fargo\, ND
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -401,7 +414,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSt. Thomas Tommies @ Omaha Maver
 LOCATION:Baxter Arena\, Omaha\, NE
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -415,7 +428,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKansas City Roos @ St. Thomas To
 LOCATION:Lee & Penny Anderson Arena\, Saint Paul\, MN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -429,7 +442,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOral Roberts Golden Eagles @ St.
 LOCATION:Lee & Penny Anderson Arena\, Saint Paul\, MN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -443,7 +456,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSt. Thomas Tommies @ South Dakot
 LOCATION:Sanford Coyote Sports Center\, Vermillion\, SD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -457,7 +470,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSt. Thomas Tommies @ South Dakot
 LOCATION:First Bank & Trust Arena\, Brookings\, SD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

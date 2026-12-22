@@ -19,7 +19,7 @@ LOCATION:Avron B. Fogelman Arena in the Devlin Fieldhouse\, New Orleans\, L
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -36,7 +36,7 @@ LOCATION:Avron B. Fogelman Arena in the Devlin Fieldhouse\, New Orleans\, L
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -53,7 +53,7 @@ LOCATION:Avron B. Fogelman Arena in the Devlin Fieldhouse\, New Orleans\, L
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -70,7 +70,7 @@ LOCATION:Avron B. Fogelman Arena in the Devlin Fieldhouse\, New Orleans\, L
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -87,7 +87,7 @@ LOCATION:Avron B. Fogelman Arena in the Devlin Fieldhouse\, New Orleans\, L
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -95,31 +95,33 @@ BEGIN:VEVENT
 UID:ncaa-women-401915876@open-sports-cal
 DTSTART:20261127T171500Z
 DTEND:20261127T201500Z
-SUMMARY:Missouri Tigers @ Tulane Green Wave
-DESCRIPTION:NCAA Women's Basketball 2026-27\nMissouri Tigers @ Tulane Green
-  Wave\nOcean Center\, Daytona Beach\, FL\nNeutral site\nBroadcast: Broadca
- st not announced
+SUMMARY:Tulane Green Wave @ Missouri Tigers
+DESCRIPTION:NCAA Women's Basketball 2026-27\nTulane Green Wave @ Missouri T
+ igers\nOcean Center\, Daytona Beach\, FL\nNeutral site\nBroadcast: BallerT
+ V (streaming)
 LOCATION:Ocean Center\, Daytona Beach\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:BallerTV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401915879@open-sports-cal
 DTSTART:20261128T160000Z
 DTEND:20261128T190000Z
-SUMMARY:Tulane Green Wave @ Maine Black Bears
-DESCRIPTION:NCAA Women's Basketball 2026-27\nTulane Green Wave @ Maine Blac
- k Bears\nOcean Center\, Daytona Beach\, FL\nNeutral site\nBroadcast: Broad
- cast not announced
+SUMMARY:Maine Black Bears @ Tulane Green Wave
+DESCRIPTION:NCAA Women's Basketball 2026-27\nMaine Black Bears @ Tulane Gre
+ en Wave\nOcean Center\, Daytona Beach\, FL\nNeutral site\nBroadcast: Balle
+ rTV (streaming)
 LOCATION:Ocean Center\, Daytona Beach\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:BallerTV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401916061@open-sports-cal
@@ -132,7 +134,7 @@ LOCATION:Addition Financial Arena\, Orlando\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -149,7 +151,7 @@ LOCATION:Avron B. Fogelman Arena in the Devlin Fieldhouse\, New Orleans\, L
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -166,7 +168,7 @@ LOCATION:Avron B. Fogelman Arena in the Devlin Fieldhouse\, New Orleans\, L
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -183,7 +185,24 @@ LOCATION:Avron B. Fogelman Arena in the Devlin Fieldhouse\, New Orleans\, L
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-women-401929640@open-sports-cal
+DTSTART:20261220T193000Z
+DTEND:20261220T223000Z
+SUMMARY:Texas State Bobcats @ Tulane Green Wave
+DESCRIPTION:NCAA Women's Basketball 2026-27\nTexas State Bobcats @ Tulane G
+ reen Wave\nAvron B. Fogelman Arena in the Devlin Fieldhouse\, New Orleans\
+ , LA\nBroadcast: ESPN+ (streaming)
+LOCATION:Avron B. Fogelman Arena in the Devlin Fieldhouse\, New Orleans\, L
+ A
+CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
+ 27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -200,7 +219,7 @@ LOCATION:Avron B. Fogelman Arena in the Devlin Fieldhouse\, New Orleans\, L
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -210,13 +229,14 @@ DTSTART:20270102T210000Z
 DTEND:20270103T000000Z
 SUMMARY:Tulane Green Wave @ Charlotte 49ers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nTulane Green Wave @ Charlotte 
- 49ers\nHalton Arena\, Charlotte\, NC\nBroadcast: Broadcast not announced
+ 49ers\nHalton Arena\, Charlotte\, NC\nBroadcast: ESPN+ (streaming)
 LOCATION:Halton Arena\, Charlotte\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927532@open-sports-cal
@@ -230,7 +250,7 @@ LOCATION:Williams Arena at Minges Coliseum\, Greenville\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -240,14 +260,15 @@ DTEND:20270114T033000Z
 SUMMARY:UAB Blazers @ Tulane Green Wave
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUAB Blazers @ Tulane Green Wav
  e\nAvron B. Fogelman Arena in the Devlin Fieldhouse\, New Orleans\, LA\nBr
- oadcast: Broadcast not announced
+ oadcast: ESPN+ (streaming)
 LOCATION:Avron B. Fogelman Arena in the Devlin Fieldhouse\, New Orleans\, L
  A
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927545@open-sports-cal
@@ -262,7 +283,7 @@ LOCATION:Avron B. Fogelman Arena in the Devlin Fieldhouse\, New Orleans\, L
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -271,14 +292,14 @@ DTSTART:20270121T000000Z
 DTEND:20270121T030000Z
 SUMMARY:Tulane Green Wave @ Memphis Tigers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nTulane Green Wave @ Memphis Ti
- gers\nElma Roane Fieldhouse\, Memphis\, TN\nBroadcast: Broadcast not annou
- nced
+ gers\nElma Roane Fieldhouse\, Memphis\, TN\nBroadcast: ESPN+ (streaming)
 LOCATION:Elma Roane Fieldhouse\, Memphis\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927556@open-sports-cal
@@ -292,7 +313,7 @@ LOCATION:The Super Pit\, Denton\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -308,7 +329,7 @@ LOCATION:Avron B. Fogelman Arena in the Devlin Fieldhouse\, New Orleans\, L
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -318,14 +339,15 @@ DTEND:20270130T230000Z
 SUMMARY:Temple Owls @ Tulane Green Wave
 DESCRIPTION:NCAA Women's Basketball 2026-27\nTemple Owls @ Tulane Green Wav
  e\nAvron B. Fogelman Arena in the Devlin Fieldhouse\, New Orleans\, LA\nBr
- oadcast: Broadcast not announced
+ oadcast: ESPN+ (streaming)
 LOCATION:Avron B. Fogelman Arena in the Devlin Fieldhouse\, New Orleans\, L
  A
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927575@open-sports-cal
@@ -339,7 +361,7 @@ LOCATION:Abessinio Court at Eleanor R. Baldwin Arena\, Boca Raton\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -354,7 +376,7 @@ LOCATION:Yuengling Center\, Tampa\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -370,7 +392,7 @@ LOCATION:Avron B. Fogelman Arena in the Devlin Fieldhouse\, New Orleans\, L
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -386,7 +408,7 @@ LOCATION:Avron B. Fogelman Arena in the Devlin Fieldhouse\, New Orleans\, L
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -401,7 +423,7 @@ LOCATION:Charles Koch Arena\, Wichita\, KS
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -416,7 +438,7 @@ LOCATION:Reynolds Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -432,7 +454,7 @@ LOCATION:Avron B. Fogelman Arena in the Devlin Fieldhouse\, New Orleans\, L
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -446,7 +468,7 @@ LOCATION:Bartow Arena\, Birmingham\, AL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -462,7 +484,7 @@ LOCATION:Avron B. Fogelman Arena in the Devlin Fieldhouse\, New Orleans\, L
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSaint Vincent Bearcats @ Delawar
 LOCATION:Memorial Hall (DE)\, Dover\, DE
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDelaware State Hornets @ Navy Mi
 LOCATION:Alumni Hall (Navy)\, Annapolis\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
@@ -41,12 +41,11 @@ DTSTART:20261110T233000Z
 DTEND:20261111T023000Z
 SUMMARY:Delaware State Hornets @ Georgetown Hoyas
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDelaware State Hornets @ Georget
- own Hoyas\nCapital One Arena\, Washington\, DC\nBroadcast: ESPN+ (streamin
- g)
-LOCATION:Capital One Arena\, Washington\, DC
+ own Hoyas\nMcDonough Arena\, Washington\, DC\nBroadcast: ESPN+ (streaming)
+LOCATION:McDonough Arena\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -61,7 +60,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDelaware State Hornets @ East Ca
 LOCATION:Williams Arena at Minges Coliseum\, Greenville\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -76,7 +75,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCheyney (PA) Wolves @ Delaware S
 LOCATION:Memorial Hall (DE)\, Dover\, DE
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -85,13 +84,14 @@ DTSTART:20261121T000000Z
 DTEND:20261121T030000Z
 SUMMARY:Niagara Purple Eagles @ Delaware State Hornets
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNiagara Purple Eagles @ Delaware
-  State Hornets\nMemorial Hall (DE)\, Dover\, DE\nBroadcast: Broadcast not 
- announced
+  State Hornets\nMemorial Hall (DE)\, Dover\, DE\nBroadcast: MEAC Network (
+ streaming)
 LOCATION:Memorial Hall (DE)\, Dover\, DE
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:MEAC Network (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920976@open-sports-cal
@@ -103,7 +103,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDelaware State Hornets @ Chattan
 LOCATION:McKenzie Arena\, Chattanooga\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -113,12 +113,12 @@ DTSTART:20261128T190000Z
 DTEND:20261128T220000Z
 SUMMARY:Delaware State Hornets @ North Carolina A&T Aggies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDelaware State Hornets @ North C
- arolina A&T Aggies\nCorbett Sports Center\, Greensboro\, NC\nBroadcast: Br
- oadcast not announced
-LOCATION:Corbett Sports Center\, Greensboro\, NC
+ arolina A&T Aggies\nEllis Corbett Sports Center\, Greensboro\, NC\nBroadca
+ st: Broadcast not announced
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -127,13 +127,14 @@ DTSTART:20261202T003000Z
 DTEND:20261202T033000Z
 SUMMARY:New Haven Chargers @ Delaware State Hornets
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Haven Chargers @ Delaware St
- ate Hornets\nMemorial Hall (DE)\, Dover\, DE\nBroadcast: Broadcast not ann
- ounced
+ ate Hornets\nMemorial Hall (DE)\, Dover\, DE\nBroadcast: MEAC Network (str
+ eaming)
 LOCATION:Memorial Hall (DE)\, Dover\, DE
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:MEAC Network (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921089@open-sports-cal
@@ -141,13 +142,14 @@ DTSTART:20261205T190000Z
 DTEND:20261205T220000Z
 SUMMARY:UMBC Retrievers @ Delaware State Hornets
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUMBC Retrievers @ Delaware State
-  Hornets\nMemorial Hall (DE)\, Dover\, DE\nBroadcast: Broadcast not announ
- ced
+  Hornets\nMemorial Hall (DE)\, Dover\, DE\nBroadcast: MEAC Network (stream
+ ing)
 LOCATION:Memorial Hall (DE)\, Dover\, DE
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:MEAC Network (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911283@open-sports-cal
@@ -155,13 +157,14 @@ DTSTART:20261209T003000Z
 DTEND:20261209T033000Z
 SUMMARY:Binghamton Bearcats @ Delaware State Hornets
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBinghamton Bearcats @ Delaware S
- tate Hornets\nMemorial Hall (DE)\, Dover\, DE\nBroadcast: Broadcast not an
- nounced
+ tate Hornets\nMemorial Hall (DE)\, Dover\, DE\nBroadcast: MEAC Network (st
+ reaming)
 LOCATION:Memorial Hall (DE)\, Dover\, DE
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:MEAC Network (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922051@open-sports-cal
@@ -169,13 +172,14 @@ DTSTART:20261212T190000Z
 DTEND:20261212T220000Z
 SUMMARY:Longwood Lancers @ Delaware State Hornets
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLongwood Lancers @ Delaware Stat
- e Hornets\nMemorial Hall (DE)\, Dover\, DE\nBroadcast: Broadcast not annou
- nced
+ e Hornets\nMemorial Hall (DE)\, Dover\, DE\nBroadcast: MEAC Network (strea
+ ming)
 LOCATION:Memorial Hall (DE)\, Dover\, DE
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:MEAC Network (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920689@open-sports-cal
@@ -187,7 +191,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDelaware State Hornets @ UConn H
 LOCATION:PeoplesBank Arena\, Hartford\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:truTV
 END:VEVENT
@@ -197,13 +201,14 @@ DTSTART:20261219T180000Z
 DTEND:20261219T210000Z
 SUMMARY:Franklin Pierce Ravens @ Delaware State Hornets
 DESCRIPTION:NCAA Men's Basketball 2026-27\nFranklin Pierce Ravens @ Delawar
- e State Hornets\nMemorial Hall (DE)\, Dover\, DE\nBroadcast: Broadcast not
-  announced
+ e State Hornets\nMemorial Hall (DE)\, Dover\, DE\nBroadcast: MEAC Network 
+ (streaming)
 LOCATION:Memorial Hall (DE)\, Dover\, DE
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:MEAC Network (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401926137@open-sports-cal
@@ -216,7 +221,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDelaware State Hornets @ Rutgers
 LOCATION:Jersey Mike’s Arena\, Piscataway\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:Peacock (streaming)
 END:VEVENT
@@ -226,13 +231,14 @@ DTSTART:20270102T220000Z
 DTEND:20270103T010000Z
 SUMMARY:Delaware State Hornets @ Coppin State Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDelaware State Hornets @ Coppin 
- State Eagles\nPhysical Education Complex\, Baltimore\, MD\nBroadcast: Broa
- dcast not announced
+ State Eagles\nPhysical Education Complex\, Baltimore\, MD\nBroadcast: MEAC
+  Network (streaming)
 LOCATION:Physical Education Complex\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:MEAC Network (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925905@open-sports-cal
@@ -245,7 +251,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDelaware State Hornets @ Norfolk
 LOCATION:Joseph G. Echols Hall\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -258,7 +264,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHoward Bison @ Delaware State Ho
 LOCATION:Memorial Hall (DE)\, Dover\, DE
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -272,7 +278,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDelaware State Hornets @ Morgan
 LOCATION:Hill Field House\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -286,7 +292,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Carolina Central Eagles @
 LOCATION:Memorial Hall (DE)\, Dover\, DE
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -300,7 +306,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina State Bulldogs @
 LOCATION:Memorial Hall (DE)\, Dover\, DE
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -314,7 +320,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDelaware State Hornets @ Marylan
 LOCATION:Hytche Center\, Princess Anne\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -328,7 +334,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCoppin State Eagles @ Delaware S
 LOCATION:Memorial Hall (DE)\, Dover\, DE
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -342,7 +348,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorfolk State Spartans @ Delawar
 LOCATION:Memorial Hall (DE)\, Dover\, DE
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -356,7 +362,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDelaware State Hornets @ Howard
 LOCATION:Burr Gymnasium\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -370,7 +376,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMorgan State Bears @ Delaware St
 LOCATION:Memorial Hall (DE)\, Dover\, DE
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -384,7 +390,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDelaware State Hornets @ North C
 LOCATION:McDougald-McLendon Arena\, Durham\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -398,7 +404,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDelaware State Hornets @ South C
 LOCATION:Smith-Hammond-Middleton Memorial Center\, Orangeburg\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925856@open-sports-cal
@@ -411,7 +417,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMaryland Eastern Shore Hawks @ D
 LOCATION:Memorial Hall (DE)\, Dover\, DE
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

@@ -16,7 +16,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHoward Bison @ Yale Bulldogs\nJo
 LOCATION:John J. Lee Amphitheater\, New Haven\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHoward Bison @ Alcorn State Brav
 LOCATION:Davey L. Whitney Complex\, Lorman\, MS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -44,22 +44,23 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHoward Bison @ Pennsylvania Quak
 LOCATION:The Palestra\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922239@open-sports-cal
-DTSTART;VALUE=DATE:20261112
-DTEND;VALUE=DATE:20261113
+DTSTART:20261113T000000Z
+DTEND:20261113T030000Z
 SUMMARY:Stetson Hatters @ Howard Bison
 DESCRIPTION:NCAA Men's Basketball 2026-27\nStetson Hatters @ Howard Bison\n
- Burr Gymnasium\, Washington\, DC\nStart time TBD\nBroadcast: Broadcast not
-  announced
+ Burr Gymnasium\, Washington\, DC\nBroadcast: MEAC Network (streaming)
 LOCATION:Burr Gymnasium\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
+X-BROADCAST:MEAC Network (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925774@open-sports-cal
@@ -71,7 +72,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHoward Bison @ Davidson Wildcats
 LOCATION:John M. Belk Arena\, Davidson\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -86,22 +87,23 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHoward Bison @ Duquesne Dukes\nO
 LOCATION:Ocean Center\, Daytona Beach\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401932055@open-sports-cal
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
+DTSTART:20261124T000000Z
+DTEND:20261124T030000Z
 SUMMARY:Notre Dame (MD) Gators @ Howard Bison
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNotre Dame (MD) Gators @ Howard 
- Bison\nBurr Gymnasium\, Washington\, DC\nStart time TBD\nBroadcast: Broadc
- ast not announced
+ Bison\nBurr Gymnasium\, Washington\, DC\nBroadcast: Broadcast not announce
+ d
 LOCATION:Burr Gymnasium\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401926815@open-sports-cal
@@ -109,12 +111,13 @@ DTSTART:20261129T190000Z
 DTEND:20261129T220000Z
 SUMMARY:Howard Bison @ Charleston Cougars
 DESCRIPTION:NCAA Men's Basketball 2026-27\nHoward Bison @ Charleston Cougar
- s\nTD Arena\, Charleston\, SC\nBroadcast: Broadcast not announced
+ s\nTD Arena\, Charleston\, SC\nBroadcast: FloSports (streaming)
 LOCATION:TD Arena\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401928391@open-sports-cal
@@ -122,12 +125,13 @@ DTSTART:20261204T010000Z
 DTEND:20261204T040000Z
 SUMMARY:Grambling Tigers @ Howard Bison
 DESCRIPTION:NCAA Men's Basketball 2026-27\nGrambling Tigers @ Howard Bison\
- nBurr Gymnasium\, Washington\, DC\nBroadcast: Broadcast not announced
+ nBurr Gymnasium\, Washington\, DC\nBroadcast: BET
 LOCATION:Burr Gymnasium\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:BET
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401929290@open-sports-cal
@@ -140,7 +144,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHampton Pirates @ Howard Bison\n
 LOCATION:CareFirst Arena\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -150,26 +154,26 @@ DTSTART:20261211T010000Z
 DTEND:20261211T040000Z
 SUMMARY:Loyola Chicago Ramblers @ Howard Bison
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLoyola Chicago Ramblers @ Howard
-  Bison\nBurr Gymnasium\, Washington\, DC\nBroadcast: Broadcast not announc
- ed
+  Bison\nBurr Gymnasium\, Washington\, DC\nBroadcast: BET
 LOCATION:Burr Gymnasium\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:BET
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401926860@open-sports-cal
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
+DTSTART:20261215T000000Z
+DTEND:20261215T030000Z
 SUMMARY:Towson Tigers @ Howard Bison
 DESCRIPTION:NCAA Men's Basketball 2026-27\nTowson Tigers @ Howard Bison\nBu
- rr Gymnasium\, Washington\, DC\nStart time TBD\nBroadcast: Broadcast not a
- nnounced
+ rr Gymnasium\, Washington\, DC\nBroadcast: Broadcast not announced
 LOCATION:Burr Gymnasium\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921163@open-sports-cal
@@ -177,26 +181,42 @@ DTSTART:20261218T010000Z
 DTEND:20261218T040000Z
 SUMMARY:North Carolina A&T Aggies @ Howard Bison
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Carolina A&T Aggies @ Howa
- rd Bison\nBurr Gymnasium\, Washington\, DC\nBroadcast: Broadcast not annou
- nced
+ rd Bison\nBurr Gymnasium\, Washington\, DC\nBroadcast: BET
 LOCATION:Burr Gymnasium\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:BET
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401930158@open-sports-cal
-DTSTART:20261221T020000Z
-DTEND:20261221T050000Z
+DTSTART:20261221T023000Z
+DTEND:20261221T053000Z
 SUMMARY:Howard Bison @ UTEP Miners
 DESCRIPTION:NCAA Men's Basketball 2026-27\nHoward Bison @ UTEP Miners\nDon 
- Haskins Center\, El Paso\, TX\nBroadcast: Broadcast not announced
+ Haskins Center\, El Paso\, TX\nBroadcast: MW+ (streaming)
 LOCATION:Don Haskins Center\, El Paso\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:MW+ (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-men-401932058@open-sports-cal
+DTSTART:20261222T000000Z
+DTEND:20261222T030000Z
+SUMMARY:Omaha Mavericks @ Howard Bison
+DESCRIPTION:NCAA Men's Basketball 2026-27\nOmaha Mavericks @ Howard Bison\n
+ Don Haskins Center\, El Paso\, TX\nNeutral site\nBroadcast: YouTube (strea
+ ming)
+LOCATION:Don Haskins Center\, El Paso\, TX
+CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Denver
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401932056@open-sports-cal
@@ -209,7 +229,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBowie State Bulldogs @ Howard Bi
 LOCATION:Burr Gymnasium\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925929@open-sports-cal
@@ -222,7 +242,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina State Bulldogs @
 LOCATION:Burr Gymnasium\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925846@open-sports-cal
@@ -235,7 +255,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMaryland Eastern Shore Hawks @ H
 LOCATION:Burr Gymnasium\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927345@open-sports-cal
@@ -247,7 +267,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHoward Bison @ Delaware State Ho
 LOCATION:Memorial Hall (DE)\, Dover\, DE
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -261,7 +281,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Carolina Central Eagles @
 LOCATION:Burr Gymnasium\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401932057@open-sports-cal
@@ -274,7 +294,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMorehouse Maroon Tigers @ Howard
 LOCATION:Burr Gymnasium\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -287,7 +307,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHoward Bison @ Morgan State Bear
 LOCATION:Hill Field House\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -300,7 +320,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCoppin State Eagles @ Howard Bis
 LOCATION:Burr Gymnasium\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -314,7 +334,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHoward Bison @ Norfolk State Spa
 LOCATION:Joseph G. Echols Hall\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -328,7 +348,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHoward Bison @ South Carolina St
 LOCATION:Smith-Hammond-Middleton Memorial Center\, Orangeburg\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401930407@open-sports-cal
@@ -341,7 +361,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHoward Bison @ North Carolina Ce
 LOCATION:McDougald-McLendon Arena\, Durham\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -355,7 +375,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHoward Bison @ Maryland Eastern
 LOCATION:Hytche Center\, Princess Anne\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -369,7 +389,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDelaware State Hornets @ Howard
 LOCATION:Burr Gymnasium\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -379,12 +399,13 @@ DTEND:20270220T220000Z
 SUMMARY:Tennessee State Tigers @ Howard Bison
 DESCRIPTION:NCAA Men's Basketball 2026-27\nTennessee State Tigers @ Howard 
  Bison\nPhoenix Convention Center\, Phoenix\, AZ\nNeutral site\nBroadcast: 
- Broadcast not announced
+ ESPNEWS
 LOCATION:Phoenix Convention Center\, Phoenix\, AZ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Phoenix
+X-BROADCAST:ESPNEWS
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401928857@open-sports-cal
@@ -397,7 +418,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMorgan State Bears @ Howard Biso
 LOCATION:Burr Gymnasium\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925769@open-sports-cal
@@ -410,7 +431,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHoward Bison @ Coppin State Eagl
 LOCATION:Physical Education Complex\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -424,7 +445,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorfolk State Spartans @ Howard
 LOCATION:Burr Gymnasium\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

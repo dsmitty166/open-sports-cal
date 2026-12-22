@@ -16,7 +16,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUNC Asheville Bulldogs @ Richmon
 LOCATION:Robins Center\, Richmond\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -30,7 +30,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouthern Virginia Knights @ Rich
 LOCATION:Robins Center\, Richmond\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -44,7 +44,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRichmond Spiders @ Temple Owls\n
 LOCATION:The Palestra\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -59,7 +59,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRichmond Spiders @ Southern Illi
 LOCATION:Banterra Center\, Carbondale\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -73,7 +73,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRichmond Spiders @ Virginia Tech
 LOCATION:Cassell Coliseum\, Blacksburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -81,15 +81,16 @@ BEGIN:VEVENT
 UID:ncaa-men-401927396@open-sports-cal
 DTSTART:20261121T000000Z
 DTEND:20261121T030000Z
-SUMMARY:Richmond Spiders @ Western Kentucky Hilltoppers
-DESCRIPTION:NCAA Men's Basketball 2026-27\nRichmond Spiders @ Western Kentu
- cky Hilltoppers\nColonial Hall\, White Sulphur Springs\, WV\nNeutral site\
- nBroadcast: Broadcast not announced
+SUMMARY:Western Kentucky Hilltoppers @ Richmond Spiders
+DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Kentucky Hilltoppers @ R
+ ichmond Spiders\nColonial Hall\, White Sulphur Springs\, WV\nNeutral site\
+ nBroadcast: PTB Live (streaming)
 LOCATION:Colonial Hall\, White Sulphur Springs\, WV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:PTB Live (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401926795@open-sports-cal
@@ -97,13 +98,14 @@ DTSTART:20261122T213000Z
 DTEND:20261123T003000Z
 SUMMARY:Richmond Spiders @ Liberty Flames
 DESCRIPTION:NCAA Men's Basketball 2026-27\nRichmond Spiders @ Liberty Flame
- s\nColonial Hall\, White Sulphur Springs\, WV\nNeutral site\nBroadcast: Br
- oadcast not announced
+ s\nColonial Hall\, White Sulphur Springs\, WV\nNeutral site\nBroadcast: CB
+ SSN
 LOCATION:Colonial Hall\, White Sulphur Springs\, WV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:CBSSN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911241@open-sports-cal
@@ -115,7 +117,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBethune-Cookman Wildcats @ Richm
 LOCATION:Robins Center\, Richmond\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -129,7 +131,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nVMI Keydets @ Richmond Spiders\n
 LOCATION:Robins Center\, Richmond\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -140,12 +142,13 @@ DTEND:20261202T030000Z
 SUMMARY:Richmond Spiders @ East Carolina Pirates
 DESCRIPTION:NCAA Men's Basketball 2026-27\nRichmond Spiders @ East Carolina
   Pirates\nWilliams Arena at Minges Coliseum\, Greenville\, NC\nBroadcast: 
- Broadcast not announced
+ ESPN+ (streaming)
 LOCATION:Williams Arena at Minges Coliseum\, Greenville\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911244@open-sports-cal
@@ -153,13 +156,13 @@ DTSTART:20261205T190000Z
 DTEND:20261205T220000Z
 SUMMARY:Richmond Spiders @ Old Dominion Monarchs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nRichmond Spiders @ Old Dominion 
- Monarchs\nChartway Arena\, Norfolk\, VA\nBroadcast: Broadcast not announce
- d
+ Monarchs\nChartway Arena\, Norfolk\, VA\nBroadcast: ESPN+ (streaming)
 LOCATION:Chartway Arena\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911245@open-sports-cal
@@ -171,7 +174,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nElon Phoenix @ Richmond Spiders\
 LOCATION:Robins Center\, Richmond\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -185,7 +188,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWilliam & Mary Tribe @ Richmond
 LOCATION:Robins Center\, Richmond\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -199,7 +202,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLafayette Leopards @ Richmond Sp
 LOCATION:Robins Center\, Richmond\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -209,13 +212,13 @@ DTSTART:20261231T000000Z
 DTEND:20261231T030000Z
 SUMMARY:Richmond Spiders @ George Mason Patriots
 DESCRIPTION:NCAA Men's Basketball 2026-27\nRichmond Spiders @ George Mason 
- Patriots\nEagleBank Arena\, Fairfax\, VA\nBroadcast: Broadcast not announc
- ed
+ Patriots\nEagleBank Arena\, Fairfax\, VA\nBroadcast: ESPN+ (streaming)
 LOCATION:EagleBank Arena\, Fairfax\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927220@open-sports-cal
@@ -223,13 +226,13 @@ DTSTART:20270102T230000Z
 DTEND:20270103T020000Z
 SUMMARY:Loyola Chicago Ramblers @ Richmond Spiders
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLoyola Chicago Ramblers @ Richmo
- nd Spiders\nRobins Center\, Richmond\, VA\nBroadcast: Broadcast not announ
- ced
+ nd Spiders\nRobins Center\, Richmond\, VA\nBroadcast: ESPN+ (streaming)
 LOCATION:Robins Center\, Richmond\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927229@open-sports-cal
@@ -242,7 +245,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSaint Louis Billikens @ Richmond
 LOCATION:Robins Center\, Richmond\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -256,7 +259,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRichmond Spiders @ Davidson Wild
 LOCATION:John M. Belk Arena\, Davidson\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -265,12 +268,13 @@ DTSTART:20270114T000000Z
 DTEND:20270114T030000Z
 SUMMARY:Richmond Spiders @ Dayton Flyers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nRichmond Spiders @ Dayton Flyers
- \nUD Arena\, Dayton\, OH\nBroadcast: Broadcast not announced
+ \nUD Arena\, Dayton\, OH\nBroadcast: ESPN+ (streaming)
 LOCATION:UD Arena\, Dayton\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927246@open-sports-cal
@@ -282,7 +286,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRhode Island Rams @ Richmond Spi
 LOCATION:Robins Center\, Richmond\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -291,12 +295,13 @@ DTSTART:20270121T000000Z
 DTEND:20270121T030000Z
 SUMMARY:Duquesne Dukes @ Richmond Spiders
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDuquesne Dukes @ Richmond Spider
- s\nRobins Center\, Richmond\, VA\nBroadcast: Broadcast not announced
+ s\nRobins Center\, Richmond\, VA\nBroadcast: ESPN+ (streaming)
 LOCATION:Robins Center\, Richmond\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927262@open-sports-cal
@@ -305,12 +310,13 @@ DTEND:20270128T030000Z
 SUMMARY:Richmond Spiders @ George Washington Revolutionaries
 DESCRIPTION:NCAA Men's Basketball 2026-27\nRichmond Spiders @ George Washin
  gton Revolutionaries\nCharles E. Smith Center\, Washington\, DC\nBroadcast
- : Broadcast not announced
+ : ESPN+ (streaming)
 LOCATION:Charles E. Smith Center\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927269@open-sports-cal
@@ -322,7 +328,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRichmond Spiders @ VCU Rams\nSie
 LOCATION:Siegel Center\, Richmond\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -335,7 +341,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDavidson Wildcats @ Richmond Spi
 LOCATION:Robins Center\, Richmond\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -349,7 +355,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRichmond Spiders @ St. Bonaventu
 LOCATION:Reilly Center\, Saint Bonaventure\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -363,7 +369,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nGeorge Washington Revolutionarie
 LOCATION:Robins Center\, Richmond\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -376,7 +382,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nVCU Rams @ Richmond Spiders\nRob
 LOCATION:Robins Center\, Richmond\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -390,7 +396,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRichmond Spiders @ Rhode Island
 LOCATION:Thomas M. Ryan Center\, Kingston\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -404,7 +410,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSt. Bonaventure Bonnies @ Richmo
 LOCATION:Robins Center\, Richmond\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -418,7 +424,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRichmond Spiders @ La Salle Expl
 LOCATION:John Glaser Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -432,7 +438,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRichmond Spiders @ Saint Joseph'
 LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -445,7 +451,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFordham Rams @ Richmond Spiders\
 LOCATION:Robins Center\, Richmond\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

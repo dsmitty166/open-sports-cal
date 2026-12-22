@@ -18,7 +18,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStanton Elks @ Cal State Bakersf
 LOCATION:Icardo Center\, Bakersfield\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -33,7 +33,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Dakota State Bison @ Cal S
 LOCATION:Icardo Center\, Bakersfield\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -48,7 +48,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCal State Bakersfield Roadrunner
 LOCATION:Western Hall\, Macomb\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -63,7 +63,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCal State Bakersfield Roadrunner
 LOCATION:Scheels Center\, Fargo\, ND
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:Summit League Network (streaming) / WDAY / Midco Sports Plus (s
  treaming)
@@ -78,22 +78,23 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCal State Bakersfield Roadrunner
 LOCATION:ICCU Arena\, Moscow\, ID
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920138@open-sports-cal
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
+DTSTART:20261126T010000Z
+DTEND:20261126T040000Z
 SUMMARY:Cal State Bakersfield Roadrunners @ Pepperdine Waves
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCal State Bakersfield Roadrunner
- s @ Pepperdine Waves\nFirestone Fieldhouse\, Malibu\, CA\nStart time TBD\n
- Broadcast: ESPN+ (streaming)
+ s @ Pepperdine Waves\nFirestone Fieldhouse\, Malibu\, CA\nBroadcast: ESPN+
+  (streaming)
 LOCATION:Firestone Fieldhouse\, Malibu\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
@@ -107,7 +108,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthern Arizona Lumberjacks @ C
 LOCATION:Icardo Center\, Bakersfield\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -122,7 +123,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Santa Barbara Gauchos @ Cal S
 LOCATION:Icardo Center\, Bakersfield\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -137,7 +138,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCal State Northridge Matadors @
 LOCATION:Icardo Center\, Bakersfield\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -152,7 +153,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWhittier Poets @ Cal State Baker
 LOCATION:Icardo Center\, Bakersfield\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -167,7 +168,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCal State Bakersfield Roadrunner
 LOCATION:Gersten Pavilion\, Los Angeles\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -182,7 +183,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCal State Bakersfield Roadrunner
 LOCATION:Jenny Craig Pavilion\, San Diego\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -197,7 +198,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCal State Bakersfield Roadrunner
 LOCATION:UCCU Center\, Orem\, UT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -208,12 +209,13 @@ DTEND:20270103T060000Z
 SUMMARY:Cal State Bakersfield Roadrunners @ Sacramento State Hornets
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCal State Bakersfield Roadrunner
  s @ Sacramento State Hornets\nHornet Pavilion\, Sacramento\, CA\nBroadcast
- : Broadcast not announced
+ : ESPN+ (streaming)
 LOCATION:Hornet Pavilion\, Sacramento\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917401@open-sports-cal
@@ -222,12 +224,13 @@ DTEND:20270108T053000Z
 SUMMARY:UC Riverside Highlanders @ Cal State Bakersfield Roadrunners
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Riverside Highlanders @ Cal S
  tate Bakersfield Roadrunners\nIcardo Center\, Bakersfield\, CA\nBroadcast:
-  Broadcast not announced
+  ESPN+ (streaming)
 LOCATION:Icardo Center\, Bakersfield\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917408@open-sports-cal
@@ -236,12 +239,13 @@ DTEND:20270110T010000Z
 SUMMARY:California Baptist Lancers @ Cal State Bakersfield Roadrunners
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCalifornia Baptist Lancers @ Cal
   State Bakersfield Roadrunners\nIcardo Center\, Bakersfield\, CA\nBroadcas
- t: Broadcast not announced
+ t: ESPN+ (streaming)
 LOCATION:Icardo Center\, Bakersfield\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917414@open-sports-cal
@@ -249,13 +253,14 @@ DTSTART:20270115T030000Z
 DTEND:20270115T060000Z
 SUMMARY:Cal State Bakersfield Roadrunners @ Cal State Fullerton Titans
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCal State Bakersfield Roadrunner
- s @ Cal State Fullerton Titans\nTitan Gym\, Fullerton\, CA\nBroadcast: Bro
- adcast not announced
+ s @ Cal State Fullerton Titans\nTitan Gym\, Fullerton\, CA\nBroadcast: ESP
+ N+ (streaming)
 LOCATION:Titan Gym\, Fullerton\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917416@open-sports-cal
@@ -264,26 +269,28 @@ DTEND:20270117T050000Z
 SUMMARY:Cal State Bakersfield Roadrunners @ Long Beach State Beach
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCal State Bakersfield Roadrunner
  s @ Long Beach State Beach\nLBS Financial Credit Union Pyramid\, Long Beac
- h\, CA\nBroadcast: Broadcast not announced
+ h\, CA\nBroadcast: ESPN+ (streaming)
 LOCATION:LBS Financial Credit Union Pyramid\, Long Beach\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917424@open-sports-cal
-DTSTART:20270122T030000Z
-DTEND:20270122T060000Z
+DTSTART:20270122T020000Z
+DTEND:20270122T050000Z
 SUMMARY:Cal State Bakersfield Roadrunners @ Cal Poly Mustangs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCal State Bakersfield Roadrunner
  s @ Cal Poly Mustangs\nMott Athletics Center\, San Luis Obispo\, CA\nBroad
- cast: Broadcast not announced
+ cast: ESPN+ (streaming)
 LOCATION:Mott Athletics Center\, San Luis Obispo\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917431@open-sports-cal
@@ -292,12 +299,13 @@ DTEND:20270124T050000Z
 SUMMARY:Cal State Bakersfield Roadrunners @ UC Santa Barbara Gauchos
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCal State Bakersfield Roadrunner
  s @ UC Santa Barbara Gauchos\nThe Thunderdome\, Santa Barbara\, CA\nBroadc
- ast: Broadcast not announced
+ ast: ESPN+ (streaming)
 LOCATION:The Thunderdome\, Santa Barbara\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917438@open-sports-cal
@@ -306,12 +314,13 @@ DTEND:20270129T070000Z
 SUMMARY:Sacramento State Hornets @ Cal State Bakersfield Roadrunners
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSacramento State Hornets @ Cal S
  tate Bakersfield Roadrunners\nIcardo Center\, Bakersfield\, CA\nBroadcast:
-  Broadcast not announced
+  ESPN+ (streaming)
 LOCATION:Icardo Center\, Bakersfield\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917444@open-sports-cal
@@ -319,13 +328,14 @@ DTSTART:20270130T220000Z
 DTEND:20270131T010000Z
 SUMMARY:Utah Valley Wolverines @ Cal State Bakersfield Roadrunners
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUtah Valley Wolverines @ Cal Sta
- te Bakersfield Roadrunners\nIcardo Center\, Bakersfield\, CA\nBroadcast: B
- roadcast not announced
+ te Bakersfield Roadrunners\nIcardo Center\, Bakersfield\, CA\nBroadcast: E
+ SPN+ (streaming)
 LOCATION:Icardo Center\, Bakersfield\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917447@open-sports-cal
@@ -338,7 +348,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCal State Bakersfield Roadrunner
 LOCATION:Bren Events Center\, Irvine\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -352,7 +362,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCal State Bakersfield Roadrunner
 LOCATION:LionTree Arena\, San Diego\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -366,7 +376,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLong Beach State Beach @ Cal Sta
 LOCATION:Icardo Center\, Bakersfield\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -380,7 +390,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCal State Fullerton Titans @ Cal
 LOCATION:Icardo Center\, Bakersfield\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -394,7 +404,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCal Poly Mustangs @ Cal State Ba
 LOCATION:Icardo Center\, Bakersfield\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -408,7 +418,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCal State Bakersfield Roadrunner
 LOCATION:Premier America Credit Union Arena\, Northridge\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -422,7 +432,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCal State Bakersfield Roadrunner
 LOCATION:Dale E. and Sarah Ann Fowler Events Center\, Riverside\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -436,7 +446,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCal State Bakersfield Roadrunner
 LOCATION:SRC Arena\, Riverside\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -450,7 +460,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC San Diego Tritons @ Cal State
 LOCATION:Icardo Center\, Bakersfield\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -464,7 +474,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Irvine Anteaters @ Cal State
 LOCATION:Icardo Center\, Bakersfield\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 END:VCALENDAR

@@ -16,7 +16,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nJackson State Tigers @ Texas Tec
 LOCATION:United Supermarkets Arena\, Lubbock\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:CBSSN
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBethune-Cookman Wildcats @ Texas
 LOCATION:United Supermarkets Arena\, Lubbock\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -46,14 +46,14 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIllinois Fighting Illini @ Texas
 LOCATION:United Supermarkets Arena\, Lubbock\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:Peacock (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401919847@open-sports-cal
-DTSTART:20261114T180000Z
-DTEND:20261114T210000Z
+DTSTART:20261114T190000Z
+DTEND:20261114T220000Z
 SUMMARY:Stonehill Skyhawks @ Texas Tech Red Raiders
 DESCRIPTION:NCAA Men's Basketball 2026-27\nStonehill Skyhawks @ Texas Tech 
  Red Raiders\nUnited Supermarkets Arena\, Lubbock\, TX\nBroadcast: ESPN+ (s
@@ -61,7 +61,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStonehill Skyhawks @ Texas Tech
 LOCATION:United Supermarkets Arena\, Lubbock\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -76,14 +76,14 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLSU New Orleans Privateers @ Tex
 LOCATION:United Supermarkets Arena\, Lubbock\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401915942@open-sports-cal
-DTSTART:20261125T010000Z
-DTEND:20261125T040000Z
+DTSTART:20261125T013700Z
+DTEND:20261125T043700Z
 SUMMARY:Texas Tech Red Raiders @ Louisville Cardinals
 DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas Tech Red Raiders @ Louisvi
  lle Cardinals\nMichelob ULTRA Arena\, Las Vegas\, NV\nNeutral site\nBroadc
@@ -91,9 +91,39 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas Tech Red Raiders @ Louisvi
 LOCATION:Michelob ULTRA Arena\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-men-401920531@open-sports-cal
+DTSTART:20261127T045700Z
+DTEND:20261127T075700Z
+SUMMARY:Texas Tech Red Raiders @ Oregon Ducks
+DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas Tech Red Raiders @ Oregon 
+ Ducks\nMichelob ULTRA Arena\, Las Vegas\, NV\nNeutral site\nBroadcast: ESP
+ N2
+LOCATION:Michelob ULTRA Arena\, Las Vegas\, NV
+CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN2
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-men-401920535@open-sports-cal
+DTSTART:20261128T043000Z
+DTEND:20261128T073000Z
+SUMMARY:San Diego State Aztecs @ Texas Tech Red Raiders
+DESCRIPTION:NCAA Men's Basketball 2026-27\nSan Diego State Aztecs @ Texas T
+ ech Red Raiders\nMichelob ULTRA Arena\, Las Vegas\, NV\nNeutral site\nBroa
+ dcast: ESPN2
+LOCATION:Michelob ULTRA Arena\, Las Vegas\, NV
+CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN2
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921135@open-sports-cal
@@ -106,7 +136,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOmaha Mavericks @ Texas Tech Red
 LOCATION:United Supermarkets Arena\, Lubbock\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -116,11 +146,11 @@ DTSTART:20261213T190000Z
 DTEND:20261213T220000Z
 SUMMARY:USC Trojans @ Texas Tech Red Raiders
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUSC Trojans @ Texas Tech Red Rai
- ders\nDickies Arena\, Fort Worth\, TX\nNeutral site\nBroadcast: ESPN2
-LOCATION:Dickies Arena\, Fort Worth\, TX
+ ders\nAriat Arena\, Fort Worth\, TX\nNeutral site\nBroadcast: ESPN2
+LOCATION:Ariat Arena\, Fort Worth\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -130,27 +160,29 @@ DTSTART:20261216T003000Z
 DTEND:20261216T033000Z
 SUMMARY:Incarnate Word Cardinals @ Texas Tech Red Raiders
 DESCRIPTION:NCAA Men's Basketball 2026-27\nIncarnate Word Cardinals @ Texas
-  Tech Red Raiders\nUnited Supermarkets Arena\, Lubbock\, TX\nBroadcast: Br
- oadcast not announced
+  Tech Red Raiders\nUnited Supermarkets Arena\, Lubbock\, TX\nBroadcast: ES
+ PN+ (streaming)
 LOCATION:United Supermarkets Arena\, Lubbock\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401909692@open-sports-cal
 DTSTART:20261222T000000Z
 DTEND:20261222T030000Z
-SUMMARY:Texas Tech Red Raiders @ Duke Blue Devils
-DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas Tech Red Raiders @ Duke Bl
- ue Devils\nMadison Square Garden\, New York\, NY\nNeutral site\nBroadcast:
-  Broadcast not announced
+SUMMARY:Duke Blue Devils @ Texas Tech Red Raiders
+DESCRIPTION:NCAA Men's Basketball 2026-27\nDuke Blue Devils @ Texas Tech Re
+ d Raiders\nMadison Square Garden\, New York\, NY\nNeutral site\nBroadcast:
+  Prime Video (streaming)
 LOCATION:Madison Square Garden\, New York\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:Prime Video (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921138@open-sports-cal
@@ -163,7 +195,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMississippi Valley State Delta D
 LOCATION:United Supermarkets Arena\, Lubbock\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -173,11 +205,11 @@ DTSTART:20270102T170000Z
 DTEND:20270102T200000Z
 SUMMARY:Texas Tech Red Raiders @ Cincinnati Bearcats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas Tech Red Raiders @ Cincinn
- ati Bearcats\nFifth Third Arena\, Cincinnati\, OH\nBroadcast: Fox
-LOCATION:Fifth Third Arena\, Cincinnati\, OH
+ ati Bearcats\nFifth Third Arena (OH)\, Cincinnati\, OH\nBroadcast: Fox
+LOCATION:Fifth Third Arena (OH)\, Cincinnati\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:Fox
 END:VEVENT
@@ -192,7 +224,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBaylor Bears @ Texas Tech Red Ra
 LOCATION:United Supermarkets Arena\, Lubbock\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:Peacock (streaming)
 END:VEVENT
@@ -206,7 +238,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas Tech Red Raiders @ TCU Hor
 LOCATION:Schollmaier Arena\, Fort Worth\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:TNT
 END:VEVENT
@@ -221,7 +253,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nArizona State Sun Devils @ Texas
 LOCATION:United Supermarkets Arena\, Lubbock\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:FS1
 END:VEVENT
@@ -236,7 +268,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIowa State Cyclones @ Texas Tech
 LOCATION:United Supermarkets Arena\, Lubbock\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -250,7 +282,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas Tech Red Raiders @ Houston
 LOCATION:Fertitta Center\, Houston\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -263,7 +295,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nArizona Wildcats @ Texas Tech Re
 LOCATION:United Supermarkets Arena\, Lubbock\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:Fox
 END:VEVENT
@@ -278,7 +310,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas Tech Red Raiders @ Oklahom
 LOCATION:Gallagher-Iba Arena\, Stillwater\, OK
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:Peacock (streaming)
 END:VEVENT
@@ -293,7 +325,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUCF Knights @ Texas Tech Red Rai
 LOCATION:United Supermarkets Arena\, Lubbock\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -306,7 +338,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas Tech Red Raiders @ Colorad
 LOCATION:CU Events Center\, Boulder\, CO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:ESPN
 END:VEVENT
@@ -320,7 +352,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas Tech Red Raiders @ Kansas
 LOCATION:Allen Fieldhouse\, Lawrence\, KS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ABC
 END:VEVENT
@@ -335,7 +367,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Virginia Mountaineers @ Tex
 LOCATION:United Supermarkets Arena\, Lubbock\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -349,7 +381,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHouston Cougars @ Texas Tech Red
 LOCATION:United Supermarkets Arena\, Lubbock\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN
 END:VEVENT
@@ -364,7 +396,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas Tech Red Raiders @ UCF Kni
 LOCATION:Addition Financial Arena\, Orlando\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -378,7 +410,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas Tech Red Raiders @ Kansas
 LOCATION:Bramlage Coliseum\, Manhattan\, KS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -392,7 +424,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCincinnati Bearcats @ Texas Tech
 LOCATION:United Supermarkets Arena\, Lubbock\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922758@open-sports-cal
@@ -405,7 +437,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas Tech Red Raiders @ Utah Ut
 LOCATION:Jon M. Huntsman Center\, Salt Lake City\, UT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -418,7 +450,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBYU Cougars @ Texas Tech Red Rai
 LOCATION:United Supermarkets Arena\, Lubbock\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:FS1
 END:VEVENT

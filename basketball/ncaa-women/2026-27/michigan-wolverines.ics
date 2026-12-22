@@ -17,7 +17,7 @@ LOCATION:Crisler Center\, Ann Arbor\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FS1
 END:VEVENT
@@ -32,7 +32,7 @@ LOCATION:Crisler Center\, Ann Arbor\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:B1G+ (streaming)
 END:VEVENT
@@ -47,7 +47,7 @@ LOCATION:Levien Gymnasium\, New York\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -57,15 +57,14 @@ DTSTART:20261117T010000Z
 DTEND:20261117T040000Z
 SUMMARY:Michigan Wolverines @ Central Michigan Chippewas
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMichigan Wolverines @ Central 
- Michigan Chippewas\nMcGuirk Arena\, Mount Pleasant\, MI\nBroadcast: ESPN+ 
- (streaming)
+ Michigan Chippewas\nMcGuirk Arena\, Mount Pleasant\, MI\nBroadcast: CBSSN
 LOCATION:McGuirk Arena\, Mount Pleasant\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:CBSSN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401916196@open-sports-cal
@@ -73,29 +72,31 @@ DTSTART:20261119T000000Z
 DTEND:20261119T030000Z
 SUMMARY:Niagara Purple Eagles @ Michigan Wolverines
 DESCRIPTION:NCAA Women's Basketball 2026-27\nNiagara Purple Eagles @ Michig
- an Wolverines\nCrisler Center\, Ann Arbor\, MI\nBroadcast: Broadcast not a
- nnounced
+ an Wolverines\nCrisler Center\, Ann Arbor\, MI\nBroadcast: B1G+ (streaming
+ )
 LOCATION:Crisler Center\, Ann Arbor\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913729@open-sports-cal
 DTSTART:20261123T210000Z
 DTEND:20261124T000000Z
-SUMMARY:Michigan Wolverines @ Miami Hurricanes
-DESCRIPTION:NCAA Women's Basketball 2026-27\nMichigan Wolverines @ Miami Hu
- rricanes\nBaha Mar Convention Center\, Nassau\, Bahamas\nNeutral site\nBro
- adcast: Broadcast not announced
+SUMMARY:Miami Hurricanes @ Michigan Wolverines
+DESCRIPTION:NCAA Women's Basketball 2026-27\nMiami Hurricanes @ Michigan Wo
+ lverines\nBaha Mar Convention Center\, Nassau\, Bahamas\nNeutral site\nBro
+ adcast: BDG Sports Live (streaming)
 LOCATION:Baha Mar Convention Center\, Nassau\, Bahamas
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Nassau
+X-BROADCAST:BDG Sports Live (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927070@open-sports-cal
@@ -104,13 +105,14 @@ DTEND:20261125T213000Z
 SUMMARY:Toledo Rockets @ Michigan Wolverines
 DESCRIPTION:NCAA Women's Basketball 2026-27\nToledo Rockets @ Michigan Wolv
  erines\nBaha Mar Convention Center\, Nassau\, Bahamas\nNeutral site\nBroad
- cast: Broadcast not announced
+ cast: BDG Sports Live (streaming)
 LOCATION:Baha Mar Convention Center\, Nassau\, Bahamas
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Nassau
+X-BROADCAST:BDG Sports Live (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927071@open-sports-cal
@@ -118,29 +120,29 @@ DTSTART:20261201T000000Z
 DTEND:20261201T030000Z
 SUMMARY:Southern Indiana Screaming Eagles @ Michigan Wolverines
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSouthern Indiana Screaming Eag
- les @ Michigan Wolverines\nCrisler Center\, Ann Arbor\, MI\nBroadcast: Bro
- adcast not announced
+ les @ Michigan Wolverines\nCrisler Center\, Ann Arbor\, MI\nBroadcast: B1G
+ + (streaming)
 LOCATION:Crisler Center\, Ann Arbor\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927072@open-sports-cal
-DTSTART:20261205T070000Z
-DTEND:20261205T100000Z
-SUMMARY:Michigan Wolverines @ Oklahoma Sooners
-DESCRIPTION:NCAA Women's Basketball 2026-27\nMichigan Wolverines @ Oklahoma
-  Sooners\nBarclaycard Center\, Madrid\, Spain\nNeutral site\nBroadcast: Fo
- x
-LOCATION:Barclaycard Center\, Madrid\, Spain
+DTSTART:20261205T190000Z
+DTEND:20261205T220000Z
+SUMMARY:Oklahoma Sooners @ Michigan Wolverines
+DESCRIPTION:NCAA Women's Basketball 2026-27\nOklahoma Sooners @ Michigan Wo
+ lverines\nBarclays Center\, Brooklyn\, NY\nNeutral site\nBroadcast: Fox
+LOCATION:Barclays Center\, Brooklyn\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
-X-TIMEZONE:Europe/Madrid
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
 X-BROADCAST:Fox
 END:VEVENT
 BEGIN:VEVENT
@@ -149,14 +151,15 @@ DTSTART:20261208T000000Z
 DTEND:20261208T030000Z
 SUMMARY:Kent State Golden Flashes @ Michigan Wolverines
 DESCRIPTION:NCAA Women's Basketball 2026-27\nKent State Golden Flashes @ Mi
- chigan Wolverines\nCrisler Center\, Ann Arbor\, MI\nBroadcast: Broadcast n
- ot announced
+ chigan Wolverines\nCrisler Center\, Ann Arbor\, MI\nBroadcast: B1G+ (strea
+ ming)
 LOCATION:Crisler Center\, Ann Arbor\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401921855@open-sports-cal
@@ -164,15 +167,14 @@ DTSTART:20261212T000000Z
 DTEND:20261212T030000Z
 SUMMARY:Michigan Wolverines @ Maryland Terrapins
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMichigan Wolverines @ Maryland
-  Terrapins\nXFINITY Center\, College Park\, MD\nBroadcast: Peacock (stream
- ing) / NBCSN
+  Terrapins\nXFINITY Center\, College Park\, MD\nBroadcast: NBCSN
 LOCATION:XFINITY Center\, College Park\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:Peacock (streaming) / NBCSN
+X-BROADCAST:NBCSN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927074@open-sports-cal
@@ -180,14 +182,14 @@ DTSTART:20261221T170000Z
 DTEND:20261221T200000Z
 SUMMARY:Detroit Mercy Titans @ Michigan Wolverines
 DESCRIPTION:NCAA Women's Basketball 2026-27\nDetroit Mercy Titans @ Michiga
- n Wolverines\nCrisler Center\, Ann Arbor\, MI\nBroadcast: Broadcast not an
- nounced
+ n Wolverines\nCrisler Center\, Ann Arbor\, MI\nBroadcast: B1G+ (streaming)
 LOCATION:Crisler Center\, Ann Arbor\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401921857@open-sports-cal
@@ -200,7 +202,7 @@ LOCATION:Crisler Center\, Ann Arbor\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FS1
 END:VEVENT
@@ -215,7 +217,7 @@ LOCATION:Mackey Arena\, West Lafayette\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:BTN
 END:VEVENT
@@ -231,7 +233,7 @@ LOCATION:Crisler Center\, Ann Arbor\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:Peacock (streaming) / NBCSN
 END:VEVENT
@@ -247,7 +249,7 @@ LOCATION:Crisler Center\, Ann Arbor\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:Peacock (streaming) / NBCSN
 END:VEVENT
@@ -262,7 +264,7 @@ LOCATION:Pinnacle Bank Arena\, Lincoln\, NE
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:FS1
 END:VEVENT
@@ -277,7 +279,7 @@ LOCATION:Crisler Center\, Ann Arbor\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:BTN
 END:VEVENT
@@ -293,7 +295,7 @@ LOCATION:State Farm Center\, Champaign\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:Peacock (streaming) / NBCSN
 END:VEVENT
@@ -309,7 +311,7 @@ LOCATION:Crisler Center\, Ann Arbor\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:Peacock (streaming) / NBCSN
 END:VEVENT
@@ -325,7 +327,7 @@ LOCATION:Crisler Center\, Ann Arbor\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -339,7 +341,7 @@ LOCATION:Galen Center\, Los Angeles\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:Fox
 END:VEVENT
@@ -354,7 +356,7 @@ LOCATION:Pauley Pavilion\, Los Angeles\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:FS1
 END:VEVENT
@@ -369,7 +371,7 @@ LOCATION:Crisler Center\, Ann Arbor\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:Fox
 END:VEVENT
@@ -385,7 +387,7 @@ LOCATION:Crisler Center\, Ann Arbor\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -401,7 +403,7 @@ LOCATION:The Barn by Blue Cross and Blue Shield of Minnesota\, Minneapolis\
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -415,7 +417,7 @@ LOCATION:Kohl Center\, Madison\, WI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:BTN
 END:VEVENT
@@ -431,7 +433,7 @@ LOCATION:Crisler Center\, Ann Arbor\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:Peacock (streaming) / NBCSN
 END:VEVENT
@@ -447,7 +449,7 @@ LOCATION:Breslin Center\, East Lansing\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:Peacock (streaming) / NBCSN
 END:VEVENT

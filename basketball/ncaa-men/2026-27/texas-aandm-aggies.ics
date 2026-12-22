@@ -16,7 +16,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAlabama State Hornets @ Texas A&
 LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthern Kentucky Norse @ Texas
 LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -45,7 +45,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUL Monroe Warhawks @ Texas A&M A
 LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -59,7 +59,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOklahoma State Cowboys @ Texas A
 LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -73,7 +73,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSE Louisiana Lions @ Texas A&M A
 LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -87,21 +87,21 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M Aggies @ TCU Horned Fr
 LOCATION:Schollmaier Arena\, Fort Worth\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:Peacock (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920809@open-sports-cal
-DTSTART:20261125T193000Z
-DTEND:20261125T223000Z
+DTSTART:20261125T211300Z
+DTEND:20261126T001300Z
 SUMMARY:Texas A&M Aggies @ Xavier Musketeers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M Aggies @ Xavier Musket
  eers\nImperial Arena\, Nassau\, Bahamas\nNeutral site\nBroadcast: ESPN2
 LOCATION:Imperial Arena\, Nassau\, Bahamas
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Nassau
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -116,7 +116,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMarquette Golden Eagles @ Texas
 LOCATION:Imperial Arena\, Nassau\, Bahamas
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Nassau
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -130,7 +130,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStanford Cardinal @ Texas A&M Ag
 LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPNU
 END:VEVENT
@@ -145,7 +145,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nArkansas-Pine Bluff Golden Lions
 LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -160,7 +160,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFlorida State Seminoles @ Texas
 LOCATION:Toyota Center (Houston)\, Houston\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPNU
 END:VEVENT
@@ -174,7 +174,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHoly Cross Crusaders @ Texas A&M
 LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -184,13 +184,13 @@ DTSTART:20261221T190000Z
 DTEND:20261221T220000Z
 SUMMARY:North Florida Ospreys @ Texas A&M Aggies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Florida Ospreys @ Texas A&
- M Aggies\nReed Arena\, College Station\, TX\nBroadcast: Broadcast not anno
- unced
+ M Aggies\nReed Arena\, College Station\, TX\nBroadcast: SECN+ (streaming)
 LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:SECN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920815@open-sports-cal
@@ -198,13 +198,14 @@ DTSTART:20261230T010000Z
 DTEND:20261230T040000Z
 SUMMARY:Prairie View A&M Panthers @ Texas A&M Aggies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nPrairie View A&M Panthers @ Texa
- s A&M Aggies\nReed Arena\, College Station\, TX\nBroadcast: Broadcast not 
- announced
+ s A&M Aggies\nReed Arena\, College Station\, TX\nBroadcast: SECN+ (streami
+ ng)
 LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:SECN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401902307@open-sports-cal
@@ -216,7 +217,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAuburn Tigers @ Texas A&M Aggies
 LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -230,7 +231,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M Aggies @ Missouri Tige
 LOCATION:Mizzou Arena\, Columbia\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -244,7 +245,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M Aggies @ South Carolin
 LOCATION:Colonial Life Arena\, Columbia\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -259,7 +260,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nArkansas Razorbacks @ Texas A&M
 LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -272,7 +273,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLSU Tigers @ Texas A&M Aggies\nR
 LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -282,12 +283,11 @@ DTSTART:20270121T000000Z
 DTEND:20270121T030000Z
 SUMMARY:Texas A&M Aggies @ Florida Gators
 DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M Aggies @ Florida Gator
- s\nStephen C. O'Connell Center\, Gainesville\, FL\nBroadcast: Broadcast no
- t announced
-LOCATION:Stephen C. O'Connell Center\, Gainesville\, FL
+ s\nTower Hill Arena\, Gainesville\, FL\nBroadcast: Broadcast not announced
+LOCATION:Tower Hill Arena\, Gainesville\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -301,7 +301,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M Aggies @ Ole Miss Rebe
 LOCATION:The Sandy and John Black Pavilion at Ole Miss\, Oxford\, MS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -316,7 +316,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTennessee Volunteers @ Texas A&M
 LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -330,7 +330,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M Aggies @ Vanderbilt Co
 LOCATION:Memorial Gymnasium (TN)\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -343,7 +343,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOklahoma Sooners @ Texas A&M Agg
 LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -357,7 +357,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M Aggies @ Mississippi S
 LOCATION:Humphrey Coliseum\, Starkville\, MS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -371,7 +371,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nGeorgia Bulldogs @ Texas A&M Agg
 LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -385,7 +385,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M Aggies @ Texas Longhor
 LOCATION:Moody Center\, Austin\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -399,7 +399,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nVanderbilt Commodores @ Texas A&
 LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-BROADCAST:ESPN2
 END:VEVENT
 BEGIN:VEVENT
@@ -412,7 +412,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAlabama Crimson Tide @ Texas A&M
 LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -426,7 +426,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M Aggies @ LSU Tigers\nP
 LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -440,7 +440,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M Aggies @ Kentucky Wild
 LOCATION:Rupp Arena\, Lexington\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -453,7 +453,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas Longhorns @ Texas A&M Aggi
 LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT

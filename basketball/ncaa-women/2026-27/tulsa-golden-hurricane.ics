@@ -18,7 +18,7 @@ LOCATION:Reynolds Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -34,7 +34,7 @@ LOCATION:Reynolds Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -49,7 +49,7 @@ LOCATION:Reynolds Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPNU
 END:VEVENT
@@ -65,14 +65,14 @@ LOCATION:Reynolds Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401920211@open-sports-cal
-DTSTART:20261118T190000Z
-DTEND:20261118T220000Z
+DTSTART:20261119T003000Z
+DTEND:20261119T033000Z
 SUMMARY:LSU New Orleans Privateers @ Tulsa Golden Hurricane
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLSU New Orleans Privateers @ T
  ulsa Golden Hurricane\nReynolds Center\, Tulsa\, OK\nBroadcast: ESPN+ (str
@@ -81,7 +81,7 @@ LOCATION:Reynolds Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -91,42 +91,44 @@ DTSTART:20261122T220000Z
 DTEND:20261123T010000Z
 SUMMARY:Stephen F. Austin Ladyjacks @ Tulsa Golden Hurricane
 DESCRIPTION:NCAA Women's Basketball 2026-27\nStephen F. Austin Ladyjacks @ 
- Tulsa Golden Hurricane\nComerica Center\, Frisco\, TX\nNeutral site\nBroad
- cast: Broadcast not announced
-LOCATION:Comerica Center\, Frisco\, TX
+ Tulsa Golden Hurricane\nFifth Third Arena (TX)\, Frisco\, TX\nNeutral site
+ \nBroadcast: Broadcast not announced
+LOCATION:Fifth Third Arena (TX)\, Frisco\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401926029@open-sports-cal
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Central Michigan Chippewas @ Tulsa Golden Hurricane
-DESCRIPTION:NCAA Women's Basketball 2026-27\nCentral Michigan Chippewas @ T
- ulsa Golden Hurricane\nCommunity School of Naples\, Naples\, FL\nNeutral s
- ite\nStart time TBD\nBroadcast: Broadcast not announced
+DTSTART:20261127T181500Z
+DTEND:20261127T211500Z
+SUMMARY:Tulsa Golden Hurricane @ Central Michigan Chippewas
+DESCRIPTION:NCAA Women's Basketball 2026-27\nTulsa Golden Hurricane @ Centr
+ al Michigan Chippewas\nCommunity School of Naples\, Naples\, FL\nNeutral s
+ ite\nBroadcast: Broadcast not announced
 LOCATION:Community School of Naples\, Naples\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401926030@open-sports-cal
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Bowling Green Falcons @ Tulsa Golden Hurricane
-DESCRIPTION:NCAA Women's Basketball 2026-27\nBowling Green Falcons @ Tulsa 
- Golden Hurricane\nCommunity School of Naples\, Naples\, FL\nNeutral site\n
- Start time TBD\nBroadcast: Broadcast not announced
+DTSTART:20261128T160000Z
+DTEND:20261128T190000Z
+SUMMARY:Tulsa Golden Hurricane @ Bowling Green Falcons
+DESCRIPTION:NCAA Women's Basketball 2026-27\nTulsa Golden Hurricane @ Bowli
+ ng Green Falcons\nCommunity School of Naples\, Naples\, FL\nNeutral site\n
+ Broadcast: Broadcast not announced
 LOCATION:Community School of Naples\, Naples\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401923738@open-sports-cal
@@ -140,7 +142,7 @@ LOCATION:Reynolds Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -156,7 +158,7 @@ LOCATION:Reynolds Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -171,7 +173,7 @@ LOCATION:Reynolds Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -186,7 +188,7 @@ LOCATION:Reynolds Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -197,13 +199,14 @@ DTEND:20261221T023000Z
 SUMMARY:Middle Tennessee Blue Raiders @ Tulsa Golden Hurricane
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMiddle Tennessee Blue Raiders 
  @ Tulsa Golden Hurricane\nHarrah's Cherokee Resort\, Cherokee\, NC\nNeutra
- l site\nBroadcast: Broadcast not announced
+ l site\nBroadcast: WSN (streaming)
 LOCATION:Harrah's Cherokee Resort\, Cherokee\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:WSN (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401923741@open-sports-cal
@@ -212,13 +215,14 @@ DTEND:20261222T000000Z
 SUMMARY:Auburn Tigers @ Tulsa Golden Hurricane
 DESCRIPTION:NCAA Women's Basketball 2026-27\nAuburn Tigers @ Tulsa Golden H
  urricane\nHarrah's Cherokee Resort\, Cherokee\, NC\nNeutral site\nBroadcas
- t: Broadcast not announced
+ t: WSN (streaming)
 LOCATION:Harrah's Cherokee Resort\, Cherokee\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:WSN (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927633@open-sports-cal
@@ -231,7 +235,7 @@ LOCATION:Reynolds Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -241,14 +245,15 @@ DTSTART:20270103T213000Z
 DTEND:20270104T003000Z
 SUMMARY:East Carolina Pirates @ Tulsa Golden Hurricane
 DESCRIPTION:NCAA Women's Basketball 2026-27\nEast Carolina Pirates @ Tulsa 
- Golden Hurricane\nReynolds Center\, Tulsa\, OK\nBroadcast: Broadcast not a
- nnounced
+ Golden Hurricane\nReynolds Center\, Tulsa\, OK\nBroadcast: ESPN+ (streamin
+ g)
 LOCATION:Reynolds Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927529@open-sports-cal
@@ -256,14 +261,15 @@ DTSTART:20270107T000000Z
 DTEND:20270107T030000Z
 SUMMARY:Tulsa Golden Hurricane @ South Florida Bulls
 DESCRIPTION:NCAA Women's Basketball 2026-27\nTulsa Golden Hurricane @ South
-  Florida Bulls\nYuengling Center\, Tampa\, FL\nBroadcast: Broadcast not an
- nounced
+  Florida Bulls\nYuengling Center\, Tampa\, FL\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:Yuengling Center\, Tampa\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927533@open-sports-cal
@@ -272,13 +278,14 @@ DTEND:20270109T220000Z
 SUMMARY:Tulsa Golden Hurricane @ Florida Atlantic Owls
 DESCRIPTION:NCAA Women's Basketball 2026-27\nTulsa Golden Hurricane @ Flori
  da Atlantic Owls\nAbessinio Court at Eleanor R. Baldwin Arena\, Boca Raton
- \, FL\nBroadcast: Broadcast not announced
+ \, FL\nBroadcast: ESPN+ (streaming)
 LOCATION:Abessinio Court at Eleanor R. Baldwin Arena\, Boca Raton\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927542@open-sports-cal
@@ -286,14 +293,14 @@ DTSTART:20270114T003000Z
 DTEND:20270114T033000Z
 SUMMARY:UTSA Roadrunners @ Tulsa Golden Hurricane
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUTSA Roadrunners @ Tulsa Golde
- n Hurricane\nReynolds Center\, Tulsa\, OK\nBroadcast: Broadcast not announ
- ced
+ n Hurricane\nReynolds Center\, Tulsa\, OK\nBroadcast: ESPN+ (streaming)
 LOCATION:Reynolds Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927550@open-sports-cal
@@ -301,14 +308,14 @@ DTSTART:20270121T003000Z
 DTEND:20270121T033000Z
 SUMMARY:Charlotte 49ers @ Tulsa Golden Hurricane
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCharlotte 49ers @ Tulsa Golden
-  Hurricane\nReynolds Center\, Tulsa\, OK\nBroadcast: Broadcast not announc
- ed
+  Hurricane\nReynolds Center\, Tulsa\, OK\nBroadcast: ESPN+ (streaming)
 LOCATION:Reynolds Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927560@open-sports-cal
@@ -322,7 +329,7 @@ LOCATION:Tudor Fieldhouse\, Houston\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927563@open-sports-cal
@@ -336,7 +343,7 @@ LOCATION:The Super Pit\, Denton\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -345,14 +352,14 @@ DTSTART:20270130T170000Z
 DTEND:20270130T200000Z
 SUMMARY:South Florida Bulls @ Tulsa Golden Hurricane
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSouth Florida Bulls @ Tulsa Go
- lden Hurricane\nReynolds Center\, Tulsa\, OK\nBroadcast: Broadcast not ann
- ounced
+ lden Hurricane\nReynolds Center\, Tulsa\, OK\nBroadcast: ESPNU
 LOCATION:Reynolds Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPNU
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927577@open-sports-cal
@@ -366,7 +373,7 @@ LOCATION:UTSA Convocation Center\, San Antonio\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -381,7 +388,7 @@ LOCATION:Reynolds Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -396,7 +403,7 @@ LOCATION:Liacouras Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -410,7 +417,7 @@ LOCATION:Reynolds Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -424,7 +431,7 @@ LOCATION:Bartow Arena\, Birmingham\, AL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -439,7 +446,7 @@ LOCATION:Elma Roane Fieldhouse\, Memphis\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -454,7 +461,7 @@ LOCATION:Reynolds Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -469,7 +476,7 @@ LOCATION:Charles Koch Arena\, Wichita\, KS
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -484,7 +491,7 @@ LOCATION:Reynolds Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

@@ -16,7 +16,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nReinhardt Eagles @ Mercer Bears\
 LOCATION:Hawkins Arena\, Macon\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -30,7 +30,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMercer Bears @ Virginia Tech Hok
 LOCATION:Cassell Coliseum\, Blacksburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -44,7 +44,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMercer Bears @ Davidson Wildcats
 LOCATION:John M. Belk Arena\, Davidson\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -59,7 +59,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMercer Bears @ Georgia Southern
 LOCATION:Jack and Ruth Ann Hill Convocation Center\, Statesboro\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -73,7 +73,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMercer Bears @ West Virginia Mou
 LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -87,7 +87,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMercer Bears @ Presbyterian Blue
 LOCATION:Templeton Center\, Clinton\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -101,7 +101,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCharleston Southern Buccaneers @
 LOCATION:Hawkins Arena\, Macon\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -116,7 +116,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMercer Bears @ Florida Atlantic
 LOCATION:Abessinio Court at Eleanor R. Baldwin Arena\, Boca Raton\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -131,7 +131,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nGeorgia Southern-East Georgia Go
 LOCATION:Hawkins Arena\, Macon\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -145,21 +145,21 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMercer Bears @ Georgia State Pan
 LOCATION:GSU Convocation Center\, Atlanta\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911823@open-sports-cal
-DTSTART:20261205T190000Z
-DTEND:20261205T220000Z
+DTSTART:20261205T210000Z
+DTEND:20261206T000000Z
 SUMMARY:Wofford Terriers @ Mercer Bears
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWofford Terriers @ Mercer Bears\
  nHawkins Arena\, Macon\, GA\nBroadcast: ESPN+ (streaming)
 LOCATION:Hawkins Arena\, Macon\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -173,7 +173,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMercer Bears @ Arizona State Sun
 LOCATION:Desert Financial Arena\, Tempe\, AZ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Phoenix
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -183,12 +183,13 @@ DTSTART:20261216T020000Z
 DTEND:20261216T050000Z
 SUMMARY:Mercer Bears @ New Mexico Lobos
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMercer Bears @ New Mexico Lobos\
- nThe Pit\, Albuquerque\, NM\nBroadcast: Broadcast not announced
+ nThe Pit\, Albuquerque\, NM\nBroadcast: MW+ (streaming)
 LOCATION:The Pit\, Albuquerque\, NM
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911828@open-sports-cal
@@ -200,7 +201,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMercer Bears @ Chattanooga Mocs\
 LOCATION:McKenzie Arena\, Chattanooga\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -215,7 +216,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMercer Bears @ Tennessee Tech Go
 LOCATION:Hooper Eblen Center\, Cookeville\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -229,7 +230,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEast Tennessee State Buccaneers
 LOCATION:Hawkins Arena\, Macon\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -239,12 +240,13 @@ DTSTART:20270106T230000Z
 DTEND:20270107T020000Z
 SUMMARY:Western Carolina Catamounts @ Mercer Bears
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Carolina Catamounts @ Me
- rcer Bears\nHawkins Arena\, Macon\, GA\nBroadcast: Broadcast not announced
+ rcer Bears\nHawkins Arena\, Macon\, GA\nBroadcast: ESPN+ (streaming)
 LOCATION:Hawkins Arena\, Macon\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911851@open-sports-cal
@@ -252,26 +254,28 @@ DTSTART:20270109T190000Z
 DTEND:20270109T220000Z
 SUMMARY:Mercer Bears @ Wofford Terriers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMercer Bears @ Wofford Terriers\
- nJerry Richardson Indoor Stadium\, Spartanburg\, SC\nBroadcast: Broadcast 
- not announced
+ nJerry Richardson Indoor Stadium\, Spartanburg\, SC\nBroadcast: ESPN+ (str
+ eaming)
 LOCATION:Jerry Richardson Indoor Stadium\, Spartanburg\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911856@open-sports-cal
-DTSTART:20270113T230000Z
-DTEND:20270114T020000Z
+DTSTART:20270112T000000Z
+DTEND:20270112T030000Z
 SUMMARY:Samford Bulldogs @ Mercer Bears
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSamford Bulldogs @ Mercer Bears\
- nHawkins Arena\, Macon\, GA\nBroadcast: Broadcast not announced
+ nHawkins Arena\, Macon\, GA\nBroadcast: ESPN2
 LOCATION:Hawkins Arena\, Macon\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN2
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911861@open-sports-cal
@@ -279,12 +283,13 @@ DTSTART:20270116T210000Z
 DTEND:20270117T000000Z
 SUMMARY:Mercer Bears @ Furman Paladins
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMercer Bears @ Furman Paladins\n
- Timmons Arena\, Greenville\, SC\nBroadcast: Broadcast not announced
+ Timmons Arena\, Greenville\, SC\nBroadcast: ESPN+ (streaming)
 LOCATION:Timmons Arena\, Greenville\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911866@open-sports-cal
@@ -292,13 +297,13 @@ DTSTART:20270118T230000Z
 DTEND:20270119T020000Z
 SUMMARY:Mercer Bears @ Western Carolina Catamounts
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMercer Bears @ Western Carolina 
- Catamounts\nRamsey Center\, Cullowhee\, NC\nBroadcast: Broadcast not annou
- nced
+ Catamounts\nRamsey Center\, Cullowhee\, NC\nBroadcast: ESPN+ (streaming)
 LOCATION:Ramsey Center\, Cullowhee\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911869@open-sports-cal
@@ -306,12 +311,13 @@ DTSTART:20270120T230000Z
 DTEND:20270121T020000Z
 SUMMARY:VMI Keydets @ Mercer Bears
 DESCRIPTION:NCAA Men's Basketball 2026-27\nVMI Keydets @ Mercer Bears\nHawk
- ins Arena\, Macon\, GA\nBroadcast: Broadcast not announced
+ ins Arena\, Macon\, GA\nBroadcast: ESPN+ (streaming)
 LOCATION:Hawkins Arena\, Macon\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911877@open-sports-cal
@@ -319,12 +325,13 @@ DTSTART:20270123T190000Z
 DTEND:20270123T220000Z
 SUMMARY:UNC Greensboro Spartans @ Mercer Bears
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUNC Greensboro Spartans @ Mercer
-  Bears\nHawkins Arena\, Macon\, GA\nBroadcast: Broadcast not announced
+  Bears\nHawkins Arena\, Macon\, GA\nBroadcast: ESPN+ (streaming)
 LOCATION:Hawkins Arena\, Macon\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911880@open-sports-cal
@@ -332,13 +339,14 @@ DTSTART:20270128T000000Z
 DTEND:20270128T030000Z
 SUMMARY:Mercer Bears @ East Tennessee State Buccaneers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMercer Bears @ East Tennessee St
- ate Buccaneers\nFreedom Hall (TN)\, Johnson City\, TN\nBroadcast: Broadcas
- t not announced
+ ate Buccaneers\nFreedom Hall (TN)\, Johnson City\, TN\nBroadcast: ESPN+ (s
+ treaming)
 LOCATION:Freedom Hall (TN)\, Johnson City\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911884@open-sports-cal
@@ -346,12 +354,13 @@ DTSTART:20270130T190000Z
 DTEND:20270130T220000Z
 SUMMARY:The Citadel Bulldogs @ Mercer Bears
 DESCRIPTION:NCAA Men's Basketball 2026-27\nThe Citadel Bulldogs @ Mercer Be
- ars\nHawkins Arena\, Macon\, GA\nBroadcast: Broadcast not announced
+ ars\nHawkins Arena\, Macon\, GA\nBroadcast: ESPN+ (streaming)
 LOCATION:Hawkins Arena\, Macon\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911896@open-sports-cal
@@ -363,7 +372,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFurman Paladins @ Mercer Bears\n
 LOCATION:Hawkins Arena\, Macon\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -376,7 +385,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMercer Bears @ VMI Keydets\nCame
 LOCATION:Cameron Hall\, Lexington\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -390,7 +399,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMercer Bears @ UNC Greensboro Sp
 LOCATION:Bodford Arena\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -404,7 +413,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTennessee Tech Golden Eagles @ M
 LOCATION:Hawkins Arena\, Macon\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -417,7 +426,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nChattanooga Mocs @ Mercer Bears\
 LOCATION:Hawkins Arena\, Macon\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -430,7 +439,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMercer Bears @ Samford Bulldogs\
 LOCATION:Pete Hanna Center\, Homewood\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -444,7 +453,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMercer Bears @ The Citadel Bulld
 LOCATION:McAlister Field House\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

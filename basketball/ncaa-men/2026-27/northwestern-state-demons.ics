@@ -16,7 +16,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthwestern State Demons @ Bayl
 LOCATION:Foster Pavilion\, Waco\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthwestern State Demons @ Miss
 LOCATION:Humphrey Coliseum\, Starkville\, MS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -45,7 +45,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthwestern State Demons @ Murr
 LOCATION:CFSB Center\, Murray\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -60,7 +60,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMillsaps Majors @ Northwestern S
 LOCATION:Prather Coliseum\, Natchitoches\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -75,7 +75,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthwestern State Demons @ Litt
 LOCATION:Jack Stephens Center\, Little Rock\, AR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -90,7 +90,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUT Arlington Mavericks @ Northwe
 LOCATION:Prather Coliseum\, Natchitoches\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -105,22 +105,24 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Florida Argonauts @ Northwe
 LOCATION:Prather Coliseum\, Natchitoches\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925081@open-sports-cal
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
+DTSTART:20261202T003000Z
+DTEND:20261202T033000Z
 SUMMARY:Ecclesia Royals @ Northwestern State Demons
 DESCRIPTION:NCAA Men's Basketball 2026-27\nEcclesia Royals @ Northwestern S
- tate Demons\nPrather Coliseum\, Natchitoches\, LA\nStart time TBD\nBroadca
- st: Broadcast not announced
+ tate Demons\nPrather Coliseum\, Natchitoches\, LA\nBroadcast: ESPN+ (strea
+ ming)
 LOCATION:Prather Coliseum\, Natchitoches\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925015@open-sports-cal
@@ -132,7 +134,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthwestern State Demons @ Lama
 LOCATION:Montagne Center\, Beaumont\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -142,13 +144,14 @@ DTSTART:20261209T020000Z
 DTEND:20261209T050000Z
 SUMMARY:Northwestern State Demons @ Grand Canyon Lopes
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthwestern State Demons @ Gran
- d Canyon Lopes\nGlobal Credit Union Arena\, Phoenix\, AZ\nBroadcast: Broad
- cast not announced
+ d Canyon Lopes\nGlobal Credit Union Arena\, Phoenix\, AZ\nBroadcast: MW+ (
+ streaming)
 LOCATION:Global Credit Union Arena\, Phoenix\, AZ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Phoenix
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401926737@open-sports-cal
@@ -161,7 +164,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthwestern State Demons @ UT M
 LOCATION:Kathleen and Tom Elam Center\, Martin\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -171,13 +174,14 @@ DTSTART:20261219T213000Z
 DTEND:20261220T003000Z
 SUMMARY:McNeese Cowboys @ Northwestern State Demons
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMcNeese Cowboys @ Northwestern S
- tate Demons\nPrather Coliseum\, Natchitoches\, LA\nBroadcast: Broadcast no
- t announced
+ tate Demons\nPrather Coliseum\, Natchitoches\, LA\nBroadcast: ESPN+ (strea
+ ming)
 LOCATION:Prather Coliseum\, Natchitoches\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920823@open-sports-cal
@@ -190,7 +194,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSE Louisiana Lions @ Northwester
 LOCATION:Prather Coliseum\, Natchitoches\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -205,7 +209,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthwestern State Demons @ Step
 LOCATION:William R. Johnson Coliseum\, Nacogdoches\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -215,13 +219,14 @@ DTSTART:20270102T213000Z
 DTEND:20270103T003000Z
 SUMMARY:LSU New Orleans Privateers @ Northwestern State Demons
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLSU New Orleans Privateers @ Nor
- thwestern State Demons\nPrather Coliseum\, Natchitoches\, LA\nBroadcast: B
- roadcast not announced
+ thwestern State Demons\nPrather Coliseum\, Natchitoches\, LA\nBroadcast: E
+ SPN+ (streaming)
 LOCATION:Prather Coliseum\, Natchitoches\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925071@open-sports-cal
@@ -229,13 +234,14 @@ DTSTART:20270105T003000Z
 DTEND:20270105T033000Z
 SUMMARY:Northwestern State Demons @ Nicholls Colonels
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthwestern State Demons @ Nich
- olls Colonels\nDavid R. Stopher Gymnasium\, Thibodaux\, LA\nBroadcast: Bro
- adcast not announced
+ olls Colonels\nDavid R. Stopher Gymnasium\, Thibodaux\, LA\nBroadcast: ESP
+ N+ (streaming)
 LOCATION:David R. Stopher Gymnasium\, Thibodaux\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925083@open-sports-cal
@@ -244,12 +250,13 @@ DTEND:20270110T003000Z
 SUMMARY:Northwestern State Demons @ Texas A&M-Corpus Christi Islanders
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthwestern State Demons @ Texa
  s A&M-Corpus Christi Islanders\nHilliard Center\, Corpus Christi\, TX\nBro
- adcast: Broadcast not announced
+ adcast: ESPN+ (streaming)
 LOCATION:Hilliard Center\, Corpus Christi\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925084@open-sports-cal
@@ -257,13 +264,14 @@ DTSTART:20270112T003000Z
 DTEND:20270112T033000Z
 SUMMARY:Northwestern State Demons @ UT Rio Grande Valley Vaqueros
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthwestern State Demons @ UT R
- io Grande Valley Vaqueros\nUTRGV Fieldhouse\, Edinburg\, TX\nBroadcast: Br
- oadcast not announced
+ io Grande Valley Vaqueros\nUTRGV Fieldhouse\, Edinburg\, TX\nBroadcast: ES
+ PN+ (streaming)
 LOCATION:UTRGV Fieldhouse\, Edinburg\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925000@open-sports-cal
@@ -271,13 +279,14 @@ DTSTART:20270116T213000Z
 DTEND:20270117T003000Z
 SUMMARY:Incarnate Word Cardinals @ Northwestern State Demons
 DESCRIPTION:NCAA Men's Basketball 2026-27\nIncarnate Word Cardinals @ North
- western State Demons\nPrather Coliseum\, Natchitoches\, LA\nBroadcast: Bro
- adcast not announced
+ western State Demons\nPrather Coliseum\, Natchitoches\, LA\nBroadcast: ESP
+ N+ (streaming)
 LOCATION:Prather Coliseum\, Natchitoches\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924983@open-sports-cal
@@ -285,13 +294,14 @@ DTSTART:20270119T003000Z
 DTEND:20270119T033000Z
 SUMMARY:Houston Christian Huskies @ Northwestern State Demons
 DESCRIPTION:NCAA Men's Basketball 2026-27\nHouston Christian Huskies @ Nort
- hwestern State Demons\nPrather Coliseum\, Natchitoches\, LA\nBroadcast: Br
- oadcast not announced
+ hwestern State Demons\nPrather Coliseum\, Natchitoches\, LA\nBroadcast: ES
+ PN+ (streaming)
 LOCATION:Prather Coliseum\, Natchitoches\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925073@open-sports-cal
@@ -304,7 +314,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNicholls Colonels @ Northwestern
 LOCATION:Prather Coliseum\, Natchitoches\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -318,7 +328,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthwestern State Demons @ LSU
 LOCATION:Lakefront Arena\, New Orleans\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -332,7 +342,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEast Texas A&M Lions @ Northwest
 LOCATION:Prather Coliseum\, Natchitoches\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -346,7 +356,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStephen F. Austin Lumberjacks @
 LOCATION:Prather Coliseum\, Natchitoches\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -360,7 +370,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthwestern State Demons @ East
 LOCATION:The Field House\, Commerce\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -374,7 +384,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLamar Cardinals @ Northwestern S
 LOCATION:Prather Coliseum\, Natchitoches\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -388,7 +398,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthwestern State Demons @ SE L
 LOCATION:University Center\, Hammond\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -402,7 +412,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthwestern State Demons @ McNe
 LOCATION:Townsley Law Arena\, Lake Charles\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -416,7 +426,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthwestern State Demons @ Hous
 LOCATION:Sharp Gymnasium\, Houston\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -430,7 +440,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthwestern State Demons @ Inca
 LOCATION:McDermott Center\, San Antonio\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -444,7 +454,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M-Corpus Christi Islande
 LOCATION:Prather Coliseum\, Natchitoches\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -458,7 +468,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUT Rio Grande Valley Vaqueros @
 LOCATION:Prather Coliseum\, Natchitoches\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMorehead State Eagles @ Western
 LOCATION:E.A. Diddle Arena\, Bowling Green\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKentucky Wesleyan Panthers @ Wes
 LOCATION:E.A. Diddle Arena\, Bowling Green\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -47,7 +47,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Kentucky Hilltoppers @ T
 LOCATION:Hooper Eblen Center\, Cookeville\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -62,7 +62,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCampbellsville Tigers @ Western
 LOCATION:E.A. Diddle Arena\, Bowling Green\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -76,7 +76,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Kentucky Hilltoppers @ T
 LOCATION:Reynolds Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPNU
 END:VEVENT
@@ -84,15 +84,16 @@ BEGIN:VEVENT
 UID:ncaa-men-401927396@open-sports-cal
 DTSTART:20261121T000000Z
 DTEND:20261121T030000Z
-SUMMARY:Richmond Spiders @ Western Kentucky Hilltoppers
-DESCRIPTION:NCAA Men's Basketball 2026-27\nRichmond Spiders @ Western Kentu
- cky Hilltoppers\nColonial Hall\, White Sulphur Springs\, WV\nNeutral site\
- nBroadcast: Broadcast not announced
+SUMMARY:Western Kentucky Hilltoppers @ Richmond Spiders
+DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Kentucky Hilltoppers @ R
+ ichmond Spiders\nColonial Hall\, White Sulphur Springs\, WV\nNeutral site\
+ nBroadcast: PTB Live (streaming)
 LOCATION:Colonial Hall\, White Sulphur Springs\, WV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:PTB Live (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401928802@open-sports-cal
@@ -101,12 +102,13 @@ DTEND:20261122T220000Z
 SUMMARY:George Washington Revolutionaries @ Western Kentucky Hilltoppers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nGeorge Washington Revolutionarie
  s @ Western Kentucky Hilltoppers\nColonial Hall\, White Sulphur Springs\, 
- WV\nNeutral site\nBroadcast: Broadcast not announced
+ WV\nNeutral site\nBroadcast: CBSSN
 LOCATION:Colonial Hall\, White Sulphur Springs\, WV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:CBSSN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401913531@open-sports-cal
@@ -119,7 +121,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Kentucky Hilltoppers @ I
 LOCATION:State Farm Center\, Champaign\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:FS1
 END:VEVENT
@@ -134,7 +136,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBelmont Bruins @ Western Kentuck
 LOCATION:E.A. Diddle Arena\, Bowling Green\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -149,7 +151,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Kentucky Hilltoppers @ E
 LOCATION:Ford Center\, Evansville\, IN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -164,7 +166,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUAB Blazers @ Western Kentucky H
 LOCATION:E.A. Diddle Arena\, Bowling Green\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -179,7 +181,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLipscomb Bisons @ Western Kentuc
 LOCATION:E.A. Diddle Arena\, Bowling Green\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -190,12 +192,13 @@ DTEND:20261222T200000Z
 SUMMARY:Western Kentucky Hilltoppers @ Tulane Green Wave
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Kentucky Hilltoppers @ T
  ulane Green Wave\nAmerant Bank Arena\, Sunrise\, FL\nNeutral site\nBroadca
- st: Broadcast not announced
+ st: Spiideo (streaming)
 LOCATION:Amerant Bank Arena\, Sunrise\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:Spiideo (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401928803@open-sports-cal
@@ -208,7 +211,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBethel (TN) Wildcats @ Western K
 LOCATION:E.A. Diddle Arena\, Bowling Green\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -218,13 +221,14 @@ DTSTART:20261231T230000Z
 DTEND:20270101T020000Z
 SUMMARY:Western Kentucky Hilltoppers @ Kennesaw State Owls
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Kentucky Hilltoppers @ K
- ennesaw State Owls\nVyStar Arena\, Kennesaw\, GA\nBroadcast: ESPN2
+ ennesaw State Owls\nVyStar Arena\, Kennesaw\, GA\nBroadcast: ESPN2 / ESPN+
+  (streaming)
 LOCATION:VyStar Arena\, Kennesaw\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN2
+X-BROADCAST:ESPN2 / ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905609@open-sports-cal
@@ -233,12 +237,13 @@ DTEND:20270103T010000Z
 SUMMARY:Western Kentucky Hilltoppers @ Jacksonville State Gamecocks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Kentucky Hilltoppers @ J
  acksonville State Gamecocks\nPete Mathews Coliseum\, Jacksonville\, AL\nBr
- oadcast: Broadcast not announced
+ oadcast: ESPN+ (streaming)
 LOCATION:Pete Mathews Coliseum\, Jacksonville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905615@open-sports-cal
@@ -247,12 +252,13 @@ DTEND:20270108T033000Z
 SUMMARY:New Mexico State Aggies @ Western Kentucky Hilltoppers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Mexico State Aggies @ Wester
  n Kentucky Hilltoppers\nE.A. Diddle Arena\, Bowling Green\, KY\nBroadcast:
-  Broadcast not announced
+  ESPN+ (streaming)
 LOCATION:E.A. Diddle Arena\, Bowling Green\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905620@open-sports-cal
@@ -265,7 +271,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSam Houston Bearkats @ Western K
 LOCATION:E.A. Diddle Arena\, Bowling Green\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -274,13 +280,14 @@ DTSTART:20270115T000000Z
 DTEND:20270115T030000Z
 SUMMARY:Western Kentucky Hilltoppers @ Delaware Blue Hens
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Kentucky Hilltoppers @ D
- elaware Blue Hens\nBob Carpenter Center\, Newark\, DE\nBroadcast: Broadcas
- t not announced
+ elaware Blue Hens\nBob Carpenter Center\, Newark\, DE\nBroadcast: ESPN+ (s
+ treaming)
 LOCATION:Bob Carpenter Center\, Newark\, DE
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905629@open-sports-cal
@@ -293,7 +300,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Kentucky Hilltoppers @ L
 LOCATION:Liberty Arena (VA)\, Lynchburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -307,7 +314,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMissouri State Bears @ Western K
 LOCATION:E.A. Diddle Arena\, Bowling Green\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -317,12 +324,13 @@ DTEND:20270124T030000Z
 SUMMARY:Florida International Panthers @ Western Kentucky Hilltoppers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nFlorida International Panthers @
   Western Kentucky Hilltoppers\nE.A. Diddle Arena\, Bowling Green\, KY\nBro
- adcast: Broadcast not announced
+ adcast: ESPN+ (streaming)
 LOCATION:E.A. Diddle Arena\, Bowling Green\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905647@open-sports-cal
@@ -335,7 +343,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMiddle Tennessee Blue Raiders @
 LOCATION:E.A. Diddle Arena\, Bowling Green\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -349,7 +357,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Kentucky Hilltoppers @ S
 LOCATION:Bernard G. Johnson Coliseum\, Huntsville\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -363,7 +371,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Kentucky Hilltoppers @ N
 LOCATION:Pan American Center\, Las Cruces\, NM
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -377,7 +385,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLiberty Flames @ Western Kentuck
 LOCATION:E.A. Diddle Arena\, Bowling Green\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -391,7 +399,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDelaware Blue Hens @ Western Ken
 LOCATION:E.A. Diddle Arena\, Bowling Green\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -405,7 +413,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Kentucky Hilltoppers @ F
 LOCATION:Ocean Bank Convocation Center\, Miami\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -419,7 +427,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Kentucky Hilltoppers @ M
 LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -433,7 +441,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Kentucky Hilltoppers @ M
 LOCATION:Murphy Center\, Murfreesboro\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -447,7 +455,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nJacksonville State Gamecocks @ W
 LOCATION:E.A. Diddle Arena\, Bowling Green\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -461,7 +469,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKennesaw State Owls @ Western Ke
 LOCATION:E.A. Diddle Arena\, Bowling Green\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

@@ -19,7 +19,7 @@ LOCATION:The Barn by Blue Cross and Blue Shield of Minnesota\, Minneapolis\
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:B1G+ (streaming)
 END:VEVENT
@@ -35,7 +35,7 @@ LOCATION:Lavietes Pavilion\, Cambridge\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -51,7 +51,7 @@ LOCATION:Hart Center Arena\, Worcester\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
@@ -67,7 +67,7 @@ LOCATION:Lavietes Pavilion\, Cambridge\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -83,7 +83,7 @@ LOCATION:Lavietes Pavilion\, Cambridge\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -98,7 +98,7 @@ LOCATION:Lavietes Pavilion\, Cambridge\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -108,14 +108,14 @@ DTSTART:20261121T013000Z
 DTEND:20261121T043000Z
 SUMMARY:Harvard Crimson @ Colorado State Rams
 DESCRIPTION:NCAA Women's Basketball 2026-27\nHarvard Crimson @ Colorado Sta
- te Rams\nMoby Arena\, Fort Collins\, CO\nBroadcast: Broadcast not announce
- d
+ te Rams\nMoby Arena\, Fort Collins\, CO\nBroadcast: YouTube (streaming)
 LOCATION:Moby Arena\, Fort Collins\, CO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913861@open-sports-cal
@@ -123,13 +123,14 @@ DTSTART:20261122T210000Z
 DTEND:20261123T000000Z
 SUMMARY:Harvard Crimson @ Wyoming Cowgirls
 DESCRIPTION:NCAA Women's Basketball 2026-27\nHarvard Crimson @ Wyoming Cowg
- irls\nArena-Auditorium\, Laramie\, WY\nBroadcast: Broadcast not announced
+ irls\nArena-Auditorium\, Laramie\, WY\nBroadcast: MW+ (streaming)
 LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913862@open-sports-cal
@@ -143,23 +144,39 @@ LOCATION:Lavietes Pavilion\, Cambridge\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913750@open-sports-cal
-DTSTART:20261128T190000Z
-DTEND:20261128T220000Z
-SUMMARY:Harvard Crimson @ Pittsburgh Panthers
-DESCRIPTION:NCAA Women's Basketball 2026-27\nHarvard Crimson @ Pittsburgh P
- anthers\nStabler Arena\, Bethlehem\, PA\nNeutral site\nBroadcast: Broadcas
- t not announced
+DTSTART:20261128T233000Z
+DTEND:20261129T023000Z
+SUMMARY:Pittsburgh Panthers @ Harvard Crimson
+DESCRIPTION:NCAA Women's Basketball 2026-27\nPittsburgh Panthers @ Harvard 
+ Crimson\nStabler Arena\, Bethlehem\, PA\nNeutral site\nBroadcast: LehighSp
+ orts.com (streaming)
 LOCATION:Stabler Arena\, Bethlehem\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
+X-BROADCAST:LehighSports.com (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-women-401929638@open-sports-cal
+DTSTART:20261129T220000Z
+DTEND:20261130T010000Z
+SUMMARY:Harvard Crimson @ Lehigh Mountain Hawks
+DESCRIPTION:NCAA Women's Basketball 2026-27\nHarvard Crimson @ Lehigh Mount
+ ain Hawks\nStabler Arena\, Bethlehem\, PA\nBroadcast: Broadcast not announ
+ ced
+LOCATION:Stabler Arena\, Bethlehem\, PA
+CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
+ 27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -174,7 +191,7 @@ LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -190,7 +207,7 @@ LOCATION:Cam Henderson Center\, Huntington\, WV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -205,7 +222,7 @@ LOCATION:Lavietes Pavilion\, Cambridge\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -220,7 +237,7 @@ LOCATION:Moody Center\, Austin\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -230,28 +247,29 @@ DTSTART:20270102T190000Z
 DTEND:20270102T220000Z
 SUMMARY:Dartmouth Big Green @ Harvard Crimson
 DESCRIPTION:NCAA Women's Basketball 2026-27\nDartmouth Big Green @ Harvard 
- Crimson\nLavietes Pavilion\, Cambridge\, MA\nBroadcast: Broadcast not anno
- unced
+ Crimson\nLavietes Pavilion\, Cambridge\, MA\nBroadcast: ESPN+ (streaming)
 LOCATION:Lavietes Pavilion\, Cambridge\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913928@open-sports-cal
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
+DTSTART:20270109T000000Z
+DTEND:20270109T030000Z
 SUMMARY:Harvard Crimson @ Columbia Lions
 DESCRIPTION:NCAA Women's Basketball 2026-27\nHarvard Crimson @ Columbia Lio
- ns\nLevien Gymnasium\, New York\, NY\nStart time TBD\nBroadcast: Broadcast
-  not announced
+ ns\nLevien Gymnasium\, New York\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Levien Gymnasium\, New York\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913929@open-sports-cal
@@ -259,14 +277,14 @@ DTSTART:20270116T190000Z
 DTEND:20270116T220000Z
 SUMMARY:Princeton Tigers @ Harvard Crimson
 DESCRIPTION:NCAA Women's Basketball 2026-27\nPrinceton Tigers @ Harvard Cri
- mson\nLavietes Pavilion\, Cambridge\, MA\nBroadcast: Broadcast not announc
- ed
+ mson\nLavietes Pavilion\, Cambridge\, MA\nBroadcast: ESPN+ (streaming)
 LOCATION:Lavietes Pavilion\, Cambridge\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913930@open-sports-cal
@@ -274,14 +292,14 @@ DTSTART:20270118T190000Z
 DTEND:20270118T220000Z
 SUMMARY:Pennsylvania Quakers @ Harvard Crimson
 DESCRIPTION:NCAA Women's Basketball 2026-27\nPennsylvania Quakers @ Harvard
-  Crimson\nLavietes Pavilion\, Cambridge\, MA\nBroadcast: Broadcast not ann
- ounced
+  Crimson\nLavietes Pavilion\, Cambridge\, MA\nBroadcast: ESPN+ (streaming)
 LOCATION:Lavietes Pavilion\, Cambridge\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913931@open-sports-cal
@@ -289,14 +307,14 @@ DTSTART:20270123T210000Z
 DTEND:20270124T000000Z
 SUMMARY:Cornell Big Red @ Harvard Crimson
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCornell Big Red @ Harvard Crim
- son\nLavietes Pavilion\, Cambridge\, MA\nBroadcast: Broadcast not announce
- d
+ son\nLavietes Pavilion\, Cambridge\, MA\nBroadcast: ESPN+ (streaming)
 LOCATION:Lavietes Pavilion\, Cambridge\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401911674@open-sports-cal
@@ -304,14 +322,14 @@ DTSTART:20270130T000000Z
 DTEND:20270130T030000Z
 SUMMARY:Harvard Crimson @ Brown Bears
 DESCRIPTION:NCAA Women's Basketball 2026-27\nHarvard Crimson @ Brown Bears\
- nPizzitola Sports Center\, Providence\, RI\nBroadcast: Broadcast not annou
- nced
+ nPizzitola Sports Center\, Providence\, RI\nBroadcast: ESPN+ (streaming)
 LOCATION:Pizzitola Sports Center\, Providence\, RI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913932@open-sports-cal
@@ -319,14 +337,14 @@ DTSTART:20270130T220000Z
 DTEND:20270131T010000Z
 SUMMARY:Harvard Crimson @ Yale Bulldogs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nHarvard Crimson @ Yale Bulldog
- s\nJohn J. Lee Amphitheater\, New Haven\, CT\nBroadcast: Broadcast not ann
- ounced
+ s\nJohn J. Lee Amphitheater\, New Haven\, CT\nBroadcast: ESPN+ (streaming)
 LOCATION:John J. Lee Amphitheater\, New Haven\, CT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913933@open-sports-cal
@@ -339,7 +357,7 @@ LOCATION:Leede Arena\, Hanover\, NH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -353,7 +371,7 @@ LOCATION:Lavietes Pavilion\, Cambridge\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -367,7 +385,7 @@ LOCATION:Lavietes Pavilion\, Cambridge\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -382,7 +400,7 @@ LOCATION:Newman Arena\, Ithaca\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913936@open-sports-cal
@@ -396,7 +414,7 @@ LOCATION:Jadwin Gymnasium\, Princeton\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -411,7 +429,7 @@ LOCATION:The Palestra\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -425,7 +443,7 @@ LOCATION:Lavietes Pavilion\, Cambridge\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

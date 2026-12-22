@@ -16,7 +16,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUtah Tech Trailblazers @ New Mex
 LOCATION:The Pit\, Albuquerque\, NM
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:MW+ (streaming)
 END:VEVENT
@@ -30,7 +30,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthern Arizona Lumberjacks @ N
 LOCATION:The Pit\, Albuquerque\, NM
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:MW+ (streaming)
 END:VEVENT
@@ -44,7 +44,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLittle Rock Trojans @ New Mexico
 LOCATION:The Pit\, Albuquerque\, NM
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:MW+ (streaming)
 END:VEVENT
@@ -58,7 +58,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Mexico Lobos @ Santa Clara B
 LOCATION:Leavey Center\, Santa Clara\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -72,22 +72,24 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Mexico Lobos @ Wichita State
 LOCATION:Charles Koch Arena\, Wichita\, KS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924897@open-sports-cal
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
+DTSTART:20261126T020000Z
+DTEND:20261126T050000Z
 SUMMARY:Mississippi Valley State Delta Devils @ New Mexico Lobos
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMississippi Valley State Delta D
- evils @ New Mexico Lobos\nThe Pit\, Albuquerque\, NM\nStart time TBD\nBroa
- dcast: Broadcast not announced
+ evils @ New Mexico Lobos\nThe Pit\, Albuquerque\, NM\nBroadcast: MW+ (stre
+ aming)
 LOCATION:The Pit\, Albuquerque\, NM
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Denver
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924898@open-sports-cal
@@ -99,7 +101,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUtah State Aggies @ New Mexico L
 LOCATION:The Pit\, Albuquerque\, NM
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:CW
 END:VEVENT
@@ -109,12 +111,13 @@ DTSTART:20261205T191500Z
 DTEND:20261205T221500Z
 SUMMARY:New Mexico State Aggies @ New Mexico Lobos
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Mexico State Aggies @ New Me
- xico Lobos\nThe Pit\, Albuquerque\, NM\nBroadcast: Broadcast not announced
+ xico Lobos\nThe Pit\, Albuquerque\, NM\nBroadcast: CW
 LOCATION:The Pit\, Albuquerque\, NM
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:CW
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917568@open-sports-cal
@@ -122,12 +125,13 @@ DTSTART:20261212T233000Z
 DTEND:20261213T023000Z
 SUMMARY:Saint Mary's Gaels @ New Mexico Lobos
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSaint Mary's Gaels @ New Mexico 
- Lobos\nThe Pit\, Albuquerque\, NM\nBroadcast: Broadcast not announced
+ Lobos\nThe Pit\, Albuquerque\, NM\nBroadcast: CBSSN
 LOCATION:The Pit\, Albuquerque\, NM
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:CBSSN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924900@open-sports-cal
@@ -135,12 +139,13 @@ DTSTART:20261216T020000Z
 DTEND:20261216T050000Z
 SUMMARY:Mercer Bears @ New Mexico Lobos
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMercer Bears @ New Mexico Lobos\
- nThe Pit\, Albuquerque\, NM\nBroadcast: Broadcast not announced
+ nThe Pit\, Albuquerque\, NM\nBroadcast: MW+ (streaming)
 LOCATION:The Pit\, Albuquerque\, NM
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401929626@open-sports-cal
@@ -152,22 +157,24 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Mexico Lobos @ UC Irvine Ant
 LOCATION:Bren Events Center\, Irvine\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401929194@open-sports-cal
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
+DTSTART:20261222T010000Z
+DTEND:20261222T040000Z
 SUMMARY:New Mexico Lobos @ Oregon State Beavers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Mexico Lobos @ Oregon State 
- Beavers\nPavilion (CA)\, San Juan Capistrano\, CA\nNeutral site\nStart tim
- e TBD\nBroadcast: Broadcast not announced
+ Beavers\nPavilion (CA)\, San Juan Capistrano\, CA\nNeutral site\nBroadcast
+ : MW+ (streaming)
 LOCATION:Pavilion (CA)\, San Juan Capistrano\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401929173@open-sports-cal
@@ -176,12 +183,27 @@ DTEND:20261223T233000Z
 SUMMARY:New Mexico Lobos @ Boise State Broncos
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Mexico Lobos @ Boise State B
  roncos\nPavilion (CA)\, San Juan Capistrano\, CA\nNeutral site\nBroadcast:
-  Broadcast not announced
+  USA Net
 LOCATION:Pavilion (CA)\, San Juan Capistrano\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:USA Net
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-men-401944365@open-sports-cal
+DTSTART:20261230T020000Z
+DTEND:20261230T050000Z
+SUMMARY:Northern New Mexico Eagles @ New Mexico Lobos
+DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthern New Mexico Eagles @ New
+  Mexico Lobos\nThe Pit\, Albuquerque\, NM\nBroadcast: MW+ (streaming)
+LOCATION:The Pit\, Albuquerque\, NM
+CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Denver
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911537@open-sports-cal
@@ -189,12 +211,13 @@ DTSTART:20270103T010000Z
 DTEND:20270103T040000Z
 SUMMARY:New Mexico Lobos @ UTEP Miners
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Mexico Lobos @ UTEP Miners\n
- Don Haskins Center\, El Paso\, TX\nBroadcast: Broadcast not announced
+ Don Haskins Center\, El Paso\, TX\nBroadcast: FS1
 LOCATION:Don Haskins Center\, El Paso\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:FS1
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911439@open-sports-cal
@@ -202,25 +225,27 @@ DTSTART:20270106T030000Z
 DTEND:20270106T060000Z
 SUMMARY:Nevada Wolf Pack @ New Mexico Lobos
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNevada Wolf Pack @ New Mexico Lo
- bos\nThe Pit\, Albuquerque\, NM\nBroadcast: Broadcast not announced
+ bos\nThe Pit\, Albuquerque\, NM\nBroadcast: CBSSN
 LOCATION:The Pit\, Albuquerque\, NM
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:CBSSN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924901@open-sports-cal
-DTSTART:20270110T004500Z
-DTEND:20270110T034500Z
+DTSTART:20270109T234500Z
+DTEND:20270110T024500Z
 SUMMARY:UC Davis Aggies @ New Mexico Lobos
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Davis Aggies @ New Mexico Lob
- os\nThe Pit\, Albuquerque\, NM\nBroadcast: Broadcast not announced
+ os\nThe Pit\, Albuquerque\, NM\nBroadcast: CW
 LOCATION:The Pit\, Albuquerque\, NM
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:CW
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924902@open-sports-cal
@@ -232,7 +257,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Mexico Lobos @ UNLV Rebels\n
 LOCATION:Thomas & Mack Center\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -241,13 +266,13 @@ DTSTART:20270116T213000Z
 DTEND:20270117T003000Z
 SUMMARY:New Mexico Lobos @ Air Force Falcons
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Mexico Lobos @ Air Force Fal
- cons\nClune Arena\, Colorado Springs\, CO\nBroadcast: Broadcast not announ
- ced
+ cons\nClune Arena\, Colorado Springs\, CO\nBroadcast: CW
 LOCATION:Clune Arena\, Colorado Springs\, CO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:CW
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911483@open-sports-cal
@@ -260,34 +285,36 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSan José State Spartans @ New M
 LOCATION:The Pit\, Albuquerque\, NM
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911405@open-sports-cal
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
+DTSTART:20270123T213000Z
+DTEND:20270124T003000Z
 SUMMARY:Grand Canyon Lopes @ New Mexico Lobos
 DESCRIPTION:NCAA Men's Basketball 2026-27\nGrand Canyon Lopes @ New Mexico 
- Lobos\nThe Pit\, Albuquerque\, NM\nStart time TBD\nBroadcast: Broadcast no
- t announced
+ Lobos\nThe Pit\, Albuquerque\, NM\nBroadcast: CW
 LOCATION:The Pit\, Albuquerque\, NM
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Denver
+X-BROADCAST:CW
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911428@open-sports-cal
-DTSTART;VALUE=DATE:20270126
-DTEND;VALUE=DATE:20270127
+DTSTART:20270127T045900Z
+DTEND:20270127T075900Z
 SUMMARY:New Mexico Lobos @ Hawai'i Rainbow Warriors
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Mexico Lobos @ Hawai'i Rainb
- ow Warriors\nStan Sheriff Center\, Honolulu\, HI\nStart time TBD\nBroadcas
- t: Broadcast not announced
+ ow Warriors\nStan Sheriff Center\, Honolulu\, HI\nBroadcast: Broadcast not
+  announced
 LOCATION:Stan Sheriff Center\, Honolulu\, HI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:Pacific/Honolulu
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924888@open-sports-cal
@@ -299,7 +326,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAir Force Falcons @ New Mexico L
 LOCATION:The Pit\, Albuquerque\, NM
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -313,21 +340,22 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Mexico Lobos @ San José Sta
 LOCATION:Provident Credit Union Event Center\, San Jose\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911365@open-sports-cal
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
+DTSTART:20270206T233000Z
+DTEND:20270207T023000Z
 SUMMARY:New Mexico Lobos @ Grand Canyon Lopes
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Mexico Lobos @ Grand Canyon 
- Lopes\nGlobal Credit Union Arena\, Phoenix\, AZ\nStart time TBD\nBroadcast
- : Broadcast not announced
+ Lopes\nGlobal Credit Union Arena\, Phoenix\, AZ\nBroadcast: Broadcast not 
+ announced
 LOCATION:Global Credit Union Arena\, Phoenix\, AZ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Phoenix
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924903@open-sports-cal
@@ -339,7 +367,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUNLV Rebels @ New Mexico Lobos\n
 LOCATION:The Pit\, Albuquerque\, NM
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -352,7 +380,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Mexico Lobos @ Wyoming Cowbo
 LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -365,21 +393,22 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUTEP Miners @ New Mexico Lobos\n
 LOCATION:The Pit\, Albuquerque\, NM
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911435@open-sports-cal
-DTSTART;VALUE=DATE:20270224
-DTEND;VALUE=DATE:20270225
+DTSTART:20270225T010000Z
+DTEND:20270225T040000Z
 SUMMARY:Hawai'i Rainbow Warriors @ New Mexico Lobos
 DESCRIPTION:NCAA Men's Basketball 2026-27\nHawai'i Rainbow Warriors @ New M
- exico Lobos\nThe Pit\, Albuquerque\, NM\nStart time TBD\nBroadcast: Broadc
- ast not announced
+ exico Lobos\nThe Pit\, Albuquerque\, NM\nBroadcast: Broadcast not announce
+ d
 LOCATION:The Pit\, Albuquerque\, NM
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924905@open-sports-cal
@@ -392,7 +421,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Mexico Lobos @ UC Davis Aggi
 LOCATION:University Credit Union Center\, Davis\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -405,7 +434,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWyoming Cowboys @ New Mexico Lob
 LOCATION:The Pit\, Albuquerque\, NM
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -418,7 +447,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Mexico Lobos @ Nevada Wolf P
 LOCATION:Lawlor Events Center\, Reno\, NV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 END:VCALENDAR

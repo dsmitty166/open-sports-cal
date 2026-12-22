@@ -17,7 +17,7 @@ DESCRIPTION:NCAA FCS Football 2026\nMorehouse Maroon Tigers @ Arkansas-Pine
 LOCATION:War Memorial Stadium (AR)\, Little Rock\, AR
 CATEGORIES:American Football,NCAA FCS Football,NCAA FCS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SWAC TV (streaming) / SIAC Network (streaming)
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA FCS Football 2026\nArkansas-Pine Bluff Golden Lions @ Miss
 LOCATION:Memorial Stadium\, Columbia\, MO
 CATEGORIES:American Football,NCAA FCS Football,NCAA FCS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -46,7 +46,7 @@ DESCRIPTION:NCAA FCS Football 2026\nArkansas-Pine Bluff Golden Lions @ Alco
 LOCATION:Simmons Bank Liberty Stadium\, Memphis\, TN
 CATEGORIES:American Football,NCAA FCS Football,NCAA FCS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -60,7 +60,7 @@ DESCRIPTION:NCAA FCS Football 2026\nCentral State Marauders @ Arkansas-Pine
 LOCATION:Simmons Bank Field\, Pine Bluff\, AR
 CATEGORIES:American Football,NCAA FCS Football,NCAA FCS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SWAC TV (streaming)
 END:VEVENT
@@ -75,7 +75,7 @@ DESCRIPTION:NCAA FCS Football 2026\nArkansas-Pine Bluff Golden Lions @ Sout
 LOCATION:A.W. Mumford Stadium\, Baton Rouge\, LA
 CATEGORIES:American Football,NCAA FCS Football,NCAA FCS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -89,7 +89,7 @@ DESCRIPTION:NCAA FCS Football 2026\nAlabama State Hornets @ Arkansas-Pine B
 LOCATION:Simmons Bank Field\, Pine Bluff\, AR
 CATEGORIES:American Football,NCAA FCS Football,NCAA FCS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -103,7 +103,7 @@ DESCRIPTION:NCAA FCS Football 2026\nArkansas-Pine Bluff Golden Lions @ Flor
 LOCATION:Bragg Memorial Stadium\, Tallahassee\, FL
 CATEGORIES:American Football,NCAA FCS Football,NCAA FCS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -117,7 +117,7 @@ DESCRIPTION:NCAA FCS Football 2026\nBethune-Cookman Wildcats @ Arkansas-Pin
 LOCATION:Simmons Bank Field\, Pine Bluff\, AR
 CATEGORIES:American Football,NCAA FCS Football,NCAA FCS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SWAC TV (streaming)
 END:VEVENT
@@ -132,7 +132,7 @@ DESCRIPTION:NCAA FCS Football 2026\nArkansas-Pine Bluff Golden Lions @ Gram
 LOCATION:Eddie G. Robinson Memorial Stadium\, Grambling\, LA
 CATEGORIES:American Football,NCAA FCS Football,NCAA FCS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SWAC TV (streaming)
 END:VEVENT
@@ -142,18 +142,19 @@ DTSTART:20261114T200000Z
 DTEND:20261114T230000Z
 SUMMARY:Prairie View A&M Panthers @ Arkansas-Pine Bluff Golden Lions
 DESCRIPTION:NCAA FCS Football 2026\nPrairie View A&M Panthers @ Arkansas-Pi
- ne Bluff Golden Lions\nSimmons Bank Field\, Pine Bluff\, AR\nBroadcast: Br
- oadcast not announced
+ ne Bluff Golden Lions\nSimmons Bank Field\, Pine Bluff\, AR\nBroadcast: SW
+ AC TV (streaming)
 LOCATION:Simmons Bank Field\, Pine Bluff\, AR
 CATEGORIES:American Football,NCAA FCS Football,NCAA FCS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:SWAC TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-fcs-401868941@open-sports-cal
-DTSTART:20261121T210000Z
-DTEND:20261122T000000Z
+DTSTART:20261121T200000Z
+DTEND:20261121T230000Z
 SUMMARY:Arkansas-Pine Bluff Golden Lions @ Texas Southern Tigers
 DESCRIPTION:NCAA FCS Football 2026\nArkansas-Pine Bluff Golden Lions @ Texa
  s Southern Tigers\nShell Energy Stadium\, Houston\, TX\nBroadcast: Broadca
@@ -161,7 +162,7 @@ DESCRIPTION:NCAA FCS Football 2026\nArkansas-Pine Bluff Golden Lions @ Texa
 LOCATION:Shell Energy Stadium\, Houston\, TX
 CATEGORIES:American Football,NCAA FCS Football,NCAA FCS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

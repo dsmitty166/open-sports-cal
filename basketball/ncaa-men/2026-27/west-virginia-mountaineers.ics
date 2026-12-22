@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNiagara Purple Eagles @ West Vir
 LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStetson Hatters @ West Virginia
 LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -46,7 +46,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMercer Bears @ West Virginia Mou
 LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -61,7 +61,37 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Virginia Mountaineers @ Aub
 LOCATION:Michelob ULTRA Arena\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-men-401920515@open-sports-cal
+DTSTART:20261119T003000Z
+DTEND:20261119T033000Z
+SUMMARY:Kansas Jayhawks @ West Virginia Mountaineers
+DESCRIPTION:NCAA Men's Basketball 2026-27\nKansas Jayhawks @ West Virginia 
+ Mountaineers\nMichelob ULTRA Arena\, Las Vegas\, NV\nNeutral site\nBroadca
+ st: ESPN2
+LOCATION:Michelob ULTRA Arena\, Las Vegas\, NV
+CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN2
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-men-401920517@open-sports-cal
+DTSTART:20261119T193000Z
+DTEND:20261119T223000Z
+SUMMARY:Florida Gators @ West Virginia Mountaineers
+DESCRIPTION:NCAA Men's Basketball 2026-27\nFlorida Gators @ West Virginia M
+ ountaineers\nMichelob ULTRA Arena\, Las Vegas\, NV\nNeutral site\nBroadcas
+ t: ESPN
+LOCATION:Michelob ULTRA Arena\, Las Vegas\, NV
+CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN
 END:VEVENT
@@ -76,7 +106,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Virginia Mountaineers @ Nor
 LOCATION:Spectrum Center\, Charlotte\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN
 END:VEVENT
@@ -91,7 +121,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMercyhurst Lakers @ West Virgini
 LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -105,7 +135,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nVirginia Tech Hokies @ West Virg
 LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FS1
 END:VEVENT
@@ -120,7 +150,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Virginia Mountaineers @ Pit
 LOCATION:PPG Paints Arena\, Pittsburgh\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -135,7 +165,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCoppin State Eagles @ West Virgi
 LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -150,14 +180,14 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthern Arizona Lumberjacks @ W
 LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401909735@open-sports-cal
-DTSTART:20261219T203000Z
-DTEND:20261219T233000Z
+DTSTART:20261219T204500Z
+DTEND:20261219T234500Z
 SUMMARY:West Virginia Mountaineers @ Wake Forest Demon Deacons
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Virginia Mountaineers @ Wak
  e Forest Demon Deacons\nFirst Horizon Coliseum\, Greensboro\, NC\nNeutral 
@@ -165,7 +195,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Virginia Mountaineers @ Wak
 LOCATION:First Horizon Coliseum\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -180,7 +210,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina State Bulldogs @
 LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -194,7 +224,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Virginia Mountaineers @ Kan
 LOCATION:Allen Fieldhouse\, Lawrence\, KS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:CBS
 END:VEVENT
@@ -208,7 +238,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOklahoma State Cowboys @ West Vi
 LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:CBSSN
 END:VEVENT
@@ -218,13 +248,14 @@ DTSTART:20270109T200000Z
 DTEND:20270109T230000Z
 SUMMARY:West Virginia Mountaineers @ Colorado Buffaloes
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Virginia Mountaineers @ Col
- orado Buffaloes\nCU Events Center\, Boulder\, CO\nBroadcast: Broadcast not
-  announced
+ orado Buffaloes\nCU Events Center\, Boulder\, CO\nBroadcast: ESPN+ (stream
+ ing)
 LOCATION:CU Events Center\, Boulder\, CO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922795@open-sports-cal
@@ -236,7 +267,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKansas State Wildcats @ West Vir
 LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:CBSSN
 END:VEVENT
@@ -251,7 +282,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCincinnati Bearcats @ West Virgi
 LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:Peacock (streaming)
 END:VEVENT
@@ -266,7 +297,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Virginia Mountaineers @ Uta
 LOCATION:Jon M. Huntsman Center\, Salt Lake City\, UT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:Peacock (streaming)
 END:VEVENT
@@ -280,7 +311,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Virginia Mountaineers @ BYU
 LOCATION:Marriott Center\, Provo\, UT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -293,7 +324,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nArizona State Sun Devils @ West
 LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FS1
 END:VEVENT
@@ -308,7 +339,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nArizona Wildcats @ West Virginia
 LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -321,7 +352,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Virginia Mountaineers @ UCF
 LOCATION:Addition Financial Arena\, Orlando\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPNU
 END:VEVENT
@@ -335,7 +366,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIowa State Cyclones @ West Virgi
 LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:CBS
 END:VEVENT
@@ -350,7 +381,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Virginia Mountaineers @ Tex
 LOCATION:United Supermarkets Arena\, Lubbock\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -364,7 +395,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUCF Knights @ West Virginia Moun
 LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:TNT
 END:VEVENT
@@ -379,7 +410,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Virginia Mountaineers @ Bay
 LOCATION:Foster Pavilion\, Waco\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922747@open-sports-cal
@@ -387,11 +418,11 @@ DTSTART:20270224T233000Z
 DTEND:20270225T023000Z
 SUMMARY:West Virginia Mountaineers @ Cincinnati Bearcats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Virginia Mountaineers @ Cin
- cinnati Bearcats\nFifth Third Arena\, Cincinnati\, OH\nBroadcast: FS1
-LOCATION:Fifth Third Arena\, Cincinnati\, OH
+ cinnati Bearcats\nFifth Third Arena (OH)\, Cincinnati\, OH\nBroadcast: FS1
+LOCATION:Fifth Third Arena (OH)\, Cincinnati\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FS1
 END:VEVENT
@@ -405,7 +436,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHouston Cougars @ West Virginia
 LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:CBS
 END:VEVENT
@@ -419,7 +450,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTCU Horned Frogs @ West Virginia
 LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -433,7 +464,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Virginia Mountaineers @ Iow
 LOCATION:Hilton Coliseum\, Ames\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:Fox
 END:VEVENT

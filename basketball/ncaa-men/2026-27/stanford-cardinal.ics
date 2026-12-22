@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEastern Washington Eagles @ Stan
 LOCATION:Maples Pavilion\, Stanford\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOakland Golden Grizzlies @ Stanf
 LOCATION:Maples Pavilion\, Stanford\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -46,7 +46,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRice Owls @ Stanford Cardinal\nM
 LOCATION:Maples Pavilion\, Stanford\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -60,7 +60,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStanford Cardinal @ UNLV Rebels\
 LOCATION:Thomas & Mack Center\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:CBSSN
 END:VEVENT
@@ -74,7 +74,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Irvine Anteaters @ Stanford C
 LOCATION:Maples Pavilion\, Stanford\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -89,23 +89,38 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSacramento State Hornets @ Stanf
 LOCATION:Maples Pavilion\, Stanford\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401909763@open-sports-cal
-DTSTART:20261125T045900Z
-DTEND:20261125T075900Z
-SUMMARY:Stanford Cardinal @ Colorado Buffaloes
-DESCRIPTION:NCAA Men's Basketball 2026-27\nStanford Cardinal @ Colorado Buf
- faloes\nAcrisure Arena\, Palm Springs\, CA\nNeutral site\nBroadcast: Broad
- cast not announced
+DTSTART:20261125T060000Z
+DTEND:20261125T090000Z
+SUMMARY:Colorado Buffaloes @ Stanford Cardinal
+DESCRIPTION:NCAA Men's Basketball 2026-27\nColorado Buffaloes @ Stanford Ca
+ rdinal\nAcrisure Arena\, Palm Springs\, CA\nNeutral site\nBroadcast: CBSSN
 LOCATION:Acrisure Arena\, Palm Springs\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:CBSSN
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-men-401921672@open-sports-cal
+DTSTART:20261126T060800Z
+DTEND:20261126T090800Z
+SUMMARY:Stanford Cardinal @ Saint Louis Billikens
+DESCRIPTION:NCAA Men's Basketball 2026-27\nStanford Cardinal @ Saint Louis 
+ Billikens\nAcrisure Arena\, Palm Springs\, CA\nNeutral site\nBroadcast: CB
+ SSN
+LOCATION:Acrisure Arena\, Palm Springs\, CA
+CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:CBSSN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917552@open-sports-cal
@@ -117,7 +132,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPortland Pilots @ Stanford Cardi
 LOCATION:Maples Pavilion\, Stanford\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -131,7 +146,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStanford Cardinal @ Texas A&M Ag
 LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPNU
 END:VEVENT
@@ -141,12 +156,13 @@ DTSTART:20261206T210000Z
 DTEND:20261207T000000Z
 SUMMARY:Pacific Tigers @ Stanford Cardinal
 DESCRIPTION:NCAA Men's Basketball 2026-27\nPacific Tigers @ Stanford Cardin
- al\nMaples Pavilion\, Stanford\, CA\nBroadcast: Broadcast not announced
+ al\nMaples Pavilion\, Stanford\, CA\nBroadcast: ACCNX (streaming)
 LOCATION:Maples Pavilion\, Stanford\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ACCNX (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921730@open-sports-cal
@@ -154,13 +170,13 @@ DTSTART:20261215T030000Z
 DTEND:20261215T060000Z
 SUMMARY:Northern Colorado Bears @ Stanford Cardinal
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthern Colorado Bears @ Stanfo
- rd Cardinal\nMaples Pavilion\, Stanford\, CA\nBroadcast: Broadcast not ann
- ounced
+ rd Cardinal\nMaples Pavilion\, Stanford\, CA\nBroadcast: ACCNX (streaming)
 LOCATION:Maples Pavilion\, Stanford\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ACCNX (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911477@open-sports-cal
@@ -168,13 +184,14 @@ DTSTART:20261219T030000Z
 DTEND:20261219T060000Z
 SUMMARY:San José State Spartans @ Stanford Cardinal
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSan José State Spartans @ Stanf
- ord Cardinal\nMaples Pavilion\, Stanford\, CA\nBroadcast: Broadcast not an
- nounced
+ ord Cardinal\nMaples Pavilion\, Stanford\, CA\nBroadcast: ACCNX (streaming
+ )
 LOCATION:Maples Pavilion\, Stanford\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ACCNX (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920854@open-sports-cal
@@ -182,13 +199,13 @@ DTSTART:20261223T010000Z
 DTEND:20261223T040000Z
 SUMMARY:St. Thomas Tommies @ Stanford Cardinal
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSt. Thomas Tommies @ Stanford Ca
- rdinal\nMaples Pavilion\, Stanford\, CA\nBroadcast: Broadcast not announce
- d
+ rdinal\nMaples Pavilion\, Stanford\, CA\nBroadcast: ACCNX (streaming)
 LOCATION:Maples Pavilion\, Stanford\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ACCNX (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401918097@open-sports-cal
@@ -200,7 +217,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStanford Cardinal @ Notre Dame F
 LOCATION:Purcell Pavilion\, South Bend\, IN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACC Network
 END:VEVENT
@@ -214,7 +231,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStanford Cardinal @ Louisville C
 LOCATION:KFC Yum! Center\, Louisville\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACC Network
 END:VEVENT
@@ -228,7 +245,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nVirginia Cavaliers @ Stanford Ca
 LOCATION:Maples Pavilion\, Stanford\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ACC Network
 END:VEVENT
@@ -242,7 +259,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFlorida State Seminoles @ Stanfo
 LOCATION:Maples Pavilion\, Stanford\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ACC Network
 END:VEVENT
@@ -256,7 +273,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStanford Cardinal @ Duke Blue De
 LOCATION:Cameron Indoor Stadium\, Durham\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACC Network
 END:VEVENT
@@ -270,7 +287,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStanford Cardinal @ North Caroli
 LOCATION:Dean E. Smith Center\, Chapel Hill\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:CW
 END:VEVENT
@@ -284,7 +301,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStanford Cardinal @ California G
 LOCATION:Haas Pavilion\, Berkeley\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:CW
 END:VEVENT
@@ -298,7 +315,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSyracuse Orange @ Stanford Cardi
 LOCATION:Maples Pavilion\, Stanford\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -311,7 +328,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNC State Wolfpack @ Stanford Car
 LOCATION:Maples Pavilion\, Stanford\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ACC Network
 END:VEVENT
@@ -325,7 +342,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStanford Cardinal @ Georgia Tech
 LOCATION:McCamish Pavilion\, Atlanta\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACC Network
 END:VEVENT
@@ -339,7 +356,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStanford Cardinal @ SMU Mustangs
 LOCATION:Moody Coliseum (Dallas)\, Dallas\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ACC Network
 END:VEVENT
@@ -353,7 +370,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMiami Hurricanes @ Stanford Card
 LOCATION:Maples Pavilion\, Stanford\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -366,7 +383,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nVirginia Tech Hokies @ Stanford
 LOCATION:Maples Pavilion\, Stanford\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ACC Network
 END:VEVENT
@@ -380,7 +397,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStanford Cardinal @ Syracuse Ora
 LOCATION:JMA Wireless Dome\, Syracuse\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -393,7 +410,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStanford Cardinal @ Clemson Tige
 LOCATION:Littlejohn Coliseum\, Clemson\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -407,7 +424,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWake Forest Demon Deacons @ Stan
 LOCATION:Maples Pavilion\, Stanford\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPNU
 END:VEVENT
@@ -422,7 +439,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBoston College Eagles @ Stanford
 LOCATION:Maples Pavilion\, Stanford\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-BROADCAST:ESPN2
 END:VEVENT
 BEGIN:VEVENT
@@ -435,7 +452,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCalifornia Golden Bears @ Stanfo
 LOCATION:Maples Pavilion\, Stanford\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ACC Network
 END:VEVENT

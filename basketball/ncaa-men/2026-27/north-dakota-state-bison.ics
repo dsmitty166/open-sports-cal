@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCrookston (MN) Golden Eagles @ N
 LOCATION:Scheels Center\, Fargo\, ND
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:Summit League Network (streaming) / WDAY / Midco Sports Plus (s
  treaming)
@@ -33,7 +33,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Dakota State Bison @ Saint
 LOCATION:University Credit Union Pavilion\, Moraga\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -48,7 +48,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Dakota State Bison @ San F
 LOCATION:The Sobrato Center\, San Francisco\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -63,7 +63,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Dakota State Bison @ Cal S
 LOCATION:Icardo Center\, Bakersfield\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -78,7 +78,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIllinois State Redbirds @ North
 LOCATION:Scheels Center\, Fargo\, ND
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:Summit League Network (streaming) / WDAY / Midco Sports Plus (s
  treaming)
@@ -94,7 +94,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCal State Bakersfield Roadrunner
 LOCATION:Scheels Center\, Fargo\, ND
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:Summit League Network (streaming) / WDAY / Midco Sports Plus (s
  treaming)
@@ -105,13 +105,14 @@ DTSTART:20261119T020000Z
 DTEND:20261119T050000Z
 SUMMARY:North Dakota State Bison @ Colorado State Rams
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Dakota State Bison @ Color
- ado State Rams\nMoby Arena\, Fort Collins\, CO\nBroadcast: Broadcast not a
- nnounced
+ ado State Rams\nMoby Arena\, Fort Collins\, CO\nBroadcast: YouTube (stream
+ ing)
 LOCATION:Moby Arena\, Fort Collins\, CO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401929392@open-sports-cal
@@ -119,13 +120,14 @@ DTSTART:20261124T010000Z
 DTEND:20261124T040000Z
 SUMMARY:Wisconsin Stout Blue Devils @ North Dakota State Bison
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWisconsin Stout Blue Devils @ No
- rth Dakota State Bison\nScheels Center\, Fargo\, ND\nBroadcast: Broadcast 
- not announced
+ rth Dakota State Bison\nScheels Center\, Fargo\, ND\nBroadcast: WDAY / Mid
+ co Sports Plus (streaming)
 LOCATION:Scheels Center\, Fargo\, ND
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:WDAY / Midco Sports Plus (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925829@open-sports-cal
@@ -134,12 +136,13 @@ DTEND:20261128T040000Z
 SUMMARY:North Dakota State Bison @ North Texas Mean Green
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Dakota State Bison @ North
   Texas Mean Green\nMountain America Center\, Idaho Falls\, ID\nNeutral sit
- e\nBroadcast: Broadcast not announced
+ e\nBroadcast: YouTube (streaming)
 LOCATION:Mountain America Center\, Idaho Falls\, ID
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927367@open-sports-cal
@@ -148,12 +151,13 @@ DTEND:20261129T020000Z
 SUMMARY:Drake Bulldogs @ North Dakota State Bison
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDrake Bulldogs @ North Dakota St
  ate Bison\nMountain America Center\, Idaho Falls\, ID\nNeutral site\nBroad
- cast: Broadcast not announced
+ cast: YouTube (streaming)
 LOCATION:Mountain America Center\, Idaho Falls\, ID
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925831@open-sports-cal
@@ -166,7 +170,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Dakota State Bison @ Boise
 LOCATION:Mountain America Center\, Idaho Falls\, ID
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:CW
 END:VEVENT
@@ -176,13 +180,15 @@ DTSTART:20261204T010000Z
 DTEND:20261204T040000Z
 SUMMARY:UC Davis Aggies @ North Dakota State Bison
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Davis Aggies @ North Dakota S
- tate Bison\nScheels Center\, Fargo\, ND\nBroadcast: Broadcast not announce
- d
+ tate Bison\nScheels Center\, Fargo\, ND\nBroadcast: WDAY / Summit League N
+ etwork (streaming) / Midco Sports Plus (streaming)
 LOCATION:Scheels Center\, Fargo\, ND
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:WDAY / Summit League Network (streaming) / Midco Sports Plus (s
+ treaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401929364@open-sports-cal
@@ -194,7 +200,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Dakota State Bison @ Washi
 LOCATION:Beasley Coliseum\, Pullman\, WA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:CW
 END:VEVENT
@@ -208,7 +214,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Dakota State Bison @ Idaho
 LOCATION:ICCU Arena\, Moscow\, ID
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -223,7 +229,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Dakota State Bison @ Illin
 LOCATION:CEFCU Arena\, Normal\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -233,13 +239,15 @@ DTSTART:20261220T190000Z
 DTEND:20261220T220000Z
 SUMMARY:Idaho State Bengals @ North Dakota State Bison
 DESCRIPTION:NCAA Men's Basketball 2026-27\nIdaho State Bengals @ North Dako
- ta State Bison\nScheels Center\, Fargo\, ND\nBroadcast: Broadcast not anno
- unced
+ ta State Bison\nScheels Center\, Fargo\, ND\nBroadcast: WDAY / Summit Leag
+ ue Network (streaming) / Midco Sports Plus (streaming)
 LOCATION:Scheels Center\, Fargo\, ND
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:WDAY / Summit League Network (streaming) / Midco Sports Plus (s
+ treaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920303@open-sports-cal
@@ -252,7 +260,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Dakota State Bison @ Cal S
 LOCATION:Premier America Credit Union Arena\, Northridge\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -262,13 +270,15 @@ DTSTART:20261231T190000Z
 DTEND:20261231T220000Z
 SUMMARY:Concordia (NE) Clippers @ North Dakota State Bison
 DESCRIPTION:NCAA Men's Basketball 2026-27\nConcordia (NE) Clippers @ North 
- Dakota State Bison\nScheels Center\, Fargo\, ND\nBroadcast: Broadcast not 
- announced
+ Dakota State Bison\nScheels Center\, Fargo\, ND\nBroadcast: WDAY / Summit 
+ League Network (streaming) / Midco Sports Plus (streaming)
 LOCATION:Scheels Center\, Fargo\, ND
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:WDAY / Summit League Network (streaming) / Midco Sports Plus (s
+ treaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905698@open-sports-cal
@@ -281,7 +291,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Dakota State Bison @ St. T
 LOCATION:Lee & Penny Anderson Arena\, Saint Paul\, MN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -294,7 +304,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Dakota State Bison @ Omaha
 LOCATION:Baxter Arena\, Omaha\, NE
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -308,7 +318,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKansas City Roos @ North Dakota
 LOCATION:Scheels Center\, Fargo\, ND
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -322,7 +332,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOral Roberts Golden Eagles @ Nor
 LOCATION:Scheels Center\, Fargo\, ND
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -336,7 +346,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Dakota State Bison @ South
 LOCATION:First Bank & Trust Arena\, Brookings\, SD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -350,7 +360,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Dakota State Bison @ South
 LOCATION:Sanford Coyote Sports Center\, Vermillion\, SD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -364,7 +374,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Dakota State Bison @ North
 LOCATION:Betty Engelstad Sioux Center\, Grand Forks\, ND
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -378,7 +388,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOmaha Mavericks @ North Dakota S
 LOCATION:Scheels Center\, Fargo\, ND
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -392,7 +402,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSt. Thomas Tommies @ North Dakot
 LOCATION:Scheels Center\, Fargo\, ND
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -406,7 +416,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Dakota State Bison @ Oral
 LOCATION:Mabee Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -420,7 +430,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Dakota State Bison @ Kansa
 LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -434,7 +444,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Dakota Coyotes @ North Dak
 LOCATION:Scheels Center\, Fargo\, ND
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -448,7 +458,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Dakota State Jackrabbits @
 LOCATION:Scheels Center\, Fargo\, ND
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -462,7 +472,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Dakota Fighting Hawks @ No
 LOCATION:Scheels Center\, Fargo\, ND
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

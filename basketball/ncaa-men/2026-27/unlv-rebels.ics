@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthern Arizona Lumberjacks @ U
 LOCATION:Thomas & Mack Center\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:MW+ (streaming)
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSamford Bulldogs @ UNLV Rebels\n
 LOCATION:Thomas & Mack Center\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:MW+ (streaming)
 END:VEVENT
@@ -45,7 +45,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStanford Cardinal @ UNLV Rebels\
 LOCATION:Thomas & Mack Center\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:CBSSN
 END:VEVENT
@@ -59,9 +59,38 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUNLV Rebels @ Kansas Jayhawks\nM
 LOCATION:Michelob ULTRA Arena\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-men-401920516@open-sports-cal
+DTSTART:20261119T033000Z
+DTEND:20261119T063000Z
+SUMMARY:UNLV Rebels @ Auburn Tigers
+DESCRIPTION:NCAA Men's Basketball 2026-27\nUNLV Rebels @ Auburn Tigers\nMic
+ helob ULTRA Arena\, Las Vegas\, NV\nNeutral site\nBroadcast: ESPN2
+LOCATION:Michelob ULTRA Arena\, Las Vegas\, NV
+CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN2
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-men-401920520@open-sports-cal
+DTSTART:20261120T013000Z
+DTEND:20261120T043000Z
+SUMMARY:Rutgers Scarlet Knights @ UNLV Rebels
+DESCRIPTION:NCAA Men's Basketball 2026-27\nRutgers Scarlet Knights @ UNLV R
+ ebels\nMichelob ULTRA Arena\, Las Vegas\, NV\nNeutral site\nBroadcast: ESP
+ N2
+LOCATION:Michelob ULTRA Arena\, Las Vegas\, NV
+CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN2
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920721@open-sports-cal
@@ -69,13 +98,13 @@ DTSTART:20261124T030000Z
 DTEND:20261124T060000Z
 SUMMARY:Eastern Washington Eagles @ UNLV Rebels
 DESCRIPTION:NCAA Men's Basketball 2026-27\nEastern Washington Eagles @ UNLV
-  Rebels\nThomas & Mack Center\, Las Vegas\, NV\nBroadcast: Broadcast not a
- nnounced
+  Rebels\nThomas & Mack Center\, Las Vegas\, NV\nBroadcast: MW+ (streaming)
 LOCATION:Thomas & Mack Center\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924913@open-sports-cal
@@ -83,13 +112,14 @@ DTSTART:20261128T200000Z
 DTEND:20261128T230000Z
 SUMMARY:UT Rio Grande Valley Vaqueros @ UNLV Rebels
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUT Rio Grande Valley Vaqueros @ 
- UNLV Rebels\nThomas & Mack Center\, Las Vegas\, NV\nBroadcast: Broadcast n
- ot announced
+ UNLV Rebels\nThomas & Mack Center\, Las Vegas\, NV\nBroadcast: MW+ (stream
+ ing)
 LOCATION:Thomas & Mack Center\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921066@open-sports-cal
@@ -101,7 +131,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUNLV Rebels @ San Francisco Dons
 LOCATION:The Sobrato Center\, San Francisco\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -111,12 +141,13 @@ DTSTART:20261205T213000Z
 DTEND:20261206T003000Z
 SUMMARY:UNLV Rebels @ San Diego State Aztecs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUNLV Rebels @ San Diego State Az
- tecs\nViejas Arena\, San Diego\, CA\nBroadcast: Broadcast not announced
+ tecs\nViejas Arena\, San Diego\, CA\nBroadcast: USA Net
 LOCATION:Viejas Arena\, San Diego\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:USA Net
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924915@open-sports-cal
@@ -128,7 +159,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWashington State Cougars @ UNLV
 LOCATION:Lee's Family Forum\, Henderson\, NV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:CW
 END:VEVENT
@@ -136,15 +167,15 @@ BEGIN:VEVENT
 UID:ncaa-men-401918975@open-sports-cal
 DTSTART:20261219T203000Z
 DTEND:20261219T233000Z
-SUMMARY:UNLV Rebels @ SMU Mustangs
-DESCRIPTION:NCAA Men's Basketball 2026-27\nUNLV Rebels @ SMU Mustangs\nMort
- gage Matchup Center\, Phoenix\, AZ\nNeutral site\nBroadcast: Broadcast not
-  announced
+SUMMARY:SMU Mustangs @ UNLV Rebels
+DESCRIPTION:NCAA Men's Basketball 2026-27\nSMU Mustangs @ UNLV Rebels\nMort
+ gage Matchup Center\, Phoenix\, AZ\nNeutral site\nBroadcast: CW
 LOCATION:Mortgage Matchup Center\, Phoenix\, AZ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Phoenix
+X-BROADCAST:CW
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920127@open-sports-cal
@@ -152,12 +183,13 @@ DTSTART:20261223T030000Z
 DTEND:20261223T060000Z
 SUMMARY:Cal Poly Mustangs @ UNLV Rebels
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCal Poly Mustangs @ UNLV Rebels\
- nThomas & Mack Center\, Las Vegas\, NV\nBroadcast: Broadcast not announced
+ nThomas & Mack Center\, Las Vegas\, NV\nBroadcast: MW+ (streaming)
 LOCATION:Thomas & Mack Center\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924916@open-sports-cal
@@ -165,13 +197,13 @@ DTSTART:20261230T000000Z
 DTEND:20261230T030000Z
 SUMMARY:Westminster (UT) Griffins @ UNLV Rebels
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWestminster (UT) Griffins @ UNLV
-  Rebels\nThomas & Mack Center\, Las Vegas\, NV\nBroadcast: Broadcast not a
- nnounced
+  Rebels\nThomas & Mack Center\, Las Vegas\, NV\nBroadcast: MW+ (streaming)
 LOCATION:Thomas & Mack Center\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924917@open-sports-cal
@@ -179,13 +211,14 @@ DTSTART:20270103T010000Z
 DTEND:20270103T040000Z
 SUMMARY:North Dakota Fighting Hawks @ UNLV Rebels
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Dakota Fighting Hawks @ UN
- LV Rebels\nThomas & Mack Center\, Las Vegas\, NV\nBroadcast: Broadcast not
-  announced
+ LV Rebels\nThomas & Mack Center\, Las Vegas\, NV\nBroadcast: MW+ (streamin
+ g)
 LOCATION:Thomas & Mack Center\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911357@open-sports-cal
@@ -193,13 +226,13 @@ DTSTART:20270106T033000Z
 DTEND:20270106T063000Z
 SUMMARY:UNLV Rebels @ Grand Canyon Lopes
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUNLV Rebels @ Grand Canyon Lopes
- \nGlobal Credit Union Arena\, Phoenix\, AZ\nBroadcast: Broadcast not annou
- nced
+ \nGlobal Credit Union Arena\, Phoenix\, AZ\nBroadcast: FS1
 LOCATION:Global Credit Union Arena\, Phoenix\, AZ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Phoenix
+X-BROADCAST:FS1
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911481@open-sports-cal
@@ -212,7 +245,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUNLV Rebels @ San José State Sp
 LOCATION:Provident Credit Union Event Center\, San Jose\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924902@open-sports-cal
@@ -224,7 +257,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Mexico Lobos @ UNLV Rebels\n
 LOCATION:Thomas & Mack Center\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -237,7 +270,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUTEP Miners @ UNLV Rebels\nThoma
 LOCATION:Thomas & Mack Center\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -251,7 +284,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUNLV Rebels @ UC Davis Aggies\nU
 LOCATION:University Credit Union Center\, Davis\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -265,7 +298,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHawai'i Rainbow Warriors @ UNLV
 LOCATION:Thomas & Mack Center\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -278,7 +311,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUNLV Rebels @ Wyoming Cowboys\nA
 LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -287,12 +320,13 @@ DTSTART:20270131T030000Z
 DTEND:20270131T060000Z
 SUMMARY:Nevada Wolf Pack @ UNLV Rebels
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNevada Wolf Pack @ UNLV Rebels\n
- Thomas & Mack Center\, Las Vegas\, NV\nBroadcast: Broadcast not announced
+ Thomas & Mack Center\, Las Vegas\, NV\nBroadcast: CW
 LOCATION:Thomas & Mack Center\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:CW
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924889@open-sports-cal
@@ -305,7 +339,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUNLV Rebels @ Air Force Falcons\
 LOCATION:Clune Arena\, Colorado Springs\, CO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911486@open-sports-cal
@@ -318,7 +352,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSan José State Spartans @ UNLV
 LOCATION:Thomas & Mack Center\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -331,7 +365,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWyoming Cowboys @ UNLV Rebels\nT
 LOCATION:Thomas & Mack Center\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -344,7 +378,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUNLV Rebels @ New Mexico Lobos\n
 LOCATION:The Pit\, Albuquerque\, NM
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -357,21 +391,22 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUNLV Rebels @ UTEP Miners\nDon H
 LOCATION:Don Haskins Center\, El Paso\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911408@open-sports-cal
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
+DTSTART:20270221T010000Z
+DTEND:20270221T040000Z
 SUMMARY:Grand Canyon Lopes @ UNLV Rebels
 DESCRIPTION:NCAA Men's Basketball 2026-27\nGrand Canyon Lopes @ UNLV Rebels
- \nThomas & Mack Center\, Las Vegas\, NV\nStart time TBD\nBroadcast: Broadc
- ast not announced
+ \nThomas & Mack Center\, Las Vegas\, NV\nBroadcast: Broadcast not announce
+ d
 LOCATION:Thomas & Mack Center\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924892@open-sports-cal
@@ -383,7 +418,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAir Force Falcons @ UNLV Rebels\
 LOCATION:Thomas & Mack Center\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -396,7 +431,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUNLV Rebels @ Nevada Wolf Pack\n
 LOCATION:Lawlor Events Center\, Reno\, NV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -409,20 +444,21 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Davis Aggies @ UNLV Rebels\nT
 LOCATION:Thomas & Mack Center\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911437@open-sports-cal
-DTSTART;VALUE=DATE:20270306
-DTEND;VALUE=DATE:20270307
+DTSTART:20270307T045900Z
+DTEND:20270307T075900Z
 SUMMARY:UNLV Rebels @ Hawai'i Rainbow Warriors
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUNLV Rebels @ Hawai'i Rainbow Wa
- rriors\nStan Sheriff Center\, Honolulu\, HI\nStart time TBD\nBroadcast: Br
- oadcast not announced
+ rriors\nStan Sheriff Center\, Honolulu\, HI\nBroadcast: Broadcast not anno
+ unced
 LOCATION:Stan Sheriff Center\, Honolulu\, HI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:Pacific/Honolulu
 END:VEVENT
 END:VCALENDAR

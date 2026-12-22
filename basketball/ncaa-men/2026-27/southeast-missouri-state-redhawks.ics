@@ -18,7 +18,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLipscomb Bisons @ Southeast Miss
 LOCATION:Show Me Center\, Cape Girardeau\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -33,7 +33,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWebster Gorloks @ Southeast Miss
 LOCATION:Show Me Center\, Cape Girardeau\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -48,7 +48,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSoutheast Missouri State Redhawk
 LOCATION:Colonial Life Arena\, Columbia\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -63,7 +63,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSoutheast Missouri State Redhawk
 LOCATION:Murphy Center\, Murfreesboro\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -78,7 +78,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMidway Eagles @ Southeast Missou
 LOCATION:Show Me Center\, Cape Girardeau\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -89,12 +89,14 @@ DTEND:20261120T040000Z
 SUMMARY:Southeast Missouri State Redhawks @ St. Thomas Tommies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSoutheast Missouri State Redhawk
  s @ St. Thomas Tommies\nLee & Penny Anderson Arena\, Saint Paul\, MN\nBroa
- dcast: Broadcast not announced
+ dcast: Summit League Network (streaming) / Midco Sports Plus (streaming)
 LOCATION:Lee & Penny Anderson Arena\, Saint Paul\, MN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401926154@open-sports-cal
@@ -107,7 +109,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPurdue Fort Wayne Mastodons @ So
 LOCATION:Show Me Center\, Cape Girardeau\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -117,13 +119,15 @@ DTSTART:20261128T200000Z
 DTEND:20261128T230000Z
 SUMMARY:Southeast Missouri State Redhawks @ Kansas City Roos
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSoutheast Missouri State Redhawk
- s @ Kansas City Roos\nSwinney Center\, Kansas City\, MO\nBroadcast: Broadc
- ast not announced
+ s @ Kansas City Roos\nSwinney Center\, Kansas City\, MO\nBroadcast: Summit
+  League Network (streaming) / Midco Sports Plus (streaming)
 LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401919034@open-sports-cal
@@ -136,7 +140,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSoutheast Missouri State Redhawk
 LOCATION:Charles Koch Arena\, Wichita\, KS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -151,7 +155,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMission Patriots @ Southeast Mis
 LOCATION:Show Me Center\, Cape Girardeau\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -161,13 +165,14 @@ DTSTART:20261206T190000Z
 DTEND:20261206T220000Z
 SUMMARY:Southeast Missouri State Redhawks @ Saint Louis Billikens
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSoutheast Missouri State Redhawk
- s @ Saint Louis Billikens\nChaifetz Arena\, St. Louis\, MO\nBroadcast: Bro
- adcast not announced
+ s @ Saint Louis Billikens\nChaifetz Arena\, St. Louis\, MO\nBroadcast: USA
+  Net
 LOCATION:Chaifetz Arena\, St. Louis\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:USA Net
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920956@open-sports-cal
@@ -180,7 +185,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSoutheast Missouri State Redhawk
 LOCATION:Banterra Center\, Carbondale\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -195,7 +200,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKansas City Roos @ Southeast Mis
 LOCATION:Show Me Center\, Cape Girardeau\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -210,7 +215,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSoutheast Missouri State Redhawk
 LOCATION:Allen Arena\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -226,7 +231,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSaint Mary of the Woods Pomeroys
 LOCATION:Show Me Center\, Cape Girardeau\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -241,7 +246,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSoutheast Missouri State Redhawk
 LOCATION:Groniger Arena\, Charleston\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -253,12 +258,13 @@ SUMMARY:Southern Indiana Screaming Eagles @ Southeast Missouri State Redhaw
  ks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSouthern Indiana Screaming Eagle
  s @ Southeast Missouri State Redhawks\nShow Me Center\, Cape Girardeau\, M
- O\nBroadcast: Broadcast not announced
+ O\nBroadcast: ESPN+ (streaming)
 LOCATION:Show Me Center\, Cape Girardeau\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911700@open-sports-cal
@@ -267,12 +273,13 @@ DTEND:20270108T050000Z
 SUMMARY:Southeast Missouri State Redhawks @ UT Martin Skyhawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSoutheast Missouri State Redhawk
  s @ UT Martin Skyhawks\nKathleen and Tom Elam Center\, Martin\, TN\nBroadc
- ast: Broadcast not announced
+ ast: ESPN+ (streaming)
 LOCATION:Kathleen and Tom Elam Center\, Martin\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911701@open-sports-cal
@@ -281,12 +288,13 @@ DTEND:20270110T003000Z
 SUMMARY:Western Illinois Leathernecks @ Southeast Missouri State Redhawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Illinois Leathernecks @ 
  Southeast Missouri State Redhawks\nShow Me Center\, Cape Girardeau\, MO\nB
- roadcast: Broadcast not announced
+ roadcast: ESPN+ (streaming)
 LOCATION:Show Me Center\, Cape Girardeau\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911567@open-sports-cal
@@ -294,13 +302,14 @@ DTSTART:20270115T013000Z
 DTEND:20270115T043000Z
 SUMMARY:Southeast Missouri State Redhawks @ Lindenwood Lions
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSoutheast Missouri State Redhawk
- s @ Lindenwood Lions\nHyland Arena\, Saint Charles\, MO\nBroadcast: Broadc
- ast not announced
+ s @ Lindenwood Lions\nHyland Arena\, Saint Charles\, MO\nBroadcast: ESPN+ 
+ (streaming)
 LOCATION:Hyland Arena\, Saint Charles\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911692@open-sports-cal
@@ -309,12 +318,13 @@ DTEND:20270117T003000Z
 SUMMARY:Southeast Missouri State Redhawks @ SIU Edwardsville Cougars
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSoutheast Missouri State Redhawk
  s @ SIU Edwardsville Cougars\nFirst Community Arena\, Edwardsville\, IL\nB
- roadcast: Broadcast not announced
+ roadcast: ESPN+ (streaming)
 LOCATION:First Community Arena\, Edwardsville\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911552@open-sports-cal
@@ -323,12 +333,13 @@ DTEND:20270122T043000Z
 SUMMARY:Eastern Illinois Panthers @ Southeast Missouri State Redhawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nEastern Illinois Panthers @ Sout
  heast Missouri State Redhawks\nShow Me Center\, Cape Girardeau\, MO\nBroad
- cast: Broadcast not announced
+ cast: ESPN+ (streaming)
 LOCATION:Show Me Center\, Cape Girardeau\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911702@open-sports-cal
@@ -337,12 +348,13 @@ DTEND:20270124T003000Z
 SUMMARY:Tennessee State Tigers @ Southeast Missouri State Redhawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nTennessee State Tigers @ Southea
  st Missouri State Redhawks\nShow Me Center\, Cape Girardeau\, MO\nBroadcas
- t: Broadcast not announced
+ t: ESPN+ (streaming)
 LOCATION:Show Me Center\, Cape Girardeau\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911703@open-sports-cal
@@ -351,12 +363,13 @@ DTEND:20270129T043000Z
 SUMMARY:Southeast Missouri State Redhawks @ Western Illinois Leathernecks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSoutheast Missouri State Redhawk
  s @ Western Illinois Leathernecks\nWestern Hall\, Macomb\, IL\nBroadcast: 
- Broadcast not announced
+ ESPN+ (streaming)
 LOCATION:Western Hall\, Macomb\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911583@open-sports-cal
@@ -369,7 +382,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSoutheast Missouri State Redhawk
 LOCATION:Ellis T. Johnson Arena\, Morehead\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -384,7 +397,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSoutheast Missouri State Redhawk
 LOCATION:Liberty Arena (IN)\, Evansville\, IN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -398,7 +411,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUT Martin Skyhawks @ Southeast M
 LOCATION:Show Me Center\, Cape Girardeau\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -412,7 +425,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSIU Edwardsville Cougars @ South
 LOCATION:Show Me Center\, Cape Girardeau\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -426,7 +439,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLindenwood Lions @ Southeast Mis
 LOCATION:Show Me Center\, Cape Girardeau\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -440,7 +453,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMorehead State Eagles @ Southeas
 LOCATION:Show Me Center\, Cape Girardeau\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -454,7 +467,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSoutheast Missouri State Redhawk
 LOCATION:Gentry Center\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

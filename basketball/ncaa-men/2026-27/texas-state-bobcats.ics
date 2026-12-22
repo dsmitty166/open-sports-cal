@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M-Corpus Christi Islande
 LOCATION:Strahan Arena at the University Events Center\, San Marcos\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHoward Payne Yellow Jackets @ Te
 LOCATION:Strahan Arena at the University Events Center\, San Marcos\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:YouTube (streaming)
 END:VEVENT
@@ -46,7 +46,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas State Bobcats @ UT Rio Gra
 LOCATION:UTRGV Fieldhouse\, Edinburg\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -61,7 +61,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouthern Miss Golden Eagles @ Te
 LOCATION:Strahan Arena at the University Events Center\, San Marcos\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:YouTube (streaming)
 END:VEVENT
@@ -75,7 +75,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas State Bobcats @ UTSA Roadr
 LOCATION:UTSA Convocation Center\, San Antonio\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -86,12 +86,13 @@ DTEND:20261119T040000Z
 SUMMARY:Incarnate Word Cardinals @ Texas State Bobcats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nIncarnate Word Cardinals @ Texas
   State Bobcats\nStrahan Arena at the University Events Center\, San Marcos
- \, TX\nBroadcast: Broadcast not announced
+ \, TX\nBroadcast: YouTube (streaming)
 LOCATION:Strahan Arena at the University Events Center\, San Marcos\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401929202@open-sports-cal
@@ -104,7 +105,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMcNeese Cowboys @ Texas State Bo
 LOCATION:Strahan Arena at the University Events Center\, San Marcos\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:CW
 END:VEVENT
@@ -119,7 +120,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAlcorn State Braves @ Texas Stat
 LOCATION:Thomas Assembly Center\, Ruston\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -133,7 +134,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas State Bobcats @ Louisiana
 LOCATION:Thomas Assembly Center\, Ruston\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -144,12 +145,13 @@ DTEND:20261130T010000Z
 SUMMARY:Nicholls Colonels @ Texas State Bobcats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNicholls Colonels @ Texas State 
  Bobcats\nStrahan Arena at the University Events Center\, San Marcos\, TX\n
- Broadcast: Broadcast not announced
+ Broadcast: YouTube (streaming)
 LOCATION:Strahan Arena at the University Events Center\, San Marcos\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401928469@open-sports-cal
@@ -158,12 +160,13 @@ DTEND:20261203T040000Z
 SUMMARY:Louisiana Tech Bulldogs @ Texas State Bobcats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLouisiana Tech Bulldogs @ Texas 
  State Bobcats\nStrahan Arena at the University Events Center\, San Marcos\
- , TX\nBroadcast: Broadcast not announced
+ , TX\nBroadcast: YouTube (streaming)
 LOCATION:Strahan Arena at the University Events Center\, San Marcos\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925704@open-sports-cal
@@ -175,7 +178,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas State Bobcats @ Houston Co
 LOCATION:Fertitta Center\, Houston\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -186,26 +189,28 @@ DTEND:20261209T040000Z
 SUMMARY:UT Rio Grande Valley Vaqueros @ Texas State Bobcats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUT Rio Grande Valley Vaqueros @ 
  Texas State Bobcats\nStrahan Arena at the University Events Center\, San M
- arcos\, TX\nBroadcast: Broadcast not announced
+ arcos\, TX\nBroadcast: YouTube (streaming)
 LOCATION:Strahan Arena at the University Events Center\, San Marcos\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921421@open-sports-cal
-DTSTART:20261213T223000Z
-DTEND:20261214T013000Z
-SUMMARY:North Texas Mean Green @ Texas State Bobcats
-DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Texas Mean Green @ Texas S
- tate Bobcats\nDickies Arena\, Fort Worth\, TX\nNeutral site\nBroadcast: Br
- oadcast not announced
-LOCATION:Dickies Arena\, Fort Worth\, TX
+DTSTART:20261213T213000Z
+DTEND:20261214T003000Z
+SUMMARY:Texas State Bobcats @ North Texas Mean Green
+DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas State Bobcats @ North Texa
+ s Mean Green\nAriat Arena\, Fort Worth\, TX\nNeutral site\nBroadcast: ESPN
+ 2
+LOCATION:Ariat Arena\, Fort Worth\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN2
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921069@open-sports-cal
@@ -214,12 +219,13 @@ DTEND:20261217T043000Z
 SUMMARY:San Francisco Dons @ Texas State Bobcats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSan Francisco Dons @ Texas State
   Bobcats\nStrahan Arena at the University Events Center\, San Marcos\, TX\
- nBroadcast: Broadcast not announced
+ nBroadcast: YouTube (streaming)
 LOCATION:Strahan Arena at the University Events Center\, San Marcos\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401929203@open-sports-cal
@@ -228,25 +234,28 @@ DTEND:20261219T223000Z
 SUMMARY:Texas Southern Tigers @ Texas State Bobcats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas Southern Tigers @ Texas St
  ate Bobcats\nStrahan Arena at the University Events Center\, San Marcos\, 
- TX\nBroadcast: Broadcast not announced
+ TX\nBroadcast: USA Net
 LOCATION:Strahan Arena at the University Events Center\, San Marcos\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:USA Net
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927756@open-sports-cal
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270107
+DTSTART:20270107T010000Z
+DTEND:20270107T040000Z
 SUMMARY:Texas State Bobcats @ Colorado State Rams
 DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas State Bobcats @ Colorado S
- tate Rams\nMoby Arena\, Fort Collins\, CO\nStart time TBD\nBroadcast: Broa
- dcast not announced
+ tate Rams\nMoby Arena\, Fort Collins\, CO\nBroadcast: ESPN Unlmtd (streami
+ ng)
 LOCATION:Moby Arena\, Fort Collins\, CO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Denver
+X-BROADCAST:ESPN Unlmtd (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927762@open-sports-cal
@@ -259,7 +268,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUtah State Aggies @ Texas State
 LOCATION:Strahan Arena at the University Events Center\, San Marcos\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -273,7 +282,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOregon State Beavers @ Texas Sta
 LOCATION:Strahan Arena at the University Events Center\, San Marcos\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -287,7 +296,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas State Bobcats @ San Diego
 LOCATION:Viejas Arena\, San Diego\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -301,7 +310,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas State Bobcats @ Fresno Sta
 LOCATION:Save Mart Center\, Fresno\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -315,7 +324,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nColorado State Rams @ Texas Stat
 LOCATION:Strahan Arena at the University Events Center\, San Marcos\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -325,12 +334,13 @@ DTEND:20270130T223000Z
 SUMMARY:Boise State Broncos @ Texas State Bobcats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBoise State Broncos @ Texas Stat
  e Bobcats\nStrahan Arena at the University Events Center\, San Marcos\, TX
- \nBroadcast: Broadcast not announced
+ \nBroadcast: CW
 LOCATION:Strahan Arena at the University Events Center\, San Marcos\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:CW
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927788@open-sports-cal
@@ -343,7 +353,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas State Bobcats @ Gonzaga Bu
 LOCATION:McCarthey Athletic Center\, Spokane\, WA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -357,7 +367,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas State Bobcats @ Washington
 LOCATION:Beasley Coliseum\, Pullman\, WA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -371,7 +381,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSan Diego State Aztecs @ Texas S
 LOCATION:Strahan Arena at the University Events Center\, San Marcos\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -385,7 +395,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas State Bobcats @ Oregon Sta
 LOCATION:Gill Coliseum\, Corvallis\, OR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -399,7 +409,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFresno State Bulldogs @ Texas St
 LOCATION:Strahan Arena at the University Events Center\, San Marcos\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -413,7 +423,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas State Bobcats @ Boise Stat
 LOCATION:ExtraMile Arena\, Boise\, ID
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -427,7 +437,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nGonzaga Bulldogs @ Texas State B
 LOCATION:Strahan Arena at the University Events Center\, San Marcos\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -441,7 +451,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWashington State Cougars @ Texas
 LOCATION:Strahan Arena at the University Events Center\, San Marcos\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -455,7 +465,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas State Bobcats @ Utah State
 LOCATION:Dee Glen Smith Spectrum\, Logan\, UT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 END:VCALENDAR

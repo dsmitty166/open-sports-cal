@@ -17,7 +17,7 @@ LOCATION:Rose Hill Gym\, Bronx\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ LOCATION:Rose Hill Gym\, Bronx\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -47,7 +47,7 @@ LOCATION:Rose Hill Gym\, Bronx\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -62,7 +62,7 @@ LOCATION:Sojka Pavilion\, Lewisburg\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -77,7 +77,7 @@ LOCATION:Draddy Gymnasium\, Riverdale\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -93,7 +93,7 @@ LOCATION:John W. Pope Jr. Convocation Center\, Buies Creek\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FloSports (streaming)
 END:VEVENT
@@ -103,14 +103,14 @@ DTSTART:20261119T160000Z
 DTEND:20261119T190000Z
 SUMMARY:Fordham Rams @ Duke Blue Devils
 DESCRIPTION:NCAA Women's Basketball 2026-27\nFordham Rams @ Duke Blue Devil
- s\nCameron Indoor Stadium\, Durham\, NC\nBroadcast: Broadcast not announce
- d
+ s\nCameron Indoor Stadium\, Durham\, NC\nBroadcast: ACCNX (streaming)
 LOCATION:Cameron Indoor Stadium\, Durham\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ACCNX (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401911747@open-sports-cal
@@ -123,24 +123,24 @@ LOCATION:Rose Hill Gym\, Bronx\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401911748@open-sports-cal
-DTSTART:20261129T200000Z
-DTEND:20261129T230000Z
+DTSTART:20261129T210000Z
+DTEND:20261130T000000Z
 SUMMARY:Hofstra Pride @ Fordham Rams
 DESCRIPTION:NCAA Women's Basketball 2026-27\nHofstra Pride @ Fordham Rams\n
- Rose Hill Gym\, Bronx\, NY\nBroadcast: ESPN+ (streaming)
+ Rose Hill Gym\, Bronx\, NY\nBroadcast: ESPN+ (streaming) / SNY
 LOCATION:Rose Hill Gym\, Bronx\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / SNY
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401928868@open-sports-cal
@@ -153,14 +153,14 @@ LOCATION:Rose Hill Gym\, Bronx\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401911749@open-sports-cal
-DTSTART:20261205T210000Z
-DTEND:20261206T000000Z
+DTSTART:20261205T200000Z
+DTEND:20261205T230000Z
 SUMMARY:Central Connecticut Blue Devils @ Fordham Rams
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCentral Connecticut Blue Devil
  s @ Fordham Rams\nRose Hill Gym\, Bronx\, NY\nBroadcast: ESPN+ (streaming)
@@ -168,7 +168,7 @@ LOCATION:Rose Hill Gym\, Bronx\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -178,14 +178,15 @@ DTSTART:20261208T220000Z
 DTEND:20261209T010000Z
 SUMMARY:Fordham Rams @ Delaware State Hornets
 DESCRIPTION:NCAA Women's Basketball 2026-27\nFordham Rams @ Delaware State 
- Hornets\nMemorial Hall (DE)\, Dover\, DE\nBroadcast: Broadcast not announc
- ed
+ Hornets\nMemorial Hall (DE)\, Dover\, DE\nBroadcast: MEAC Network (streami
+ ng)
 LOCATION:Memorial Hall (DE)\, Dover\, DE
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:MEAC Network (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401911751@open-sports-cal
@@ -198,7 +199,7 @@ LOCATION:Rose Hill Gym\, Bronx\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -208,14 +209,14 @@ DTSTART:20261220T170000Z
 DTEND:20261220T200000Z
 SUMMARY:Fordham Rams @ Penn State Lady Lions
 DESCRIPTION:NCAA Women's Basketball 2026-27\nFordham Rams @ Penn State Lady
-  Lions\nRec Hall\, University Park\, PA\nBroadcast: Broadcast not announce
- d
+  Lions\nRec Hall\, University Park\, PA\nBroadcast: B1G+ (streaming)
 LOCATION:Rec Hall\, University Park\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401928877@open-sports-cal
@@ -228,7 +229,7 @@ LOCATION:Thomas M. Ryan Center\, Kingston\, RI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -238,13 +239,14 @@ DTSTART:20270102T200000Z
 DTEND:20270102T230000Z
 SUMMARY:La Salle Explorers @ Fordham Rams
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLa Salle Explorers @ Fordham R
- ams\nRose Hill Gym\, Bronx\, NY\nBroadcast: Broadcast not announced
+ ams\nRose Hill Gym\, Bronx\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Rose Hill Gym\, Bronx\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401928895@open-sports-cal
@@ -252,13 +254,14 @@ DTSTART:20270106T160000Z
 DTEND:20270106T190000Z
 SUMMARY:VCU Rams @ Fordham Rams
 DESCRIPTION:NCAA Women's Basketball 2026-27\nVCU Rams @ Fordham Rams\nRose 
- Hill Gym\, Bronx\, NY\nBroadcast: Broadcast not announced
+ Hill Gym\, Bronx\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Rose Hill Gym\, Bronx\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401928896@open-sports-cal
@@ -266,14 +269,14 @@ DTSTART:20270109T190000Z
 DTEND:20270109T220000Z
 SUMMARY:Fordham Rams @ Duquesne Dukes
 DESCRIPTION:NCAA Women's Basketball 2026-27\nFordham Rams @ Duquesne Dukes\
- nUPMC Cooper Fieldhouse\, Pittsburgh\, PA\nBroadcast: Broadcast not announ
- ced
+ nUPMC Cooper Fieldhouse\, Pittsburgh\, PA\nBroadcast: ESPN+ (streaming)
 LOCATION:UPMC Cooper Fieldhouse\, Pittsburgh\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401928903@open-sports-cal
@@ -282,13 +285,14 @@ DTEND:20270114T020000Z
 SUMMARY:Fordham Rams @ George Washington Revolutionaries
 DESCRIPTION:NCAA Women's Basketball 2026-27\nFordham Rams @ George Washingt
  on Revolutionaries\nCharles E. Smith Center\, Washington\, DC\nBroadcast: 
- Broadcast not announced
+ ESPN+ (streaming)
 LOCATION:Charles E. Smith Center\, Washington\, DC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401928909@open-sports-cal
@@ -296,13 +300,14 @@ DTSTART:20270116T200000Z
 DTEND:20270116T230000Z
 SUMMARY:George Mason Patriots @ Fordham Rams
 DESCRIPTION:NCAA Women's Basketball 2026-27\nGeorge Mason Patriots @ Fordha
- m Rams\nRose Hill Gym\, Bronx\, NY\nBroadcast: Broadcast not announced
+ m Rams\nRose Hill Gym\, Bronx\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Rose Hill Gym\, Bronx\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401928916@open-sports-cal
@@ -310,14 +315,15 @@ DTSTART:20270121T000000Z
 DTEND:20270121T030000Z
 SUMMARY:Fordham Rams @ Saint Joseph's Hawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nFordham Rams @ Saint Joseph's 
- Hawks\nMichael J. Hagan '85 Arena\, Philadelphia\, PA\nBroadcast: Broadcas
- t not announced
+ Hawks\nMichael J. Hagan '85 Arena\, Philadelphia\, PA\nBroadcast: ESPN+ (s
+ treaming)
 LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401928926@open-sports-cal
@@ -325,13 +331,14 @@ DTSTART:20270123T200000Z
 DTEND:20270123T230000Z
 SUMMARY:Richmond Spiders @ Fordham Rams
 DESCRIPTION:NCAA Women's Basketball 2026-27\nRichmond Spiders @ Fordham Ram
- s\nRose Hill Gym\, Bronx\, NY\nBroadcast: Broadcast not announced
+ s\nRose Hill Gym\, Bronx\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Rose Hill Gym\, Bronx\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401928935@open-sports-cal
@@ -339,14 +346,15 @@ DTSTART:20270130T180000Z
 DTEND:20270130T210000Z
 SUMMARY:Fordham Rams @ St. Bonaventure Bonnies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nFordham Rams @ St. Bonaventure
-  Bonnies\nReilly Center\, Saint Bonaventure\, NY\nBroadcast: Broadcast not
-  announced
+  Bonnies\nReilly Center\, Saint Bonaventure\, NY\nBroadcast: ESPN+ (stream
+ ing)
 LOCATION:Reilly Center\, Saint Bonaventure\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401928944@open-sports-cal
@@ -359,7 +367,7 @@ LOCATION:Gentile Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -373,7 +381,7 @@ LOCATION:Rose Hill Gym\, Bronx\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -387,7 +395,7 @@ LOCATION:EagleBank Arena\, Fairfax\, VA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -401,7 +409,7 @@ LOCATION:Rose Hill Gym\, Bronx\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -416,7 +424,7 @@ LOCATION:Rose Hill Gym\, Bronx\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -431,7 +439,7 @@ LOCATION:John Glaser Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -445,7 +453,7 @@ LOCATION:UD Arena\, Dayton\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -459,7 +467,7 @@ LOCATION:Rose Hill Gym\, Bronx\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

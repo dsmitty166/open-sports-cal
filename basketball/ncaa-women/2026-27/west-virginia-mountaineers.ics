@@ -18,7 +18,7 @@ LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -34,7 +34,7 @@ LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -50,7 +50,7 @@ LOCATION:McCamish Pavilion\, Atlanta\, GA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -66,7 +66,7 @@ LOCATION:Colonial Hall\, White Sulphur Springs\, WV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:CBSSN
 END:VEVENT
@@ -81,7 +81,7 @@ LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -97,7 +97,7 @@ LOCATION:Imperial Arena\, Nassau\, Bahamas
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Nassau
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -113,7 +113,7 @@ LOCATION:Imperial Arena\, Nassau\, Bahamas
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Nassau
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -129,7 +129,7 @@ LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -145,7 +145,7 @@ LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -161,14 +161,14 @@ LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401907171@open-sports-cal
-DTSTART:20261212T230000Z
-DTEND:20261213T020000Z
+DTSTART:20261212T230500Z
+DTEND:20261213T020500Z
 SUMMARY:West Virginia Mountaineers @ Villanova Wildcats
 DESCRIPTION:NCAA Women's Basketball 2026-27\nWest Virginia Mountaineers @ V
  illanova Wildcats\nFinneran Pavilion\, Villanova\, PA\nBroadcast: ESPN+ (s
@@ -177,7 +177,7 @@ LOCATION:Finneran Pavilion\, Villanova\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -193,7 +193,7 @@ LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -209,7 +209,7 @@ LOCATION:Addition Financial Arena\, Orlando\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -225,7 +225,7 @@ LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -236,13 +236,14 @@ DTEND:20270104T040000Z
 SUMMARY:West Virginia Mountaineers @ Oklahoma State Cowgirls
 DESCRIPTION:NCAA Women's Basketball 2026-27\nWest Virginia Mountaineers @ O
  klahoma State Cowgirls\nGallagher-Iba Arena\, Stillwater\, OK\nBroadcast: 
- Broadcast not announced
+ ESPN2
 LOCATION:Gallagher-Iba Arena\, Stillwater\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN2
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922887@open-sports-cal
@@ -250,14 +251,15 @@ DTSTART:20270107T010000Z
 DTEND:20270107T040000Z
 SUMMARY:West Virginia Mountaineers @ Houston Cougars
 DESCRIPTION:NCAA Women's Basketball 2026-27\nWest Virginia Mountaineers @ H
- ouston Cougars\nFertitta Center\, Houston\, TX\nBroadcast: Broadcast not a
- nnounced
+ ouston Cougars\nFertitta Center\, Houston\, TX\nBroadcast: ESPN+ (streamin
+ g)
 LOCATION:Fertitta Center\, Houston\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922895@open-sports-cal
@@ -271,7 +273,7 @@ LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -285,7 +287,7 @@ LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:CBSSN
 END:VEVENT
@@ -295,14 +297,14 @@ DTSTART:20270117T220000Z
 DTEND:20270118T010000Z
 SUMMARY:West Virginia Mountaineers @ Baylor Bears
 DESCRIPTION:NCAA Women's Basketball 2026-27\nWest Virginia Mountaineers @ B
- aylor Bears\nFoster Pavilion\, Waco\, TX\nBroadcast: Broadcast not announc
- ed
+ aylor Bears\nFoster Pavilion\, Waco\, TX\nBroadcast: ESPN
 LOCATION:Foster Pavilion\, Waco\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922913@open-sports-cal
@@ -310,14 +312,15 @@ DTSTART:20270121T000000Z
 DTEND:20270121T030000Z
 SUMMARY:Colorado Buffaloes @ West Virginia Mountaineers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nColorado Buffaloes @ West Virg
- inia Mountaineers\nHope Coliseum\, Morgantown\, WV\nBroadcast: Broadcast n
- ot announced
+ inia Mountaineers\nHope Coliseum\, Morgantown\, WV\nBroadcast: ESPN+ (stre
+ aming)
 LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922920@open-sports-cal
@@ -325,14 +328,15 @@ DTSTART:20270123T190000Z
 DTEND:20270123T220000Z
 SUMMARY:Iowa State Cyclones @ West Virginia Mountaineers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nIowa State Cyclones @ West Vir
- ginia Mountaineers\nHope Coliseum\, Morgantown\, WV\nBroadcast: Broadcast 
- not announced
+ ginia Mountaineers\nHope Coliseum\, Morgantown\, WV\nBroadcast: ESPN+ (str
+ eaming)
 LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922930@open-sports-cal
@@ -341,13 +345,14 @@ DTEND:20270128T030000Z
 SUMMARY:West Virginia Mountaineers @ Texas Tech Lady Raiders
 DESCRIPTION:NCAA Women's Basketball 2026-27\nWest Virginia Mountaineers @ T
  exas Tech Lady Raiders\nUnited Supermarkets Arena\, Lubbock\, TX\nBroadcas
- t: Broadcast not announced
+ t: ESPN+ (streaming)
 LOCATION:United Supermarkets Arena\, Lubbock\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922935@open-sports-cal
@@ -355,14 +360,15 @@ DTSTART:20270130T190000Z
 DTEND:20270130T220000Z
 SUMMARY:Cincinnati Bearcats @ West Virginia Mountaineers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCincinnati Bearcats @ West Vir
- ginia Mountaineers\nHope Coliseum\, Morgantown\, WV\nBroadcast: Broadcast 
- not announced
+ ginia Mountaineers\nHope Coliseum\, Morgantown\, WV\nBroadcast: ESPN+ (str
+ eaming)
 LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922944@open-sports-cal
@@ -376,7 +382,7 @@ LOCATION:Desert Financial Arena\, Tempe\, AZ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Phoenix
 END:VEVENT
 BEGIN:VEVENT
@@ -391,7 +397,7 @@ LOCATION:McKale Center at ALKEME Arena\, Tucson\, AZ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Phoenix
 END:VEVENT
 BEGIN:VEVENT
@@ -406,7 +412,7 @@ LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -420,7 +426,7 @@ LOCATION:Schollmaier Arena\, Fort Worth\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:Fox
 END:VEVENT
@@ -436,7 +442,7 @@ LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -451,7 +457,7 @@ LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -460,13 +466,13 @@ DTSTART:20270227T190000Z
 DTEND:20270227T220000Z
 SUMMARY:West Virginia Mountaineers @ Cincinnati Bearcats
 DESCRIPTION:NCAA Women's Basketball 2026-27\nWest Virginia Mountaineers @ C
- incinnati Bearcats\nFifth Third Arena\, Cincinnati\, OH\nBroadcast: Broadc
- ast not announced
-LOCATION:Fifth Third Arena\, Cincinnati\, OH
+ incinnati Bearcats\nFifth Third Arena (OH)\, Cincinnati\, OH\nBroadcast: B
+ roadcast not announced
+LOCATION:Fifth Third Arena (OH)\, Cincinnati\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

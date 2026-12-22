@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHampton Pirates @ Georgia Tech Y
 LOCATION:McCamish Pavilion\, Atlanta\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHampton Pirates @ George Washing
 LOCATION:Charles E. Smith Center\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -47,7 +47,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nApprentice School Builders @ Ham
 LOCATION:Convocation Center (VA)\, Hampton\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FloSports (streaming)
 END:VEVENT
@@ -62,7 +62,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHampton Pirates @ Navy Midshipme
 LOCATION:Alumni Hall (Navy)\, Annapolis\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
@@ -76,7 +76,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHampton Pirates @ Old Dominion M
 LOCATION:Chartway Arena\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -84,15 +84,16 @@ BEGIN:VEVENT
 UID:ncaa-men-401921416@open-sports-cal
 DTSTART:20261127T180000Z
 DTEND:20261127T210000Z
-SUMMARY:Hampton Pirates @ UMass Lowell River Hawks
-DESCRIPTION:NCAA Men's Basketball 2026-27\nHampton Pirates @ UMass Lowell R
- iver Hawks\nBender Arena\, Washington\, DC\nNeutral site\nBroadcast: Broad
- cast not announced
+SUMMARY:UMass Lowell River Hawks @ Hampton Pirates
+DESCRIPTION:NCAA Men's Basketball 2026-27\nUMass Lowell River Hawks @ Hampt
+ on Pirates\nBender Arena\, Washington\, DC\nNeutral site\nBroadcast: FloSp
+ orts (streaming)
 LOCATION:Bender Arena\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921414@open-sports-cal
@@ -100,13 +101,14 @@ DTSTART:20261128T180000Z
 DTEND:20261128T210000Z
 SUMMARY:Hampton Pirates @ Radford Highlanders
 DESCRIPTION:NCAA Men's Basketball 2026-27\nHampton Pirates @ Radford Highla
- nders\nBender Arena\, Washington\, DC\nNeutral site\nBroadcast: Broadcast 
- not announced
+ nders\nBender Arena\, Washington\, DC\nNeutral site\nBroadcast: YouTube (s
+ treaming)
 LOCATION:Bender Arena\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401912215@open-sports-cal
@@ -118,7 +120,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHampton Pirates @ American Unive
 LOCATION:Bender Arena\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -133,7 +135,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHampton Pirates @ Howard Bison\n
 LOCATION:CareFirst Arena\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -148,7 +150,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHampton Pirates @ Wake Forest De
 LOCATION:LJVM Coliseum\, Winston-Salem\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -158,13 +160,14 @@ DTSTART:20261212T210000Z
 DTEND:20261213T000000Z
 SUMMARY:Norfolk State Spartans @ Hampton Pirates
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorfolk State Spartans @ Hampton
-  Pirates\nConvocation Center (VA)\, Hampton\, VA\nBroadcast: Broadcast not
-  announced
+  Pirates\nConvocation Center (VA)\, Hampton\, VA\nBroadcast: FloSports (st
+ reaming)
 LOCATION:Convocation Center (VA)\, Hampton\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401926828@open-sports-cal
@@ -172,13 +175,14 @@ DTSTART:20261217T000000Z
 DTEND:20261217T030000Z
 SUMMARY:Mid Atlantic Christian Mustangs @ Hampton Pirates
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMid Atlantic Christian Mustangs 
- @ Hampton Pirates\nConvocation Center (VA)\, Hampton\, VA\nBroadcast: Broa
- dcast not announced
+ @ Hampton Pirates\nConvocation Center (VA)\, Hampton\, VA\nBroadcast: FloS
+ ports (streaming)
 LOCATION:Convocation Center (VA)\, Hampton\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925843@open-sports-cal
@@ -186,13 +190,14 @@ DTSTART:20261219T190000Z
 DTEND:20261219T220000Z
 SUMMARY:Maryland Eastern Shore Hawks @ Hampton Pirates
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMaryland Eastern Shore Hawks @ H
- ampton Pirates\nConvocation Center (VA)\, Hampton\, VA\nBroadcast: Broadca
- st not announced
+ ampton Pirates\nConvocation Center (VA)\, Hampton\, VA\nBroadcast: FloSpor
+ ts (streaming)
 LOCATION:Convocation Center (VA)\, Hampton\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401926829@open-sports-cal
@@ -200,13 +205,14 @@ DTSTART:20261231T180000Z
 DTEND:20261231T210000Z
 SUMMARY:Regent Regent Royals @ Hampton Pirates
 DESCRIPTION:NCAA Men's Basketball 2026-27\nRegent Regent Royals @ Hampton P
- irates\nConvocation Center (VA)\, Hampton\, VA\nBroadcast: Broadcast not a
- nnounced
+ irates\nConvocation Center (VA)\, Hampton\, VA\nBroadcast: FloSports (stre
+ aming)
 LOCATION:Convocation Center (VA)\, Hampton\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905218@open-sports-cal
@@ -214,13 +220,13 @@ DTSTART:20270102T190000Z
 DTEND:20270102T220000Z
 SUMMARY:Drexel Dragons @ Hampton Pirates
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDrexel Dragons @ Hampton Pirates
- \nConvocation Center (VA)\, Hampton\, VA\nBroadcast: Broadcast not announc
- ed
+ \nConvocation Center (VA)\, Hampton\, VA\nBroadcast: FloSports (streaming)
 LOCATION:Convocation Center (VA)\, Hampton\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905224@open-sports-cal
@@ -233,7 +239,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHampton Pirates @ Monmouth Hawks
 LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -246,7 +252,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHampton Pirates @ Northeastern H
 LOCATION:Cabot Center\, Boston\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -260,7 +266,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHampton Pirates @ William & Mary
 LOCATION:Kaplan Arena\, Williamsburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -274,7 +280,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHofstra Pride @ Hampton Pirates\
 LOCATION:Convocation Center (VA)\, Hampton\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -283,12 +289,12 @@ DTSTART:20270119T020000Z
 DTEND:20270119T050000Z
 SUMMARY:Hampton Pirates @ North Carolina A&T Aggies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nHampton Pirates @ North Carolina
-  A&T Aggies\nCorbett Sports Center\, Greensboro\, NC\nBroadcast: Broadcast
-  not announced
-LOCATION:Corbett Sports Center\, Greensboro\, NC
+  A&T Aggies\nEllis Corbett Sports Center\, Greensboro\, NC\nBroadcast: Bro
+ adcast not announced
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -301,7 +307,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nElon Phoenix @ Hampton Pirates\n
 LOCATION:Convocation Center (VA)\, Hampton\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -315,7 +321,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCampbell Fighting Camels @ Hampt
 LOCATION:Convocation Center (VA)\, Hampton\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -329,7 +335,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHampton Pirates @ Stony Brook Se
 LOCATION:Stony Brook Arena\, Stony Brook\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -342,7 +348,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHampton Pirates @ Towson Tigers\
 LOCATION:SECU Arena\, Towson\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -356,7 +362,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCharleston Cougars @ Hampton Pir
 LOCATION:Convocation Center (VA)\, Hampton\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -370,7 +376,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHampton Pirates @ UNC Wilmington
 LOCATION:Trask Coliseum\, Wilmington\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -383,7 +389,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHampton Pirates @ Elon Phoenix\n
 LOCATION:Schar Center\, Elon\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -397,7 +403,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Carolina A&T Aggies @ Hamp
 LOCATION:Convocation Center (VA)\, Hampton\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -411,7 +417,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMonmouth Hawks @ Hampton Pirates
 LOCATION:Convocation Center (VA)\, Hampton\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -424,7 +430,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHampton Pirates @ Charleston Cou
 LOCATION:TD Arena\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -438,7 +444,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTowson Tigers @ Hampton Pirates\
 LOCATION:Convocation Center (VA)\, Hampton\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -452,7 +458,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWilliam & Mary Tribe @ Hampton P
 LOCATION:Convocation Center (VA)\, Hampton\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

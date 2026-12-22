@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Dakota State Jackrabbits @
 LOCATION:Bramlage Coliseum\, Manhattan\, KS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCal State Northridge Matadors @
 LOCATION:Bramlage Coliseum\, Manhattan\, KS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -46,7 +46,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCreighton Bluejays @ Kansas Stat
 LOCATION:Bramlage Coliseum\, Manhattan\, KS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:FS1
 END:VEVENT
@@ -61,7 +61,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMontana Grizzlies @ Kansas State
 LOCATION:Bramlage Coliseum\, Manhattan\, KS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -76,23 +76,53 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCampbell Fighting Camels @ Kansa
 LOCATION:Bramlage Coliseum\, Manhattan\, KS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401909800@open-sports-cal
-DTSTART:20261125T053000Z
-DTEND:20261125T083000Z
+DTSTART:20261125T054900Z
+DTEND:20261125T084900Z
 SUMMARY:Gonzaga Bulldogs @ Kansas State Wildcats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nGonzaga Bulldogs @ Kansas State 
  Wildcats\nT-Mobile Arena\, Las Vegas\, NV\nNeutral site\nBroadcast: ESPN
 LOCATION:T-Mobile Arena\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-men-401920539@open-sports-cal
+DTSTART:20261127T020000Z
+DTEND:20261127T050000Z
+SUMMARY:Alabama Crimson Tide @ Kansas State Wildcats
+DESCRIPTION:NCAA Men's Basketball 2026-27\nAlabama Crimson Tide @ Kansas St
+ ate Wildcats\nT-Mobile Arena\, Las Vegas\, NV\nNeutral site\nBroadcast: ES
+ PNU
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPNU
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-men-401920541@open-sports-cal
+DTSTART:20261127T224100Z
+DTEND:20261128T014100Z
+SUMMARY:Michigan Wolverines @ Kansas State Wildcats
+DESCRIPTION:NCAA Men's Basketball 2026-27\nMichigan Wolverines @ Kansas Sta
+ te Wildcats\nT-Mobile Arena\, Las Vegas\, NV\nNeutral site\nBroadcast: ESP
+ NU
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPNU
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401909801@open-sports-cal
@@ -104,7 +134,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKansas State Wildcats @ Seton Ha
 LOCATION:Prudential Center\, Newark\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:truTV
 END:VEVENT
@@ -119,7 +149,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIU Indianapolis Jaguars @ Kansas
 LOCATION:Bramlage Coliseum\, Manhattan\, KS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -130,12 +160,13 @@ DTEND:20261212T043000Z
 SUMMARY:Wichita State Shockers @ Kansas State Wildcats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWichita State Shockers @ Kansas 
  State Wildcats\nT-Mobile Center\, Kansas City\, MO\nNeutral site\nBroadcas
- t: Broadcast not announced
+ t: TNT
 LOCATION:T-Mobile Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:TNT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401909804@open-sports-cal
@@ -148,7 +179,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLittle Rock Trojans @ Kansas Sta
 LOCATION:Bramlage Coliseum\, Manhattan\, KS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -162,7 +193,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLindenwood Lions @ Kansas State
 LOCATION:Bramlage Coliseum\, Manhattan\, KS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -176,7 +207,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOmaha Mavericks @ Kansas State W
 LOCATION:Bramlage Coliseum\, Manhattan\, KS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -186,12 +217,13 @@ DTSTART:20270102T170000Z
 DTEND:20270102T200000Z
 SUMMARY:Kansas State Wildcats @ Baylor Bears
 DESCRIPTION:NCAA Men's Basketball 2026-27\nKansas State Wildcats @ Baylor B
- ears\nFoster Pavilion\, Waco\, TX\nBroadcast: Broadcast not announced
+ ears\nFoster Pavilion\, Waco\, TX\nBroadcast: ESPN2
 LOCATION:Foster Pavilion\, Waco\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN2
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922778@open-sports-cal
@@ -203,7 +235,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHouston Cougars @ Kansas State W
 LOCATION:Bramlage Coliseum\, Manhattan\, KS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:FS1
 END:VEVENT
@@ -217,7 +249,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nArizona Wildcats @ Kansas State
 LOCATION:Bramlage Coliseum\, Manhattan\, KS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:CBS
 END:VEVENT
@@ -231,7 +263,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKansas State Wildcats @ West Vir
 LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:CBSSN
 END:VEVENT
@@ -245,7 +277,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTCU Horned Frogs @ Kansas State
 LOCATION:Bramlage Coliseum\, Manhattan\, KS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:CBSSN
 END:VEVENT
@@ -259,7 +291,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKansas State Wildcats @ Arizona
 LOCATION:Desert Financial Arena\, Tempe\, AZ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Phoenix
 X-BROADCAST:CBSSN
 END:VEVENT
@@ -274,7 +306,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKansas Jayhawks @ Kansas State W
 LOCATION:Bramlage Coliseum\, Manhattan\, KS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-BROADCAST:Fox
 END:VEVENT
 BEGIN:VEVENT
@@ -287,7 +319,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKansas State Wildcats @ Iowa Sta
 LOCATION:Hilton Coliseum\, Ames\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:FS1
 END:VEVENT
@@ -301,7 +333,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOklahoma State Cowboys @ Kansas
 LOCATION:Bramlage Coliseum\, Manhattan\, KS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:CBSSN
 END:VEVENT
@@ -316,7 +348,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nColorado Buffaloes @ Kansas Stat
 LOCATION:Bramlage Coliseum\, Manhattan\, KS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -330,7 +362,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKansas State Wildcats @ Utah Ute
 LOCATION:Jon M. Huntsman Center\, Salt Lake City\, UT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -343,7 +375,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKansas State Wildcats @ BYU Coug
 LOCATION:Marriott Center\, Provo\, UT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:Fox
 END:VEVENT
@@ -357,7 +389,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nArizona State Sun Devils @ Kansa
 LOCATION:Bramlage Coliseum\, Manhattan\, KS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:CBSSN
 END:VEVENT
@@ -367,11 +399,11 @@ DTSTART:20270220T233000Z
 DTEND:20270221T023000Z
 SUMMARY:Kansas State Wildcats @ Cincinnati Bearcats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nKansas State Wildcats @ Cincinna
- ti Bearcats\nFifth Third Arena\, Cincinnati\, OH\nBroadcast: FS1
-LOCATION:Fifth Third Arena\, Cincinnati\, OH
+ ti Bearcats\nFifth Third Arena (OH)\, Cincinnati\, OH\nBroadcast: FS1
+LOCATION:Fifth Third Arena (OH)\, Cincinnati\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FS1
 END:VEVENT
@@ -386,7 +418,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas Tech Red Raiders @ Kansas
 LOCATION:Bramlage Coliseum\, Manhattan\, KS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -400,7 +432,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKansas State Wildcats @ Kansas J
 LOCATION:Allen Fieldhouse\, Lawrence\, KS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -414,7 +446,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKansas State Wildcats @ UCF Knig
 LOCATION:Addition Financial Arena\, Orlando\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -428,7 +460,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCincinnati Bearcats @ Kansas Sta
 LOCATION:Bramlage Coliseum\, Manhattan\, KS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

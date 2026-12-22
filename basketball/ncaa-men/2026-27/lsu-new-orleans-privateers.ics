@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLSU New Orleans Privateers @ LSU
 LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLoyola New Orleans Wolfpack @ LS
 LOCATION:Lakefront Arena\, New Orleans\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -47,7 +47,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouthern New Orleans Knights @ L
 LOCATION:Lakefront Arena\, New Orleans\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -62,7 +62,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLSU New Orleans Privateers @ Tex
 LOCATION:United Supermarkets Arena\, Lubbock\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -72,13 +72,14 @@ DTSTART:20261122T013000Z
 DTEND:20261122T043000Z
 SUMMARY:LSU New Orleans Privateers @ Texas Southern Tigers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLSU New Orleans Privateers @ Tex
- as Southern Tigers\nH&PE Arena\, Houston\, TX\nBroadcast: Broadcast not an
- nounced
+ as Southern Tigers\nH&PE Arena\, Houston\, TX\nBroadcast: SWAC TV (streami
+ ng) / YouTube (streaming)
 LOCATION:H&PE Arena\, Houston\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:SWAC TV (streaming) / YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925050@open-sports-cal
@@ -91,7 +92,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nGrambling Tigers @ LSU New Orlea
 LOCATION:Lakefront Arena\, New Orleans\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -106,7 +107,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFlorida Gulf Coast Eagles @ LSU
 LOCATION:Lakefront Arena\, New Orleans\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -121,7 +122,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLSU New Orleans Privateers @ Ari
 LOCATION:McKale Center at ALKEME Arena\, Tucson\, AZ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Phoenix
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -136,7 +137,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUT Rio Grande Valley Vaqueros @
 LOCATION:Lakefront Arena\, New Orleans\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -151,22 +152,23 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M-Corpus Christi Islande
 LOCATION:Lakefront Arena\, New Orleans\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925053@open-sports-cal
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART:20261213T200000Z
+DTEND:20261213T230000Z
 SUMMARY:LSU New Orleans Privateers @ Grambling Tigers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLSU New Orleans Privateers @ Gra
- mbling Tigers\nFredrick C. Hobdy Assembly Center\, Grambling\, LA\nStart t
- ime TBD\nBroadcast: Broadcast not announced
+ mbling Tigers\nFredrick C. Hobdy Assembly Center\, Grambling\, LA\nBroadca
+ st: Broadcast not announced
 LOCATION:Fredrick C. Hobdy Assembly Center\, Grambling\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924958@open-sports-cal
@@ -179,7 +181,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLSU New Orleans Privateers @ Hou
 LOCATION:Sharp Gymnasium\, Houston\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -194,7 +196,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLSU New Orleans Privateers @ Inc
 LOCATION:McDermott Center\, San Antonio\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -208,7 +210,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLSU New Orleans Privateers @ Kan
 LOCATION:Allen Fieldhouse\, Lawrence\, KS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -218,13 +220,14 @@ DTSTART:20270102T213000Z
 DTEND:20270103T003000Z
 SUMMARY:LSU New Orleans Privateers @ Northwestern State Demons
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLSU New Orleans Privateers @ Nor
- thwestern State Demons\nPrather Coliseum\, Natchitoches\, LA\nBroadcast: B
- roadcast not announced
+ thwestern State Demons\nPrather Coliseum\, Natchitoches\, LA\nBroadcast: E
+ SPN+ (streaming)
 LOCATION:Prather Coliseum\, Natchitoches\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920989@open-sports-cal
@@ -232,13 +235,14 @@ DTSTART:20270105T003000Z
 DTEND:20270105T033000Z
 SUMMARY:LSU New Orleans Privateers @ East Texas A&M Lions
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLSU New Orleans Privateers @ Eas
- t Texas A&M Lions\nThe Field House\, Commerce\, TX\nBroadcast: Broadcast n
- ot announced
+ t Texas A&M Lions\nThe Field House\, Commerce\, TX\nBroadcast: ESPN+ (stre
+ aming)
 LOCATION:The Field House\, Commerce\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925055@open-sports-cal
@@ -251,7 +255,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNicholls Colonels @ LSU New Orle
 LOCATION:Lakefront Arena\, New Orleans\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -260,13 +264,14 @@ DTSTART:20270112T003000Z
 DTEND:20270112T033000Z
 SUMMARY:SE Louisiana Lions @ LSU New Orleans Privateers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSE Louisiana Lions @ LSU New Orl
- eans Privateers\nLakefront Arena\, New Orleans\, LA\nBroadcast: Broadcast 
- not announced
+ eans Privateers\nLakefront Arena\, New Orleans\, LA\nBroadcast: ESPN+ (str
+ eaming)
 LOCATION:Lakefront Arena\, New Orleans\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925056@open-sports-cal
@@ -275,12 +280,13 @@ DTEND:20270117T013000Z
 SUMMARY:LSU New Orleans Privateers @ Stephen F. Austin Lumberjacks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLSU New Orleans Privateers @ Ste
  phen F. Austin Lumberjacks\nWilliam R. Johnson Coliseum\, Nacogdoches\, TX
- \nBroadcast: Broadcast not announced
+ \nBroadcast: ESPN+ (streaming)
 LOCATION:William R. Johnson Coliseum\, Nacogdoches\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925022@open-sports-cal
@@ -288,13 +294,14 @@ DTSTART:20270119T000000Z
 DTEND:20270119T030000Z
 SUMMARY:LSU New Orleans Privateers @ Lamar Cardinals
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLSU New Orleans Privateers @ Lam
- ar Cardinals\nMontagne Center\, Beaumont\, TX\nBroadcast: Broadcast not an
- nounced
+ ar Cardinals\nMontagne Center\, Beaumont\, TX\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:Montagne Center\, Beaumont\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920994@open-sports-cal
@@ -307,7 +314,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEast Texas A&M Lions @ LSU New O
 LOCATION:Lakefront Arena\, New Orleans\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -321,7 +328,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthwestern State Demons @ LSU
 LOCATION:Lakefront Arena\, New Orleans\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -335,7 +342,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLSU New Orleans Privateers @ Nic
 LOCATION:David R. Stopher Gymnasium\, Thibodaux\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -349,7 +356,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMcNeese Cowboys @ LSU New Orlean
 LOCATION:Lakefront Arena\, New Orleans\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -363,7 +370,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLSU New Orleans Privateers @ UT
 LOCATION:UTRGV Fieldhouse\, Edinburg\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -377,7 +384,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLSU New Orleans Privateers @ Tex
 LOCATION:Hilliard Center\, Corpus Christi\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -391,7 +398,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHouston Christian Huskies @ LSU
 LOCATION:Lakefront Arena\, New Orleans\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -405,7 +412,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIncarnate Word Cardinals @ LSU N
 LOCATION:Lakefront Arena\, New Orleans\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -419,7 +426,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLamar Cardinals @ LSU New Orlean
 LOCATION:Lakefront Arena\, New Orleans\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -433,7 +440,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStephen F. Austin Lumberjacks @
 LOCATION:Lakefront Arena\, New Orleans\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -447,7 +454,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLSU New Orleans Privateers @ SE
 LOCATION:University Center\, Hammond\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -461,7 +468,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLSU New Orleans Privateers @ McN
 LOCATION:Townsley Law Arena\, Lake Charles\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

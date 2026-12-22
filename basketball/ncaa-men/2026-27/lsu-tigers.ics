@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLSU New Orleans Privateers @ LSU
 LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas Southern Tigers @ LSU Tige
 LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -47,7 +47,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLouisiana Tech Bulldogs @ LSU Ti
 LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -61,7 +61,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLSU Tigers @ Gonzaga Bulldogs\nS
 LOCATION:Spokane Numerica Veterans Arena\, Spokane\, WA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:USA Net
 END:VEVENT
@@ -76,51 +76,52 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUL Monroe Warhawks @ LSU Tigers\
 LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921811@open-sports-cal
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
+DTSTART:20261121T180000Z
+DTEND:20261121T210000Z
 SUMMARY:Queens University Royals @ LSU Tigers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nQueens University Royals @ LSU T
- igers\nPete Maravich Assembly Center\, Baton Rouge\, LA\nStart time TBD\nB
- roadcast: SECN+ (streaming)
+ igers\nPete Maravich Assembly Center\, Baton Rouge\, LA\nBroadcast: SECN+ 
+ (streaming)
 LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921669@open-sports-cal
 DTSTART:20261125T190000Z
 DTEND:20261125T220000Z
-SUMMARY:Arizona State Sun Devils @ LSU Tigers
-DESCRIPTION:NCAA Men's Basketball 2026-27\nArizona State Sun Devils @ LSU T
- igers\nAcrisure Arena\, Palm Springs\, CA\nNeutral site\nBroadcast: Broadc
- ast not announced
+SUMMARY:LSU Tigers @ Arizona State Sun Devils
+DESCRIPTION:NCAA Men's Basketball 2026-27\nLSU Tigers @ Arizona State Sun D
+ evils\nAcrisure Arena\, Palm Springs\, CA\nNeutral site\nBroadcast: CBSSN
 LOCATION:Acrisure Arena\, Palm Springs\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:CBSSN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401918972@open-sports-cal
 DTSTART:20261127T000000Z
 DTEND:20261127T030000Z
-SUMMARY:SMU Mustangs @ LSU Tigers
-DESCRIPTION:NCAA Men's Basketball 2026-27\nSMU Mustangs @ LSU Tigers\nAcris
- ure Arena\, Palm Springs\, CA\nNeutral site\nBroadcast: Broadcast not anno
- unced
+SUMMARY:LSU Tigers @ SMU Mustangs
+DESCRIPTION:NCAA Men's Basketball 2026-27\nLSU Tigers @ SMU Mustangs\nAcris
+ ure Arena\, Palm Springs\, CA\nNeutral site\nBroadcast: CBSSN
 LOCATION:Acrisure Arena\, Palm Springs\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:CBSSN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401909731@open-sports-cal
@@ -129,13 +130,13 @@ DTEND:20261202T050000Z
 SUMMARY:Wake Forest Demon Deacons @ LSU Tigers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWake Forest Demon Deacons @ LSU 
  Tigers\nPete Maravich Assembly Center\, Baton Rouge\, LA\nBroadcast: SEC N
- etwork / SECN+ (streaming)
+ etwork
 LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
-X-BROADCAST:SEC Network / SECN+ (streaming)
+X-BROADCAST:SEC Network
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921812@open-sports-cal
@@ -147,7 +148,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHofstra Pride @ LSU Tigers\nPete
 LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -161,7 +162,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLSU Tigers @ Houston Cougars\nTo
 LOCATION:Toyota Center (Houston)\, Houston\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN
 END:VEVENT
@@ -176,7 +177,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHigh Point Panthers @ LSU Tigers
 LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -191,7 +192,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLouisiana Ragin' Cajuns @ LSU Ti
 LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -206,7 +207,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWashington State Cougars @ LSU T
 LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -221,7 +222,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina Gamecocks @ LSU T
 LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -235,7 +236,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLSU Tigers @ Alabama Crimson Tid
 LOCATION:Coleman Coliseum\, Tuscaloosa\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -250,7 +251,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTennessee Volunteers @ LSU Tiger
 LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -264,7 +265,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLSU Tigers @ Kentucky Wildcats\n
 LOCATION:Rupp Arena\, Lexington\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -278,7 +279,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLSU Tigers @ Texas A&M Aggies\nR
 LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -292,7 +293,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas Longhorns @ LSU Tigers\nPe
 LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -306,7 +307,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAuburn Tigers @ LSU Tigers\nPete
 LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -320,7 +321,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLSU Tigers @ Arkansas Razorbacks
 LOCATION:Bud Walton Arena\, Fayetteville\, AR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -334,7 +335,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLSU Tigers @ Georgia Bulldogs\nS
 LOCATION:Stegeman Coliseum\, Athens\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -348,7 +349,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nVanderbilt Commodores @ LSU Tige
 LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPNU
 END:VEVENT
@@ -362,7 +363,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOle Miss Rebels @ LSU Tigers\nPe
 LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -376,7 +377,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLSU Tigers @ Oklahoma Sooners\nL
 LOCATION:Lloyd Noble Center\, Norman\, OK
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -390,7 +391,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFlorida Gators @ LSU Tigers\nPet
 LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -404,7 +405,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLSU Tigers @ Mississippi State B
 LOCATION:Humphrey Coliseum\, Starkville\, MS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -418,7 +419,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLSU Tigers @ Auburn Tigers\nNevi
 LOCATION:Neville Arena\, Auburn\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -432,7 +433,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M Aggies @ LSU Tigers\nP
 LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -446,7 +447,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nArkansas Razorbacks @ LSU Tigers
 LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPNU
 END:VEVENT
@@ -460,7 +461,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLSU Tigers @ Missouri Tigers\nMi
 LOCATION:Mizzou Arena\, Columbia\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT

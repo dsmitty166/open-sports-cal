@@ -17,7 +17,7 @@ DESCRIPTION:NCAA FBS Football 2026\nNorth Alabama Lions @ Arkansas Razorbac
 LOCATION:Donald W. Reynolds Razorback Stadium\, Fayetteville\, AR
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA FBS Football 2026\nArkansas Razorbacks @ Utah Utes\nRice-E
 LOCATION:Rice-Eccles Stadium\, Salt Lake City\, UT
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:ESPN
 END:VEVENT
@@ -45,7 +45,7 @@ DESCRIPTION:NCAA FBS Football 2026\nGeorgia Bulldogs @ Arkansas Razorbacks\
 LOCATION:Donald W. Reynolds Razorback Stadium\, Fayetteville\, AR
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ABC
 END:VEVENT
@@ -60,7 +60,7 @@ DESCRIPTION:NCAA FBS Football 2026\nTulsa Golden Hurricane @ Arkansas Razor
 LOCATION:Donald W. Reynolds Razorback Stadium\, Fayetteville\, AR
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -74,7 +74,7 @@ DESCRIPTION:NCAA FBS Football 2026\nArkansas Razorbacks @ Texas A&M Aggies\
 LOCATION:Kyle Field\, College Station\, TX
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -89,7 +89,7 @@ DESCRIPTION:NCAA FBS Football 2026\nTennessee Volunteers @ Arkansas Razorba
 LOCATION:Donald W. Reynolds Razorback Stadium\, Fayetteville\, AR
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -103,7 +103,7 @@ DESCRIPTION:NCAA FBS Football 2026\nArkansas Razorbacks @ Vanderbilt Commod
 LOCATION:FirstBank Stadium\, Nashville\, TN
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -118,7 +118,7 @@ DESCRIPTION:NCAA FBS Football 2026\nMissouri Tigers @ Arkansas Razorbacks\n
 LOCATION:Donald W. Reynolds Razorback Stadium\, Fayetteville\, AR
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -132,7 +132,7 @@ DESCRIPTION:NCAA FBS Football 2026\nArkansas Razorbacks @ Auburn Tigers\nJo
 LOCATION:Jordan-Hare Stadium\, Auburn\, AL
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -147,34 +147,38 @@ DESCRIPTION:NCAA FBS Football 2026\nSouth Carolina Gamecocks @ Arkansas Raz
 LOCATION:Donald W. Reynolds Razorback Stadium\, Fayetteville\, AR
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-fbs-401856755@open-sports-cal
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
+DTSTART:20261121T203000Z
+DTEND:20261121T233000Z
 SUMMARY:Arkansas Razorbacks @ Texas Longhorns
 DESCRIPTION:NCAA FBS Football 2026\nArkansas Razorbacks @ Texas Longhorns\n
- DKR-Texas Memorial Stadium\, Austin\, TX\nStart time TBD\nBroadcast: Broad
- cast not announced
+ DKR-Texas Memorial Stadium\, Austin\, TX\nBroadcast: ESPN / Disney+ (strea
+ ming)
 LOCATION:DKR-Texas Memorial Stadium\, Austin\, TX
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN / Disney+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-fbs-401856758@open-sports-cal
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTART:20261128T174500Z
+DTEND:20261128T204500Z
 SUMMARY:LSU Tigers @ Arkansas Razorbacks
 DESCRIPTION:NCAA FBS Football 2026\nLSU Tigers @ Arkansas Razorbacks\nDonal
- d W. Reynolds Razorback Stadium\, Fayetteville\, AR\nStart time TBD\nBroad
- cast: Broadcast not announced
+ d W. Reynolds Razorback Stadium\, Fayetteville\, AR\nBroadcast: SEC Networ
+ k
 LOCATION:Donald W. Reynolds Razorback Stadium\, Fayetteville\, AR
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Chicago
+X-BROADCAST:SEC Network
 END:VEVENT
 END:VCALENDAR

@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWeber State Wildcats @ Oregon St
 LOCATION:Gill Coliseum\, Corvallis\, OR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCalifornia Baptist Lancers @ Ore
 LOCATION:Gill Coliseum\, Corvallis\, OR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:YouTube (streaming)
 END:VEVENT
@@ -46,7 +46,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEastern Washington Eagles @ Oreg
 LOCATION:Gill Coliseum\, Corvallis\, OR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:YouTube (streaming)
 END:VEVENT
@@ -61,7 +61,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMississippi Valley State Delta D
 LOCATION:Gill Coliseum\, Corvallis\, OR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:YouTube (streaming)
 END:VEVENT
@@ -76,7 +76,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEast Texas A&M Lions @ Oregon St
 LOCATION:Gill Coliseum\, Corvallis\, OR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:YouTube (streaming)
 END:VEVENT
@@ -86,13 +86,13 @@ DTSTART:20261120T020000Z
 DTEND:20261120T050000Z
 SUMMARY:Oregon State Beavers @ Oregon Ducks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nOregon State Beavers @ Oregon Du
- cks\nModa Center\, Portland\, OR\nNeutral site\nBroadcast: Broadcast not a
- nnounced
+ cks\nModa Center\, Portland\, OR\nNeutral site\nBroadcast: BTN
 LOCATION:Moda Center\, Portland\, OR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:BTN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921658@open-sports-cal
@@ -101,40 +101,42 @@ DTEND:20261123T220000Z
 SUMMARY:Tulsa Golden Hurricane @ Oregon State Beavers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nTulsa Golden Hurricane @ Oregon 
  State Beavers\nAcrisure Arena\, Palm Springs\, CA\nNeutral site\nBroadcast
- : Broadcast not announced
+ : FloSports (streaming)
 LOCATION:Acrisure Arena\, Palm Springs\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917676@open-sports-cal
 DTSTART:20261124T190000Z
 DTEND:20261124T220000Z
-SUMMARY:Oregon State Beavers @ San Francisco Dons
-DESCRIPTION:NCAA Men's Basketball 2026-27\nOregon State Beavers @ San Franc
- isco Dons\nAcrisure Arena\, Palm Springs\, CA\nNeutral site\nBroadcast: Br
- oadcast not announced
+SUMMARY:San Francisco Dons @ Oregon State Beavers
+DESCRIPTION:NCAA Men's Basketball 2026-27\nSan Francisco Dons @ Oregon Stat
+ e Beavers\nAcrisure Arena\, Palm Springs\, CA\nNeutral site\nBroadcast: CB
+ SSN
 LOCATION:Acrisure Arena\, Palm Springs\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:CBSSN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401926869@open-sports-cal
-DTSTART:20261129T190000Z
-DTEND:20261129T220000Z
+DTSTART:20261129T193000Z
+DTEND:20261129T223000Z
 SUMMARY:Milwaukee Panthers @ Oregon State Beavers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMilwaukee Panthers @ Oregon Stat
- e Beavers\nGill Coliseum\, Corvallis\, OR\nBroadcast: Broadcast not announ
- ced
+ e Beavers\nGill Coliseum\, Corvallis\, OR\nBroadcast: USA Net
 LOCATION:Gill Coliseum\, Corvallis\, OR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:USA Net
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401929193@open-sports-cal
@@ -146,7 +148,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouthern Miss Golden Eagles @ Or
 LOCATION:Gill Coliseum\, Corvallis\, OR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:CW
 END:VEVENT
@@ -156,12 +158,13 @@ DTSTART:20261212T023000Z
 DTEND:20261212T053000Z
 SUMMARY:Lamar Cardinals @ Oregon State Beavers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLamar Cardinals @ Oregon State B
- eavers\nGill Coliseum\, Corvallis\, OR\nBroadcast: Broadcast not announced
+ eavers\nGill Coliseum\, Corvallis\, OR\nBroadcast: YouTube (streaming)
 LOCATION:Gill Coliseum\, Corvallis\, OR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921737@open-sports-cal
@@ -173,7 +176,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nArizona State Sun Devils @ Orego
 LOCATION:Gill Coliseum\, Corvallis\, OR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:CBSSN
 END:VEVENT
@@ -183,26 +186,29 @@ DTSTART:20261218T023000Z
 DTEND:20261218T053000Z
 SUMMARY:Cleveland State Vikings @ Oregon State Beavers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCleveland State Vikings @ Oregon
-  State Beavers\nGill Coliseum\, Corvallis\, OR\nBroadcast: Broadcast not a
- nnounced
+  State Beavers\nGill Coliseum\, Corvallis\, OR\nBroadcast: YouTube (stream
+ ing)
 LOCATION:Gill Coliseum\, Corvallis\, OR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401929194@open-sports-cal
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
+DTSTART:20261222T010000Z
+DTEND:20261222T040000Z
 SUMMARY:New Mexico Lobos @ Oregon State Beavers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Mexico Lobos @ Oregon State 
- Beavers\nPavilion (CA)\, San Juan Capistrano\, CA\nNeutral site\nStart tim
- e TBD\nBroadcast: Broadcast not announced
+ Beavers\nPavilion (CA)\, San Juan Capistrano\, CA\nNeutral site\nBroadcast
+ : MW+ (streaming)
 LOCATION:Pavilion (CA)\, San Juan Capistrano\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917589@open-sports-cal
@@ -211,12 +217,13 @@ DTEND:20261224T020000Z
 SUMMARY:Santa Clara Broncos @ Oregon State Beavers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSanta Clara Broncos @ Oregon Sta
  te Beavers\nPavilion (CA)\, San Juan Capistrano\, CA\nNeutral site\nBroadc
- ast: Broadcast not announced
+ ast: USA Net
 LOCATION:Pavilion (CA)\, San Juan Capistrano\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:USA Net
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401929195@open-sports-cal
@@ -224,13 +231,13 @@ DTSTART:20261231T030000Z
 DTEND:20261231T060000Z
 SUMMARY:Western Oregon Wolves @ Oregon State Beavers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Oregon Wolves @ Oregon S
- tate Beavers\nGill Coliseum\, Corvallis\, OR\nBroadcast: Broadcast not ann
- ounced
+ tate Beavers\nGill Coliseum\, Corvallis\, OR\nBroadcast: USA Net
 LOCATION:Gill Coliseum\, Corvallis\, OR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:USA Net
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927757@open-sports-cal
@@ -243,7 +250,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSan Diego State Aztecs @ Oregon
 LOCATION:Gill Coliseum\, Corvallis\, OR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -252,13 +259,13 @@ DTSTART:20270110T020000Z
 DTEND:20270110T050000Z
 SUMMARY:Oregon State Beavers @ Boise State Broncos
 DESCRIPTION:NCAA Men's Basketball 2026-27\nOregon State Beavers @ Boise Sta
- te Broncos\nExtraMile Arena\, Boise\, ID\nBroadcast: Broadcast not announc
- ed
+ te Broncos\nExtraMile Arena\, Boise\, ID\nBroadcast: CW
 LOCATION:ExtraMile Arena\, Boise\, ID
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:CW
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927766@open-sports-cal
@@ -271,7 +278,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOregon State Beavers @ Texas Sta
 LOCATION:Strahan Arena at the University Events Center\, San Marcos\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -280,13 +287,13 @@ DTSTART:20270116T234500Z
 DTEND:20270117T024500Z
 SUMMARY:Utah State Aggies @ Oregon State Beavers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUtah State Aggies @ Oregon State
-  Beavers\nGill Coliseum\, Corvallis\, OR\nBroadcast: Broadcast not announc
- ed
+  Beavers\nGill Coliseum\, Corvallis\, OR\nBroadcast: CW
 LOCATION:Gill Coliseum\, Corvallis\, OR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:CW
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927778@open-sports-cal
@@ -299,7 +306,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nGonzaga Bulldogs @ Oregon State
 LOCATION:Gill Coliseum\, Corvallis\, OR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927782@open-sports-cal
@@ -307,13 +314,13 @@ DTSTART:20270128T030000Z
 DTEND:20270128T060000Z
 SUMMARY:Oregon State Beavers @ Washington State Cougars
 DESCRIPTION:NCAA Men's Basketball 2026-27\nOregon State Beavers @ Washingto
- n State Cougars\nBeasley Coliseum\, Pullman\, WA\nBroadcast: Broadcast not
-  announced
+ n State Cougars\nBeasley Coliseum\, Pullman\, WA\nBroadcast: CW
 LOCATION:Beasley Coliseum\, Pullman\, WA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:CW
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927785@open-sports-cal
@@ -321,13 +328,13 @@ DTSTART:20270130T214500Z
 DTEND:20270131T004500Z
 SUMMARY:Oregon State Beavers @ Utah State Aggies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nOregon State Beavers @ Utah Stat
- e Aggies\nDee Glen Smith Spectrum\, Logan\, UT\nBroadcast: Broadcast not a
- nnounced
+ e Aggies\nDee Glen Smith Spectrum\, Logan\, UT\nBroadcast: CW
 LOCATION:Dee Glen Smith Spectrum\, Logan\, UT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:CW
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927789@open-sports-cal
@@ -340,7 +347,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBoise State Broncos @ Oregon Sta
 LOCATION:Gill Coliseum\, Corvallis\, OR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -354,7 +361,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOregon State Beavers @ Colorado
 LOCATION:Moby Arena\, Fort Collins\, CO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -368,7 +375,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWashington State Cougars @ Orego
 LOCATION:Gill Coliseum\, Corvallis\, OR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927802@open-sports-cal
@@ -381,7 +388,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas State Bobcats @ Oregon Sta
 LOCATION:Gill Coliseum\, Corvallis\, OR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -395,7 +402,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOregon State Beavers @ Fresno St
 LOCATION:Save Mart Center\, Fresno\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -409,7 +416,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOregon State Beavers @ San Diego
 LOCATION:Viejas Arena\, San Diego\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -423,7 +430,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nColorado State Rams @ Oregon Sta
 LOCATION:Gill Coliseum\, Corvallis\, OR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -437,7 +444,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOregon State Beavers @ Gonzaga B
 LOCATION:McCarthey Athletic Center\, Spokane\, WA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -451,7 +458,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFresno State Bulldogs @ Oregon S
 LOCATION:Gill Coliseum\, Corvallis\, OR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 END:VCALENDAR

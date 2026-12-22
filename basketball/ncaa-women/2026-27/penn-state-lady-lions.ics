@@ -18,7 +18,7 @@ LOCATION:Rec Hall\, University Park\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:B1G+ (streaming)
 END:VEVENT
@@ -28,13 +28,13 @@ DTSTART:20261107T190000Z
 DTEND:20261107T220000Z
 SUMMARY:Penn State Lady Lions @ Cincinnati Bearcats
 DESCRIPTION:NCAA Women's Basketball 2026-27\nPenn State Lady Lions @ Cincin
- nati Bearcats\nFifth Third Arena\, Cincinnati\, OH\nBroadcast: ESPN+ (stre
- aming)
-LOCATION:Fifth Third Arena\, Cincinnati\, OH
+ nati Bearcats\nFifth Third Arena (OH)\, Cincinnati\, OH\nBroadcast: ESPN+ 
+ (streaming)
+LOCATION:Fifth Third Arena (OH)\, Cincinnati\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -49,14 +49,14 @@ LOCATION:UD Arena\, Dayton\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401916083@open-sports-cal
-DTSTART:20261115T210000Z
-DTEND:20261116T000000Z
+DTSTART:20261116T210000Z
+DTEND:20261117T000000Z
 SUMMARY:Penn State Lady Lions @ Arizona State Sun Devils
 DESCRIPTION:NCAA Women's Basketball 2026-27\nPenn State Lady Lions @ Arizon
  a State Sun Devils\nDesert Financial Arena\, Tempe\, AZ\nBroadcast: ESPN+ 
@@ -65,7 +65,7 @@ LOCATION:Desert Financial Arena\, Tempe\, AZ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Phoenix
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -75,14 +75,15 @@ DTSTART:20261119T160000Z
 DTEND:20261119T190000Z
 SUMMARY:Bowling Green Falcons @ Penn State Lady Lions
 DESCRIPTION:NCAA Women's Basketball 2026-27\nBowling Green Falcons @ Penn S
- tate Lady Lions\nRec Hall\, University Park\, PA\nBroadcast: Broadcast not
-  announced
+ tate Lady Lions\nRec Hall\, University Park\, PA\nBroadcast: B1G+ (streami
+ ng)
 LOCATION:Rec Hall\, University Park\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401921242@open-sports-cal
@@ -90,14 +91,15 @@ DTSTART:20261122T180000Z
 DTEND:20261122T210000Z
 SUMMARY:Saint Joseph's Hawks @ Penn State Lady Lions
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSaint Joseph's Hawks @ Penn St
- ate Lady Lions\nRec Hall\, University Park\, PA\nBroadcast: Broadcast not 
- announced
+ ate Lady Lions\nRec Hall\, University Park\, PA\nBroadcast: B1G+ (streamin
+ g)
 LOCATION:Rec Hall\, University Park\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401916121@open-sports-cal
@@ -112,7 +114,24 @@ LOCATION:Elridge Blake Sports and Fitness Center\, Charlotte Amalie\, Virgi
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/St_Thomas
+X-BROADCAST:ESPN+ (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-women-401921213@open-sports-cal
+DTSTART:20261128T223000Z
+DTEND:20261129T013000Z
+SUMMARY:Penn State Lady Lions @ South Florida Bulls
+DESCRIPTION:NCAA Women's Basketball 2026-27\nPenn State Lady Lions @ South 
+ Florida Bulls\nElridge Blake Sports and Fitness Center\, Charlotte Amalie\
+ , Virgin Islands\nNeutral site\nBroadcast: ESPN+ (streaming)
+LOCATION:Elridge Blake Sports and Fitness Center\, Charlotte Amalie\, Virgi
+ n Islands
+CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
+ 27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/St_Thomas
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -122,14 +141,15 @@ DTSTART:20261202T230000Z
 DTEND:20261203T020000Z
 SUMMARY:James Madison Dukes @ Penn State Lady Lions
 DESCRIPTION:NCAA Women's Basketball 2026-27\nJames Madison Dukes @ Penn Sta
- te Lady Lions\nRec Hall\, University Park\, PA\nBroadcast: Broadcast not a
- nnounced
-LOCATION:Rec Hall\, University Park\, PA
+ te Lady Lions\nBryce Jordan Center\, University Park\, PA\nBroadcast: B1G+
+  (streaming)
+LOCATION:Bryce Jordan Center\, University Park\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401921853@open-sports-cal
@@ -142,7 +162,7 @@ LOCATION:Breslin Center\, East Lansing\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:BTN
 END:VEVENT
@@ -152,14 +172,14 @@ DTSTART:20261210T230000Z
 DTEND:20261211T020000Z
 SUMMARY:Army Black Knights @ Penn State Lady Lions
 DESCRIPTION:NCAA Women's Basketball 2026-27\nArmy Black Knights @ Penn Stat
- e Lady Lions\nRec Hall\, University Park\, PA\nBroadcast: Broadcast not an
- nounced
+ e Lady Lions\nRec Hall\, University Park\, PA\nBroadcast: B1G+ (streaming)
 LOCATION:Rec Hall\, University Park\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918009@open-sports-cal
@@ -173,7 +193,7 @@ LOCATION:Schollmaier Arena\, Fort Worth\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -183,14 +203,14 @@ DTSTART:20261220T170000Z
 DTEND:20261220T200000Z
 SUMMARY:Fordham Rams @ Penn State Lady Lions
 DESCRIPTION:NCAA Women's Basketball 2026-27\nFordham Rams @ Penn State Lady
-  Lions\nRec Hall\, University Park\, PA\nBroadcast: Broadcast not announce
- d
+  Lions\nRec Hall\, University Park\, PA\nBroadcast: B1G+ (streaming)
 LOCATION:Rec Hall\, University Park\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401921859@open-sports-cal
@@ -198,14 +218,15 @@ DTSTART:20261229T230000Z
 DTEND:20261230T020000Z
 SUMMARY:Purdue Boilermakers @ Penn State Lady Lions
 DESCRIPTION:NCAA Women's Basketball 2026-27\nPurdue Boilermakers @ Penn Sta
- te Lady Lions\nRec Hall\, University Park\, PA\nBroadcast: Broadcast not a
- nnounced
+ te Lady Lions\nRec Hall\, University Park\, PA\nBroadcast: B1G+ (streaming
+ )
 LOCATION:Rec Hall\, University Park\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922068@open-sports-cal
@@ -218,7 +239,7 @@ LOCATION:Rec Hall\, University Park\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:BTN
 END:VEVENT
@@ -229,14 +250,15 @@ DTEND:20270106T040000Z
 SUMMARY:Penn State Lady Lions @ Minnesota Golden Gophers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nPenn State Lady Lions @ Minnes
  ota Golden Gophers\nThe Barn by Blue Cross and Blue Shield of Minnesota\, 
- Minneapolis\, MN\nBroadcast: Broadcast not announced
+ Minneapolis\, MN\nBroadcast: B1G+ (streaming)
 LOCATION:The Barn by Blue Cross and Blue Shield of Minnesota\, Minneapolis\
  , MN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922084@open-sports-cal
@@ -250,7 +272,7 @@ LOCATION:Rec Hall\, University Park\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -265,7 +287,7 @@ LOCATION:Rec Hall\, University Park\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -280,7 +302,7 @@ LOCATION:Pauley Pavilion\, Los Angeles\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -294,7 +316,7 @@ LOCATION:Galen Center\, Los Angeles\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:BTN
 END:VEVENT
@@ -310,7 +332,7 @@ LOCATION:Crisler Center\, Ann Arbor\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -325,7 +347,7 @@ LOCATION:Rec Hall\, University Park\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -339,7 +361,7 @@ LOCATION:Welsh-Ryan Arena\, Evanston\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:BTN
 END:VEVENT
@@ -355,7 +377,7 @@ LOCATION:Rec Hall\, University Park\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -370,7 +392,7 @@ LOCATION:Jersey Mike’s Arena\, Piscataway\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -385,7 +407,7 @@ LOCATION:Rec Hall\, University Park\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -399,7 +421,7 @@ LOCATION:Rec Hall\, University Park\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:BTN
 END:VEVENT
@@ -415,7 +437,7 @@ LOCATION:Pinnacle Bank Arena\, Lincoln\, NE
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -429,7 +451,7 @@ LOCATION:State Farm Center\, Champaign\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:BTN
 END:VEVENT
@@ -445,7 +467,7 @@ LOCATION:Rec Hall\, University Park\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

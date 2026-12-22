@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nToledo Rockets @ Arkansas State
 LOCATION:First National Bank Arena\, Jonesboro\, AR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nToledo Rockets @ Michigan State
 LOCATION:Breslin Center\, East Lansing\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:Peacock (streaming)
 END:VEVENT
@@ -47,7 +47,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nToledo Rockets @ Marshall Thunde
 LOCATION:Cam Henderson Center\, Huntington\, WV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -61,7 +61,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWright State Raiders @ Toledo Ro
 LOCATION:Savage Arena\, Toledo\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -75,7 +75,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nToledo Rockets @ Detroit Mercy T
 LOCATION:Calihan Hall\, Detroit\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -89,7 +89,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRobert Morris Colonials @ Toledo
 LOCATION:Savage Arena\, Toledo\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -104,7 +104,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nToledo Rockets @ Valparaiso Beac
 LOCATION:Athletics-Recreation Center\, Valparaiso\, IN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -118,21 +118,21 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nToledo Rockets @ Ohio Bobcats\nC
 LOCATION:Convocation Center (OH)\, Athens\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911039@open-sports-cal
-DTSTART:20261205T190000Z
-DTEND:20261205T220000Z
+DTSTART:20261205T230000Z
+DTEND:20261206T020000Z
 SUMMARY:Kent State Golden Flashes @ Toledo Rockets
 DESCRIPTION:NCAA Men's Basketball 2026-27\nKent State Golden Flashes @ Tole
  do Rockets\nSavage Arena\, Toledo\, OH\nBroadcast: ESPN+ (streaming)
 LOCATION:Savage Arena\, Toledo\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -146,7 +146,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEastern Michigan Eagles @ Toledo
 LOCATION:Savage Arena\, Toledo\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -161,7 +161,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nToledo Rockets @ Western Michiga
 LOCATION:University Arena (MI)\, Kalamazoo\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -175,7 +175,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOakland Golden Grizzlies @ Toled
 LOCATION:Savage Arena\, Toledo\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -189,7 +189,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nToledo Rockets @ Michigan Wolver
 LOCATION:Crisler Center\, Ann Arbor\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:BTN
 END:VEVENT
@@ -199,13 +199,14 @@ DTSTART:20270102T200000Z
 DTEND:20270102T230000Z
 SUMMARY:Toledo Rockets @ Central Michigan Chippewas
 DESCRIPTION:NCAA Men's Basketball 2026-27\nToledo Rockets @ Central Michiga
- n Chippewas\nMcGuirk Arena\, Mount Pleasant\, MI\nBroadcast: Broadcast not
-  announced
+ n Chippewas\nMcGuirk Arena\, Mount Pleasant\, MI\nBroadcast: ESPN+ (stream
+ ing)
 LOCATION:McGuirk Arena\, Mount Pleasant\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911078@open-sports-cal
@@ -213,12 +214,13 @@ DTSTART:20270106T000000Z
 DTEND:20270106T030000Z
 SUMMARY:Miami (OH) RedHawks @ Toledo Rockets
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMiami (OH) RedHawks @ Toledo Roc
- kets\nSavage Arena\, Toledo\, OH\nBroadcast: Broadcast not announced
+ kets\nSavage Arena\, Toledo\, OH\nBroadcast: ESPN+ (streaming)
 LOCATION:Savage Arena\, Toledo\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911085@open-sports-cal
@@ -230,7 +232,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBuffalo Bulls @ Toledo Rockets\n
 LOCATION:Savage Arena\, Toledo\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -239,13 +241,13 @@ DTSTART:20270113T000000Z
 DTEND:20270113T030000Z
 SUMMARY:Toledo Rockets @ Massachusetts Minutemen
 DESCRIPTION:NCAA Men's Basketball 2026-27\nToledo Rockets @ Massachusetts M
- inutemen\nMullins Center\, Amherst\, MA\nBroadcast: Broadcast not announce
- d
+ inutemen\nMullins Center\, Amherst\, MA\nBroadcast: ESPN+ (streaming)
 LOCATION:Mullins Center\, Amherst\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911095@open-sports-cal
@@ -257,7 +259,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAkron Zips @ Toledo Rockets\nSav
 LOCATION:Savage Arena\, Toledo\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -266,12 +268,13 @@ DTSTART:20270120T000000Z
 DTEND:20270120T030000Z
 SUMMARY:Toledo Rockets @ Ball State Cardinals
 DESCRIPTION:NCAA Men's Basketball 2026-27\nToledo Rockets @ Ball State Card
- inals\nWorthen Arena\, Muncie\, IN\nBroadcast: Broadcast not announced
+ inals\nWorthen Arena\, Muncie\, IN\nBroadcast: ESPN+ (streaming)
 LOCATION:Worthen Arena\, Muncie\, IN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911105@open-sports-cal
@@ -279,12 +282,13 @@ DTSTART:20270123T190000Z
 DTEND:20270123T220000Z
 SUMMARY:Toledo Rockets @ Buffalo Bulls
 DESCRIPTION:NCAA Men's Basketball 2026-27\nToledo Rockets @ Buffalo Bulls\n
- Broadview Arena\, Buffalo\, NY\nBroadcast: Broadcast not announced
+ Broadview Arena\, Buffalo\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Broadview Arena\, Buffalo\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911112@open-sports-cal
@@ -292,13 +296,13 @@ DTSTART:20270127T000000Z
 DTEND:20270127T030000Z
 SUMMARY:Central Michigan Chippewas @ Toledo Rockets
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCentral Michigan Chippewas @ Tol
- edo Rockets\nSavage Arena\, Toledo\, OH\nBroadcast: Broadcast not announce
- d
+ edo Rockets\nSavage Arena\, Toledo\, OH\nBroadcast: ESPN+ (streaming)
 LOCATION:Savage Arena\, Toledo\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911119@open-sports-cal
@@ -306,13 +310,13 @@ DTSTART:20270130T220000Z
 DTEND:20270131T010000Z
 SUMMARY:Toledo Rockets @ Bowling Green Falcons
 DESCRIPTION:NCAA Men's Basketball 2026-27\nToledo Rockets @ Bowling Green F
- alcons\nStroh Center\, Bowling Green\, OH\nBroadcast: Broadcast not announ
- ced
+ alcons\nStroh Center\, Bowling Green\, OH\nBroadcast: ESPN+ (streaming)
 LOCATION:Stroh Center\, Bowling Green\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911124@open-sports-cal
@@ -325,7 +329,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nToledo Rockets @ Eastern Michiga
 LOCATION:Gervin GameAbove Center\, Ypsilanti\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -338,7 +342,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBall State Cardinals @ Toledo Ro
 LOCATION:Savage Arena\, Toledo\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -351,7 +355,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Michigan Broncos @ Toled
 LOCATION:Savage Arena\, Toledo\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -364,7 +368,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nToledo Rockets @ Miami (OH) RedH
 LOCATION:Millett Hall\, Oxford\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -377,7 +381,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBowling Green Falcons @ Toledo R
 LOCATION:Savage Arena\, Toledo\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -390,7 +394,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nToledo Rockets @ Akron Zips\nJam
 LOCATION:James A. Rhodes Arena\, Akron\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -403,7 +407,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nToledo Rockets @ Kent State Gold
 LOCATION:M.A.C. Center\, Kent\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -416,7 +420,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMassachusetts Minutemen @ Toledo
 LOCATION:Savage Arena\, Toledo\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -429,7 +433,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOhio Bobcats @ Toledo Rockets\nS
 LOCATION:Savage Arena\, Toledo\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

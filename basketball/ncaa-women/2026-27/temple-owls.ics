@@ -17,7 +17,7 @@ LOCATION:EagleBank Arena\, Fairfax\, VA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ LOCATION:Liacouras Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -47,7 +47,7 @@ LOCATION:John Glaser Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -63,7 +63,7 @@ LOCATION:Charles E. Smith Center\, Washington\, DC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -78,7 +78,7 @@ LOCATION:Liacouras Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -93,7 +93,7 @@ LOCATION:Liacouras Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -103,14 +103,30 @@ DTSTART:20261201T160000Z
 DTEND:20261201T190000Z
 SUMMARY:Villanova Wildcats @ Temple Owls
 DESCRIPTION:NCAA Women's Basketball 2026-27\nVillanova Wildcats @ Temple Ow
- ls\nLiacouras Center\, Philadelphia\, PA\nBroadcast: Broadcast not announc
- ed
+ ls\nLiacouras Center\, Philadelphia\, PA\nBroadcast: ESPN+ (streaming)
 LOCATION:Liacouras Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-women-401930982@open-sports-cal
+DTSTART:20261206T215000Z
+DTEND:20261207T005000Z
+SUMMARY:Temple Owls @ Pennsylvania Quakers
+DESCRIPTION:NCAA Women's Basketball 2026-27\nTemple Owls @ Pennsylvania Qua
+ kers\nThe Palestra\, Philadelphia\, PA\nNeutral site\nBroadcast: ESPN+ (st
+ reaming) / NBC Sports Phil +
+LOCATION:The Palestra\, Philadelphia\, PA
+CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
+ 27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming) / NBC Sports Phil +
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401925997@open-sports-cal
@@ -123,7 +139,7 @@ LOCATION:Liacouras Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -138,7 +154,7 @@ LOCATION:Carnesecca Arena\, Queens\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -153,7 +169,7 @@ LOCATION:Liacouras Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -163,29 +179,31 @@ DTSTART:20261220T181500Z
 DTEND:20261220T211500Z
 SUMMARY:Temple Owls @ Ole Miss Rebels
 DESCRIPTION:NCAA Women's Basketball 2026-27\nTemple Owls @ Ole Miss Rebels\
- nRubin Arena\, Palm Beach\, FL\nNeutral site\nBroadcast: Broadcast not ann
- ounced
+ nRubin Arena\, Palm Beach\, FL\nNeutral site\nBroadcast: BallerTV (streami
+ ng)
 LOCATION:Rubin Arena\, Palm Beach\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:BallerTV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401915898@open-sports-cal
 DTSTART:20261221T160000Z
 DTEND:20261221T190000Z
-SUMMARY:North Dakota State Bison @ Temple Owls
-DESCRIPTION:NCAA Women's Basketball 2026-27\nNorth Dakota State Bison @ Tem
- ple Owls\nRubin Arena\, Palm Beach\, FL\nNeutral site\nBroadcast: Broadcas
- t not announced
+SUMMARY:Temple Owls @ North Dakota State Bison
+DESCRIPTION:NCAA Women's Basketball 2026-27\nTemple Owls @ North Dakota Sta
+ te Bison\nRubin Arena\, Palm Beach\, FL\nNeutral site\nBroadcast: BallerTV
+  (streaming)
 LOCATION:Rubin Arena\, Palm Beach\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:BallerTV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927628@open-sports-cal
@@ -198,7 +216,7 @@ LOCATION:Liacouras Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -208,13 +226,14 @@ DTSTART:20270102T220000Z
 DTEND:20270103T010000Z
 SUMMARY:Rice Owls @ Temple Owls
 DESCRIPTION:NCAA Women's Basketball 2026-27\nRice Owls @ Temple Owls\nLiaco
- uras Center\, Philadelphia\, PA\nBroadcast: Broadcast not announced
+ uras Center\, Philadelphia\, PA\nBroadcast: ESPN+ (streaming)
 LOCATION:Liacouras Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927531@open-sports-cal
@@ -222,13 +241,14 @@ DTSTART:20270108T000000Z
 DTEND:20270108T030000Z
 SUMMARY:Temple Owls @ Memphis Tigers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nTemple Owls @ Memphis Tigers\n
- Elma Roane Fieldhouse\, Memphis\, TN\nBroadcast: Broadcast not announced
+ Elma Roane Fieldhouse\, Memphis\, TN\nBroadcast: ESPN+ (streaming)
 LOCATION:Elma Roane Fieldhouse\, Memphis\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927536@open-sports-cal
@@ -236,13 +256,14 @@ DTSTART:20270110T200000Z
 DTEND:20270110T230000Z
 SUMMARY:Temple Owls @ UAB Blazers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nTemple Owls @ UAB Blazers\nBar
- tow Arena\, Birmingham\, AL\nBroadcast: Broadcast not announced
+ tow Arena\, Birmingham\, AL\nBroadcast: ESPN+ (streaming)
 LOCATION:Bartow Arena\, Birmingham\, AL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927539@open-sports-cal
@@ -250,14 +271,14 @@ DTSTART:20270113T233000Z
 DTEND:20270114T023000Z
 SUMMARY:East Carolina Pirates @ Temple Owls
 DESCRIPTION:NCAA Women's Basketball 2026-27\nEast Carolina Pirates @ Temple
-  Owls\nLiacouras Center\, Philadelphia\, PA\nBroadcast: Broadcast not anno
- unced
+  Owls\nLiacouras Center\, Philadelphia\, PA\nBroadcast: ESPN+ (streaming)
 LOCATION:Liacouras Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927546@open-sports-cal
@@ -265,14 +286,14 @@ DTSTART:20270116T190000Z
 DTEND:20270116T220000Z
 SUMMARY:North Texas Mean Green @ Temple Owls
 DESCRIPTION:NCAA Women's Basketball 2026-27\nNorth Texas Mean Green @ Templ
- e Owls\nLiacouras Center\, Philadelphia\, PA\nBroadcast: Broadcast not ann
- ounced
+ e Owls\nLiacouras Center\, Philadelphia\, PA\nBroadcast: ESPN+ (streaming)
 LOCATION:Liacouras Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927552@open-sports-cal
@@ -280,13 +301,14 @@ DTSTART:20270121T000000Z
 DTEND:20270121T030000Z
 SUMMARY:Temple Owls @ South Florida Bulls
 DESCRIPTION:NCAA Women's Basketball 2026-27\nTemple Owls @ South Florida Bu
- lls\nYuengling Center\, Tampa\, FL\nBroadcast: Broadcast not announced
+ lls\nYuengling Center\, Tampa\, FL\nBroadcast: ESPN+ (streaming)
 LOCATION:Yuengling Center\, Tampa\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927557@open-sports-cal
@@ -294,14 +316,14 @@ DTSTART:20270123T200000Z
 DTEND:20270123T230000Z
 SUMMARY:Temple Owls @ Wichita State Shockers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nTemple Owls @ Wichita State Sh
- ockers\nCharles Koch Arena\, Wichita\, KS\nBroadcast: Broadcast not announ
- ced
+ ockers\nCharles Koch Arena\, Wichita\, KS\nBroadcast: ESPN+ (streaming)
 LOCATION:Charles Koch Arena\, Wichita\, KS
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927561@open-sports-cal
@@ -309,13 +331,14 @@ DTSTART:20270127T233000Z
 DTEND:20270128T023000Z
 SUMMARY:UAB Blazers @ Temple Owls
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUAB Blazers @ Temple Owls\nLia
- couras Center\, Philadelphia\, PA\nBroadcast: Broadcast not announced
+ couras Center\, Philadelphia\, PA\nBroadcast: ESPN+ (streaming)
 LOCATION:Liacouras Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927571@open-sports-cal
@@ -324,14 +347,15 @@ DTEND:20270130T230000Z
 SUMMARY:Temple Owls @ Tulane Green Wave
 DESCRIPTION:NCAA Women's Basketball 2026-27\nTemple Owls @ Tulane Green Wav
  e\nAvron B. Fogelman Arena in the Devlin Fieldhouse\, New Orleans\, LA\nBr
- oadcast: Broadcast not announced
+ oadcast: ESPN+ (streaming)
 LOCATION:Avron B. Fogelman Arena in the Devlin Fieldhouse\, New Orleans\, L
  A
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927582@open-sports-cal
@@ -345,7 +369,7 @@ LOCATION:UTSA Convocation Center\, San Antonio\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -360,7 +384,7 @@ LOCATION:Liacouras Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -375,7 +399,7 @@ LOCATION:Liacouras Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -390,7 +414,7 @@ LOCATION:Liacouras Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -404,7 +428,7 @@ LOCATION:The Super Pit\, Denton\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -418,7 +442,7 @@ LOCATION:Tudor Fieldhouse\, Houston\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -433,7 +457,7 @@ LOCATION:Liacouras Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -448,7 +472,7 @@ LOCATION:Abessinio Court at Eleanor R. Baldwin Arena\, Boca Raton\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

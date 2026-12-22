@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEastern Michigan Eagles @ Coasta
 LOCATION:The HTC Center\, Conway\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEastern Michigan Eagles @ Xavier
 LOCATION:Cintas Center\, Cincinnati\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -46,7 +46,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nGreat Lakes Christian Crusaders
 LOCATION:Gervin GameAbove Center\, Ypsilanti\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -61,7 +61,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDetroit Mercy Titans @ Eastern M
 LOCATION:Gervin GameAbove Center\, Ypsilanti\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -76,7 +76,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDenver Pioneers @ Eastern Michig
 LOCATION:Gervin GameAbove Center\, Ypsilanti\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -87,12 +87,28 @@ DTEND:20261125T020000Z
 SUMMARY:Eastern Michigan Eagles @ Kennesaw State Owls
 DESCRIPTION:NCAA Men's Basketball 2026-27\nEastern Michigan Eagles @ Kennes
  aw State Owls\nHard Rock Hotel Riviera Maya\, Cancun\, Mexico\nNeutral sit
- e\nBroadcast: Broadcast not announced
+ e\nBroadcast: FloSports (streaming)
 LOCATION:Hard Rock Hotel Riviera Maya\, Cancun\, Mexico
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Cancun
+X-BROADCAST:FloSports (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-men-401920550@open-sports-cal
+DTSTART:20261126T014500Z
+DTEND:20261126T044500Z
+SUMMARY:Eastern Michigan Eagles @ UTEP Miners
+DESCRIPTION:NCAA Men's Basketball 2026-27\nEastern Michigan Eagles @ UTEP M
+ iners\nHard Rock Hotel Riviera Maya\, Cancun\, Mexico\nNeutral site\nBroad
+ cast: FloHoops (streaming)
+LOCATION:Hard Rock Hotel Riviera Maya\, Cancun\, Mexico
+CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Cancun
+X-BROADCAST:FloHoops (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911037@open-sports-cal
@@ -105,7 +121,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMassachusetts Minutemen @ Easter
 LOCATION:Gervin GameAbove Center\, Ypsilanti\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -119,7 +135,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEastern Michigan Eagles @ Ball S
 LOCATION:Worthen Arena\, Muncie\, IN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -133,7 +149,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEastern Michigan Eagles @ Toledo
 LOCATION:Savage Arena\, Toledo\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -148,7 +164,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCentral Michigan Chippewas @ Eas
 LOCATION:Gervin GameAbove Center\, Ypsilanti\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -162,7 +178,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEastern Michigan Eagles @ Louisv
 LOCATION:KFC Yum! Center\, Louisville\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:CW
 END:VEVENT
@@ -177,7 +193,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nGrace Christian Tigers @ Eastern
 LOCATION:Gervin GameAbove Center\, Ypsilanti\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -187,13 +203,13 @@ DTSTART:20270102T190000Z
 DTEND:20270102T220000Z
 SUMMARY:Eastern Michigan Eagles @ Miami (OH) RedHawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nEastern Michigan Eagles @ Miami 
- (OH) RedHawks\nMillett Hall\, Oxford\, OH\nBroadcast: Broadcast not announ
- ced
+ (OH) RedHawks\nMillett Hall\, Oxford\, OH\nBroadcast: CBSSN
 LOCATION:Millett Hall\, Oxford\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:CBSSN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911079@open-sports-cal
@@ -201,13 +217,14 @@ DTSTART:20270106T000000Z
 DTEND:20270106T030000Z
 SUMMARY:Eastern Michigan Eagles @ Western Michigan Broncos
 DESCRIPTION:NCAA Men's Basketball 2026-27\nEastern Michigan Eagles @ Wester
- n Michigan Broncos\nUniversity Arena (MI)\, Kalamazoo\, MI\nBroadcast: Bro
- adcast not announced
+ n Michigan Broncos\nUniversity Arena (MI)\, Kalamazoo\, MI\nBroadcast: ESP
+ N+ (streaming)
 LOCATION:University Arena (MI)\, Kalamazoo\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911084@open-sports-cal
@@ -215,13 +232,14 @@ DTSTART:20270109T203000Z
 DTEND:20270109T233000Z
 SUMMARY:Bowling Green Falcons @ Eastern Michigan Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBowling Green Falcons @ Eastern 
- Michigan Eagles\nGervin GameAbove Center\, Ypsilanti\, MI\nBroadcast: Broa
- dcast not announced
+ Michigan Eagles\nGervin GameAbove Center\, Ypsilanti\, MI\nBroadcast: ESPN
+ + (streaming)
 LOCATION:Gervin GameAbove Center\, Ypsilanti\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911090@open-sports-cal
@@ -229,13 +247,14 @@ DTSTART:20270112T233000Z
 DTEND:20270113T023000Z
 SUMMARY:Akron Zips @ Eastern Michigan Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nAkron Zips @ Eastern Michigan Ea
- gles\nGervin GameAbove Center\, Ypsilanti\, MI\nBroadcast: Broadcast not a
- nnounced
+ gles\nGervin GameAbove Center\, Ypsilanti\, MI\nBroadcast: ESPN+ (streamin
+ g)
 LOCATION:Gervin GameAbove Center\, Ypsilanti\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911098@open-sports-cal
@@ -243,13 +262,14 @@ DTSTART:20270116T190000Z
 DTEND:20270116T220000Z
 SUMMARY:Eastern Michigan Eagles @ Ohio Bobcats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nEastern Michigan Eagles @ Ohio B
- obcats\nConvocation Center (OH)\, Athens\, OH\nBroadcast: Broadcast not an
- nounced
+ obcats\nConvocation Center (OH)\, Athens\, OH\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:Convocation Center (OH)\, Athens\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911101@open-sports-cal
@@ -258,12 +278,13 @@ DTEND:20270120T023000Z
 SUMMARY:Kent State Golden Flashes @ Eastern Michigan Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nKent State Golden Flashes @ East
  ern Michigan Eagles\nGervin GameAbove Center\, Ypsilanti\, MI\nBroadcast: 
- Broadcast not announced
+ ESPN+ (streaming)
 LOCATION:Gervin GameAbove Center\, Ypsilanti\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911108@open-sports-cal
@@ -271,13 +292,14 @@ DTSTART:20270123T203000Z
 DTEND:20270123T233000Z
 SUMMARY:Ball State Cardinals @ Eastern Michigan Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBall State Cardinals @ Eastern M
- ichigan Eagles\nGervin GameAbove Center\, Ypsilanti\, MI\nBroadcast: Broad
- cast not announced
+ ichigan Eagles\nGervin GameAbove Center\, Ypsilanti\, MI\nBroadcast: ESPN+
+  (streaming)
 LOCATION:Gervin GameAbove Center\, Ypsilanti\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911116@open-sports-cal
@@ -285,13 +307,13 @@ DTSTART:20270126T233000Z
 DTEND:20270127T023000Z
 SUMMARY:Eastern Michigan Eagles @ Buffalo Bulls
 DESCRIPTION:NCAA Men's Basketball 2026-27\nEastern Michigan Eagles @ Buffal
- o Bulls\nBroadview Arena\, Buffalo\, NY\nBroadcast: Broadcast not announce
- d
+ o Bulls\nBroadview Arena\, Buffalo\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Broadview Arena\, Buffalo\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911120@open-sports-cal
@@ -299,13 +321,14 @@ DTSTART:20270130T190000Z
 DTEND:20270130T220000Z
 SUMMARY:Western Michigan Broncos @ Eastern Michigan Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Michigan Broncos @ Easte
- rn Michigan Eagles\nGervin GameAbove Center\, Ypsilanti\, MI\nBroadcast: B
- roadcast not announced
+ rn Michigan Eagles\nGervin GameAbove Center\, Ypsilanti\, MI\nBroadcast: E
+ SPN+ (streaming)
 LOCATION:Gervin GameAbove Center\, Ypsilanti\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911124@open-sports-cal
@@ -318,7 +341,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nToledo Rockets @ Eastern Michiga
 LOCATION:Gervin GameAbove Center\, Ypsilanti\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -332,7 +355,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEastern Michigan Eagles @ Centra
 LOCATION:McGuirk Arena\, Mount Pleasant\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -346,7 +369,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEastern Michigan Eagles @ Massac
 LOCATION:Mullins Center\, Amherst\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -360,7 +383,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOhio Bobcats @ Eastern Michigan
 LOCATION:Gervin GameAbove Center\, Ypsilanti\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -374,7 +397,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEastern Michigan Eagles @ Akron
 LOCATION:James A. Rhodes Arena\, Akron\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911155@open-sports-cal
@@ -387,7 +410,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMiami (OH) RedHawks @ Eastern Mi
 LOCATION:Gervin GameAbove Center\, Ypsilanti\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -401,7 +424,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBuffalo Bulls @ Eastern Michigan
 LOCATION:Gervin GameAbove Center\, Ypsilanti\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -415,7 +438,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEastern Michigan Eagles @ Kent S
 LOCATION:M.A.C. Center\, Kent\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -429,7 +452,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEastern Michigan Eagles @ Bowlin
 LOCATION:Stroh Center\, Bowling Green\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

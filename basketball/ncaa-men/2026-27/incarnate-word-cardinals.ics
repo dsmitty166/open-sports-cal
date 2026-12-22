@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIncarnate Word Cardinals @ Oklah
 LOCATION:Gallagher-Iba Arena\, Stillwater\, OK
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nChicago State Cougars @ Incarnat
 LOCATION:McDermott Center\, San Antonio\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -46,7 +46,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIncarnate Word Cardinals @ UTEP
 LOCATION:Don Haskins Center\, El Paso\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:MW+ (streaming)
 END:VEVENT
@@ -61,7 +61,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIncarnate Word Cardinals @ UC Da
 LOCATION:University Credit Union Center\, Davis\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:MW+ (streaming)
 END:VEVENT
@@ -72,17 +72,18 @@ DTEND:20261119T040000Z
 SUMMARY:Incarnate Word Cardinals @ Texas State Bobcats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nIncarnate Word Cardinals @ Texas
   State Bobcats\nStrahan Arena at the University Events Center\, San Marcos
- \, TX\nBroadcast: Broadcast not announced
+ \, TX\nBroadcast: YouTube (streaming)
 LOCATION:Strahan Arena at the University Events Center\, San Marcos\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401929353@open-sports-cal
-DTSTART:20261120T230000Z
-DTEND:20261121T020000Z
+DTSTART:20261121T000000Z
+DTEND:20261121T030000Z
 SUMMARY:Central Baptist Mustangs @ Incarnate Word Cardinals
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCentral Baptist Mustangs @ Incar
  nate Word Cardinals\nMcDermott Center\, San Antonio\, TX\nBroadcast: ESPN+
@@ -90,7 +91,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCentral Baptist Mustangs @ Incar
 LOCATION:McDermott Center\, San Antonio\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -100,13 +101,14 @@ DTSTART:20261126T045900Z
 DTEND:20261126T075900Z
 SUMMARY:Incarnate Word Cardinals @ Hawai'i Rainbow Warriors
 DESCRIPTION:NCAA Men's Basketball 2026-27\nIncarnate Word Cardinals @ Hawai
- 'i Rainbow Warriors\nStan Sheriff Center\, Honolulu\, HI\nBroadcast: Broad
- cast not announced
+ 'i Rainbow Warriors\nStan Sheriff Center\, Honolulu\, HI\nBroadcast: MW+ (
+ streaming)
 LOCATION:Stan Sheriff Center\, Honolulu\, HI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:Pacific/Honolulu
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911348@open-sports-cal
@@ -114,13 +116,14 @@ DTSTART:20261130T010000Z
 DTEND:20261130T040000Z
 SUMMARY:Incarnate Word Cardinals @ Grand Canyon Lopes
 DESCRIPTION:NCAA Men's Basketball 2026-27\nIncarnate Word Cardinals @ Grand
-  Canyon Lopes\nGlobal Credit Union Arena\, Phoenix\, AZ\nBroadcast: Broadc
- ast not announced
+  Canyon Lopes\nGlobal Credit Union Arena\, Phoenix\, AZ\nBroadcast: MW+ (s
+ treaming)
 LOCATION:Global Credit Union Arena\, Phoenix\, AZ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Phoenix
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920820@open-sports-cal
@@ -133,7 +136,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIncarnate Word Cardinals @ SE Lo
 LOCATION:University Center\, Hammond\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -148,7 +151,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIncarnate Word Cardinals @ McNee
 LOCATION:Townsley Law Arena\, Lake Charles\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -162,7 +165,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIncarnate Word Cardinals @ Gonza
 LOCATION:McCarthey Athletic Center\, Spokane\, WA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:CW
 END:VEVENT
@@ -172,13 +175,14 @@ DTSTART:20261216T003000Z
 DTEND:20261216T033000Z
 SUMMARY:Incarnate Word Cardinals @ Texas Tech Red Raiders
 DESCRIPTION:NCAA Men's Basketball 2026-27\nIncarnate Word Cardinals @ Texas
-  Tech Red Raiders\nUnited Supermarkets Arena\, Lubbock\, TX\nBroadcast: Br
- oadcast not announced
+  Tech Red Raiders\nUnited Supermarkets Arena\, Lubbock\, TX\nBroadcast: ES
+ PN+ (streaming)
 LOCATION:United Supermarkets Arena\, Lubbock\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924995@open-sports-cal
@@ -191,7 +195,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNicholls Colonels @ Incarnate Wo
 LOCATION:McDermott Center\, San Antonio\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -206,7 +210,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLSU New Orleans Privateers @ Inc
 LOCATION:McDermott Center\, San Antonio\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -220,7 +224,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIncarnate Word Cardinals @ Arizo
 LOCATION:McKale Center at ALKEME Arena\, Tucson\, AZ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Phoenix
 X-BROADCAST:truTV
 END:VEVENT
@@ -230,13 +234,14 @@ DTSTART:20270102T213000Z
 DTEND:20270103T003000Z
 SUMMARY:Incarnate Word Cardinals @ Houston Christian Huskies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nIncarnate Word Cardinals @ Houst
- on Christian Huskies\nSharp Gymnasium\, Houston\, TX\nBroadcast: Broadcast
-  not announced
+ on Christian Huskies\nSharp Gymnasium\, Houston\, TX\nBroadcast: ESPN+ (st
+ reaming)
 LOCATION:Sharp Gymnasium\, Houston\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924997@open-sports-cal
@@ -245,12 +250,13 @@ DTEND:20270105T030000Z
 SUMMARY:UT Rio Grande Valley Vaqueros @ Incarnate Word Cardinals
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUT Rio Grande Valley Vaqueros @ 
  Incarnate Word Cardinals\nMcDermott Center\, San Antonio\, TX\nBroadcast: 
- Broadcast not announced
+ ESPN+ (streaming)
 LOCATION:McDermott Center\, San Antonio\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924998@open-sports-cal
@@ -258,13 +264,14 @@ DTSTART:20270109T220000Z
 DTEND:20270110T010000Z
 SUMMARY:Lamar Cardinals @ Incarnate Word Cardinals
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLamar Cardinals @ Incarnate Word
-  Cardinals\nMcDermott Center\, San Antonio\, TX\nBroadcast: Broadcast not 
- announced
+  Cardinals\nMcDermott Center\, San Antonio\, TX\nBroadcast: ESPN+ (streami
+ ng)
 LOCATION:McDermott Center\, San Antonio\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924999@open-sports-cal
@@ -273,12 +280,13 @@ DTEND:20270112T030000Z
 SUMMARY:Stephen F. Austin Lumberjacks @ Incarnate Word Cardinals
 DESCRIPTION:NCAA Men's Basketball 2026-27\nStephen F. Austin Lumberjacks @ 
  Incarnate Word Cardinals\nMcDermott Center\, San Antonio\, TX\nBroadcast: 
- Broadcast not announced
+ ESPN+ (streaming)
 LOCATION:McDermott Center\, San Antonio\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925000@open-sports-cal
@@ -286,13 +294,14 @@ DTSTART:20270116T213000Z
 DTEND:20270117T003000Z
 SUMMARY:Incarnate Word Cardinals @ Northwestern State Demons
 DESCRIPTION:NCAA Men's Basketball 2026-27\nIncarnate Word Cardinals @ North
- western State Demons\nPrather Coliseum\, Natchitoches\, LA\nBroadcast: Bro
- adcast not announced
+ western State Demons\nPrather Coliseum\, Natchitoches\, LA\nBroadcast: ESP
+ N+ (streaming)
 LOCATION:Prather Coliseum\, Natchitoches\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920993@open-sports-cal
@@ -300,13 +309,14 @@ DTSTART:20270118T190000Z
 DTEND:20270118T220000Z
 SUMMARY:Incarnate Word Cardinals @ East Texas A&M Lions
 DESCRIPTION:NCAA Men's Basketball 2026-27\nIncarnate Word Cardinals @ East 
- Texas A&M Lions\nThe Field House\, Commerce\, TX\nBroadcast: Broadcast not
-  announced
+ Texas A&M Lions\nThe Field House\, Commerce\, TX\nBroadcast: ESPN+ (stream
+ ing)
 LOCATION:The Field House\, Commerce\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925001@open-sports-cal
@@ -315,12 +325,13 @@ DTEND:20270124T003000Z
 SUMMARY:Incarnate Word Cardinals @ Texas A&M-Corpus Christi Islanders
 DESCRIPTION:NCAA Men's Basketball 2026-27\nIncarnate Word Cardinals @ Texas
   A&M-Corpus Christi Islanders\nHilliard Center\, Corpus Christi\, TX\nBroa
- dcast: Broadcast not announced
+ dcast: ESPN+ (streaming)
 LOCATION:Hilliard Center\, Corpus Christi\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925002@open-sports-cal
@@ -328,13 +339,14 @@ DTSTART:20270127T003000Z
 DTEND:20270127T033000Z
 SUMMARY:Incarnate Word Cardinals @ UT Rio Grande Valley Vaqueros
 DESCRIPTION:NCAA Men's Basketball 2026-27\nIncarnate Word Cardinals @ UT Ri
- o Grande Valley Vaqueros\nUTRGV Fieldhouse\, Edinburg\, TX\nBroadcast: Bro
- adcast not announced
+ o Grande Valley Vaqueros\nUTRGV Fieldhouse\, Edinburg\, TX\nBroadcast: ESP
+ N+ (streaming)
 LOCATION:UTRGV Fieldhouse\, Edinburg\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925003@open-sports-cal
@@ -343,12 +355,13 @@ DTEND:20270131T010000Z
 SUMMARY:Texas A&M-Corpus Christi Islanders @ Incarnate Word Cardinals
 DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas A&M-Corpus Christi Islande
  rs @ Incarnate Word Cardinals\nMcDermott Center\, San Antonio\, TX\nBroadc
- ast: Broadcast not announced
+ ast: ESPN+ (streaming)
 LOCATION:McDermott Center\, San Antonio\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924987@open-sports-cal
@@ -361,7 +374,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHouston Christian Huskies @ Inca
 LOCATION:McDermott Center\, San Antonio\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -375,7 +388,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMcNeese Cowboys @ Incarnate Word
 LOCATION:McDermott Center\, San Antonio\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -389,7 +402,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSE Louisiana Lions @ Incarnate W
 LOCATION:McDermott Center\, San Antonio\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -403,7 +416,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIncarnate Word Cardinals @ Nicho
 LOCATION:David R. Stopher Gymnasium\, Thibodaux\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -417,7 +430,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIncarnate Word Cardinals @ LSU N
 LOCATION:Lakefront Arena\, New Orleans\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -431,7 +444,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEast Texas A&M Lions @ Incarnate
 LOCATION:McDermott Center\, San Antonio\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -445,7 +458,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthwestern State Demons @ Inca
 LOCATION:McDermott Center\, San Antonio\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -459,7 +472,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIncarnate Word Cardinals @ Lamar
 LOCATION:Montagne Center\, Beaumont\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -473,7 +486,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIncarnate Word Cardinals @ Steph
 LOCATION:William R. Johnson Coliseum\, Nacogdoches\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

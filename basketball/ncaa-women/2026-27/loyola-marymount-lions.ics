@@ -18,7 +18,7 @@ LOCATION:Gersten Pavilion\, Los Angeles\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -34,7 +34,7 @@ LOCATION:Dee Glen Smith Spectrum\, Logan\, UT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:YouTube (streaming)
 END:VEVENT
@@ -50,7 +50,7 @@ LOCATION:Gersten Pavilion\, Los Angeles\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -66,7 +66,7 @@ LOCATION:Stan Sheriff Center\, Honolulu\, HI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:Pacific/Honolulu
 END:VEVENT
 BEGIN:VEVENT
@@ -81,7 +81,7 @@ LOCATION:Stan Sheriff Center\, Honolulu\, HI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:Pacific/Honolulu
 X-BROADCAST:MW+ (streaming)
 END:VEVENT
@@ -97,7 +97,7 @@ LOCATION:Gersten Pavilion\, Los Angeles\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -107,28 +107,29 @@ DTSTART:20261125T200000Z
 DTEND:20261125T230000Z
 SUMMARY:Loyola Marymount Lions @ UNLV Lady Rebels
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLoyola Marymount Lions @ UNLV 
- Lady Rebels\nThomas & Mack Center\, Las Vegas\, NV\nBroadcast: Broadcast n
- ot announced
+ Lady Rebels\nThomas & Mack Center\, Las Vegas\, NV\nBroadcast: MW+ (stream
+ ing)
 LOCATION:Thomas & Mack Center\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401917726@open-sports-cal
 DTSTART:20261127T200000Z
 DTEND:20261127T230000Z
-SUMMARY:Loyola Marymount Lions @ Oral Roberts Golden Eagles
-DESCRIPTION:NCAA Women's Basketball 2026-27\nLoyola Marymount Lions @ Oral 
- Roberts Golden Eagles\nThe Pavilion\, Las Vegas\, NV\nNeutral site\nBroadc
+SUMMARY:Oral Roberts Golden Eagles @ Loyola Marymount Lions
+DESCRIPTION:NCAA Women's Basketball 2026-27\nOral Roberts Golden Eagles @ L
+ oyola Marymount Lions\nThe Pavilion\, Las Vegas\, NV\nNeutral site\nBroadc
  ast: Broadcast not announced
 LOCATION:The Pavilion\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -137,14 +138,14 @@ DTSTART:20261203T020000Z
 DTEND:20261203T050000Z
 SUMMARY:Loyola Marymount Lions @ New Mexico Lobos
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLoyola Marymount Lions @ New M
- exico Lobos\nThe Pit\, Albuquerque\, NM\nBroadcast: Broadcast not announce
- d
+ exico Lobos\nThe Pit\, Albuquerque\, NM\nBroadcast: MW+ (streaming)
 LOCATION:The Pit\, Albuquerque\, NM
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401906070@open-sports-cal
@@ -152,14 +153,15 @@ DTSTART:20261208T033000Z
 DTEND:20261208T063000Z
 SUMMARY:California Golden Bears @ Loyola Marymount Lions
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCalifornia Golden Bears @ Loyo
- la Marymount Lions\nGersten Pavilion\, Los Angeles\, CA\nBroadcast: Broadc
- ast not announced
+ la Marymount Lions\nGersten Pavilion\, Los Angeles\, CA\nBroadcast: ESPN+ 
+ (streaming)
 LOCATION:Gersten Pavilion\, Los Angeles\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401917747@open-sports-cal
@@ -167,14 +169,15 @@ DTSTART:20261211T020000Z
 DTEND:20261211T050000Z
 SUMMARY:Loyola Marymount Lions @ Gonzaga Bulldogs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLoyola Marymount Lions @ Gonza
- ga Bulldogs\nMcCarthey Athletic Center\, Spokane\, WA\nBroadcast: Broadcas
- t not announced
+ ga Bulldogs\nMcCarthey Athletic Center\, Spokane\, WA\nBroadcast: YouTube 
+ (streaming)
 LOCATION:McCarthey Athletic Center\, Spokane\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401917754@open-sports-cal
@@ -188,7 +191,7 @@ LOCATION:LBS Financial Credit Union Pyramid\, Long Beach\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -198,14 +201,14 @@ DTSTART:20261220T210000Z
 DTEND:20261221T000000Z
 SUMMARY:Howard Bison @ Loyola Marymount Lions
 DESCRIPTION:NCAA Women's Basketball 2026-27\nHoward Bison @ Loyola Marymoun
- t Lions\nGersten Pavilion\, Los Angeles\, CA\nBroadcast: Broadcast not ann
- ounced
+ t Lions\nGersten Pavilion\, Los Angeles\, CA\nBroadcast: ESPN+ (streaming)
 LOCATION:Gersten Pavilion\, Los Angeles\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401917771@open-sports-cal
@@ -213,14 +216,14 @@ DTSTART:20261222T220000Z
 DTEND:20261223T010000Z
 SUMMARY:Loyola Marymount Lions @ Nevada Wolf Pack
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLoyola Marymount Lions @ Nevad
- a Wolf Pack\nLawlor Events Center\, Reno\, NV\nBroadcast: Broadcast not an
- nounced
+ a Wolf Pack\nLawlor Events Center\, Reno\, NV\nBroadcast: MW+ (streaming)
 LOCATION:Lawlor Events Center\, Reno\, NV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401917777@open-sports-cal
@@ -234,7 +237,7 @@ LOCATION:Gersten Pavilion\, Los Angeles\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -244,14 +247,15 @@ DTSTART:20270102T220000Z
 DTEND:20270103T010000Z
 SUMMARY:Saint Mary's Gaels @ Loyola Marymount Lions
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSaint Mary's Gaels @ Loyola Ma
- rymount Lions\nGersten Pavilion\, Los Angeles\, CA\nBroadcast: Broadcast n
- ot announced
+ rymount Lions\nGersten Pavilion\, Los Angeles\, CA\nBroadcast: ESPN+ (stre
+ aming)
 LOCATION:Gersten Pavilion\, Los Angeles\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401917786@open-sports-cal
@@ -259,14 +263,15 @@ DTSTART:20270108T020000Z
 DTEND:20270108T050000Z
 SUMMARY:Loyola Marymount Lions @ San Francisco Dons
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLoyola Marymount Lions @ San F
- rancisco Dons\nThe Sobrato Center\, San Francisco\, CA\nBroadcast: Broadca
- st not announced
+ rancisco Dons\nThe Sobrato Center\, San Francisco\, CA\nBroadcast: ESPN+ (
+ streaming)
 LOCATION:The Sobrato Center\, San Francisco\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401917790@open-sports-cal
@@ -274,14 +279,15 @@ DTSTART:20270109T210000Z
 DTEND:20270110T000000Z
 SUMMARY:Loyola Marymount Lions @ Santa Clara Broncos
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLoyola Marymount Lions @ Santa
-  Clara Broncos\nLeavey Center\, Santa Clara\, CA\nBroadcast: Broadcast not
-  announced
+  Clara Broncos\nLeavey Center\, Santa Clara\, CA\nBroadcast: ESPN+ (stream
+ ing)
 LOCATION:Leavey Center\, Santa Clara\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401917796@open-sports-cal
@@ -295,7 +301,7 @@ LOCATION:Gersten Pavilion\, Los Angeles\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -304,14 +310,15 @@ DTSTART:20270117T030000Z
 DTEND:20270117T060000Z
 SUMMARY:Pacific Tigers @ Loyola Marymount Lions
 DESCRIPTION:NCAA Women's Basketball 2026-27\nPacific Tigers @ Loyola Marymo
- unt Lions\nGersten Pavilion\, Los Angeles\, CA\nBroadcast: Broadcast not a
- nnounced
+ unt Lions\nGersten Pavilion\, Los Angeles\, CA\nBroadcast: ESPN+ (streamin
+ g)
 LOCATION:Gersten Pavilion\, Los Angeles\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401917805@open-sports-cal
@@ -319,13 +326,13 @@ DTSTART:20270122T020000Z
 DTEND:20270122T050000Z
 SUMMARY:Loyola Marymount Lions @ Pepperdine Waves
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLoyola Marymount Lions @ Peppe
- rdine Waves\nFirestone Fieldhouse\, Malibu\, CA\nBroadcast: Broadcast not 
- announced
-LOCATION:Firestone Fieldhouse\, Malibu\, CA
+ rdine Waves\nThe Mountain at Mullin Park\, Malibu\, CA\nBroadcast: Broadca
+ st not announced
+LOCATION:The Mountain at Mullin Park\, Malibu\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -334,14 +341,15 @@ DTSTART:20270123T220000Z
 DTEND:20270124T010000Z
 SUMMARY:Loyola Marymount Lions @ San Diego Toreros
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLoyola Marymount Lions @ San D
- iego Toreros\nJenny Craig Pavilion\, San Diego\, CA\nBroadcast: Broadcast 
- not announced
+ iego Toreros\nJenny Craig Pavilion\, San Diego\, CA\nBroadcast: ESPN+ (str
+ eaming)
 LOCATION:Jenny Craig Pavilion\, San Diego\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401917815@open-sports-cal
@@ -349,14 +357,15 @@ DTSTART:20270129T020000Z
 DTEND:20270129T050000Z
 SUMMARY:San Francisco Dons @ Loyola Marymount Lions
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSan Francisco Dons @ Loyola Ma
- rymount Lions\nGersten Pavilion\, Los Angeles\, CA\nBroadcast: Broadcast n
- ot announced
+ rymount Lions\nGersten Pavilion\, Los Angeles\, CA\nBroadcast: ESPN+ (stre
+ aming)
 LOCATION:Gersten Pavilion\, Los Angeles\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401917821@open-sports-cal
@@ -364,14 +373,15 @@ DTSTART:20270131T000000Z
 DTEND:20270131T030000Z
 SUMMARY:Loyola Marymount Lions @ Pacific Tigers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLoyola Marymount Lions @ Pacif
- ic Tigers\nAlex G. Spanos Center\, Stockton\, CA\nBroadcast: Broadcast not
-  announced
+ ic Tigers\nAlex G. Spanos Center\, Stockton\, CA\nBroadcast: ESPN+ (stream
+ ing)
 LOCATION:Alex G. Spanos Center\, Stockton\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401917826@open-sports-cal
@@ -385,7 +395,7 @@ LOCATION:Gersten Pavilion\, Los Angeles\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -400,7 +410,7 @@ LOCATION:Gersten Pavilion\, Los Angeles\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -415,7 +425,7 @@ LOCATION:Chiles Center\, Portland\, OR
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -430,7 +440,7 @@ LOCATION:Redhawk Center\, Seattle\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -445,7 +455,7 @@ LOCATION:Hamilton Gymnasium\, Denver\, CO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -460,7 +470,7 @@ LOCATION:Gersten Pavilion\, Los Angeles\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -475,7 +485,7 @@ LOCATION:Gersten Pavilion\, Los Angeles\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -490,7 +500,7 @@ LOCATION:University Credit Union Pavilion\, Moraga\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 END:VCALENDAR

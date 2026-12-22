@@ -17,7 +17,7 @@ DESCRIPTION:NCAA FBS Football 2026\nNicholls Colonels @ Kansas State Wildca
 LOCATION:Bill Snyder Family Stadium\, Manhattan\, KS
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA FBS Football 2026\nWashington State Cougars @ Kansas State
 LOCATION:Bill Snyder Family Stadium\, Manhattan\, KS
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:TNT
 END:VEVENT
@@ -45,7 +45,7 @@ DESCRIPTION:NCAA FBS Football 2026\nTulane Green Wave @ Kansas State Wildca
 LOCATION:Bill Snyder Family Stadium\, Manhattan\, KS
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -59,7 +59,7 @@ DESCRIPTION:NCAA FBS Football 2026\nKansas State Wildcats @ Cincinnati Bear
 LOCATION:Nippert Stadium\, Cincinnati\, OH
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -73,7 +73,7 @@ DESCRIPTION:NCAA FBS Football 2026\nHouston Cougars @ Kansas State Wildcats
 LOCATION:Bill Snyder Family Stadium\, Manhattan\, KS
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:Fox
 END:VEVENT
@@ -87,7 +87,7 @@ DESCRIPTION:NCAA FBS Football 2026\nKansas Jayhawks @ Kansas State Wildcats
 LOCATION:Bill Snyder Family Stadium\, Manhattan\, KS
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:FS1
 END:VEVENT
@@ -101,7 +101,7 @@ DESCRIPTION:NCAA FBS Football 2026\nKansas State Wildcats @ Arizona State S
 LOCATION:Mountain America Stadium\, Tempe\, AZ
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Phoenix
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -115,7 +115,7 @@ DESCRIPTION:NCAA FBS Football 2026\nKansas State Wildcats @ Colorado Buffal
 LOCATION:Folsom Field\, Boulder\, CO
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:TNT
 END:VEVENT
@@ -129,7 +129,7 @@ DESCRIPTION:NCAA FBS Football 2026\nOklahoma State Cowboys @ Kansas State W
 LOCATION:Bill Snyder Family Stadium\, Manhattan\, KS
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:TNT
 END:VEVENT
@@ -143,34 +143,36 @@ DESCRIPTION:NCAA FBS Football 2026\nKansas State Wildcats @ TCU Horned Frog
 LOCATION:Amon G. Carter Stadium\, Fort Worth\, TX
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPNU
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-fbs-401856865@open-sports-cal
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
+DTSTART:20261122T000000Z
+DTEND:20261122T030000Z
 SUMMARY:Arizona Wildcats @ Kansas State Wildcats
 DESCRIPTION:NCAA FBS Football 2026\nArizona Wildcats @ Kansas State Wildcat
- s\nBill Snyder Family Stadium\, Manhattan\, KS\nStart time TBD\nBroadcast:
-  Broadcast not announced
+ s\nBill Snyder Family Stadium\, Manhattan\, KS\nBroadcast: FS1
 LOCATION:Bill Snyder Family Stadium\, Manhattan\, KS
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Chicago
+X-BROADCAST:FS1
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-fbs-401856878@open-sports-cal
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTART:20261128T190000Z
+DTEND:20261128T220000Z
 SUMMARY:Kansas State Wildcats @ Iowa State Cyclones
 DESCRIPTION:NCAA FBS Football 2026\nKansas State Wildcats @ Iowa State Cycl
- ones\nJack Trice Stadium\, Ames\, IA\nStart time TBD\nBroadcast: Broadcast
-  not announced
+ ones\nJack Trice Stadium\, Ames\, IA\nBroadcast: ESPN+ (streaming)
 LOCATION:Jack Trice Stadium\, Ames\, IA
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 END:VCALENDAR

@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRadford Highlanders @ San Franci
 LOCATION:The Sobrato Center\, San Francisco\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Dakota State Bison @ San F
 LOCATION:The Sobrato Center\, San Francisco\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -47,7 +47,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMontana Grizzlies @ San Francisc
 LOCATION:The Sobrato Center\, San Francisco\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -62,64 +62,68 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPortland State Vikings @ San Fra
 LOCATION:The Sobrato Center\, San Francisco\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921064@open-sports-cal
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
+DTSTART:20261119T030000Z
+DTEND:20261119T060000Z
 SUMMARY:Louisiana Ragin' Cajuns @ San Francisco Dons
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLouisiana Ragin' Cajuns @ San Fr
- ancisco Dons\nThe Sobrato Center\, San Francisco\, CA\nStart time TBD\nBro
- adcast: ESPN+ (streaming)
+ ancisco Dons\nThe Sobrato Center\, San Francisco\, CA\nBroadcast: ESPN+ (s
+ treaming)
 LOCATION:The Sobrato Center\, San Francisco\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911457@open-sports-cal
 DTSTART:20261123T213000Z
 DTEND:20261124T003000Z
-SUMMARY:Nevada Wolf Pack @ San Francisco Dons
-DESCRIPTION:NCAA Men's Basketball 2026-27\nNevada Wolf Pack @ San Francisco
-  Dons\nAcrisure Arena\, Palm Springs\, CA\nNeutral site\nBroadcast: Broadc
- ast not announced
+SUMMARY:San Francisco Dons @ Nevada Wolf Pack
+DESCRIPTION:NCAA Men's Basketball 2026-27\nSan Francisco Dons @ Nevada Wolf
+  Pack\nAcrisure Arena\, Palm Springs\, CA\nNeutral site\nBroadcast: FloSpo
+ rts (streaming)
 LOCATION:Acrisure Arena\, Palm Springs\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917676@open-sports-cal
 DTSTART:20261124T190000Z
 DTEND:20261124T220000Z
-SUMMARY:Oregon State Beavers @ San Francisco Dons
-DESCRIPTION:NCAA Men's Basketball 2026-27\nOregon State Beavers @ San Franc
- isco Dons\nAcrisure Arena\, Palm Springs\, CA\nNeutral site\nBroadcast: Br
- oadcast not announced
+SUMMARY:San Francisco Dons @ Oregon State Beavers
+DESCRIPTION:NCAA Men's Basketball 2026-27\nSan Francisco Dons @ Oregon Stat
+ e Beavers\nAcrisure Arena\, Palm Springs\, CA\nNeutral site\nBroadcast: CB
+ SSN
 LOCATION:Acrisure Arena\, Palm Springs\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:CBSSN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921065@open-sports-cal
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTART:20261129T000000Z
+DTEND:20261129T030000Z
 SUMMARY:Bethune-Cookman Wildcats @ San Francisco Dons
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBethune-Cookman Wildcats @ San F
- rancisco Dons\nThe Sobrato Center\, San Francisco\, CA\nStart time TBD\nBr
- oadcast: ESPN+ (streaming)
+ rancisco Dons\nThe Sobrato Center\, San Francisco\, CA\nBroadcast: ESPN+ (
+ streaming)
 LOCATION:The Sobrato Center\, San Francisco\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
@@ -132,7 +136,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUNLV Rebels @ San Francisco Dons
 LOCATION:The Sobrato Center\, San Francisco\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -147,7 +151,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Dakota Coyotes @ San Franc
 LOCATION:The Sobrato Center\, San Francisco\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -155,14 +159,14 @@ BEGIN:VEVENT
 UID:ncaa-men-401929457@open-sports-cal
 DTSTART:20261209T030000Z
 DTEND:20261209T060000Z
-SUMMARY:Grace University Lancers @ San Francisco Dons
-DESCRIPTION:NCAA Men's Basketball 2026-27\nGrace University Lancers @ San F
- rancisco Dons\nThe Sobrato Center\, San Francisco\, CA\nBroadcast: ESPN+ (
- streaming)
+SUMMARY:Grace (CA) Talons @ San Francisco Dons
+DESCRIPTION:NCAA Men's Basketball 2026-27\nGrace (CA) Talons @ San Francisc
+ o Dons\nThe Sobrato Center\, San Francisco\, CA\nBroadcast: ESPN+ (streami
+ ng)
 LOCATION:The Sobrato Center\, San Francisco\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -172,13 +176,13 @@ DTSTART:20261212T213000Z
 DTEND:20261213T003000Z
 SUMMARY:San Francisco Dons @ Fresno State Bulldogs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSan Francisco Dons @ Fresno Stat
- e Bulldogs\nSave Mart Center\, Fresno\, CA\nBroadcast: Broadcast not annou
- nced
+ e Bulldogs\nSave Mart Center\, Fresno\, CA\nBroadcast: USA Net
 LOCATION:Save Mart Center\, Fresno\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:USA Net
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921069@open-sports-cal
@@ -187,12 +191,13 @@ DTEND:20261217T043000Z
 SUMMARY:San Francisco Dons @ Texas State Bobcats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSan Francisco Dons @ Texas State
   Bobcats\nStrahan Arena at the University Events Center\, San Marcos\, TX\
- nBroadcast: Broadcast not announced
+ nBroadcast: YouTube (streaming)
 LOCATION:Strahan Arena at the University Events Center\, San Marcos\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911215@open-sports-cal
@@ -200,27 +205,29 @@ DTSTART:20261219T230000Z
 DTEND:20261220T020000Z
 SUMMARY:San Francisco Dons @ George Washington Revolutionaries
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSan Francisco Dons @ George Wash
- ington Revolutionaries\nComerica Center\, Frisco\, TX\nNeutral site\nBroad
- cast: Broadcast not announced
-LOCATION:Comerica Center\, Frisco\, TX
+ ington Revolutionaries\nFifth Third Arena (TX)\, Frisco\, TX\nNeutral site
+ \nBroadcast: CBSSN
+LOCATION:Fifth Third Arena (TX)\, Frisco\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:CBSSN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917677@open-sports-cal
 DTSTART:20261221T210000Z
 DTEND:20261222T000000Z
-SUMMARY:Tulsa Golden Hurricane @ San Francisco Dons
-DESCRIPTION:NCAA Men's Basketball 2026-27\nTulsa Golden Hurricane @ San Fra
- ncisco Dons\nComerica Center\, Frisco\, TX\nNeutral site\nBroadcast: Broad
- cast not announced
-LOCATION:Comerica Center\, Frisco\, TX
+SUMMARY:San Francisco Dons @ Tulsa Golden Hurricane
+DESCRIPTION:NCAA Men's Basketball 2026-27\nSan Francisco Dons @ Tulsa Golde
+ n Hurricane\nFifth Third Arena (TX)\, Frisco\, TX\nNeutral site\nBroadcast
+ : CBSSN
+LOCATION:Fifth Third Arena (TX)\, Frisco\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:CBSSN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921070@open-sports-cal
@@ -232,7 +239,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nYale Bulldogs @ San Francisco Do
 LOCATION:The Sobrato Center\, San Francisco\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -242,13 +249,14 @@ DTSTART:20270103T000000Z
 DTEND:20270103T030000Z
 SUMMARY:Denver Pioneers @ San Francisco Dons
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDenver Pioneers @ San Francisco 
- Dons\nThe Sobrato Center\, San Francisco\, CA\nBroadcast: Broadcast not an
- nounced
+ Dons\nThe Sobrato Center\, San Francisco\, CA\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:The Sobrato Center\, San Francisco\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917602@open-sports-cal
@@ -256,13 +264,13 @@ DTSTART:20270108T040000Z
 DTEND:20270108T070000Z
 SUMMARY:San Francisco Dons @ Santa Clara Broncos
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSan Francisco Dons @ Santa Clara
-  Broncos\nLeavey Center\, Santa Clara\, CA\nBroadcast: Broadcast not annou
- nced
+  Broncos\nLeavey Center\, Santa Clara\, CA\nBroadcast: ESPN2
 LOCATION:Leavey Center\, Santa Clara\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN2
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917608@open-sports-cal
@@ -270,25 +278,27 @@ DTSTART:20270114T030000Z
 DTEND:20270114T060000Z
 SUMMARY:San Francisco Dons @ Seattle U Redhawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSan Francisco Dons @ Seattle U R
- edhawks\nRedhawk Center\, Seattle\, WA\nBroadcast: Broadcast not announced
+ edhawks\nRedhawk Center\, Seattle\, WA\nBroadcast: ESPN+ (streaming)
 LOCATION:Redhawk Center\, Seattle\, WA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917617@open-sports-cal
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270117
+DTSTART:20270117T010000Z
+DTEND:20270117T040000Z
 SUMMARY:San Francisco Dons @ Portland Pilots
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSan Francisco Dons @ Portland Pi
- lots\nChiles Center\, Portland\, OR\nStart time TBD\nBroadcast: Broadcast 
- not announced
+ lots\nChiles Center\, Portland\, OR\nBroadcast: ESPN+ (streaming)
 LOCATION:Chiles Center\, Portland\, OR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917620@open-sports-cal
@@ -301,7 +311,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLoyola Marymount Lions @ San Fra
 LOCATION:The Sobrato Center\, San Francisco\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -310,13 +320,14 @@ DTSTART:20270124T000000Z
 DTEND:20270124T030000Z
 SUMMARY:Pepperdine Waves @ San Francisco Dons
 DESCRIPTION:NCAA Men's Basketball 2026-27\nPepperdine Waves @ San Francisco
-  Dons\nThe Sobrato Center\, San Francisco\, CA\nBroadcast: Broadcast not a
- nnounced
+  Dons\nThe Sobrato Center\, San Francisco\, CA\nBroadcast: ESPN+ (streamin
+ g)
 LOCATION:The Sobrato Center\, San Francisco\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917630@open-sports-cal
@@ -329,34 +340,36 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSaint Mary's Gaels @ San Francis
 LOCATION:The Sobrato Center\, San Francisco\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917631@open-sports-cal
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
+DTSTART:20270130T210000Z
+DTEND:20270131T000000Z
 SUMMARY:San Francisco Dons @ San Diego Toreros
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSan Francisco Dons @ San Diego T
- oreros\nJenny Craig Pavilion\, San Diego\, CA\nStart time TBD\nBroadcast: 
- Broadcast not announced
+ oreros\nJenny Craig Pavilion\, San Diego\, CA\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:Jenny Craig Pavilion\, San Diego\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917637@open-sports-cal
-DTSTART;VALUE=DATE:20270203
-DTEND;VALUE=DATE:20270204
+DTSTART:20270204T020000Z
+DTEND:20270204T050000Z
 SUMMARY:San Francisco Dons @ Denver Pioneers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSan Francisco Dons @ Denver Pion
- eers\nHamilton Gymnasium\, Denver\, CO\nStart time TBD\nBroadcast: Broadca
- st not announced
+ eers\nHamilton Gymnasium\, Denver\, CO\nBroadcast: Broadcast not announced
 LOCATION:Hamilton Gymnasium\, Denver\, CO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917643@open-sports-cal
@@ -369,7 +382,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPacific Tigers @ San Francisco D
 LOCATION:The Sobrato Center\, San Francisco\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -383,7 +396,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSan Francisco Dons @ Saint Mary'
 LOCATION:University Credit Union Pavilion\, Moraga\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -397,7 +410,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPortland Pilots @ San Francisco
 LOCATION:The Sobrato Center\, San Francisco\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -411,7 +424,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSan Francisco Dons @ Loyola Mary
 LOCATION:Gersten Pavilion\, Los Angeles\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -425,7 +438,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSan Francisco Dons @ Pacific Tig
 LOCATION:Alex G. Spanos Center\, Stockton\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -439,7 +452,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSanta Clara Broncos @ San Franci
 LOCATION:The Sobrato Center\, San Francisco\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -453,7 +466,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSeattle U Redhawks @ San Francis
 LOCATION:The Sobrato Center\, San Francisco\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 END:VCALENDAR

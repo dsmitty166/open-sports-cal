@@ -17,7 +17,7 @@ DESCRIPTION:NCAA FBS Football 2026\nNorth Carolina Tar Heels @ TCU Horned F
 LOCATION:Aviva Stadium\, Dublin
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:Europe/Dublin
 X-BROADCAST:ESPN / Disney+ (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ DESCRIPTION:NCAA FBS Football 2026\nEast Tennessee State Buccaneers @ North
 LOCATION:Kenan Stadium\, Chapel Hill\, NC
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -47,7 +47,7 @@ DESCRIPTION:NCAA FBS Football 2026\nNorth Carolina Tar Heels @ Clemson Tige
 LOCATION:Memorial Stadium (Clemson\, SC)\, Clemson\, SC
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPNEWS / Disney+ (streaming)
 END:VEVENT
@@ -62,7 +62,7 @@ DESCRIPTION:NCAA FBS Football 2026\nNotre Dame Fighting Irish @ North Carol
 LOCATION:Kenan Stadium\, Chapel Hill\, NC
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN / Disney+ (streaming)
 END:VEVENT
@@ -76,7 +76,7 @@ DESCRIPTION:NCAA FBS Football 2026\nNorth Carolina Tar Heels @ Pittsburgh P
 LOCATION:Acrisure Stadium\, Pittsburgh\, PA
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN
 END:VEVENT
@@ -90,7 +90,7 @@ DESCRIPTION:NCAA FBS Football 2026\nNorth Carolina Tar Heels @ Duke Blue De
 LOCATION:Wallace Wade Stadium\, Durham\, NC
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -104,7 +104,7 @@ DESCRIPTION:NCAA FBS Football 2026\nSyracuse Orange @ North Carolina Tar He
 LOCATION:Kenan Stadium\, Chapel Hill\, NC
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACC Network
 END:VEVENT
@@ -118,7 +118,7 @@ DESCRIPTION:NCAA FBS Football 2026\nMiami Hurricanes @ North Carolina Tar H
 LOCATION:Kenan Stadium\, Chapel Hill\, NC
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ABC
 END:VEVENT
@@ -132,7 +132,7 @@ DESCRIPTION:NCAA FBS Football 2026\nNorth Carolina Tar Heels @ UConn Huskie
 LOCATION:Pratt & Whitney Stadium\, East Hartford\, CT
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:CBSSN
 END:VEVENT
@@ -146,34 +146,36 @@ DESCRIPTION:NCAA FBS Football 2026\nLouisville Cardinals @ North Carolina T
 LOCATION:Kenan Stadium\, Chapel Hill\, NC
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN2
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-fbs-401858305@open-sports-cal
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
+DTSTART:20261121T173000Z
+DTEND:20261121T203000Z
 SUMMARY:North Carolina Tar Heels @ Virginia Cavaliers
 DESCRIPTION:NCAA FBS Football 2026\nNorth Carolina Tar Heels @ Virginia Cav
- aliers\nScott Stadium\, Charlottesville\, VA\nStart time TBD\nBroadcast: B
- roadcast not announced
+ aliers\nScott Stadium\, Charlottesville\, VA\nBroadcast: CW
 LOCATION:Scott Stadium\, Charlottesville\, VA
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
+X-BROADCAST:CW
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-fbs-401858313@open-sports-cal
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTART:20261128T170000Z
+DTEND:20261128T200000Z
 SUMMARY:NC State Wolfpack @ North Carolina Tar Heels
 DESCRIPTION:NCAA FBS Football 2026\nNC State Wolfpack @ North Carolina Tar 
- Heels\nKenan Stadium\, Chapel Hill\, NC\nStart time TBD\nBroadcast: Broadc
- ast not announced
+ Heels\nKenan Stadium\, Chapel Hill\, NC\nBroadcast: ACC Network
 LOCATION:Kenan Stadium\, Chapel Hill\, NC
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
+X-BROADCAST:ACC Network
 END:VEVENT
 END:VCALENDAR

@@ -16,7 +16,7 @@ DESCRIPTION:NCAA FCS Football 2026\nMercyhurst Lakers @ Youngstown State Pe
 LOCATION:Stambaugh Stadium\, Youngstown\, OH
 CATEGORIES:American Football,NCAA FCS Football,NCAA FCS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -30,7 +30,7 @@ DESCRIPTION:NCAA FCS Football 2026\nYoungstown State Penguins @ Kentucky Wi
 LOCATION:Kroger Field\, Lexington\, KY
 CATEGORIES:American Football,NCAA FCS Football,NCAA FCS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -44,7 +44,7 @@ DESCRIPTION:NCAA FCS Football 2026\nDuquesne Dukes @ Youngstown State Pengu
 LOCATION:Stambaugh Stadium\, Youngstown\, OH
 CATEGORIES:American Football,NCAA FCS Football,NCAA FCS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -59,7 +59,7 @@ DESCRIPTION:NCAA FCS Football 2026\nYoungstown State Penguins @ South Dakot
 LOCATION:Dana J. Dykhouse Stadium\, Brookings\, SD
 CATEGORIES:American Football,NCAA FCS Football,NCAA FCS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming) / Midco Sports Net
 END:VEVENT
@@ -74,7 +74,7 @@ DESCRIPTION:NCAA FCS Football 2026\nSouth Dakota Coyotes @ Youngstown State
 LOCATION:Stambaugh Stadium\, Youngstown\, OH
 CATEGORIES:American Football,NCAA FCS Football,NCAA FCS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -89,7 +89,7 @@ DESCRIPTION:NCAA FCS Football 2026\nYoungstown State Penguins @ Southern Il
 LOCATION:Saluki Stadium\, Carbondale\, IL
 CATEGORIES:American Football,NCAA FCS Football,NCAA FCS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -104,7 +104,7 @@ DESCRIPTION:NCAA FCS Football 2026\nYoungstown State Penguins @ Indiana Sta
 LOCATION:Memorial Stadium (Terre Haute\, IN)\, Terre Haute\, IN
 CATEGORIES:American Football,NCAA FCS Football,NCAA FCS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -119,7 +119,7 @@ DESCRIPTION:NCAA FCS Football 2026\nNorthern Iowa Panthers @ Youngstown Sta
 LOCATION:Stambaugh Stadium\, Youngstown\, OH
 CATEGORIES:American Football,NCAA FCS Football,NCAA FCS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -134,7 +134,7 @@ DESCRIPTION:NCAA FCS Football 2026\nNorth Dakota Fighting Hawks @ Youngstow
 LOCATION:Stambaugh Stadium\, Youngstown\, OH
 CATEGORIES:American Football,NCAA FCS Football,NCAA FCS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -148,14 +148,14 @@ DESCRIPTION:NCAA FCS Football 2026\nYoungstown State Penguins @ Murray Stat
 LOCATION:Roy Stewart Stadium\, Murray\, KY
 CATEGORIES:American Football,NCAA FCS Football,NCAA FCS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-fcs-401867853@open-sports-cal
-DTSTART:20261114T170000Z
-DTEND:20261114T200000Z
+DTSTART:20261114T213000Z
+DTEND:20261115T003000Z
 SUMMARY:Illinois State Redbirds @ Youngstown State Penguins
 DESCRIPTION:NCAA FCS Football 2026\nIllinois State Redbirds @ Youngstown St
  ate Penguins\nStambaugh Stadium\, Youngstown\, OH\nBroadcast: ESPN+ (strea
@@ -163,8 +163,38 @@ DESCRIPTION:NCAA FCS Football 2026\nIllinois State Redbirds @ Youngstown St
 LOCATION:Stambaugh Stadium\, Youngstown\, OH
 CATEGORIES:American Football,NCAA FCS Football,NCAA FCS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-fcs-401934110@open-sports-cal
+DTSTART:20261205T170000Z
+DTEND:20261205T200000Z
+SUMMARY:Tennessee Tech Golden Eagles @ Youngstown State Penguins
+DESCRIPTION:NCAA FCS Football 2026\nTennessee Tech Golden Eagles @ Youngsto
+ wn State Penguins\nStambaugh Stadium\, Youngstown\, OH\nBroadcast: ESPN+ (
+ streaming)
+LOCATION:Stambaugh Stadium\, Youngstown\, OH
+CATEGORIES:American Football,NCAA FCS Football,NCAA FCS Football 2026
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-fcs-401934112@open-sports-cal
+DTSTART:20261212T170000Z
+DTEND:20261212T200000Z
+SUMMARY:Youngstown State Penguins @ South Dakota State Jackrabbits
+DESCRIPTION:NCAA FCS Football 2026\nYoungstown State Penguins @ South Dakot
+ a State Jackrabbits\nDana J. Dykhouse Stadium\, Brookings\, SD\nBroadcast:
+  ESPN
+LOCATION:Dana J. Dykhouse Stadium\, Brookings\, SD
+CATEGORIES:American Football,NCAA FCS Football,NCAA FCS Football 2026
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN
 END:VEVENT
 END:VCALENDAR

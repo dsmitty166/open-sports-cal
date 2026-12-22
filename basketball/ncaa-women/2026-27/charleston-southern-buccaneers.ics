@@ -19,7 +19,7 @@ LOCATION:Williams Arena at Minges Coliseum\, Greenville\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -35,7 +35,7 @@ LOCATION:TD Arena\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FloSports (streaming)
 END:VEVENT
@@ -50,7 +50,7 @@ LOCATION:Hawkins Arena\, Macon\, GA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -66,7 +66,7 @@ LOCATION:Petersen Events Center\, Pittsburgh\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -82,7 +82,7 @@ LOCATION:John M. Belk Arena\, Davidson\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -98,14 +98,14 @@ LOCATION:Timmons Arena\, Greenville\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401925981@open-sports-cal
-DTSTART:20261122T220000Z
-DTEND:20261123T010000Z
+DTSTART:20261122T210000Z
+DTEND:20261123T000000Z
 SUMMARY:Charleston Southern Buccaneers @ South Carolina State Lady Bulldogs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCharleston Southern Buccaneers
   @ South Carolina State Lady Bulldogs\nSmith-Hammond-Middleton Memorial Ce
@@ -114,8 +114,23 @@ LOCATION:Smith-Hammond-Middleton Memorial Center\, Orangeburg\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-women-401936135@open-sports-cal
+DTSTART:20261128T173000Z
+DTEND:20261128T203000Z
+SUMMARY:South Carolina State Lady Bulldogs @ Charleston Southern Buccaneers
+DESCRIPTION:NCAA Women's Basketball 2026-27\nSouth Carolina State Lady Bull
+ dogs @ Charleston Southern Buccaneers\nMitchell Center\, Mobile\, AL\nNeut
+ ral site\nBroadcast: Broadcast not announced
+LOCATION:Mitchell Center\, Mobile\, AL
+CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
+ 27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913878@open-sports-cal
@@ -129,7 +144,7 @@ LOCATION:Mitchell Center\, Mobile\, AL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -144,7 +159,7 @@ LOCATION:Buccaneer Fieldhouse\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -160,7 +175,7 @@ LOCATION:Buccaneer Fieldhouse\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -176,7 +191,7 @@ LOCATION:Jack and Ruth Ann Hill Convocation Center\, Statesboro\, GA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -192,7 +207,7 @@ LOCATION:Brooks Gymnasium\, Johnson City\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -202,13 +217,13 @@ DTSTART:20261220T170000Z
 DTEND:20261220T200000Z
 SUMMARY:Charleston Southern Buccaneers @ Florida Gators
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCharleston Southern Buccaneers
-  @ Florida Gators\nStephen C. O'Connell Center\, Gainesville\, FL\nBroadca
- st: SEC Network
-LOCATION:Stephen C. O'Connell Center\, Gainesville\, FL
+  @ Florida Gators\nTower Hill Arena\, Gainesville\, FL\nBroadcast: SEC Net
+ work
+LOCATION:Tower Hill Arena\, Gainesville\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -219,13 +234,14 @@ DTEND:20270102T220000Z
 SUMMARY:High Point Panthers @ Charleston Southern Buccaneers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nHigh Point Panthers @ Charlest
  on Southern Buccaneers\nBuccaneer Fieldhouse\, Charleston\, SC\nBroadcast:
-  Broadcast not announced
+  ESPN+ (streaming)
 LOCATION:Buccaneer Fieldhouse\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401923838@open-sports-cal
@@ -233,14 +249,15 @@ DTSTART:20270106T233000Z
 DTEND:20270107T023000Z
 SUMMARY:Charleston Southern Buccaneers @ UNC Asheville Bulldogs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCharleston Southern Buccaneers
-  @ UNC Asheville Bulldogs\nKimmel Arena\, Asheville\, NC\nBroadcast: Broad
- cast not announced
+  @ UNC Asheville Bulldogs\nKimmel Arena\, Asheville\, NC\nBroadcast: ESPN+
+  (streaming)
 LOCATION:Kimmel Arena\, Asheville\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401923842@open-sports-cal
@@ -248,14 +265,15 @@ DTSTART:20270109T190000Z
 DTEND:20270109T220000Z
 SUMMARY:Longwood Lancers @ Charleston Southern Buccaneers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLongwood Lancers @ Charleston 
- Southern Buccaneers\nBuccaneer Fieldhouse\, Charleston\, SC\nBroadcast: Br
- oadcast not announced
+ Southern Buccaneers\nBuccaneer Fieldhouse\, Charleston\, SC\nBroadcast: ES
+ PN+ (streaming)
 LOCATION:Buccaneer Fieldhouse\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401923846@open-sports-cal
@@ -264,13 +282,14 @@ DTEND:20270114T023000Z
 SUMMARY:Charleston Southern Buccaneers @ South Carolina Upstate Spartans
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCharleston Southern Buccaneers
   @ South Carolina Upstate Spartans\nG.B. Hodge Center\, Spartanburg\, SC\n
- Broadcast: Broadcast not announced
+ Broadcast: ESPN+ (streaming)
 LOCATION:G.B. Hodge Center\, Spartanburg\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401923850@open-sports-cal
@@ -278,14 +297,15 @@ DTSTART:20270116T190000Z
 DTEND:20270116T220000Z
 SUMMARY:Charleston Southern Buccaneers @ Radford Highlanders
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCharleston Southern Buccaneers
-  @ Radford Highlanders\nThe Dedmon Center\, Radford\, VA\nBroadcast: Broad
- cast not announced
+  @ Radford Highlanders\nThe Dedmon Center\, Radford\, VA\nBroadcast: ESPN+
+  (streaming)
 LOCATION:The Dedmon Center\, Radford\, VA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401923854@open-sports-cal
@@ -294,13 +314,14 @@ DTEND:20270121T020000Z
 SUMMARY:Presbyterian Blue Hose @ Charleston Southern Buccaneers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nPresbyterian Blue Hose @ Charl
  eston Southern Buccaneers\nBuccaneer Fieldhouse\, Charleston\, SC\nBroadca
- st: Broadcast not announced
+ st: ESPN+ (streaming)
 LOCATION:Buccaneer Fieldhouse\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401923858@open-sports-cal
@@ -308,14 +329,15 @@ DTSTART:20270123T190000Z
 DTEND:20270123T220000Z
 SUMMARY:Winthrop Eagles @ Charleston Southern Buccaneers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nWinthrop Eagles @ Charleston S
- outhern Buccaneers\nBuccaneer Fieldhouse\, Charleston\, SC\nBroadcast: Bro
- adcast not announced
+ outhern Buccaneers\nBuccaneer Fieldhouse\, Charleston\, SC\nBroadcast: ESP
+ N+ (streaming)
 LOCATION:Buccaneer Fieldhouse\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401923862@open-sports-cal
@@ -324,13 +346,14 @@ DTEND:20270128T030000Z
 SUMMARY:Charleston Southern Buccaneers @ Gardner-Webb Runnin' Bulldogs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCharleston Southern Buccaneers
   @ Gardner-Webb Runnin' Bulldogs\nPaul Porter Arena\, Boiling Springs\, NC
- \nBroadcast: Broadcast not announced
+ \nBroadcast: ESPN+ (streaming)
 LOCATION:Paul Porter Arena\, Boiling Springs\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401923866@open-sports-cal
@@ -339,13 +362,14 @@ DTEND:20270130T220000Z
 SUMMARY:Charleston Southern Buccaneers @ Longwood Lancers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCharleston Southern Buccaneers
   @ Longwood Lancers\nJoan Perry Brock Center\, Farmville\, VA\nBroadcast: 
- Broadcast not announced
+ ESPN+ (streaming)
 LOCATION:Joan Perry Brock Center\, Farmville\, VA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401923870@open-sports-cal
@@ -359,7 +383,7 @@ LOCATION:Buccaneer Fieldhouse\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -374,7 +398,7 @@ LOCATION:Winthrop Coliseum\, Rock Hill\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -389,7 +413,7 @@ LOCATION:Qubein Center\, High Point\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -404,7 +428,7 @@ LOCATION:Buccaneer Fieldhouse\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -419,7 +443,7 @@ LOCATION:Buccaneer Fieldhouse\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -434,7 +458,7 @@ LOCATION:Templeton Center\, Clinton\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -449,7 +473,7 @@ LOCATION:Buccaneer Fieldhouse\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

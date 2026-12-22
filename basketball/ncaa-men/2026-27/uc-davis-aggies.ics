@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Alabama Lions @ UC Davis A
 LOCATION:University Credit Union Center\, Davis\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:MW+ (streaming)
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMenlo Oaks @ UC Davis Aggies\nUn
 LOCATION:University Credit Union Center\, Davis\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:MW+ (streaming)
 END:VEVENT
@@ -46,7 +46,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIncarnate Word Cardinals @ UC Da
 LOCATION:University Credit Union Center\, Davis\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:MW+ (streaming)
 END:VEVENT
@@ -61,7 +61,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Davis Aggies @ Sacramento Sta
 LOCATION:Hornet Pavilion\, Sacramento\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -76,37 +76,39 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAlabama State Hornets @ UC Davis
 LOCATION:University Credit Union Center\, Davis\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911522@open-sports-cal
-DTSTART:20261126T013000Z
-DTEND:20261126T043000Z
+DTSTART:20261126T010000Z
+DTEND:20261126T040000Z
 SUMMARY:Omaha Mavericks @ UC Davis Aggies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nOmaha Mavericks @ UC Davis Aggie
- s\nResorts World Event Center\, Las Vegas\, NV\nNeutral site\nBroadcast: B
- roadcast not announced
+ s\nResorts World Event Center\, Las Vegas\, NV\nNeutral site\nBroadcast: F
+ loSports (streaming)
 LOCATION:Resorts World Event Center\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911523@open-sports-cal
 DTSTART:20261127T010000Z
 DTEND:20261127T040000Z
-SUMMARY:Jacksonville State Gamecocks @ UC Davis Aggies
-DESCRIPTION:NCAA Men's Basketball 2026-27\nJacksonville State Gamecocks @ U
- C Davis Aggies\nResorts World Event Center\, Las Vegas\, NV\nNeutral site\
- nBroadcast: Broadcast not announced
+SUMMARY:UC Davis Aggies @ Jacksonville State Gamecocks
+DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Davis Aggies @ Jacksonville S
+ tate Gamecocks\nResorts World Event Center\, Las Vegas\, NV\nNeutral site\
+ nBroadcast: FloSports (streaming)
 LOCATION:Resorts World Event Center\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911524@open-sports-cal
@@ -114,13 +116,14 @@ DTSTART:20261128T010000Z
 DTEND:20261128T040000Z
 SUMMARY:Pacific Tigers @ UC Davis Aggies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nPacific Tigers @ UC Davis Aggies
- \nResorts World Event Center\, Las Vegas\, NV\nNeutral site\nBroadcast: Br
- oadcast not announced
+ \nResorts World Event Center\, Las Vegas\, NV\nNeutral site\nBroadcast: Fl
+ oSports (streaming)
 LOCATION:Resorts World Event Center\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911525@open-sports-cal
@@ -128,13 +131,13 @@ DTSTART:20261202T020000Z
 DTEND:20261202T050000Z
 SUMMARY:Portland Pilots @ UC Davis Aggies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nPortland Pilots @ UC Davis Aggie
- s\nUniversity Credit Union Center\, Davis\, CA\nBroadcast: Broadcast not a
- nnounced
+ s\nUniversity Credit Union Center\, Davis\, CA\nBroadcast: MW+ (streaming)
 LOCATION:University Credit Union Center\, Davis\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911526@open-sports-cal
@@ -142,13 +145,15 @@ DTSTART:20261204T010000Z
 DTEND:20261204T040000Z
 SUMMARY:UC Davis Aggies @ North Dakota State Bison
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Davis Aggies @ North Dakota S
- tate Bison\nScheels Center\, Fargo\, ND\nBroadcast: Broadcast not announce
- d
+ tate Bison\nScheels Center\, Fargo\, ND\nBroadcast: WDAY / Summit League N
+ etwork (streaming) / Midco Sports Plus (streaming)
 LOCATION:Scheels Center\, Fargo\, ND
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:WDAY / Summit League Network (streaming) / Midco Sports Plus (s
+ treaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911527@open-sports-cal
@@ -156,13 +161,14 @@ DTSTART:20261215T020000Z
 DTEND:20261215T050000Z
 SUMMARY:California Baptist Lancers @ UC Davis Aggies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCalifornia Baptist Lancers @ UC 
- Davis Aggies\nUniversity Credit Union Center\, Davis\, CA\nBroadcast: Broa
- dcast not announced
+ Davis Aggies\nUniversity Credit Union Center\, Davis\, CA\nBroadcast: MW+ 
+ (streaming)
 LOCATION:University Credit Union Center\, Davis\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911528@open-sports-cal
@@ -170,13 +176,14 @@ DTSTART:20261218T020000Z
 DTEND:20261218T050000Z
 SUMMARY:Idaho State Bengals @ UC Davis Aggies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nIdaho State Bengals @ UC Davis A
- ggies\nUniversity Credit Union Center\, Davis\, CA\nBroadcast: Broadcast n
- ot announced
+ ggies\nUniversity Credit Union Center\, Davis\, CA\nBroadcast: MW+ (stream
+ ing)
 LOCATION:University Credit Union Center\, Davis\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911529@open-sports-cal
@@ -188,7 +195,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Davis Aggies @ Seattle U Redh
 LOCATION:Redhawk Center\, Seattle\, WA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -196,15 +203,16 @@ BEGIN:VEVENT
 UID:ncaa-men-401911530@open-sports-cal
 DTSTART:20261229T020000Z
 DTEND:20261229T050000Z
-SUMMARY:Pacific Union PACIFIC UNION @ UC Davis Aggies
-DESCRIPTION:NCAA Men's Basketball 2026-27\nPacific Union PACIFIC UNION @ UC
-  Davis Aggies\nUniversity Credit Union Center\, Davis\, CA\nBroadcast: Bro
- adcast not announced
+SUMMARY:Pacific Union Pioneers @ UC Davis Aggies
+DESCRIPTION:NCAA Men's Basketball 2026-27\nPacific Union Pioneers @ UC Davi
+ s Aggies\nUniversity Credit Union Center\, Davis\, CA\nBroadcast: MW+ (str
+ eaming)
 LOCATION:University Credit Union Center\, Davis\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911403@open-sports-cal
@@ -212,13 +220,14 @@ DTSTART:20270103T010000Z
 DTEND:20270103T040000Z
 SUMMARY:Grand Canyon Lopes @ UC Davis Aggies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nGrand Canyon Lopes @ UC Davis Ag
- gies\nUniversity Credit Union Center\, Davis\, CA\nBroadcast: Broadcast no
- t announced
+ gies\nUniversity Credit Union Center\, Davis\, CA\nBroadcast: MW+ (streami
+ ng)
 LOCATION:University Credit Union Center\, Davis\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911423@open-sports-cal
@@ -226,26 +235,28 @@ DTSTART:20270106T020000Z
 DTEND:20270106T050000Z
 SUMMARY:Hawai'i Rainbow Warriors @ UC Davis Aggies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nHawai'i Rainbow Warriors @ UC Da
- vis Aggies\nUniversity Credit Union Center\, Davis\, CA\nBroadcast: Broadc
- ast not announced
+ vis Aggies\nUniversity Credit Union Center\, Davis\, CA\nBroadcast: MW+ (s
+ treaming)
 LOCATION:University Credit Union Center\, Davis\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924901@open-sports-cal
-DTSTART:20270110T004500Z
-DTEND:20270110T034500Z
+DTSTART:20270109T234500Z
+DTEND:20270110T024500Z
 SUMMARY:UC Davis Aggies @ New Mexico Lobos
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Davis Aggies @ New Mexico Lob
- os\nThe Pit\, Albuquerque\, NM\nBroadcast: Broadcast not announced
+ os\nThe Pit\, Albuquerque\, NM\nBroadcast: CW
 LOCATION:The Pit\, Albuquerque\, NM
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:CW
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924907@open-sports-cal
@@ -257,7 +268,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Davis Aggies @ Wyoming Cowboy
 LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -271,7 +282,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSan José State Spartans @ UC Da
 LOCATION:University Credit Union Center\, Davis\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -285,7 +296,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUNLV Rebels @ UC Davis Aggies\nU
 LOCATION:University Credit Union Center\, Davis\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -298,21 +309,22 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Davis Aggies @ UTEP Miners\nD
 LOCATION:Don Haskins Center\, El Paso\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911429@open-sports-cal
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
+DTSTART:20270131T045900Z
+DTEND:20270131T075900Z
 SUMMARY:UC Davis Aggies @ Hawai'i Rainbow Warriors
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Davis Aggies @ Hawai'i Rainbo
- w Warriors\nStan Sheriff Center\, Honolulu\, HI\nStart time TBD\nBroadcast
- : Broadcast not announced
+ w Warriors\nStan Sheriff Center\, Honolulu\, HI\nBroadcast: Broadcast not 
+ announced
 LOCATION:Stan Sheriff Center\, Honolulu\, HI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:Pacific/Honolulu
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911445@open-sports-cal
@@ -325,7 +337,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNevada Wolf Pack @ UC Davis Aggi
 LOCATION:University Credit Union Center\, Davis\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -339,7 +351,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAir Force Falcons @ UC Davis Agg
 LOCATION:University Credit Union Center\, Davis\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -353,7 +365,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Davis Aggies @ San José Stat
 LOCATION:Provident Credit Union Event Center\, San Jose\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -367,7 +379,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUTEP Miners @ UC Davis Aggies\nU
 LOCATION:University Credit Union Center\, Davis\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -380,7 +392,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Davis Aggies @ Nevada Wolf Pa
 LOCATION:Lawlor Events Center\, Reno\, NV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -394,7 +406,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Davis Aggies @ Air Force Falc
 LOCATION:Clune Arena\, Colorado Springs\, CO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -408,7 +420,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWyoming Cowboys @ UC Davis Aggie
 LOCATION:University Credit Union Center\, Davis\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -422,7 +434,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Mexico Lobos @ UC Davis Aggi
 LOCATION:University Credit Union Center\, Davis\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -435,7 +447,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Davis Aggies @ UNLV Rebels\nT
 LOCATION:Thomas & Mack Center\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -449,7 +461,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Davis Aggies @ Grand Canyon L
 LOCATION:Global Credit Union Arena\, Phoenix\, AZ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Phoenix
 END:VEVENT
 END:VCALENDAR

@@ -18,7 +18,7 @@ LOCATION:NIU Convocation Center\, Dekalb\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -34,7 +34,7 @@ LOCATION:Renaissance Coliseum\, Peoria\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -50,7 +50,7 @@ LOCATION:Wintrust Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -66,7 +66,7 @@ LOCATION:NIU Convocation Center\, Dekalb\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -76,14 +76,15 @@ DTSTART:20261121T190000Z
 DTEND:20261121T220000Z
 SUMMARY:Northern Illinois Huskies @ Northwestern Wildcats
 DESCRIPTION:NCAA Women's Basketball 2026-27\nNorthern Illinois Huskies @ No
- rthwestern Wildcats\nWelsh-Ryan Arena\, Evanston\, IL\nBroadcast: Broadcas
- t not announced
+ rthwestern Wildcats\nWelsh-Ryan Arena\, Evanston\, IL\nBroadcast: B1G+ (st
+ reaming)
 LOCATION:Welsh-Ryan Arena\, Evanston\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919970@open-sports-cal
@@ -97,14 +98,14 @@ LOCATION:NIU Convocation Center\, Dekalb\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401920507@open-sports-cal
-DTSTART:20261127T183000Z
-DTEND:20261127T213000Z
+DTSTART:20261127T184500Z
+DTEND:20261127T214500Z
 SUMMARY:Northern Illinois Huskies @ Manhattan Jaspers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nNorthern Illinois Huskies @ Ma
  nhattan Jaspers\nOcean Bank Convocation Center\, Miami\, FL\nNeutral site\
@@ -113,7 +114,23 @@ LOCATION:Ocean Bank Convocation Center\, Miami\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-women-401930119@open-sports-cal
+DTSTART:20261129T160000Z
+DTEND:20261129T190000Z
+SUMMARY:Northern Illinois Huskies @ North Dakota Fighting Hawks
+DESCRIPTION:NCAA Women's Basketball 2026-27\nNorthern Illinois Huskies @ No
+ rth Dakota Fighting Hawks\nOcean Bank Convocation Center\, Miami\, FL\nNeu
+ tral site\nBroadcast: ESPN+ (streaming)
+LOCATION:Ocean Bank Convocation Center\, Miami\, FL
+CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
+ 27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -129,7 +146,7 @@ LOCATION:NIU Convocation Center\, Dekalb\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -145,7 +162,7 @@ LOCATION:Wolstein Center\, Cleveland\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -161,7 +178,7 @@ LOCATION:Western Hall\, Macomb\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -177,7 +194,7 @@ LOCATION:NIU Convocation Center\, Dekalb\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -193,7 +210,7 @@ LOCATION:NIU Convocation Center\, Dekalb\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -203,14 +220,15 @@ DTSTART:20261221T013000Z
 DTEND:20261221T043000Z
 SUMMARY:Northern Illinois Huskies @ Iowa Hawkeyes
 DESCRIPTION:NCAA Women's Basketball 2026-27\nNorthern Illinois Huskies @ Io
- wa Hawkeyes\nCarver-Hawkeye Arena\, Iowa City\, IA\nBroadcast: Broadcast n
- ot announced
+ wa Hawkeyes\nCarver-Hawkeye Arena\, Iowa City\, IA\nBroadcast: B1G+ (strea
+ ming)
 LOCATION:Carver-Hawkeye Arena\, Iowa City\, IA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919094@open-sports-cal
@@ -224,7 +242,7 @@ LOCATION:Zidian Family Arena at Beeghly Center\, Youngstown\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -240,7 +258,7 @@ LOCATION:UPMC Events Center\, Moon Township\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -249,14 +267,15 @@ DTSTART:20270107T233000Z
 DTEND:20270108T023000Z
 SUMMARY:Northern Kentucky Norse @ Northern Illinois Huskies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nNorthern Kentucky Norse @ Nort
- hern Illinois Huskies\nNIU Convocation Center\, Dekalb\, IL\nBroadcast: Br
- oadcast not announced
+ hern Illinois Huskies\nNIU Convocation Center\, Dekalb\, IL\nBroadcast: ES
+ PN+ (streaming)
 LOCATION:NIU Convocation Center\, Dekalb\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919115@open-sports-cal
@@ -265,13 +284,14 @@ DTEND:20270110T230000Z
 SUMMARY:Purdue Fort Wayne Mastodons @ Northern Illinois Huskies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nPurdue Fort Wayne Mastodons @ 
  Northern Illinois Huskies\nNIU Convocation Center\, Dekalb\, IL\nBroadcast
- : Broadcast not announced
+ : ESPN+ (streaming)
 LOCATION:NIU Convocation Center\, Dekalb\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919121@open-sports-cal
@@ -279,14 +299,15 @@ DTSTART:20270114T000000Z
 DTEND:20270114T030000Z
 SUMMARY:Wright State Raiders @ Northern Illinois Huskies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nWright State Raiders @ Norther
- n Illinois Huskies\nNIU Convocation Center\, Dekalb\, IL\nBroadcast: Broad
- cast not announced
+ n Illinois Huskies\nNIU Convocation Center\, Dekalb\, IL\nBroadcast: ESPN+
+  (streaming)
 LOCATION:NIU Convocation Center\, Dekalb\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919125@open-sports-cal
@@ -295,13 +316,14 @@ DTEND:20270116T220000Z
 SUMMARY:Northern Illinois Huskies @ IU Indianapolis Jaguars
 DESCRIPTION:NCAA Women's Basketball 2026-27\nNorthern Illinois Huskies @ IU
   Indianapolis Jaguars\nJames T. Morris Arena\, Indianapolis\, IN\nBroadcas
- t: Broadcast not announced
+ t: ESPN+ (streaming)
 LOCATION:James T. Morris Arena\, Indianapolis\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919130@open-sports-cal
@@ -309,14 +331,15 @@ DTSTART:20270121T170000Z
 DTEND:20270121T200000Z
 SUMMARY:Northern Illinois Huskies @ Milwaukee Panthers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nNorthern Illinois Huskies @ Mi
- lwaukee Panthers\nKlotsche Center\, Milwaukee\, WI\nBroadcast: Broadcast n
- ot announced
+ lwaukee Panthers\nKlotsche Center\, Milwaukee\, WI\nBroadcast: ESPN+ (stre
+ aming)
 LOCATION:Klotsche Center\, Milwaukee\, WI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919141@open-sports-cal
@@ -324,14 +347,15 @@ DTSTART:20270124T200000Z
 DTEND:20270124T230000Z
 SUMMARY:Cleveland State Vikings @ Northern Illinois Huskies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCleveland State Vikings @ Nort
- hern Illinois Huskies\nNIU Convocation Center\, Dekalb\, IL\nBroadcast: Br
- oadcast not announced
+ hern Illinois Huskies\nNIU Convocation Center\, Dekalb\, IL\nBroadcast: ES
+ PN+ (streaming)
 LOCATION:NIU Convocation Center\, Dekalb\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919146@open-sports-cal
@@ -340,13 +364,14 @@ DTEND:20270129T030000Z
 SUMMARY:Youngstown State Penguins @ Northern Illinois Huskies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nYoungstown State Penguins @ No
  rthern Illinois Huskies\nNIU Convocation Center\, Dekalb\, IL\nBroadcast: 
- Broadcast not announced
+ ESPN+ (streaming)
 LOCATION:NIU Convocation Center\, Dekalb\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919149@open-sports-cal
@@ -354,14 +379,15 @@ DTSTART:20270131T190000Z
 DTEND:20270131T220000Z
 SUMMARY:Northern Illinois Huskies @ Green Bay Phoenix
 DESCRIPTION:NCAA Women's Basketball 2026-27\nNorthern Illinois Huskies @ Gr
- een Bay Phoenix\nKress Center\, Green Bay\, WI\nBroadcast: Broadcast not a
- nnounced
+ een Bay Phoenix\nKress Center\, Green Bay\, WI\nBroadcast: ESPN+ (streamin
+ g)
 LOCATION:Kress Center\, Green Bay\, WI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919157@open-sports-cal
@@ -375,7 +401,7 @@ LOCATION:NIU Convocation Center\, Dekalb\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -390,7 +416,7 @@ LOCATION:Hilliard Gates Sports Center\, Fort Wayne\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -405,7 +431,7 @@ LOCATION:Truist Arena\, Highland Heights\, KY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -420,7 +446,7 @@ LOCATION:NIU Convocation Center\, Dekalb\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -435,7 +461,7 @@ LOCATION:Calihan Hall\, Detroit\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -450,7 +476,7 @@ LOCATION:OU Credit Union O'rena\, Rochester\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -465,7 +491,7 @@ LOCATION:NIU Convocation Center\, Dekalb\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -480,7 +506,7 @@ LOCATION:NIU Convocation Center\, Dekalb\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

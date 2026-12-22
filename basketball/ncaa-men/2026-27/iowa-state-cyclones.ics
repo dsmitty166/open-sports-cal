@@ -16,7 +16,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMemphis Tigers @ Iowa State Cycl
 LOCATION:Sanford Pentagon\, Sioux Falls\, SD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:FS1
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouthern Miss Golden Eagles @ Io
 LOCATION:Hilton Coliseum\, Ames\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -45,7 +45,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouthern Jaguars @ Iowa State Cy
 LOCATION:Hilton Coliseum\, Ames\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -59,7 +59,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNiagara Purple Eagles @ Iowa Sta
 LOCATION:Hilton Coliseum\, Ames\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -74,9 +74,39 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSan Diego State Aztecs @ Iowa St
 LOCATION:Michelob ULTRA Arena\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPNU
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-men-401920529@open-sports-cal
+DTSTART:20261126T203000Z
+DTEND:20261126T233000Z
+SUMMARY:Tennessee Volunteers @ Iowa State Cyclones
+DESCRIPTION:NCAA Men's Basketball 2026-27\nTennessee Volunteers @ Iowa Stat
+ e Cyclones\nMichelob ULTRA Arena\, Las Vegas\, NV\nNeutral site\nBroadcast
+ : ESPN
+LOCATION:Michelob ULTRA Arena\, Las Vegas\, NV
+CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-men-401920533@open-sports-cal
+DTSTART:20261127T180000Z
+DTEND:20261127T210000Z
+SUMMARY:Iowa State Cyclones @ St. John's Red Storm
+DESCRIPTION:NCAA Men's Basketball 2026-27\nIowa State Cyclones @ St. John's
+  Red Storm\nMichelob ULTRA Arena\, Las Vegas\, NV\nNeutral site\nBroadcast
+ : ESPN2
+LOCATION:Michelob ULTRA Arena\, Las Vegas\, NV
+CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN2
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925689@open-sports-cal
@@ -84,12 +114,13 @@ DTSTART:20261202T010000Z
 DTEND:20261202T040000Z
 SUMMARY:Alcorn State Braves @ Iowa State Cyclones
 DESCRIPTION:NCAA Men's Basketball 2026-27\nAlcorn State Braves @ Iowa State
-  Cyclones\nHilton Coliseum\, Ames\, IA\nBroadcast: Broadcast not announced
+  Cyclones\nHilton Coliseum\, Ames\, IA\nBroadcast: ESPN+ (streaming)
 LOCATION:Hilton Coliseum\, Ames\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401909777@open-sports-cal
@@ -101,7 +132,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPurdue Boilermakers @ Iowa State
 LOCATION:Hilton Coliseum\, Ames\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN
 END:VEVENT
@@ -115,7 +146,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIowa State Cyclones @ Iowa Hawke
 LOCATION:Carver-Hawkeye Arena\, Iowa City\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:FS1
 END:VEVENT
@@ -125,26 +156,27 @@ DTSTART:20261213T230000Z
 DTEND:20261214T020000Z
 SUMMARY:North Carolina Central Eagles @ Iowa State Cyclones
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Carolina Central Eagles @ 
- Iowa State Cyclones\nHilton Coliseum\, Ames\, IA\nBroadcast: Broadcast not
-  announced
+ Iowa State Cyclones\nHilton Coliseum\, Ames\, IA\nBroadcast: ESPN+ (stream
+ ing)
 LOCATION:Hilton Coliseum\, Ames\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401909780@open-sports-cal
 DTSTART:20261219T023000Z
 DTEND:20261219T053000Z
-SUMMARY:Iowa State Cyclones @ Missouri State Bears
-DESCRIPTION:NCAA Men's Basketball 2026-27\nIowa State Cyclones @ Missouri S
- tate Bears\nT-Mobile Center\, Kansas City\, MO\nNeutral site\nBroadcast: C
+SUMMARY:Missouri State Bears @ Iowa State Cyclones
+DESCRIPTION:NCAA Men's Basketball 2026-27\nMissouri State Bears @ Iowa Stat
+ e Cyclones\nT-Mobile Center\, Kansas City\, MO\nNeutral site\nBroadcast: C
  BSSN
 LOCATION:T-Mobile Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:CBSSN
 END:VEVENT
@@ -154,13 +186,14 @@ DTSTART:20261221T230000Z
 DTEND:20261222T020000Z
 SUMMARY:Northern Arizona Lumberjacks @ Iowa State Cyclones
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthern Arizona Lumberjacks @ I
- owa State Cyclones\nHilton Coliseum\, Ames\, IA\nBroadcast: Broadcast not 
- announced
+ owa State Cyclones\nHilton Coliseum\, Ames\, IA\nBroadcast: ESPN+ (streami
+ ng)
 LOCATION:Hilton Coliseum\, Ames\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401909782@open-sports-cal
@@ -172,21 +205,21 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Hampshire Wildcats @ Iowa St
 LOCATION:Hilton Coliseum\, Ames\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:CBSSN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922769@open-sports-cal
-DTSTART:20270103T010000Z
-DTEND:20270103T040000Z
+DTSTART:20270102T170000Z
+DTEND:20270102T200000Z
 SUMMARY:Arizona Wildcats @ Iowa State Cyclones
 DESCRIPTION:NCAA Men's Basketball 2026-27\nArizona Wildcats @ Iowa State Cy
  clones\nHilton Coliseum\, Ames\, IA\nBroadcast: ESPN
 LOCATION:Hilton Coliseum\, Ames\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN
 END:VEVENT
@@ -196,13 +229,13 @@ DTSTART:20270106T040000Z
 DTEND:20270106T070000Z
 SUMMARY:Iowa State Cyclones @ Colorado Buffaloes
 DESCRIPTION:NCAA Men's Basketball 2026-27\nIowa State Cyclones @ Colorado B
- uffaloes\nCU Events Center\, Boulder\, CO\nBroadcast: Broadcast not announ
- ced
+ uffaloes\nCU Events Center\, Boulder\, CO\nBroadcast: ESPN2
 LOCATION:CU Events Center\, Boulder\, CO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:ESPN2
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922789@open-sports-cal
@@ -214,7 +247,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOklahoma State Cowboys @ Iowa St
 LOCATION:Hilton Coliseum\, Ames\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:Fox
 END:VEVENT
@@ -228,7 +261,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIowa State Cyclones @ Houston Co
 LOCATION:Fertitta Center\, Houston\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:Peacock (streaming)
 END:VEVENT
@@ -243,7 +276,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIowa State Cyclones @ Texas Tech
 LOCATION:United Supermarkets Arena\, Lubbock\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -256,7 +289,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBYU Cougars @ Iowa State Cyclone
 LOCATION:Hilton Coliseum\, Ames\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:FS1
 END:VEVENT
@@ -271,7 +304,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIowa State Cyclones @ UCF Knight
 LOCATION:Addition Financial Arena\, Orlando\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -284,7 +317,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKansas State Wildcats @ Iowa Sta
 LOCATION:Hilton Coliseum\, Ames\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:FS1
 END:VEVENT
@@ -298,7 +331,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUtah Utes @ Iowa State Cyclones\
 LOCATION:Hilton Coliseum\, Ames\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:TNT
 END:VEVENT
@@ -312,7 +345,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIowa State Cyclones @ West Virgi
 LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:CBS
 END:VEVENT
@@ -327,7 +360,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIowa State Cyclones @ Oklahoma S
 LOCATION:Gallagher-Iba Arena\, Stillwater\, OK
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -340,7 +373,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKansas Jayhawks @ Iowa State Cyc
 LOCATION:Hilton Coliseum\, Ames\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -353,7 +386,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCincinnati Bearcats @ Iowa State
 LOCATION:Hilton Coliseum\, Ames\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:Peacock (streaming)
 END:VEVENT
@@ -367,7 +400,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIowa State Cyclones @ Arizona St
 LOCATION:Desert Financial Arena\, Tempe\, AZ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Phoenix
 X-BROADCAST:FS1
 END:VEVENT
@@ -381,7 +414,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIowa State Cyclones @ Baylor Bea
 LOCATION:Foster Pavilion\, Waco\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -394,7 +427,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTCU Horned Frogs @ Iowa State Cy
 LOCATION:Hilton Coliseum\, Ames\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:Fox
 END:VEVENT
@@ -408,7 +441,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIowa State Cyclones @ Kansas Jay
 LOCATION:Allen Fieldhouse\, Lawrence\, KS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN
 END:VEVENT
@@ -422,7 +455,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Virginia Mountaineers @ Iow
 LOCATION:Hilton Coliseum\, Ames\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:Fox
 END:VEVENT

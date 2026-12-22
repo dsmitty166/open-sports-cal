@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSoutheastern Baptist Chargers @
 LOCATION:UWF Field House\, Pensacola\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -32,14 +32,14 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Florida Argonauts @ Florida
 LOCATION:Ocean Bank Convocation Center\, Miami\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922249@open-sports-cal
-DTSTART:20261109T230000Z
-DTEND:20261110T020000Z
+DTSTART:20261110T000000Z
+DTEND:20261110T030000Z
 SUMMARY:Baptist (Fl) Eagles @ West Florida Argonauts
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBaptist (Fl) Eagles @ West Flori
  da Argonauts\nUWF Field House\, Pensacola\, FL\nBroadcast: ESPN+ (streamin
@@ -47,7 +47,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBaptist (Fl) Eagles @ West Flori
 LOCATION:UWF Field House\, Pensacola\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -57,13 +57,14 @@ DTSTART:20261113T010000Z
 DTEND:20261113T040000Z
 SUMMARY:West Florida Argonauts @ Alabama A&M Bulldogs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Florida Argonauts @ Alabama
-  A&M Bulldogs\nEvent Center\, Huntsville\, AL\nBroadcast: Broadcast not an
- nounced
+  A&M Bulldogs\nEvent Center\, Huntsville\, AL\nBroadcast: SWAC TV (streami
+ ng)
 LOCATION:Event Center\, Huntsville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:SWAC TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921167@open-sports-cal
@@ -72,12 +73,13 @@ DTEND:20261113T230000Z
 SUMMARY:West Florida Argonauts @ Cleveland State Vikings
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Florida Argonauts @ Clevela
  nd State Vikings\nEvent Center\, Huntsville\, AL\nNeutral site\nBroadcast:
-  Broadcast not announced
+  SWAC TV (streaming)
 LOCATION:Event Center\, Huntsville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:SWAC TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922251@open-sports-cal
@@ -89,7 +91,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nGreen Bay Phoenix @ West Florida
 LOCATION:UWF Field House\, Pensacola\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -104,7 +106,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Florida Argonauts @ South A
 LOCATION:Mitchell Center\, Mobile\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -119,7 +121,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Florida Argonauts @ Northwe
 LOCATION:Prather Coliseum\, Natchitoches\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -130,12 +132,13 @@ DTEND:20261129T230000Z
 SUMMARY:West Florida Argonauts @ Florida State Seminoles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Florida Argonauts @ Florida
   State Seminoles\nPensacola Bay Center\, Pensacola\, FL\nNeutral site\nBro
- adcast: Broadcast not announced
+ adcast: ACCNX (streaming)
 LOCATION:Pensacola Bay Center\, Pensacola\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ACCNX (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401918997@open-sports-cal
@@ -147,23 +150,24 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Florida Argonauts @ South F
 LOCATION:Yuengling Center\, Tampa\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922255@open-sports-cal
-DTSTART:20261205T180000Z
-DTEND:20261205T210000Z
+DTSTART:20261205T190000Z
+DTEND:20261205T220000Z
 SUMMARY:Pensacola Christian PENSACOLA CHRISTIAN @ West Florida Argonauts
 DESCRIPTION:NCAA Men's Basketball 2026-27\nPensacola Christian PENSACOLA CH
  RISTIAN @ West Florida Argonauts\nUWF Field House\, Pensacola\, FL\nBroadc
- ast: Broadcast not announced
+ ast: ESPN+ (streaming)
 LOCATION:UWF Field House\, Pensacola\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921246@open-sports-cal
@@ -171,13 +175,14 @@ DTSTART:20261213T180000Z
 DTEND:20261213T210000Z
 SUMMARY:Navy Midshipmen @ West Florida Argonauts
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNavy Midshipmen @ West Florida A
- rgonauts\nUWF Field House\, Pensacola\, FL\nBroadcast: Broadcast not annou
- nced
+ rgonauts\nUWF Field House\, Pensacola\, FL\nBroadcast: ESPN+ (streaming) /
+  Patriot League TV (streaming)
 LOCATION:UWF Field House\, Pensacola\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922256@open-sports-cal
@@ -190,7 +195,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAlabama State Hornets @ West Flo
 LOCATION:UWF Field House\, Pensacola\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -204,7 +209,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Florida Argonauts @ West Ge
 LOCATION:The Coliseum\, Carrollton\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -219,7 +224,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Florida Argonauts @ North A
 LOCATION:CB&S Bank Arena at Flowers Hall\, Florence\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -234,14 +239,14 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Florida Argonauts @ Tarleto
 LOCATION:EECU Center\, Stephenville\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922259@open-sports-cal
-DTSTART:20270101T000000Z
-DTEND:20270101T030000Z
+DTSTART:20261231T210000Z
+DTEND:20270101T000000Z
 SUMMARY:Eastern Kentucky Colonels @ West Florida Argonauts
 DESCRIPTION:NCAA Men's Basketball 2026-27\nEastern Kentucky Colonels @ West
   Florida Argonauts\nUWF Field House\, Pensacola\, FL\nBroadcast: ESPN+ (st
@@ -249,23 +254,24 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEastern Kentucky Colonels @ West
 LOCATION:UWF Field House\, Pensacola\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917961@open-sports-cal
-DTSTART:20270102T190000Z
-DTEND:20270102T220000Z
+DTSTART:20270102T180000Z
+DTEND:20270102T210000Z
 SUMMARY:Austin Peay Governors @ West Florida Argonauts
 DESCRIPTION:NCAA Men's Basketball 2026-27\nAustin Peay Governors @ West Flo
- rida Argonauts\nUWF Field House\, Pensacola\, FL\nBroadcast: Broadcast not
-  announced
+ rida Argonauts\nUWF Field House\, Pensacola\, FL\nBroadcast: ESPN+ (stream
+ ing)
 LOCATION:UWF Field House\, Pensacola\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905405@open-sports-cal
@@ -273,13 +279,14 @@ DTSTART:20270109T193000Z
 DTEND:20270109T223000Z
 SUMMARY:Queens University Royals @ West Florida Argonauts
 DESCRIPTION:NCAA Men's Basketball 2026-27\nQueens University Royals @ West 
- Florida Argonauts\nUWF Field House\, Pensacola\, FL\nBroadcast: Broadcast 
- not announced
+ Florida Argonauts\nUWF Field House\, Pensacola\, FL\nBroadcast: ESPN+ (str
+ eaming)
 LOCATION:UWF Field House\, Pensacola\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905410@open-sports-cal
@@ -287,13 +294,14 @@ DTSTART:20270114T230000Z
 DTEND:20270115T020000Z
 SUMMARY:North Florida Ospreys @ West Florida Argonauts
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Florida Ospreys @ West Flo
- rida Argonauts\nUWF Field House\, Pensacola\, FL\nBroadcast: Broadcast not
-  announced
+ rida Argonauts\nUWF Field House\, Pensacola\, FL\nBroadcast: ESPN+ (stream
+ ing)
 LOCATION:UWF Field House\, Pensacola\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905414@open-sports-cal
@@ -301,13 +309,14 @@ DTSTART:20270116T190000Z
 DTEND:20270116T220000Z
 SUMMARY:Jacksonville Dolphins @ West Florida Argonauts
 DESCRIPTION:NCAA Men's Basketball 2026-27\nJacksonville Dolphins @ West Flo
- rida Argonauts\nUWF Field House\, Pensacola\, FL\nBroadcast: Broadcast not
-  announced
+ rida Argonauts\nUWF Field House\, Pensacola\, FL\nBroadcast: ESPN+ (stream
+ ing)
 LOCATION:UWF Field House\, Pensacola\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905416@open-sports-cal
@@ -315,27 +324,29 @@ DTSTART:20270122T000000Z
 DTEND:20270122T030000Z
 SUMMARY:West Florida Argonauts @ Florida Gulf Coast Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Florida Argonauts @ Florida
-  Gulf Coast Eagles\nAlico Arena\, Fort Myers\, FL\nBroadcast: Broadcast no
- t announced
+  Gulf Coast Eagles\nAlico Arena\, Fort Myers\, FL\nBroadcast: ESPN+ (strea
+ ming)
 LOCATION:Alico Arena\, Fort Myers\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905419@open-sports-cal
-DTSTART:20270123T180000Z
-DTEND:20270123T210000Z
+DTSTART:20270123T190000Z
+DTEND:20270123T220000Z
 SUMMARY:West Florida Argonauts @ Stetson Hatters
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Florida Argonauts @ Stetson
   Hatters\nInsight Credit Union Arena at Edmunds Center\, DeLand\, FL\nBroa
- dcast: Broadcast not announced
+ dcast: ESPN+ (streaming)
 LOCATION:Insight Credit Union Arena at Edmunds Center\, DeLand\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905422@open-sports-cal
@@ -343,13 +354,13 @@ DTSTART:20270128T230000Z
 DTEND:20270129T020000Z
 SUMMARY:Lipscomb Bisons @ West Florida Argonauts
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLipscomb Bisons @ West Florida A
- rgonauts\nUWF Field House\, Pensacola\, FL\nBroadcast: Broadcast not annou
- nced
+ rgonauts\nUWF Field House\, Pensacola\, FL\nBroadcast: ESPN+ (streaming)
 LOCATION:UWF Field House\, Pensacola\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905425@open-sports-cal
@@ -357,13 +368,14 @@ DTSTART:20270130T180000Z
 DTEND:20270130T210000Z
 SUMMARY:Bellarmine Knights @ West Florida Argonauts
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBellarmine Knights @ West Florid
- a Argonauts\nUWF Field House\, Pensacola\, FL\nBroadcast: Broadcast not an
- nounced
+ a Argonauts\nUWF Field House\, Pensacola\, FL\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:UWF Field House\, Pensacola\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905433@open-sports-cal
@@ -376,7 +388,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Florida Argonauts @ Queens
 LOCATION:Curry Arena\, Charlotte\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -390,7 +402,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Florida Argonauts @ Jackson
 LOCATION:Swisher Gymnasium\, Jacksonville\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -404,7 +416,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Florida Argonauts @ North F
 LOCATION:UNF Arena\, Jacksonville\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -418,7 +430,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStetson Hatters @ West Florida A
 LOCATION:UWF Field House\, Pensacola\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -432,7 +444,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFlorida Gulf Coast Eagles @ West
 LOCATION:UWF Field House\, Pensacola\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -446,7 +458,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Florida Argonauts @ Bellarm
 LOCATION:Knights Hall\, Louisville\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -459,7 +471,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Florida Argonauts @ Lipscom
 LOCATION:Allen Arena\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

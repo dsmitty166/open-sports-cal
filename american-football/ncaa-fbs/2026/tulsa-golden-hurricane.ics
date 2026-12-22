@@ -16,7 +16,7 @@ DESCRIPTION:NCAA FBS Football 2026\nOklahoma State Cowboys @ Tulsa Golden H
 LOCATION:H. A. Chapman Stadium\, Tulsa\, OK
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPNU
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA FBS Football 2026\nTulsa Golden Hurricane @ Sam Houston Be
 LOCATION:Elliott T. Bowers Stadium\, Huntsville\, TX
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -45,7 +45,7 @@ DESCRIPTION:NCAA FBS Football 2026\nEast Texas A&M Lions @ Tulsa Golden Hur
 LOCATION:H. A. Chapman Stadium\, Tulsa\, OK
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -60,7 +60,7 @@ DESCRIPTION:NCAA FBS Football 2026\nTulsa Golden Hurricane @ Arkansas Razor
 LOCATION:Donald W. Reynolds Razorback Stadium\, Fayetteville\, AR
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -74,7 +74,7 @@ DESCRIPTION:NCAA FBS Football 2026\nNorth Texas Mean Green @ Tulsa Golden H
 LOCATION:H. A. Chapman Stadium\, Tulsa\, OK
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN
 END:VEVENT
@@ -88,7 +88,7 @@ DESCRIPTION:NCAA FBS Football 2026\nTulsa Golden Hurricane @ Navy Midshipme
 LOCATION:Navy-Marine Corps Memorial Stadium\, Annapolis\, MD
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:CBSSN
 END:VEVENT
@@ -102,7 +102,7 @@ DESCRIPTION:NCAA FBS Football 2026\nTulsa Golden Hurricane @ Rice Owls\nFir
 LOCATION:First Community Stadium\, Houston\, TX
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -116,7 +116,7 @@ DESCRIPTION:NCAA FBS Football 2026\nArmy Black Knights @ Tulsa Golden Hurri
 LOCATION:H. A. Chapman Stadium\, Tulsa\, OK
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -130,48 +130,50 @@ DESCRIPTION:NCAA FBS Football 2026\nTulsa Golden Hurricane @ Tulane Green W
 LOCATION:Yulman Stadium\, New Orleans\, LA
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPNU
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-fbs-401862826@open-sports-cal
-DTSTART:20261114T203000Z
-DTEND:20261114T233000Z
+DTSTART:20261115T001500Z
+DTEND:20261115T031500Z
 SUMMARY:Florida Atlantic Owls @ Tulsa Golden Hurricane
 DESCRIPTION:NCAA FBS Football 2026\nFlorida Atlantic Owls @ Tulsa Golden Hu
  rricane\nH. A. Chapman Stadium\, Tulsa\, OK\nBroadcast: ESPN+ (streaming)
 LOCATION:H. A. Chapman Stadium\, Tulsa\, OK
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-fbs-401862832@open-sports-cal
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
+DTSTART:20261121T190000Z
+DTEND:20261121T220000Z
 SUMMARY:Charlotte 49ers @ Tulsa Golden Hurricane
 DESCRIPTION:NCAA FBS Football 2026\nCharlotte 49ers @ Tulsa Golden Hurrican
- e\nH. A. Chapman Stadium\, Tulsa\, OK\nStart time TBD\nBroadcast: Broadcas
- t not announced
+ e\nH. A. Chapman Stadium\, Tulsa\, OK\nBroadcast: ESPN+ (streaming)
 LOCATION:H. A. Chapman Stadium\, Tulsa\, OK
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-fbs-401862840@open-sports-cal
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
+DTSTART:20261127T170000Z
+DTEND:20261127T200000Z
 SUMMARY:Tulsa Golden Hurricane @ UTSA Roadrunners
 DESCRIPTION:NCAA FBS Football 2026\nTulsa Golden Hurricane @ UTSA Roadrunne
- rs\nAlamodome\, San Antonio\, TX\nStart time TBD\nBroadcast: ESPN
+ rs\nAlamodome\, San Antonio\, TX\nBroadcast: ESPN
 LOCATION:Alamodome\, San Antonio\, TX
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN
 END:VEVENT
 END:VCALENDAR

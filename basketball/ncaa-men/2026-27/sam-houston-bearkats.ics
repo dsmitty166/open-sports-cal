@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSam Houston Bearkats @ Alabama C
 LOCATION:Coleman Coliseum\, Tuscaloosa\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHoward Payne Yellow Jackets @ Sa
 LOCATION:Bernard G. Johnson Coliseum\, Huntsville\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -47,7 +47,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPepperdine Waves @ Sam Houston B
 LOCATION:Bernard G. Johnson Coliseum\, Huntsville\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -62,7 +62,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSam Houston Bearkats @ Illinois
 LOCATION:State Farm Center\, Champaign\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:B1G+ (streaming)
 END:VEVENT
@@ -76,7 +76,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSam Houston Bearkats @ Wyoming C
 LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:MW+ (streaming)
 END:VEVENT
@@ -86,13 +86,13 @@ DTSTART:20261121T020000Z
 DTEND:20261121T050000Z
 SUMMARY:Sam Houston Bearkats @ Boise State Broncos
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSam Houston Bearkats @ Boise Sta
- te Broncos\nExtraMile Arena\, Boise\, ID\nBroadcast: Broadcast not announc
- ed
+ te Broncos\nExtraMile Arena\, Boise\, ID\nBroadcast: YouTube (streaming)
 LOCATION:ExtraMile Arena\, Boise\, ID
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401928796@open-sports-cal
@@ -100,13 +100,14 @@ DTSTART:20261125T020000Z
 DTEND:20261125T050000Z
 SUMMARY:Sam Houston Bearkats @ Washington State Cougars
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSam Houston Bearkats @ Washingto
- n State Cougars\nBeasley Coliseum\, Pullman\, WA\nBroadcast: Broadcast not
-  announced
+ n State Cougars\nBeasley Coliseum\, Pullman\, WA\nBroadcast: YouTube (stre
+ aming)
 LOCATION:Beasley Coliseum\, Pullman\, WA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401928797@open-sports-cal
@@ -119,7 +120,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPaul Quinn Tigers @ Sam Houston
 LOCATION:Bernard G. Johnson Coliseum\, Huntsville\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -129,12 +130,13 @@ DTSTART:20261205T010000Z
 DTEND:20261205T040000Z
 SUMMARY:Sam Houston Bearkats @ Rice Owls
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSam Houston Bearkats @ Rice Owls
- \nTudor Fieldhouse\, Houston\, TX\nBroadcast: Broadcast not announced
+ \nTudor Fieldhouse\, Houston\, TX\nBroadcast: ESPN+ (streaming)
 LOCATION:Tudor Fieldhouse\, Houston\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401926230@open-sports-cal
@@ -142,13 +144,14 @@ DTSTART:20261209T210000Z
 DTEND:20261210T000000Z
 SUMMARY:Sam Houston Bearkats @ Denver Pioneers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSam Houston Bearkats @ Denver Pi
- oneers\nSwinney Center\, Kansas City\, MO\nNeutral site\nBroadcast: Broadc
- ast not announced
+ oneers\nSwinney Center\, Kansas City\, MO\nNeutral site\nBroadcast: YouTub
+ e (streaming)
 LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911462@open-sports-cal
@@ -156,13 +159,13 @@ DTSTART:20261213T030000Z
 DTEND:20261213T060000Z
 SUMMARY:Sam Houston Bearkats @ Nevada Wolf Pack
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSam Houston Bearkats @ Nevada Wo
- lf Pack\nLawlor Events Center\, Reno\, NV\nBroadcast: Broadcast not announ
- ced
+ lf Pack\nLawlor Events Center\, Reno\, NV\nBroadcast: MW+ (streaming)
 LOCATION:Lawlor Events Center\, Reno\, NV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401928798@open-sports-cal
@@ -170,12 +173,15 @@ DTSTART:20261216T014500Z
 DTEND:20261216T044500Z
 SUMMARY:Sam Houston Bearkats @ Omaha Mavericks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSam Houston Bearkats @ Omaha Mav
- ericks\nBaxter Arena\, Omaha\, NE\nBroadcast: Broadcast not announced
+ ericks\nBaxter Arena\, Omaha\, NE\nBroadcast: Summit League Network (strea
+ ming) / Midco Sports Plus (streaming)
 LOCATION:Baxter Arena\, Omaha\, NE
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921761@open-sports-cal
@@ -188,7 +194,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSam Houston Bearkats @ Utah Utes
 LOCATION:Jon M. Huntsman Center\, Salt Lake City\, UT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -203,7 +209,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOur Lady of the Lake Saints @ Sa
 LOCATION:Bernard G. Johnson Coliseum\, Huntsville\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -217,7 +223,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMissouri State Bears @ Sam Houst
 LOCATION:Bernard G. Johnson Coliseum\, Huntsville\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -228,12 +234,13 @@ DTEND:20270102T233000Z
 SUMMARY:Florida International Panthers @ Sam Houston Bearkats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nFlorida International Panthers @
   Sam Houston Bearkats\nBernard G. Johnson Coliseum\, Huntsville\, TX\nBroa
- dcast: Broadcast not announced
+ dcast: ESPN+ (streaming)
 LOCATION:Bernard G. Johnson Coliseum\, Huntsville\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905614@open-sports-cal
@@ -246,7 +253,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSam Houston Bearkats @ Middle Te
 LOCATION:Murphy Center\, Murfreesboro\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -260,7 +267,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSam Houston Bearkats @ Western K
 LOCATION:E.A. Diddle Arena\, Bowling Green\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -269,13 +276,14 @@ DTSTART:20270115T003000Z
 DTEND:20270115T033000Z
 SUMMARY:Kennesaw State Owls @ Sam Houston Bearkats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nKennesaw State Owls @ Sam Housto
- n Bearkats\nBernard G. Johnson Coliseum\, Huntsville\, TX\nBroadcast: Broa
- dcast not announced
+ n Bearkats\nBernard G. Johnson Coliseum\, Huntsville\, TX\nBroadcast: ESPN
+ + (streaming)
 LOCATION:Bernard G. Johnson Coliseum\, Huntsville\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905627@open-sports-cal
@@ -284,12 +292,13 @@ DTEND:20270116T233000Z
 SUMMARY:Jacksonville State Gamecocks @ Sam Houston Bearkats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nJacksonville State Gamecocks @ S
  am Houston Bearkats\nBernard G. Johnson Coliseum\, Huntsville\, TX\nBroadc
- ast: Broadcast not announced
+ ast: ESPN+ (streaming)
 LOCATION:Bernard G. Johnson Coliseum\, Huntsville\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905638@open-sports-cal
@@ -302,7 +311,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSam Houston Bearkats @ New Mexic
 LOCATION:Pan American Center\, Las Cruces\, NM
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -316,7 +325,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSam Houston Bearkats @ Liberty F
 LOCATION:Liberty Arena (VA)\, Lynchburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -330,7 +339,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSam Houston Bearkats @ Delaware
 LOCATION:Bob Carpenter Center\, Newark\, DE
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -344,7 +353,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Kentucky Hilltoppers @ S
 LOCATION:Bernard G. Johnson Coliseum\, Huntsville\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -358,7 +367,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMiddle Tennessee Blue Raiders @
 LOCATION:Bernard G. Johnson Coliseum\, Huntsville\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -372,7 +381,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSam Houston Bearkats @ Jacksonvi
 LOCATION:Pete Mathews Coliseum\, Jacksonville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -386,7 +395,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSam Houston Bearkats @ Kennesaw
 LOCATION:VyStar Arena\, Kennesaw\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -400,7 +409,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Mexico State Aggies @ Sam Ho
 LOCATION:Bernard G. Johnson Coliseum\, Huntsville\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -414,7 +423,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDelaware Blue Hens @ Sam Houston
 LOCATION:Bernard G. Johnson Coliseum\, Huntsville\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -428,7 +437,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLiberty Flames @ Sam Houston Bea
 LOCATION:Bernard G. Johnson Coliseum\, Huntsville\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -442,7 +451,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSam Houston Bearkats @ Florida I
 LOCATION:Ocean Bank Convocation Center\, Miami\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -456,7 +465,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSam Houston Bearkats @ Missouri
 LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

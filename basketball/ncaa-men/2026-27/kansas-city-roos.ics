@@ -16,7 +16,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKansas City Roos @ Creighton Blu
 LOCATION:CHI Health Center Omaha\, Omaha\, NE
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouthern Illinois Salukis @ Kans
 LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
  g)
@@ -47,7 +47,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKansas City Roos @ Jacksonville
 LOCATION:Swisher Gymnasium\, Jacksonville\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -57,13 +57,14 @@ DTSTART:20261111T170000Z
 DTEND:20261111T200000Z
 SUMMARY:Kansas City Roos @ Florida A&M Rattlers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nKansas City Roos @ Florida A&M R
- attlers\nMcArthur Center\, St. Petersburg\, FL\nNeutral site\nBroadcast: B
- roadcast not announced
+ attlers\nMcArthur Center\, St. Petersburg\, FL\nNeutral site\nBroadcast: Y
+ ouTube (streaming)
 LOCATION:McArthur Center\, St. Petersburg\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920073@open-sports-cal
@@ -76,7 +77,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKansas City Roos @ George Mason
 LOCATION:McArthur Center\, St. Petersburg\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:YouTube (streaming)
 END:VEVENT
@@ -86,14 +87,15 @@ DTSTART:20261118T010000Z
 DTEND:20261118T040000Z
 SUMMARY:Newman Jets @ Kansas City Roos
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNewman Jets @ Kansas City Roos\n
- Swinney Center\, Kansas City\, MO\nBroadcast: Midco Sports Plus (streaming
- )
-LOCATION:Swinney Center\, Kansas City\, MO
+ Municipal Auditorium (MO)\, Kansas City\, MO\nBroadcast: Summit League Net
+ work (streaming) / Midco Sports Plus (streaming)
+LOCATION:Municipal Auditorium (MO)\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
-X-BROADCAST:Midco Sports Plus (streaming)
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921007@open-sports-cal
@@ -105,7 +107,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKansas City Roos @ Iona Gaels\nH
 LOCATION:Hynes Athletics Center\, New Rochelle\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -115,13 +117,15 @@ DTSTART:20261125T010000Z
 DTEND:20261125T040000Z
 SUMMARY:Green Bay Phoenix @ Kansas City Roos
 DESCRIPTION:NCAA Men's Basketball 2026-27\nGreen Bay Phoenix @ Kansas City 
- Roos\nSwinney Center\, Kansas City\, MO\nBroadcast: Broadcast not announce
- d
+ Roos\nSwinney Center\, Kansas City\, MO\nBroadcast: Summit League Network 
+ (streaming) / Midco Sports Plus (streaming)
 LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921009@open-sports-cal
@@ -129,41 +133,45 @@ DTSTART:20261128T200000Z
 DTEND:20261128T230000Z
 SUMMARY:Southeast Missouri State Redhawks @ Kansas City Roos
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSoutheast Missouri State Redhawk
- s @ Kansas City Roos\nSwinney Center\, Kansas City\, MO\nBroadcast: Broadc
- ast not announced
+ s @ Kansas City Roos\nSwinney Center\, Kansas City\, MO\nBroadcast: Summit
+  League Network (streaming) / Midco Sports Plus (streaming)
 LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921010@open-sports-cal
 DTSTART:20261201T010000Z
 DTEND:20261201T040000Z
-SUMMARY:Peru State PERU STATE @ Kansas City Roos
-DESCRIPTION:NCAA Men's Basketball 2026-27\nPeru State PERU STATE @ Kansas C
- ity Roos\nSwinney Center\, Kansas City\, MO\nBroadcast: Broadcast not anno
- unced
+SUMMARY:Peru State Bobcats @ Kansas City Roos
+DESCRIPTION:NCAA Men's Basketball 2026-27\nPeru State Bobcats @ Kansas City
+  Roos\nSwinney Center\, Kansas City\, MO\nBroadcast: Summit League Network
+  (streaming) / Midco Sports Plus (streaming)
 LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921011@open-sports-cal
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
+DTSTART:20261206T000000Z
+DTEND:20261206T030000Z
 SUMMARY:Kansas City Roos @ Duquesne Dukes
 DESCRIPTION:NCAA Men's Basketball 2026-27\nKansas City Roos @ Duquesne Duke
- s\nLeBron James Arena\, Akron\, OH\nNeutral site\nStart time TBD\nBroadcas
- t: ESPN+ (streaming)
+ s\nLeBron James Arena\, Akron\, OH\nNeutral site\nBroadcast: Broadcast not
+  announced
 LOCATION:LeBron James Arena\, Akron\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
-X-BROADCAST:ESPN+ (streaming)
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921012@open-sports-cal
@@ -171,12 +179,15 @@ DTSTART:20261208T233000Z
 DTEND:20261209T023000Z
 SUMMARY:Denver Pioneers @ Kansas City Roos
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDenver Pioneers @ Kansas City Ro
- os\nSwinney Center\, Kansas City\, MO\nBroadcast: Broadcast not announced
+ os\nSwinney Center\, Kansas City\, MO\nBroadcast: Summit League Network (s
+ treaming) / Midco Sports Plus (streaming)
 LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921013@open-sports-cal
@@ -184,13 +195,15 @@ DTSTART:20261209T233000Z
 DTEND:20261210T023000Z
 SUMMARY:Eastern Illinois Panthers @ Kansas City Roos
 DESCRIPTION:NCAA Men's Basketball 2026-27\nEastern Illinois Panthers @ Kans
- as City Roos\nSwinney Center\, Kansas City\, MO\nBroadcast: Broadcast not 
- announced
+ as City Roos\nSwinney Center\, Kansas City\, MO\nBroadcast: Summit League 
+ Network (streaming) / Midco Sports Plus (streaming)
 LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921014@open-sports-cal
@@ -203,7 +216,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKansas City Roos @ Southeast Mis
 LOCATION:Show Me Center\, Cape Girardeau\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -213,12 +226,15 @@ DTSTART:20261219T200000Z
 DTEND:20261219T230000Z
 SUMMARY:Lindenwood Lions @ Kansas City Roos
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLindenwood Lions @ Kansas City R
- oos\nSwinney Center\, Kansas City\, MO\nBroadcast: Broadcast not announced
+ oos\nSwinney Center\, Kansas City\, MO\nBroadcast: Summit League Network (
+ streaming) / Midco Sports Plus (streaming)
 LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921016@open-sports-cal
@@ -226,13 +242,15 @@ DTSTART:20261221T200000Z
 DTEND:20261221T230000Z
 SUMMARY:SIU Edwardsville Cougars @ Kansas City Roos
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSIU Edwardsville Cougars @ Kansa
- s City Roos\nSwinney Center\, Kansas City\, MO\nBroadcast: Broadcast not a
- nnounced
+ s City Roos\nSwinney Center\, Kansas City\, MO\nBroadcast: Summit League N
+ etwork (streaming) / Midco Sports Plus (streaming)
 LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921017@open-sports-cal
@@ -240,13 +258,15 @@ DTSTART:20261231T013000Z
 DTEND:20261231T043000Z
 SUMMARY:Lincoln (MO) Blue Tigers @ Kansas City Roos
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLincoln (MO) Blue Tigers @ Kansa
- s City Roos\nSwinney Center\, Kansas City\, MO\nBroadcast: Broadcast not a
- nnounced
+ s City Roos\nSwinney Center\, Kansas City\, MO\nBroadcast: Summit League N
+ etwork (streaming) / Midco Sports Plus (streaming)
 LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921018@open-sports-cal
@@ -254,12 +274,14 @@ DTSTART:20270102T200000Z
 DTEND:20270102T230000Z
 SUMMARY:Spurgeon Knights @ Kansas City Roos
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSpurgeon Knights @ Kansas City R
- oos\nSwinney Center\, Kansas City\, MO\nBroadcast: Broadcast not announced
+ oos\nSwinney Center\, Kansas City\, MO\nBroadcast: Summit League Network (
+ streaming)
 LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905700@open-sports-cal
@@ -272,7 +294,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Dakota State Jackrabbits @
 LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -286,7 +308,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Dakota Coyotes @ Kansas Ci
 LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -300,7 +322,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKansas City Roos @ North Dakota
 LOCATION:Scheels Center\, Fargo\, ND
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -314,7 +336,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKansas City Roos @ North Dakota
 LOCATION:Betty Engelstad Sioux Center\, Grand Forks\, ND
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -327,7 +349,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOmaha Mavericks @ Kansas City Ro
 LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -341,7 +363,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSt. Thomas Tommies @ Kansas City
 LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -355,7 +377,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOral Roberts Golden Eagles @ Kan
 LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -369,7 +391,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKansas City Roos @ South Dakota
 LOCATION:Sanford Coyote Sports Center\, Vermillion\, SD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -383,7 +405,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKansas City Roos @ South Dakota
 LOCATION:First Bank & Trust Arena\, Brookings\, SD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -397,7 +419,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Dakota Fighting Hawks @ Ka
 LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -411,7 +433,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Dakota State Bison @ Kansa
 LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -425,7 +447,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKansas City Roos @ St. Thomas To
 LOCATION:Lee & Penny Anderson Arena\, Saint Paul\, MN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -438,7 +460,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKansas City Roos @ Omaha Maveric
 LOCATION:Baxter Arena\, Omaha\, NE
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -452,7 +474,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKansas City Roos @ Oral Roberts
 LOCATION:Mabee Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

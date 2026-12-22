@@ -17,7 +17,7 @@ LOCATION:Marriott Center\, Provo\, UT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ LOCATION:Reed Gym\, Pocatello\, ID
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -47,7 +47,7 @@ LOCATION:Reed Gym\, Pocatello\, ID
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -63,25 +63,25 @@ LOCATION:Dee Glen Smith Spectrum\, Logan\, UT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918739@open-sports-cal
-DTSTART:20261115T210000Z
-DTEND:20261116T000000Z
+DTSTART:20261115T190000Z
+DTEND:20261115T220000Z
 SUMMARY:Idaho State Bengals @ South Dakota Coyotes
 DESCRIPTION:NCAA Women's Basketball 2026-27\nIdaho State Bengals @ South Da
- kota Coyotes\nSanford Coyote Sports Center\, Vermillion\, SD\nBroadcast: S
- ummit League Network (streaming)
+ kota Coyotes\nSanford Coyote Sports Center\, Vermillion\, SD\nBroadcast: E
+ SPN+ (streaming) / Summit League Network (streaming)
 LOCATION:Sanford Coyote Sports Center\, Vermillion\, SD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
-X-BROADCAST:Summit League Network (streaming)
+X-BROADCAST:ESPN+ (streaming) / Summit League Network (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401921616@open-sports-cal
@@ -95,7 +95,7 @@ LOCATION:Bren Events Center\, Irvine\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -111,7 +111,7 @@ LOCATION:Gersten Pavilion\, Los Angeles\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -126,7 +126,7 @@ LOCATION:SRC Arena\, Riverside\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -141,7 +141,7 @@ LOCATION:Reed Gym\, Pocatello\, ID
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -157,7 +157,7 @@ LOCATION:Reed Gym\, Pocatello\, ID
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -172,7 +172,7 @@ LOCATION:Reed Gym\, Pocatello\, ID
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -182,29 +182,31 @@ DTSTART:20261219T030000Z
 DTEND:20261219T060000Z
 SUMMARY:Oregon State Beavers @ Idaho State Bengals
 DESCRIPTION:NCAA Women's Basketball 2026-27\nOregon State Beavers @ Idaho S
- tate Bengals\nSeabury Hall\, Makawao\, HI\nNeutral site\nBroadcast: Broadc
- ast not announced
+ tate Bengals\nSeabury Hall\, Makawao\, HI\nNeutral site\nBroadcast: YouTub
+ e (streaming)
 LOCATION:Seabury Hall\, Makawao\, HI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:Pacific/Honolulu
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401917763@open-sports-cal
 DTSTART:20261220T003000Z
 DTEND:20261220T033000Z
-SUMMARY:San Francisco Dons @ Idaho State Bengals
-DESCRIPTION:NCAA Women's Basketball 2026-27\nSan Francisco Dons @ Idaho Sta
- te Bengals\nSeabury Hall\, Makawao\, HI\nNeutral site\nBroadcast: Broadcas
- t not announced
+SUMMARY:Idaho State Bengals @ San Francisco Dons
+DESCRIPTION:NCAA Women's Basketball 2026-27\nIdaho State Bengals @ San Fran
+ cisco Dons\nSeabury Hall\, Makawao\, HI\nNeutral site\nBroadcast: YouTube 
+ (streaming)
 LOCATION:Seabury Hall\, Makawao\, HI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:Pacific/Honolulu
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401914366@open-sports-cal
@@ -212,14 +214,15 @@ DTSTART:20270102T210000Z
 DTEND:20270103T000000Z
 SUMMARY:Idaho State Bengals @ Northern Arizona Lumberjacks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nIdaho State Bengals @ Northern
-  Arizona Lumberjacks\nJ. Lawrence Walkup Skydome\, Flagstaff\, AZ\nBroadca
- st: Broadcast not announced
-LOCATION:J. Lawrence Walkup Skydome\, Flagstaff\, AZ
+  Arizona Lumberjacks\nRolle Activity Center\, Flagstaff\, AZ\nBroadcast: E
+ SPN+ (streaming)
+LOCATION:Rolle Activity Center\, Flagstaff\, AZ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Phoenix
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401914370@open-sports-cal
@@ -227,14 +230,15 @@ DTSTART:20270108T020000Z
 DTEND:20270108T050000Z
 SUMMARY:Idaho State Bengals @ Montana State Bobcats
 DESCRIPTION:NCAA Women's Basketball 2026-27\nIdaho State Bengals @ Montana 
- State Bobcats\nWorthington Arena\, Bozeman\, MT\nBroadcast: Broadcast not 
- announced
+ State Bobcats\nWorthington Arena\, Bozeman\, MT\nBroadcast: ESPN+ (streami
+ ng)
 LOCATION:Worthington Arena\, Bozeman\, MT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401914375@open-sports-cal
@@ -242,14 +246,14 @@ DTSTART:20270109T210000Z
 DTEND:20270110T000000Z
 SUMMARY:Idaho State Bengals @ Montana Lady Griz
 DESCRIPTION:NCAA Women's Basketball 2026-27\nIdaho State Bengals @ Montana 
- Lady Griz\nDahlberg Arena\, Missoula\, MT\nBroadcast: Broadcast not announ
- ced
+ Lady Griz\nDahlberg Arena\, Missoula\, MT\nBroadcast: ESPN+ (streaming)
 LOCATION:Dahlberg Arena\, Missoula\, MT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401914381@open-sports-cal
@@ -257,29 +261,29 @@ DTSTART:20270115T020000Z
 DTEND:20270115T050000Z
 SUMMARY:Northern Colorado Bears @ Idaho State Bengals
 DESCRIPTION:NCAA Women's Basketball 2026-27\nNorthern Colorado Bears @ Idah
- o State Bengals\nReed Gym\, Pocatello\, ID\nBroadcast: Broadcast not annou
- nced
+ o State Bengals\nReed Gym\, Pocatello\, ID\nBroadcast: ESPN+ (streaming)
 LOCATION:Reed Gym\, Pocatello\, ID
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401914386@open-sports-cal
-DTSTART:20270116T230000Z
-DTEND:20270117T020000Z
+DTSTART:20270116T210000Z
+DTEND:20270117T000000Z
 SUMMARY:Portland State Vikings @ Idaho State Bengals
 DESCRIPTION:NCAA Women's Basketball 2026-27\nPortland State Vikings @ Idaho
-  State Bengals\nReed Gym\, Pocatello\, ID\nBroadcast: Broadcast not announ
- ced
+  State Bengals\nReed Gym\, Pocatello\, ID\nBroadcast: ESPN+ (streaming)
 LOCATION:Reed Gym\, Pocatello\, ID
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401914389@open-sports-cal
@@ -287,14 +291,14 @@ DTSTART:20270119T020000Z
 DTEND:20270119T050000Z
 SUMMARY:Eastern Washington Eagles @ Idaho State Bengals
 DESCRIPTION:NCAA Women's Basketball 2026-27\nEastern Washington Eagles @ Id
- aho State Bengals\nReed Gym\, Pocatello\, ID\nBroadcast: Broadcast not ann
- ounced
+ aho State Bengals\nReed Gym\, Pocatello\, ID\nBroadcast: ESPN+ (streaming)
 LOCATION:Reed Gym\, Pocatello\, ID
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401914395@open-sports-cal
@@ -302,14 +306,14 @@ DTSTART:20270123T230000Z
 DTEND:20270124T020000Z
 SUMMARY:Weber State Wildcats @ Idaho State Bengals
 DESCRIPTION:NCAA Women's Basketball 2026-27\nWeber State Wildcats @ Idaho S
- tate Bengals\nReed Gym\, Pocatello\, ID\nBroadcast: Broadcast not announce
- d
+ tate Bengals\nReed Gym\, Pocatello\, ID\nBroadcast: ESPN+ (streaming)
 LOCATION:Reed Gym\, Pocatello\, ID
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401914399@open-sports-cal
@@ -317,13 +321,14 @@ DTSTART:20270126T020000Z
 DTEND:20270126T050000Z
 SUMMARY:Idaho Vandals @ Idaho State Bengals
 DESCRIPTION:NCAA Women's Basketball 2026-27\nIdaho Vandals @ Idaho State Be
- ngals\nReed Gym\, Pocatello\, ID\nBroadcast: Broadcast not announced
+ ngals\nReed Gym\, Pocatello\, ID\nBroadcast: ESPN+ (streaming)
 LOCATION:Reed Gym\, Pocatello\, ID
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401914405@open-sports-cal
@@ -331,14 +336,15 @@ DTSTART:20270129T020000Z
 DTEND:20270129T050000Z
 SUMMARY:Idaho State Bengals @ Utah Tech Trailblazers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nIdaho State Bengals @ Utah Tec
- h Trailblazers\nBurns Arena\, St. George\, UT\nBroadcast: Broadcast not an
- nounced
+ h Trailblazers\nBurns Arena\, St. George\, UT\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:Burns Arena\, St. George\, UT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401914410@open-sports-cal
@@ -347,13 +353,14 @@ DTEND:20270131T000000Z
 SUMMARY:Idaho State Bengals @ Southern Utah Thunderbirds
 DESCRIPTION:NCAA Women's Basketball 2026-27\nIdaho State Bengals @ Southern
   Utah Thunderbirds\nAmerica First Event Center\, Cedar City\, UT\nBroadcas
- t: Broadcast not announced
+ t: ESPN+ (streaming)
 LOCATION:America First Event Center\, Cedar City\, UT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401914415@open-sports-cal
@@ -367,7 +374,7 @@ LOCATION:Reed Gym\, Pocatello\, ID
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -382,7 +389,7 @@ LOCATION:Viking Pavilion\, Portland\, OR
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -397,7 +404,7 @@ LOCATION:Bank of Colorado Arena\, Greeley\, CO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -411,7 +418,7 @@ LOCATION:Reed Gym\, Pocatello\, ID
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -426,7 +433,7 @@ LOCATION:Reed Gym\, Pocatello\, ID
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -441,7 +448,7 @@ LOCATION:Reese Court\, Cheney\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -456,7 +463,7 @@ LOCATION:Dee Events Center\, Ogden\, UT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -470,7 +477,7 @@ LOCATION:ICCU Arena\, Moscow\, ID
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 END:VCALENDAR

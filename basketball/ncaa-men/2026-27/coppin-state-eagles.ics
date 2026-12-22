@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCoppin State Eagles @ Virginia T
 LOCATION:Cassell Coliseum\, Blacksburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCoppin State Eagles @ George Mas
 LOCATION:EagleBank Arena\, Fairfax\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -46,7 +46,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCheyney (PA) Wolves @ Coppin Sta
 LOCATION:Physical Education Complex\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -55,13 +55,14 @@ DTSTART:20261112T230000Z
 DTEND:20261113T020000Z
 SUMMARY:Bradley Braves @ Coppin State Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBradley Braves @ Coppin State Ea
- gles\nMcArthur Center\, St. Petersburg\, FL\nNeutral site\nBroadcast: Broa
- dcast not announced
+ gles\nMcArthur Center\, St. Petersburg\, FL\nNeutral site\nBroadcast: YouT
+ ube (streaming)
 LOCATION:McArthur Center\, St. Petersburg\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401918993@open-sports-cal
@@ -73,7 +74,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCoppin State Eagles @ South Flor
 LOCATION:Yuengling Center\, Tampa\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -88,7 +89,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCoppin State Eagles @ La Salle E
 LOCATION:John Glaser Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -98,11 +99,11 @@ DTSTART:20261121T230000Z
 DTEND:20261122T020000Z
 SUMMARY:Coppin State Eagles @ Georgetown Hoyas
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCoppin State Eagles @ Georgetown
-  Hoyas\nCapital One Arena\, Washington\, DC\nBroadcast: ESPN+ (streaming)
-LOCATION:Capital One Arena\, Washington\, DC
+  Hoyas\nMcDonough Arena\, Washington\, DC\nBroadcast: ESPN+ (streaming)
+LOCATION:McDonough Arena\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -116,7 +117,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCoppin State Eagles @ Villanova
 LOCATION:Finneran Pavilion\, Villanova\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:truTV
 END:VEVENT
@@ -126,13 +127,14 @@ DTSTART:20261201T000000Z
 DTEND:20261201T030000Z
 SUMMARY:Central Penn Knights @ Coppin State Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCentral Penn Knights @ Coppin St
- ate Eagles\nPhysical Education Complex\, Baltimore\, MD\nBroadcast: Broadc
- ast not announced
+ ate Eagles\nPhysical Education Complex\, Baltimore\, MD\nBroadcast: MEAC N
+ etwork (streaming)
 LOCATION:Physical Education Complex\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:MEAC Network (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920203@open-sports-cal
@@ -140,13 +142,13 @@ DTSTART:20261204T000000Z
 DTEND:20261204T030000Z
 SUMMARY:Coppin State Eagles @ VCU Rams
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCoppin State Eagles @ VCU Rams\n
- Siegel Center\, Richmond\, VA\nBroadcast: ESPN+ (streaming)
+ Siegel Center\, Richmond\, VA\nBroadcast: ESPN+ (streaming) / MASN
 LOCATION:Siegel Center\, Richmond\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / MASN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401919832@open-sports-cal
@@ -154,13 +156,14 @@ DTSTART:20261208T000000Z
 DTEND:20261208T030000Z
 SUMMARY:Mercyhurst Lakers @ Coppin State Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMercyhurst Lakers @ Coppin State
-  Eagles\nPhysical Education Complex\, Baltimore\, MD\nBroadcast: Broadcast
-  not announced
+  Eagles\nPhysical Education Complex\, Baltimore\, MD\nBroadcast: MEAC Netw
+ ork (streaming)
 LOCATION:Physical Education Complex\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:MEAC Network (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920926@open-sports-cal
@@ -169,12 +172,13 @@ DTEND:20261211T030000Z
 SUMMARY:Mount St. Mary's Mountaineers @ Coppin State Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMount St. Mary's Mountaineers @ 
  Coppin State Eagles\nPhysical Education Complex\, Baltimore\, MD\nBroadcas
- t: Broadcast not announced
+ t: MEAC Network (streaming)
 LOCATION:Physical Education Complex\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:MEAC Network (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921769@open-sports-cal
@@ -187,7 +191,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCoppin State Eagles @ West Virgi
 LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -201,7 +205,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCoppin State Eagles @ Liberty Fl
 LOCATION:Liberty Arena (VA)\, Lynchburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -216,7 +220,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCoppin State Eagles @ Saint Jose
 LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -231,7 +235,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCoppin State Eagles @ James Madi
 LOCATION:Atlantic Union Bank Center\, Harrisonburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -246,7 +250,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCoppin State Eagles @ UMBC Retri
 LOCATION:Chesapeake Employers Insurance Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -256,13 +260,14 @@ DTSTART:20270102T220000Z
 DTEND:20270103T010000Z
 SUMMARY:Delaware State Hornets @ Coppin State Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDelaware State Hornets @ Coppin 
- State Eagles\nPhysical Education Complex\, Baltimore\, MD\nBroadcast: Broa
- dcast not announced
+ State Eagles\nPhysical Education Complex\, Baltimore\, MD\nBroadcast: MEAC
+  Network (streaming)
 LOCATION:Physical Education Complex\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:MEAC Network (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925637@open-sports-cal
@@ -275,7 +280,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCoppin State Eagles @ North Caro
 LOCATION:McDougald-McLendon Arena\, Durham\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -289,7 +294,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCoppin State Eagles @ South Caro
 LOCATION:Smith-Hammond-Middleton Memorial Center\, Orangeburg\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -303,7 +308,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMaryland Eastern Shore Hawks @ C
 LOCATION:Physical Education Complex\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -317,7 +322,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDistrict of Columbia Firebirds @
 LOCATION:Physical Education Complex\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -331,7 +336,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorfolk State Spartans @ Coppin
 LOCATION:Physical Education Complex\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -344,7 +349,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCoppin State Eagles @ Howard Bis
 LOCATION:Burr Gymnasium\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -358,7 +363,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCoppin State Eagles @ Morgan Sta
 LOCATION:Hill Field House\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -372,7 +377,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCoppin State Eagles @ Delaware S
 LOCATION:Memorial Hall (DE)\, Dover\, DE
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -386,7 +391,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Carolina Central Eagles @
 LOCATION:Physical Education Complex\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -400,7 +405,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina State Bulldogs @
 LOCATION:Physical Education Complex\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -414,7 +419,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCoppin State Eagles @ Maryland E
 LOCATION:Hytche Center\, Princess Anne\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -428,7 +433,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCoppin State Eagles @ Norfolk St
 LOCATION:Joseph G. Echols Hall\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -442,7 +447,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHoward Bison @ Coppin State Eagl
 LOCATION:Physical Education Complex\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -456,7 +461,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMorgan State Bears @ Coppin Stat
 LOCATION:Physical Education Complex\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

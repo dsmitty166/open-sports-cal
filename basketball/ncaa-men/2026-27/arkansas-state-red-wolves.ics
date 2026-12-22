@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nToledo Rockets @ Arkansas State
 LOCATION:First National Bank Arena\, Jonesboro\, AR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nArkansas State Red Wolves @ Alab
 LOCATION:Coleman Coliseum\, Tuscaloosa\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -47,7 +47,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUT Martin Skyhawks @ Arkansas St
 LOCATION:First National Bank Arena\, Jonesboro\, AR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -62,7 +62,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDillard Blue Devils @ Arkansas S
 LOCATION:First National Bank Arena\, Jonesboro\, AR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -77,37 +77,37 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nArkansas-Pine Bluff Golden Lions
 LOCATION:First National Bank Arena\, Jonesboro\, AR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401929445@open-sports-cal
-DTSTART:20261123T203000Z
-DTEND:20261123T233000Z
-SUMMARY:Arkansas State Red Wolves @ Southern Utah Thunderbirds
-DESCRIPTION:NCAA Men's Basketball 2026-27\nArkansas State Red Wolves @ Sout
- hern Utah Thunderbirds\nOcean Bank Convocation Center\, Miami\, FL\nNeutra
+DTSTART:20261123T204500Z
+DTEND:20261123T234500Z
+SUMMARY:Southern Utah Thunderbirds @ Arkansas State Red Wolves
+DESCRIPTION:NCAA Men's Basketball 2026-27\nSouthern Utah Thunderbirds @ Ark
+ ansas State Red Wolves\nOcean Bank Convocation Center\, Miami\, FL\nNeutra
  l site\nBroadcast: ESPN+ (streaming)
 LOCATION:Ocean Bank Convocation Center\, Miami\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924267@open-sports-cal
-DTSTART:20261124T203000Z
-DTEND:20261124T233000Z
-SUMMARY:Long Beach State Beach @ Arkansas State Red Wolves
-DESCRIPTION:NCAA Men's Basketball 2026-27\nLong Beach State Beach @ Arkansa
- s State Red Wolves\nOcean Bank Convocation Center\, Miami\, FL\nNeutral si
+DTSTART:20261124T204500Z
+DTEND:20261124T234500Z
+SUMMARY:Arkansas State Red Wolves @ Long Beach State Beach
+DESCRIPTION:NCAA Men's Basketball 2026-27\nArkansas State Red Wolves @ Long
+  Beach State Beach\nOcean Bank Convocation Center\, Miami\, FL\nNeutral si
  te\nBroadcast: ESPN+ (streaming)
 LOCATION:Ocean Bank Convocation Center\, Miami\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -122,7 +122,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nArkansas State Red Wolves @ Flor
 LOCATION:Ocean Bank Convocation Center\, Miami\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -137,7 +137,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRice Owls @ Arkansas State Red W
 LOCATION:First National Bank Arena\, Jonesboro\, AR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -152,7 +152,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMissouri State Bears @ Arkansas
 LOCATION:First National Bank Arena\, Jonesboro\, AR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -167,7 +167,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLittle Rock Trojans @ Arkansas S
 LOCATION:First National Bank Arena\, Jonesboro\, AR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -177,13 +177,15 @@ DTSTART:20261212T200000Z
 DTEND:20261212T230000Z
 SUMMARY:Arkansas State Red Wolves @ St. Thomas Tommies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nArkansas State Red Wolves @ St. 
- Thomas Tommies\nLee & Penny Anderson Arena\, Saint Paul\, MN\nBroadcast: B
- roadcast not announced
+ Thomas Tommies\nLee & Penny Anderson Arena\, Saint Paul\, MN\nBroadcast: S
+ ummit League Network (streaming) / Midco Sports Plus (streaming)
 LOCATION:Lee & Penny Anderson Arena\, Saint Paul\, MN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911948@open-sports-cal
@@ -196,7 +198,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Alabama Jaguars @ Arkansas
 LOCATION:First National Bank Arena\, Jonesboro\, AR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -211,7 +213,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nGeorgia Southern Eagles @ Arkans
 LOCATION:First National Bank Arena\, Jonesboro\, AR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -226,7 +228,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCrowley's Ridge Pioneers @ Arkan
 LOCATION:First National Bank Arena\, Jonesboro\, AR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -241,7 +243,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nArkansas State Red Wolves @ Jame
 LOCATION:Atlantic Union Bank Center\, Harrisonburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -251,13 +253,14 @@ DTSTART:20270102T210000Z
 DTEND:20270103T000000Z
 SUMMARY:Arkansas State Red Wolves @ Marshall Thundering Herd
 DESCRIPTION:NCAA Men's Basketball 2026-27\nArkansas State Red Wolves @ Mars
- hall Thundering Herd\nCam Henderson Center\, Huntington\, WV\nBroadcast: B
- roadcast not announced
+ hall Thundering Herd\nCam Henderson Center\, Huntington\, WV\nBroadcast: E
+ SPN+ (streaming)
 LOCATION:Cam Henderson Center\, Huntington\, WV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911972@open-sports-cal
@@ -266,12 +269,13 @@ DTEND:20270108T040000Z
 SUMMARY:App State Mountaineers @ Arkansas State Red Wolves
 DESCRIPTION:NCAA Men's Basketball 2026-27\nApp State Mountaineers @ Arkansa
  s State Red Wolves\nFirst National Bank Arena\, Jonesboro\, AR\nBroadcast:
-  Broadcast not announced
+  ESPN+ (streaming)
 LOCATION:First National Bank Arena\, Jonesboro\, AR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911981@open-sports-cal
@@ -280,12 +284,13 @@ DTEND:20270109T230000Z
 SUMMARY:Georgia State Panthers @ Arkansas State Red Wolves
 DESCRIPTION:NCAA Men's Basketball 2026-27\nGeorgia State Panthers @ Arkansa
  s State Red Wolves\nFirst National Bank Arena\, Jonesboro\, AR\nBroadcast:
-  Broadcast not announced
+  ESPN+ (streaming)
 LOCATION:First National Bank Arena\, Jonesboro\, AR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911989@open-sports-cal
@@ -293,13 +298,14 @@ DTSTART:20270115T003000Z
 DTEND:20270115T033000Z
 SUMMARY:Arkansas State Red Wolves @ Louisiana Tech Bulldogs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nArkansas State Red Wolves @ Loui
- siana Tech Bulldogs\nThomas Assembly Center\, Ruston\, LA\nBroadcast: Broa
- dcast not announced
+ siana Tech Bulldogs\nThomas Assembly Center\, Ruston\, LA\nBroadcast: ESPN
+ + (streaming)
 LOCATION:Thomas Assembly Center\, Ruston\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911995@open-sports-cal
@@ -308,12 +314,13 @@ DTEND:20270116T233000Z
 SUMMARY:Southern Miss Golden Eagles @ Arkansas State Red Wolves
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSouthern Miss Golden Eagles @ Ar
  kansas State Red Wolves\nFirst National Bank Arena\, Jonesboro\, AR\nBroad
- cast: Broadcast not announced
+ cast: ESPN+ (streaming)
 LOCATION:First National Bank Arena\, Jonesboro\, AR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401912007@open-sports-cal
@@ -321,13 +328,14 @@ DTSTART:20270124T000000Z
 DTEND:20270124T030000Z
 SUMMARY:Arkansas State Red Wolves @ Old Dominion Monarchs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nArkansas State Red Wolves @ Old 
- Dominion Monarchs\nChartway Arena\, Norfolk\, VA\nBroadcast: Broadcast not
-  announced
+ Dominion Monarchs\nChartway Arena\, Norfolk\, VA\nBroadcast: ESPN+ (stream
+ ing)
 LOCATION:Chartway Arena\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401912013@open-sports-cal
@@ -336,12 +344,13 @@ DTEND:20270128T040000Z
 SUMMARY:Louisiana Ragin' Cajuns @ Arkansas State Red Wolves
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLouisiana Ragin' Cajuns @ Arkans
  as State Red Wolves\nFirst National Bank Arena\, Jonesboro\, AR\nBroadcast
- : Broadcast not announced
+ : ESPN+ (streaming)
 LOCATION:First National Bank Arena\, Jonesboro\, AR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401912023@open-sports-cal
@@ -349,12 +358,13 @@ DTSTART:20270130T213000Z
 DTEND:20270131T003000Z
 SUMMARY:Arkansas State Red Wolves @ Troy Trojans
 DESCRIPTION:NCAA Men's Basketball 2026-27\nArkansas State Red Wolves @ Troy
-  Trojans\nTrojan Arena\, Troy\, AL\nBroadcast: Broadcast not announced
+  Trojans\nTrojan Arena\, Troy\, AL\nBroadcast: ESPN+ (streaming)
 LOCATION:Trojan Arena\, Troy\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401912029@open-sports-cal
@@ -367,7 +377,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nArkansas State Red Wolves @ Sout
 LOCATION:Mitchell Center\, Mobile\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -381,7 +391,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUL Monroe Warhawks @ Arkansas St
 LOCATION:First National Bank Arena\, Jonesboro\, AR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -395,7 +405,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTroy Trojans @ Arkansas State Re
 LOCATION:First National Bank Arena\, Jonesboro\, AR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -409,7 +419,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nArkansas State Red Wolves @ Loui
 LOCATION:Cajundome\, Lafayette\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -423,7 +433,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nArkansas State Red Wolves @ UL M
 LOCATION:b1Bank Fant Coliseum\, Monroe\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -437,7 +447,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nArkansas State Red Wolves @ Sout
 LOCATION:Reed Green Coliseum\, Hattiesburg\, MS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -451,7 +461,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLouisiana Tech Bulldogs @ Arkans
 LOCATION:First National Bank Arena\, Jonesboro\, AR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

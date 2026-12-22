@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBellarmine Knights @ Vanderbilt
 LOCATION:Memorial Gymnasium (TN)\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBellarmine Knights @ Indiana Hoo
 LOCATION:Simon Skjodt Assembly Hall\, Bloomington\, IN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:Peacock (streaming)
 END:VEVENT
@@ -46,7 +46,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBellarmine Knights @ Miami (OH)
 LOCATION:Millett Hall\, Oxford\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -60,7 +60,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFranklin Grizzlies @ Bellarmine
 LOCATION:Knights Hall\, Louisville\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -75,7 +75,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthern Illinois Huskies @ Bell
 LOCATION:Knights Hall\, Louisville\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -89,7 +89,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBellarmine Knights @ Illinois St
 LOCATION:CEFCU Arena\, Normal\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -104,22 +104,24 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBellarmine Knights @ Eastern Ken
 LOCATION:Baptist Health Arena\, Richmond\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921030@open-sports-cal
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Bellarmine Knights @ Georgia Southern Eagles
-DESCRIPTION:NCAA Men's Basketball 2026-27\nBellarmine Knights @ Georgia Sou
- thern Eagles\nTruist Arena\, Highland Heights\, KY\nNeutral site\nStart ti
- me TBD\nBroadcast: Broadcast not announced
+DTSTART:20261125T000000Z
+DTEND:20261125T030000Z
+SUMMARY:Georgia Southern Eagles @ Bellarmine Knights
+DESCRIPTION:NCAA Men's Basketball 2026-27\nGeorgia Southern Eagles @ Bellar
+ mine Knights\nTruist Arena\, Highland Heights\, KY\nNeutral site\nBroadcas
+ t: ESPN+ (streaming)
 LOCATION:Truist Arena\, Highland Heights\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921108@open-sports-cal
@@ -128,13 +130,13 @@ DTEND:20261126T030000Z
 SUMMARY:Bellarmine Knights @ Northern Kentucky Norse
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBellarmine Knights @ Northern Ke
  ntucky Norse\nTruist Arena\, Highland Heights\, KY\nBroadcast: ESPN+ (stre
- aming)
+ aming) / RESN (streaming)
 LOCATION:Truist Arena\, Highland Heights\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / RESN (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401902282@open-sports-cal
@@ -146,7 +148,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBellarmine Knights @ Butler Bull
 LOCATION:Hinkle Fieldhouse\, Indianapolis\, IN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -161,7 +163,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBellarmine Knights @ Morehead St
 LOCATION:Ellis T. Johnson Arena\, Morehead\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -176,7 +178,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEastern Illinois Panthers @ Bell
 LOCATION:Knights Hall\, Louisville\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -190,7 +192,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSpalding Pelicans @ Bellarmine K
 LOCATION:Knights Hall\, Louisville\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -205,7 +207,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBellarmine Knights @ Southern In
 LOCATION:Liberty Arena (IN)\, Evansville\, IN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -220,7 +222,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBellarmine Knights @ Austin Peay
 LOCATION:F&M Bank Arena\, Clarksville\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -235,7 +237,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIU Columbus Crimson Pride @ Bell
 LOCATION:Knights Hall\, Louisville\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -249,7 +251,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Alabama Lions @ Bellarmine
 LOCATION:Knights Hall\, Louisville\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -259,13 +261,13 @@ DTSTART:20270102T190000Z
 DTEND:20270102T220000Z
 SUMMARY:West Georgia Wolves @ Bellarmine Knights
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Georgia Wolves @ Bellarmine
-  Knights\nKnights Hall\, Louisville\, KY\nBroadcast: Broadcast not announc
- ed
+  Knights\nKnights Hall\, Louisville\, KY\nBroadcast: ESPN+ (streaming)
 LOCATION:Knights Hall\, Louisville\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905401@open-sports-cal
@@ -273,13 +275,13 @@ DTSTART:20270108T000000Z
 DTEND:20270108T030000Z
 SUMMARY:Bellarmine Knights @ North Florida Ospreys
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBellarmine Knights @ North Flori
- da Ospreys\nUNF Arena\, Jacksonville\, FL\nBroadcast: Broadcast not announ
- ced
+ da Ospreys\nUNF Arena\, Jacksonville\, FL\nBroadcast: ESPN+ (streaming)
 LOCATION:UNF Arena\, Jacksonville\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905403@open-sports-cal
@@ -287,13 +289,14 @@ DTSTART:20270109T230000Z
 DTEND:20270110T020000Z
 SUMMARY:Bellarmine Knights @ Jacksonville Dolphins
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBellarmine Knights @ Jacksonvill
- e Dolphins\nSwisher Gymnasium\, Jacksonville\, FL\nBroadcast: Broadcast no
- t announced
+ e Dolphins\nSwisher Gymnasium\, Jacksonville\, FL\nBroadcast: ESPN+ (strea
+ ming)
 LOCATION:Swisher Gymnasium\, Jacksonville\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905407@open-sports-cal
@@ -301,13 +304,14 @@ DTSTART:20270115T000000Z
 DTEND:20270115T030000Z
 SUMMARY:Florida Gulf Coast Eagles @ Bellarmine Knights
 DESCRIPTION:NCAA Men's Basketball 2026-27\nFlorida Gulf Coast Eagles @ Bell
- armine Knights\nKnights Hall\, Louisville\, KY\nBroadcast: Broadcast not a
- nnounced
+ armine Knights\nKnights Hall\, Louisville\, KY\nBroadcast: ESPN+ (streamin
+ g)
 LOCATION:Knights Hall\, Louisville\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905411@open-sports-cal
@@ -315,12 +319,13 @@ DTSTART:20270116T190000Z
 DTEND:20270116T220000Z
 SUMMARY:Stetson Hatters @ Bellarmine Knights
 DESCRIPTION:NCAA Men's Basketball 2026-27\nStetson Hatters @ Bellarmine Kni
- ghts\nKnights Hall\, Louisville\, KY\nBroadcast: Broadcast not announced
+ ghts\nKnights Hall\, Louisville\, KY\nBroadcast: ESPN+ (streaming)
 LOCATION:Knights Hall\, Louisville\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905417@open-sports-cal
@@ -328,12 +333,13 @@ DTSTART:20270124T010000Z
 DTEND:20270124T040000Z
 SUMMARY:Bellarmine Knights @ Lipscomb Bisons
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBellarmine Knights @ Lipscomb Bi
- sons\nAllen Arena\, Nashville\, TN\nBroadcast: Broadcast not announced
+ sons\nAllen Arena\, Nashville\, TN\nBroadcast: ESPN+ (streaming)
 LOCATION:Allen Arena\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905421@open-sports-cal
@@ -341,13 +347,13 @@ DTSTART:20270129T000000Z
 DTEND:20270129T030000Z
 SUMMARY:Bellarmine Knights @ Queens University Royals
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBellarmine Knights @ Queens Univ
- ersity Royals\nCurry Arena\, Charlotte\, NC\nBroadcast: Broadcast not anno
- unced
+ ersity Royals\nCurry Arena\, Charlotte\, NC\nBroadcast: ESPN+ (streaming)
 LOCATION:Curry Arena\, Charlotte\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905425@open-sports-cal
@@ -355,13 +361,14 @@ DTSTART:20270130T180000Z
 DTEND:20270130T210000Z
 SUMMARY:Bellarmine Knights @ West Florida Argonauts
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBellarmine Knights @ West Florid
- a Argonauts\nUWF Field House\, Pensacola\, FL\nBroadcast: Broadcast not an
- nounced
+ a Argonauts\nUWF Field House\, Pensacola\, FL\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:UWF Field House\, Pensacola\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905429@open-sports-cal
@@ -374,7 +381,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nJacksonville Dolphins @ Bellarmi
 LOCATION:Knights Hall\, Louisville\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -388,7 +395,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Florida Ospreys @ Bellarmi
 LOCATION:Knights Hall\, Louisville\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -402,7 +409,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBellarmine Knights @ Stetson Hat
 LOCATION:Insight Credit Union Arena at Edmunds Center\, DeLand\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -416,7 +423,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBellarmine Knights @ Florida Gul
 LOCATION:Alico Arena\, Fort Myers\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -429,7 +436,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLipscomb Bisons @ Bellarmine Kni
 LOCATION:Knights Hall\, Louisville\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -443,7 +450,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Florida Argonauts @ Bellarm
 LOCATION:Knights Hall\, Louisville\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -457,7 +464,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nQueens University Royals @ Bella
 LOCATION:Knights Hall\, Louisville\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

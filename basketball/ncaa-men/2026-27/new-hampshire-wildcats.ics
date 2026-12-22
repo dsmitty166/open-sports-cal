@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Hampshire Wildcats @ Brown B
 LOCATION:Pizzitola Sports Center\, Providence\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -27,12 +27,12 @@ DTSTART:20261106T000000Z
 DTEND:20261106T030000Z
 SUMMARY:New Hampshire Wildcats @ Rider Broncs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Hampshire Wildcats @ Rider B
- roncs\nAlumni Gymnasium (Rider)\, Lawrenceville\, NJ\nBroadcast: ESPN+ (st
- reaming)
-LOCATION:Alumni Gymnasium (Rider)\, Lawrenceville\, NJ
+ roncs\nCanastra Hammer Arena\, Lawrenceville\, NJ\nBroadcast: ESPN+ (strea
+ ming)
+LOCATION:Canastra Hammer Arena\, Lawrenceville\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -47,7 +47,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSacred Heart Pioneers @ New Hamp
 LOCATION:Lundholm Gymnasium\, Durham\, NH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -62,7 +62,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nThomas College Terriers @ New Ha
 LOCATION:Lundholm Gymnasium\, Durham\, NH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -77,7 +77,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Hampshire Wildcats @ Boston
 LOCATION:Conte Forum\, Chestnut Hill\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -87,26 +87,28 @@ DTSTART:20261119T010000Z
 DTEND:20261119T040000Z
 SUMMARY:New Hampshire Wildcats @ Stonehill Skyhawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Hampshire Wildcats @ Stonehi
- ll Skyhawks\nMerkert Gymnasium\, South Easton\, MA\nBroadcast: Broadcast n
- ot announced
+ ll Skyhawks\nMerkert Gymnasium\, South Easton\, MA\nBroadcast: NEC Front R
+ ow
 LOCATION:Merkert Gymnasium\, South Easton\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:NEC Front Row
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401923312@open-sports-cal
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
+DTSTART:20261121T180000Z
+DTEND:20261121T210000Z
 SUMMARY:New Hampshire Wildcats @ New Haven Chargers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Hampshire Wildcats @ New Hav
- en Chargers\nJeffery P. Hazell Athletics Center\, West Haven\, CT\nStart t
- ime TBD\nBroadcast: Broadcast not announced
+ en Chargers\nJeffery P. Hazell Athletics Center\, West Haven\, CT\nBroadca
+ st: Broadcast not announced
 LOCATION:Jeffery P. Hazell Athletics Center\, West Haven\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920889@open-sports-cal
@@ -118,7 +120,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Hampshire Wildcats @ Seton H
 LOCATION:Prudential Center\, Newark\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -133,7 +135,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Hampshire Wildcats @ Holy Cr
 LOCATION:Hart Center Arena\, Worcester\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -147,7 +149,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHarvard Crimson @ New Hampshire
 LOCATION:Lundholm Gymnasium\, Durham\, NH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -157,13 +159,14 @@ DTSTART:20261205T213000Z
 DTEND:20261206T003000Z
 SUMMARY:New Hampshire Wildcats @ Boston University Terriers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Hampshire Wildcats @ Boston 
- University Terriers\nCase Gym\, Boston\, MA\nBroadcast: ESPN+ (streaming)
+ University Terriers\nCase Gym\, Boston\, MA\nBroadcast: ESPN+ (streaming) 
+ / Patriot League TV (streaming)
 LOCATION:Case Gym\, Boston\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401909530@open-sports-cal
@@ -176,7 +179,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Hampshire Wildcats @ Marquet
 LOCATION:Fiserv Forum\, Milwaukee\, WI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -191,7 +194,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDartmouth Big Green @ New Hampsh
 LOCATION:Lundholm Gymnasium\, Durham\, NH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -205,7 +208,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nManhattan Jaspers @ New Hampshir
 LOCATION:Lundholm Gymnasium\, Durham\, NH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -219,7 +222,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFairfield Stags @ New Hampshire
 LOCATION:Lundholm Gymnasium\, Durham\, NH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -233,23 +236,24 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Hampshire Wildcats @ Iowa St
 LOCATION:Hilton Coliseum\, Ames\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:CBSSN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401913273@open-sports-cal
-DTSTART:20270102T190000Z
-DTEND:20270102T220000Z
+DTSTART:20270102T170000Z
+DTEND:20270102T200000Z
 SUMMARY:New Hampshire Wildcats @ UMass Lowell River Hawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Hampshire Wildcats @ UMass L
  owell River Hawks\nKennedy Family Athletic Complex\, Lowell\, MA\nBroadcas
- t: Broadcast not announced
+ t: ESPNU
 LOCATION:Kennedy Family Athletic Complex\, Lowell\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPNU
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401913276@open-sports-cal
@@ -257,13 +261,13 @@ DTSTART:20270107T230000Z
 DTEND:20270108T020000Z
 SUMMARY:UMBC Retrievers @ New Hampshire Wildcats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUMBC Retrievers @ New Hampshire 
- Wildcats\nLundholm Gymnasium\, Durham\, NH\nBroadcast: Broadcast not annou
- nced
+ Wildcats\nLundholm Gymnasium\, Durham\, NH\nBroadcast: ESPN+ (streaming)
 LOCATION:Lundholm Gymnasium\, Durham\, NH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401913280@open-sports-cal
@@ -271,13 +275,13 @@ DTSTART:20270109T170000Z
 DTEND:20270109T200000Z
 SUMMARY:NJIT Highlanders @ New Hampshire Wildcats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNJIT Highlanders @ New Hampshire
-  Wildcats\nLundholm Gymnasium\, Durham\, NH\nBroadcast: Broadcast not anno
- unced
+  Wildcats\nLundholm Gymnasium\, Durham\, NH\nBroadcast: ESPN+ (streaming)
 LOCATION:Lundholm Gymnasium\, Durham\, NH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401913284@open-sports-cal
@@ -285,13 +289,14 @@ DTSTART:20270114T230000Z
 DTEND:20270115T020000Z
 SUMMARY:Vermont Catamounts @ New Hampshire Wildcats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nVermont Catamounts @ New Hampshi
- re Wildcats\nLundholm Gymnasium\, Durham\, NH\nBroadcast: Broadcast not an
- nounced
+ re Wildcats\nLundholm Gymnasium\, Durham\, NH\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:Lundholm Gymnasium\, Durham\, NH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401913294@open-sports-cal
@@ -299,13 +304,13 @@ DTSTART:20270121T233000Z
 DTEND:20270122T023000Z
 SUMMARY:New Hampshire Wildcats @ UAlbany Great Danes
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Hampshire Wildcats @ UAlbany
-  Great Danes\nBroadview Center\, Albany\, NY\nBroadcast: Broadcast not ann
- ounced
+  Great Danes\nBroadview Center\, Albany\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Broadview Center\, Albany\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401913295@open-sports-cal
@@ -313,13 +318,14 @@ DTSTART:20270123T190000Z
 DTEND:20270123T220000Z
 SUMMARY:New Hampshire Wildcats @ Binghamton Bearcats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Hampshire Wildcats @ Bingham
- ton Bearcats\nEvents Center (Binghamton)\, Binghamton\, NY\nBroadcast: Bro
- adcast not announced
+ ton Bearcats\nEvents Center (Binghamton)\, Binghamton\, NY\nBroadcast: ESP
+ N+ (streaming)
 LOCATION:Events Center (Binghamton)\, Binghamton\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401913300@open-sports-cal
@@ -327,13 +333,13 @@ DTSTART:20270128T230000Z
 DTEND:20270129T020000Z
 SUMMARY:Bryant Bulldogs @ New Hampshire Wildcats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBryant Bulldogs @ New Hampshire 
- Wildcats\nLundholm Gymnasium\, Durham\, NH\nBroadcast: Broadcast not annou
- nced
+ Wildcats\nLundholm Gymnasium\, Durham\, NH\nBroadcast: ESPN+ (streaming)
 LOCATION:Lundholm Gymnasium\, Durham\, NH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401913303@open-sports-cal
@@ -342,12 +348,13 @@ DTEND:20270130T220000Z
 SUMMARY:New Hampshire Wildcats @ Maine Black Bears
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Hampshire Wildcats @ Maine B
  lack Bears\nSkip Chappelle Court in Memorial Gymnasium\, Orono\, ME\nBroad
- cast: Broadcast not announced
+ cast: ESPN+ (streaming)
 LOCATION:Skip Chappelle Court in Memorial Gymnasium\, Orono\, ME
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401913310@open-sports-cal
@@ -360,7 +367,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Hampshire Wildcats @ Vermont
 LOCATION:Patrick Gymnasium\, Burlington\, VT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -374,7 +381,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUMass Lowell River Hawks @ New H
 LOCATION:Lundholm Gymnasium\, Durham\, NH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -388,7 +395,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Hampshire Wildcats @ NJIT Hi
 LOCATION:Joel & Diane Bloom Wellness and Events Center\, Newark\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -402,7 +409,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Hampshire Wildcats @ UMBC Re
 LOCATION:Chesapeake Employers Insurance Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -416,7 +423,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMaine Black Bears @ New Hampshir
 LOCATION:Lundholm Gymnasium\, Durham\, NH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -430,7 +437,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUAlbany Great Danes @ New Hampsh
 LOCATION:Lundholm Gymnasium\, Durham\, NH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -444,7 +451,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBinghamton Bearcats @ New Hampsh
 LOCATION:Lundholm Gymnasium\, Durham\, NH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -458,7 +465,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Hampshire Wildcats @ Bryant
 LOCATION:Chace Athletic Center\, Smithfield\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

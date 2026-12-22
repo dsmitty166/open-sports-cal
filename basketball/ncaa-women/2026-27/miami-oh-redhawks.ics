@@ -17,7 +17,7 @@ LOCATION:Millett Hall\, Oxford\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -33,7 +33,7 @@ LOCATION:Show Me Center\, Cape Girardeau\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -48,7 +48,7 @@ LOCATION:Millett Hall\, Oxford\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -56,15 +56,15 @@ BEGIN:VEVENT
 UID:ncaa-women-401929149@open-sports-cal
 DTSTART:20261111T153000Z
 DTEND:20261111T183000Z
-SUMMARY:Mount Vernon Nazarene MT VERNON (OH) @ Miami (OH) RedHawks
-DESCRIPTION:NCAA Women's Basketball 2026-27\nMount Vernon Nazarene MT VERNO
- N (OH) @ Miami (OH) RedHawks\nMillett Hall\, Oxford\, OH\nBroadcast: ESPN+
-  (streaming)
+SUMMARY:Mount Vernon Nazarene Cougars @ Miami (OH) RedHawks
+DESCRIPTION:NCAA Women's Basketball 2026-27\nMount Vernon Nazarene Cougars 
+ @ Miami (OH) RedHawks\nMillett Hall\, Oxford\, OH\nBroadcast: ESPN+ (strea
+ ming)
 LOCATION:Millett Hall\, Oxford\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -79,7 +79,7 @@ LOCATION:Millett Hall\, Oxford\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -95,7 +95,7 @@ LOCATION:Liberty Arena (IN)\, Evansville\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -106,28 +106,30 @@ DTEND:20261127T050000Z
 SUMMARY:Cincinnati Bearcats @ Miami (OH) RedHawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCincinnati Bearcats @ Miami (O
  H) RedHawks\nHard Rock Hotel Riviera Maya\, Cancun\, Mexico\nNeutral site\
- nBroadcast: Broadcast not announced
+ nBroadcast: FloSports (streaming)
 LOCATION:Hard Rock Hotel Riviera Maya\, Cancun\, Mexico
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Cancun
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401903574@open-sports-cal
-DTSTART:20261127T233000Z
-DTEND:20261128T023000Z
+DTSTART:20261127T235000Z
+DTEND:20261128T025000Z
 SUMMARY:Miami (OH) RedHawks @ Kansas Jayhawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMiami (OH) RedHawks @ Kansas J
  ayhawks\nHard Rock Hotel Riviera Maya\, Cancun\, Mexico\nNeutral site\nBro
- adcast: Broadcast not announced
+ adcast: FloSports (streaming)
 LOCATION:Hard Rock Hotel Riviera Maya\, Cancun\, Mexico
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Cancun
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919705@open-sports-cal
@@ -140,7 +142,7 @@ LOCATION:Millett Hall\, Oxford\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -156,7 +158,7 @@ LOCATION:E.A. Diddle Arena\, Bowling Green\, KY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -166,14 +168,15 @@ DTSTART:20261216T233000Z
 DTEND:20261217T023000Z
 SUMMARY:Miami (OH) RedHawks @ Ohio State Buckeyes
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMiami (OH) RedHawks @ Ohio Sta
- te Buckeyes\nSchottenstein Center\, Columbus\, OH\nBroadcast: Broadcast no
- t announced
+ te Buckeyes\nSchottenstein Center\, Columbus\, OH\nBroadcast: B1G+ (stream
+ ing)
 LOCATION:Schottenstein Center\, Columbus\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401929026@open-sports-cal
@@ -186,7 +189,7 @@ LOCATION:Kress Center\, Green Bay\, WI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -196,13 +199,14 @@ DTSTART:20270102T190000Z
 DTEND:20270102T220000Z
 SUMMARY:Miami (OH) RedHawks @ Buffalo Bulls
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMiami (OH) RedHawks @ Buffalo 
- Bulls\nBroadview Arena\, Buffalo\, NY\nBroadcast: Broadcast not announced
+ Bulls\nBroadview Arena\, Buffalo\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Broadview Arena\, Buffalo\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401909359@open-sports-cal
@@ -210,13 +214,14 @@ DTSTART:20270107T000000Z
 DTEND:20270107T030000Z
 SUMMARY:Toledo Rockets @ Miami (OH) RedHawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nToledo Rockets @ Miami (OH) Re
- dHawks\nMillett Hall\, Oxford\, OH\nBroadcast: Broadcast not announced
+ dHawks\nMillett Hall\, Oxford\, OH\nBroadcast: ESPN+ (streaming)
 LOCATION:Millett Hall\, Oxford\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401909362@open-sports-cal
@@ -224,14 +229,14 @@ DTSTART:20270109T160000Z
 DTEND:20270109T190000Z
 SUMMARY:Miami (OH) RedHawks @ Ball State Cardinals
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMiami (OH) RedHawks @ Ball Sta
- te Cardinals\nWorthen Arena\, Muncie\, IN\nBroadcast: Broadcast not announ
- ced
+ te Cardinals\nWorthen Arena\, Muncie\, IN\nBroadcast: ESPN+ (streaming)
 LOCATION:Worthen Arena\, Muncie\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401909371@open-sports-cal
@@ -239,14 +244,15 @@ DTSTART:20270114T000000Z
 DTEND:20270114T030000Z
 SUMMARY:Massachusetts Minutewomen @ Miami (OH) RedHawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMassachusetts Minutewomen @ Mi
- ami (OH) RedHawks\nMillett Hall\, Oxford\, OH\nBroadcast: Broadcast not an
- nounced
+ ami (OH) RedHawks\nMillett Hall\, Oxford\, OH\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:Millett Hall\, Oxford\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401909376@open-sports-cal
@@ -254,14 +260,15 @@ DTSTART:20270116T180000Z
 DTEND:20270116T210000Z
 SUMMARY:Central Michigan Chippewas @ Miami (OH) RedHawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCentral Michigan Chippewas @ M
- iami (OH) RedHawks\nMillett Hall\, Oxford\, OH\nBroadcast: Broadcast not a
- nnounced
+ iami (OH) RedHawks\nMillett Hall\, Oxford\, OH\nBroadcast: ESPN+ (streamin
+ g)
 LOCATION:Millett Hall\, Oxford\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401909384@open-sports-cal
@@ -269,13 +276,14 @@ DTSTART:20270121T000000Z
 DTEND:20270121T030000Z
 SUMMARY:Miami (OH) RedHawks @ Toledo Rockets
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMiami (OH) RedHawks @ Toledo R
- ockets\nSavage Arena\, Toledo\, OH\nBroadcast: Broadcast not announced
+ ockets\nSavage Arena\, Toledo\, OH\nBroadcast: ESPN+ (streaming)
 LOCATION:Savage Arena\, Toledo\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401909390@open-sports-cal
@@ -283,14 +291,14 @@ DTSTART:20270123T180000Z
 DTEND:20270123T210000Z
 SUMMARY:Miami (OH) RedHawks @ Ohio Bobcats
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMiami (OH) RedHawks @ Ohio Bob
- cats\nConvocation Center (OH)\, Athens\, OH\nBroadcast: Broadcast not anno
- unced
+ cats\nConvocation Center (OH)\, Athens\, OH\nBroadcast: ESPN+ (streaming)
 LOCATION:Convocation Center (OH)\, Athens\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401909395@open-sports-cal
@@ -298,14 +306,14 @@ DTSTART:20270128T000000Z
 DTEND:20270128T030000Z
 SUMMARY:Western Michigan Broncos @ Miami (OH) RedHawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nWestern Michigan Broncos @ Mia
- mi (OH) RedHawks\nMillett Hall\, Oxford\, OH\nBroadcast: Broadcast not ann
- ounced
+ mi (OH) RedHawks\nMillett Hall\, Oxford\, OH\nBroadcast: ESPN+ (streaming)
 LOCATION:Millett Hall\, Oxford\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401909398@open-sports-cal
@@ -319,7 +327,7 @@ LOCATION:Millett Hall\, Oxford\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -334,7 +342,7 @@ LOCATION:McGuirk Arena\, Mount Pleasant\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -349,7 +357,7 @@ LOCATION:Millett Hall\, Oxford\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -364,7 +372,7 @@ LOCATION:Gervin GameAbove Center\, Ypsilanti\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -379,7 +387,7 @@ LOCATION:Millett Hall\, Oxford\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -393,7 +401,7 @@ LOCATION:James A. Rhodes Arena\, Akron\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -408,7 +416,7 @@ LOCATION:Mullins Center\, Amherst\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -422,7 +430,7 @@ LOCATION:Millett Hall\, Oxford\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -437,7 +445,7 @@ LOCATION:University Arena (MI)\, Kalamazoo\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -451,7 +459,7 @@ LOCATION:Millett Hall\, Oxford\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

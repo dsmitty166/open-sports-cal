@@ -16,7 +16,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPepperdine Waves @ Cornell Big R
 LOCATION:Newman Arena\, Ithaca\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -30,7 +30,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCornell Big Red @ Lehigh Mountai
 LOCATION:Stabler Arena\, Bethlehem\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -44,7 +44,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKeuka Storm @ Cornell Big Red\nN
 LOCATION:Newman Arena\, Ithaca\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -59,7 +59,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCornell Big Red @ St. Bonaventur
 LOCATION:Reilly Center\, Saint Bonaventure\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -73,7 +73,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUNC Greensboro Spartans @ Cornel
 LOCATION:Newman Arena\, Ithaca\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -87,7 +87,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCornell Big Red @ Syracuse Orang
 LOCATION:JMA Wireless Dome\, Syracuse\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACC Network
 END:VEVENT
@@ -97,25 +97,25 @@ DTSTART:20261121T190000Z
 DTEND:20261121T220000Z
 SUMMARY:Cornell Big Red @ Morgan State Bears
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCornell Big Red @ Morgan State B
- ears\nHill Field House\, Baltimore\, MD\nBroadcast: ESPN+ (streaming)
+ ears\nHill Field House\, Baltimore\, MD\nBroadcast: Broadcast not announce
+ d
 LOCATION:Hill Field House\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924723@open-sports-cal
-DTSTART:20261125T010000Z
-DTEND:20261125T040000Z
+DTSTART:20261125T013000Z
+DTEND:20261125T043000Z
 SUMMARY:Bucknell Bison @ Cornell Big Red
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBucknell Bison @ Cornell Big Red
  \nNewman Arena\, Ithaca\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Newman Arena\, Ithaca\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -129,7 +129,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSt. Lawrence Saints @ Cornell Bi
 LOCATION:Newman Arena\, Ithaca\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -139,13 +139,14 @@ DTSTART:20261203T000000Z
 DTEND:20261203T030000Z
 SUMMARY:Cornell Big Red @ Long Island University Sharks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCornell Big Red @ Long Island Un
- iversity Sharks\nBrooklyn Athletic Center\, Brooklyn\, NY\nBroadcast: Broa
- dcast not announced
+ iversity Sharks\nBrooklyn Athletic Center\, Brooklyn\, NY\nBroadcast: NEC 
+ Front Row
 LOCATION:Brooklyn Athletic Center\, Brooklyn\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:NEC Front Row
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920777@open-sports-cal
@@ -157,7 +158,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCornell Big Red @ Colgate Raider
 LOCATION:Cotterell Court\, Hamilton\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -171,7 +172,22 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUAlbany Great Danes @ Cornell Bi
 LOCATION:Newman Arena\, Ithaca\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-men-401937694@open-sports-cal
+DTSTART:20261210T000000Z
+DTEND:20261210T030000Z
+SUMMARY:Bryant & Stratton-Syracuse Bobcats @ Cornell Big Red
+DESCRIPTION:NCAA Men's Basketball 2026-27\nBryant & Stratton-Syracuse Bobca
+ ts @ Cornell Big Red\nNewman Arena\, Ithaca\, NY\nBroadcast: ESPN+ (stream
+ ing)
+LOCATION:Newman Arena\, Ithaca\, NY
+CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -182,13 +198,13 @@ DTEND:20261222T030000Z
 SUMMARY:Cornell Big Red @ Monmouth Hawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCornell Big Red @ Monmouth Hawks
  \nHackensack Meridian Athletic Center\, West Long Branch\, NJ\nBroadcast: 
- ESPN+ (streaming)
+ SNY / FloSports (streaming)
 LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:SNY / FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924726@open-sports-cal
@@ -196,13 +212,13 @@ DTSTART:20261229T030000Z
 DTEND:20261229T060000Z
 SUMMARY:Cornell Big Red @ Washington Huskies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCornell Big Red @ Washington Hus
- kies\nAlaska Airlines Arena\, Seattle\, WA\nBroadcast: Peacock (streaming)
+ kies\nAlaska Airlines Arena\, Seattle\, WA\nBroadcast: NBCSN
 LOCATION:Alaska Airlines Arena\, Seattle\, WA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
-X-BROADCAST:Peacock (streaming)
+X-BROADCAST:NBCSN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924727@open-sports-cal
@@ -214,7 +230,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCornell Big Red @ Gonzaga Bulldo
 LOCATION:McCarthey Athletic Center\, Spokane\, WA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:CW
 END:VEVENT
@@ -228,7 +244,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCornell Big Red @ Columbia Lions
 LOCATION:Levien Gymnasium\, New York\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -242,7 +258,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCornell Big Red @ Dartmouth Big
 LOCATION:Leede Arena\, Hanover\, NH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -256,7 +272,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBrown Bears @ Cornell Big Red\nN
 LOCATION:Newman Arena\, Ithaca\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -266,13 +282,13 @@ DTSTART:20270118T233000Z
 DTEND:20270119T023000Z
 SUMMARY:Yale Bulldogs @ Cornell Big Red
 DESCRIPTION:NCAA Men's Basketball 2026-27\nYale Bulldogs @ Cornell Big Red\
- nNewman Arena\, Ithaca\, NY\nBroadcast: ESPN+ (streaming)
+ nNewman Arena\, Ithaca\, NY\nBroadcast: ESPNU / ESPN+ (streaming)
 LOCATION:Newman Arena\, Ithaca\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPNU / ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920364@open-sports-cal
@@ -284,7 +300,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHarvard Crimson @ Cornell Big Re
 LOCATION:Newman Arena\, Ithaca\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -298,7 +314,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCornell Big Red @ Pennsylvania Q
 LOCATION:The Palestra\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -312,7 +328,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCornell Big Red @ Princeton Tige
 LOCATION:Jadwin Gymnasium\, Princeton\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -326,7 +342,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nColumbia Lions @ Cornell Big Red
 LOCATION:Newman Arena\, Ithaca\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -340,7 +356,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPennsylvania Quakers @ Cornell B
 LOCATION:Newman Arena\, Ithaca\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -354,7 +370,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPrinceton Tigers @ Cornell Big R
 LOCATION:Newman Arena\, Ithaca\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -368,7 +384,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCornell Big Red @ Harvard Crimso
 LOCATION:Lavietes Pavilion\, Cambridge\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -382,7 +398,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCornell Big Red @ Brown Bears\nP
 LOCATION:Pizzitola Sports Center\, Providence\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -396,7 +412,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCornell Big Red @ Yale Bulldogs\
 LOCATION:John J. Lee Amphitheater\, New Haven\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -410,7 +426,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDartmouth Big Green @ Cornell Bi
 LOCATION:Newman Arena\, Ithaca\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT

@@ -17,7 +17,7 @@ DESCRIPTION:NCAA FBS Football 2026\nCoastal Carolina Chanticleers @ West Vi
 LOCATION:Milan Puskar Stadium\, Morgantown\, WV
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:TNT
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA FBS Football 2026\nFordham Rams @ Coastal Carolina Chantic
 LOCATION:Brooks Stadium (SC)\, Conway\, SC
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -45,7 +45,7 @@ DESCRIPTION:NCAA FBS Football 2026\nCoastal Carolina Chanticleers @ Delawar
 LOCATION:Delaware Stadium\, Newark\, DE
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:CBSSN
 END:VEVENT
@@ -59,7 +59,7 @@ DESCRIPTION:NCAA FBS Football 2026\nLiberty Flames @ Coastal Carolina Chant
 LOCATION:Brooks Stadium (SC)\, Conway\, SC
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN
 END:VEVENT
@@ -74,7 +74,7 @@ DESCRIPTION:NCAA FBS Football 2026\nGeorgia Southern Eagles @ Coastal Carol
 LOCATION:Brooks Stadium (SC)\, Conway\, SC
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -89,7 +89,7 @@ DESCRIPTION:NCAA FBS Football 2026\nCoastal Carolina Chanticleers @ Marshal
 LOCATION:Joan C. Edwards Stadium\, Huntington\, WV
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -103,7 +103,7 @@ DESCRIPTION:NCAA FBS Football 2026\nApp State Mountaineers @ Coastal Caroli
 LOCATION:Brooks Stadium (SC)\, Conway\, SC
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -118,7 +118,7 @@ DESCRIPTION:NCAA FBS Football 2026\nCoastal Carolina Chanticleers @ Georgia
 LOCATION:Center Parc Stadium\, Atlanta\, GA
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -133,7 +133,7 @@ DESCRIPTION:NCAA FBS Football 2026\nOld Dominion Monarchs @ Coastal Carolin
 LOCATION:Brooks Stadium (SC)\, Conway\, SC
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -148,34 +148,38 @@ DESCRIPTION:NCAA FBS Football 2026\nArkansas State Red Wolves @ Coastal Car
 LOCATION:Brooks Stadium (SC)\, Conway\, SC
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-fbs-401869946@open-sports-cal
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
+DTSTART:20261121T200000Z
+DTEND:20261121T230000Z
 SUMMARY:Coastal Carolina Chanticleers @ Louisiana Ragin' Cajuns
 DESCRIPTION:NCAA FBS Football 2026\nCoastal Carolina Chanticleers @ Louisia
- na Ragin' Cajuns\nOur Lady of Lourdes Stadium\, Lafayette\, LA\nStart time
-  TBD\nBroadcast: Broadcast not announced
+ na Ragin' Cajuns\nOur Lady of Lourdes Stadium\, Lafayette\, LA\nBroadcast:
+  ESPN+ (streaming)
 LOCATION:Our Lady of Lourdes Stadium\, Lafayette\, LA
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-fbs-401869947@open-sports-cal
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTART:20261128T190000Z
+DTEND:20261128T220000Z
 SUMMARY:Coastal Carolina Chanticleers @ James Madison Dukes
 DESCRIPTION:NCAA FBS Football 2026\nCoastal Carolina Chanticleers @ James M
- adison Dukes\nBridgeforth Stadium\, Harrisonburg\, VA\nStart time TBD\nBro
- adcast: Broadcast not announced
+ adison Dukes\nBridgeforth Stadium\, Harrisonburg\, VA\nBroadcast: ESPN+ (s
+ treaming)
 LOCATION:Bridgeforth Stadium\, Harrisonburg\, VA
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 END:VCALENDAR

@@ -17,7 +17,7 @@ DESCRIPTION:NCAA FBS Football 2026\nMurray State Racers @ Middle Tennessee
 LOCATION:Johnny "Red" Floyd Stadium\, Murfreesboro\, TN
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ DESCRIPTION:NCAA FBS Football 2026\nMiddle Tennessee Blue Raiders @ Marshal
 LOCATION:Joan C. Edwards Stadium\, Huntington\, WV
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -47,7 +47,7 @@ DESCRIPTION:NCAA FBS Football 2026\nNevada Wolf Pack @ Middle Tennessee Blu
 LOCATION:Johnny "Red" Floyd Stadium\, Murfreesboro\, TN
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -62,7 +62,7 @@ DESCRIPTION:NCAA FBS Football 2026\nMiddle Tennessee Blue Raiders @ Jackson
 LOCATION:AmFirst Stadium\, Jacksonville\, AL
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -77,7 +77,7 @@ DESCRIPTION:NCAA FBS Football 2026\nMiddle Tennessee Blue Raiders @ Kansas
 LOCATION:David Booth Kansas Memorial Stadium\, Lawrence\, KS
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPNU
 END:VEVENT
@@ -92,7 +92,7 @@ DESCRIPTION:NCAA FBS Football 2026\nDelaware Blue Hens @ Middle Tennessee B
 LOCATION:Johnny "Red" Floyd Stadium\, Murfreesboro\, TN
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:CBSSN
 END:VEVENT
@@ -106,7 +106,7 @@ DESCRIPTION:NCAA FBS Football 2026\nMiddle Tennessee Blue Raiders @ Florida
 LOCATION:Pitbull Stadium\, Miami\, FL
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:CBSSN
 END:VEVENT
@@ -121,7 +121,7 @@ DESCRIPTION:NCAA FBS Football 2026\nKennesaw State Owls @ Middle Tennessee
 LOCATION:Johnny "Red" Floyd Stadium\, Murfreesboro\, TN
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:CBSSN
 END:VEVENT
@@ -136,7 +136,7 @@ DESCRIPTION:NCAA FBS Football 2026\nWestern Kentucky Hilltoppers @ Middle T
 LOCATION:Johnny "Red" Floyd Stadium\, Murfreesboro\, TN
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -150,7 +150,7 @@ DESCRIPTION:NCAA FBS Football 2026\nMiddle Tennessee Blue Raiders @ Liberty
 LOCATION:Williams Stadium (VA)\, Lynchburg\, VA
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:CBSSN
 END:VEVENT
@@ -160,13 +160,14 @@ DTSTART:20261121T190000Z
 DTEND:20261121T220000Z
 SUMMARY:Middle Tennessee Blue Raiders @ Sam Houston Bearkats
 DESCRIPTION:NCAA FBS Football 2026\nMiddle Tennessee Blue Raiders @ Sam Hou
- ston Bearkats\nElliott T. Bowers Stadium\, Huntsville\, TX\nBroadcast: Bro
- adcast not announced
+ ston Bearkats\nElliott T. Bowers Stadium\, Huntsville\, TX\nBroadcast: ESP
+ N+ (streaming)
 LOCATION:Elliott T. Bowers Stadium\, Huntsville\, TX
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-fbs-401871083@open-sports-cal
@@ -175,11 +176,12 @@ DTEND:20261128T220000Z
 SUMMARY:New Mexico State Aggies @ Middle Tennessee Blue Raiders
 DESCRIPTION:NCAA FBS Football 2026\nNew Mexico State Aggies @ Middle Tennes
  see Blue Raiders\nJohnny "Red" Floyd Stadium\, Murfreesboro\, TN\nBroadcas
- t: Broadcast not announced
+ t: ESPN+ (streaming)
 LOCATION:Johnny "Red" Floyd Stadium\, Murfreesboro\, TN
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 END:VCALENDAR

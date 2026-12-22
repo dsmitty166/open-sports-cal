@@ -18,7 +18,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEast Tennessee State Buccaneers
 LOCATION:Desert Financial Arena\, Tempe\, AZ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Phoenix
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -33,7 +33,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEast Tennessee State Buccaneers
 LOCATION:Lenovo Center\, Raleigh\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -48,7 +48,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCampbell Fighting Camels @ East
 LOCATION:Freedom Hall (TN)\, Johnson City\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -63,7 +63,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEast Tennessee State Buccaneers
 LOCATION:Cam Henderson Center\, Huntington\, WV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -78,7 +78,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLongwood Lancers @ East Tennesse
 LOCATION:Freedom Hall (TN)\, Johnson City\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -93,7 +93,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKentucky State Thorobreds @ East
 LOCATION:Freedom Hall (TN)\, Johnson City\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -108,7 +108,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCharleston Southern Buccaneers @
 LOCATION:Freedom Hall (TN)\, Johnson City\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -123,7 +123,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMorehead State Eagles @ East Ten
 LOCATION:Freedom Hall (TN)\, Johnson City\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -138,7 +138,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nVirginia Lynchburg Dragons @ Eas
 LOCATION:Freedom Hall (TN)\, Johnson City\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -148,13 +148,13 @@ DTSTART:20261205T180000Z
 DTEND:20261205T210000Z
 SUMMARY:East Tennessee State Buccaneers @ VMI Keydets
 DESCRIPTION:NCAA Men's Basketball 2026-27\nEast Tennessee State Buccaneers 
- @ VMI Keydets\nCameron Hall\, Lexington\, VA\nBroadcast: Broadcast not ann
- ounced
+ @ VMI Keydets\nCameron Hall\, Lexington\, VA\nBroadcast: ESPN+ (streaming)
 LOCATION:Cameron Hall\, Lexington\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401926108@open-sports-cal
@@ -167,7 +167,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPresbyterian Blue Hose @ East Te
 LOCATION:Freedom Hall (TN)\, Johnson City\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -182,7 +182,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEast Tennessee State Buccaneers
 LOCATION:Pete Mathews Coliseum\, Jacksonville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -197,7 +197,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthern Kentucky Norse @ East T
 LOCATION:Freedom Hall (TN)\, Johnson City\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -208,12 +208,13 @@ DTEND:20261220T000000Z
 SUMMARY:UNC Greensboro Spartans @ East Tennessee State Buccaneers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUNC Greensboro Spartans @ East T
  ennessee State Buccaneers\nFreedom Hall (TN)\, Johnson City\, TN\nBroadcas
- t: Broadcast not announced
+ t: ESPN+ (streaming)
 LOCATION:Freedom Hall (TN)\, Johnson City\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911830@open-sports-cal
@@ -226,7 +227,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFurman Paladins @ East Tennessee
 LOCATION:Freedom Hall (TN)\, Johnson City\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -240,7 +241,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEast Tennessee State Buccaneers
 LOCATION:Hawkins Arena\, Macon\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -250,13 +251,14 @@ DTSTART:20270102T220000Z
 DTEND:20270103T010000Z
 SUMMARY:East Tennessee State Buccaneers @ Samford Bulldogs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nEast Tennessee State Buccaneers 
- @ Samford Bulldogs\nPete Hanna Center\, Homewood\, AL\nBroadcast: Broadcas
- t not announced
+ @ Samford Bulldogs\nPete Hanna Center\, Homewood\, AL\nBroadcast: ESPN+ (s
+ treaming)
 LOCATION:Pete Hanna Center\, Homewood\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911850@open-sports-cal
@@ -265,12 +267,13 @@ DTEND:20270110T000000Z
 SUMMARY:Western Carolina Catamounts @ East Tennessee State Buccaneers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Carolina Catamounts @ Ea
  st Tennessee State Buccaneers\nFreedom Hall (TN)\, Johnson City\, TN\nBroa
- dcast: Broadcast not announced
+ dcast: ESPN+ (streaming)
 LOCATION:Freedom Hall (TN)\, Johnson City\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911855@open-sports-cal
@@ -279,12 +282,13 @@ DTEND:20270114T030000Z
 SUMMARY:Tennessee Tech Golden Eagles @ East Tennessee State Buccaneers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nTennessee Tech Golden Eagles @ E
  ast Tennessee State Buccaneers\nFreedom Hall (TN)\, Johnson City\, TN\nBro
- adcast: Broadcast not announced
+ adcast: ESPN+ (streaming)
 LOCATION:Freedom Hall (TN)\, Johnson City\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911860@open-sports-cal
@@ -292,13 +296,14 @@ DTSTART:20270116T190000Z
 DTEND:20270116T220000Z
 SUMMARY:East Tennessee State Buccaneers @ UNC Greensboro Spartans
 DESCRIPTION:NCAA Men's Basketball 2026-27\nEast Tennessee State Buccaneers 
- @ UNC Greensboro Spartans\nBodford Arena\, Greensboro\, NC\nBroadcast: Bro
- adcast not announced
+ @ UNC Greensboro Spartans\nBodford Arena\, Greensboro\, NC\nBroadcast: ESP
+ N+ (streaming)
 LOCATION:Bodford Arena\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911864@open-sports-cal
@@ -307,26 +312,28 @@ DTEND:20270119T030000Z
 SUMMARY:East Tennessee State Buccaneers @ The Citadel Bulldogs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nEast Tennessee State Buccaneers 
  @ The Citadel Bulldogs\nMcAlister Field House\, Charleston\, SC\nBroadcast
- : Broadcast not announced
+ : ESPN+ (streaming)
 LOCATION:McAlister Field House\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911871@open-sports-cal
-DTSTART:20270122T010000Z
-DTEND:20270122T040000Z
+DTSTART:20270122T000000Z
+DTEND:20270122T030000Z
 SUMMARY:Chattanooga Mocs @ East Tennessee State Buccaneers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nChattanooga Mocs @ East Tennesse
- e State Buccaneers\nFreedom Hall (TN)\, Johnson City\, TN\nBroadcast: Broa
- dcast not announced
+ e State Buccaneers\nFreedom Hall (TN)\, Johnson City\, TN\nBroadcast: ESPN
+ + (streaming)
 LOCATION:Freedom Hall (TN)\, Johnson City\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911875@open-sports-cal
@@ -335,12 +342,13 @@ DTEND:20270125T000000Z
 SUMMARY:East Tennessee State Buccaneers @ Wofford Terriers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nEast Tennessee State Buccaneers 
  @ Wofford Terriers\nJerry Richardson Indoor Stadium\, Spartanburg\, SC\nBr
- oadcast: Broadcast not announced
+ oadcast: ESPN2
 LOCATION:Jerry Richardson Indoor Stadium\, Spartanburg\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN2
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911880@open-sports-cal
@@ -348,13 +356,14 @@ DTSTART:20270128T000000Z
 DTEND:20270128T030000Z
 SUMMARY:Mercer Bears @ East Tennessee State Buccaneers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMercer Bears @ East Tennessee St
- ate Buccaneers\nFreedom Hall (TN)\, Johnson City\, TN\nBroadcast: Broadcas
- t not announced
+ ate Buccaneers\nFreedom Hall (TN)\, Johnson City\, TN\nBroadcast: ESPN+ (s
+ treaming)
 LOCATION:Freedom Hall (TN)\, Johnson City\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911885@open-sports-cal
@@ -362,13 +371,13 @@ DTSTART:20270131T170000Z
 DTEND:20270131T200000Z
 SUMMARY:East Tennessee State Buccaneers @ Furman Paladins
 DESCRIPTION:NCAA Men's Basketball 2026-27\nEast Tennessee State Buccaneers 
- @ Furman Paladins\nTimmons Arena\, Greenville\, SC\nBroadcast: Broadcast n
- ot announced
+ @ Furman Paladins\nTimmons Arena\, Greenville\, SC\nBroadcast: ESPN2
 LOCATION:Timmons Arena\, Greenville\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN2
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911890@open-sports-cal
@@ -381,7 +390,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEast Tennessee State Buccaneers
 LOCATION:McKenzie Arena\, Chattanooga\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -395,7 +404,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nVMI Keydets @ East Tennessee Sta
 LOCATION:Freedom Hall (TN)\, Johnson City\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -409,7 +418,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEast Tennessee State Buccaneers
 LOCATION:Hooper Eblen Center\, Cookeville\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -423,7 +432,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWofford Terriers @ East Tennesse
 LOCATION:Freedom Hall (TN)\, Johnson City\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -437,7 +446,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEast Tennessee State Buccaneers
 LOCATION:Ramsey Center\, Cullowhee\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -451,7 +460,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nThe Citadel Bulldogs @ East Tenn
 LOCATION:Freedom Hall (TN)\, Johnson City\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -465,7 +474,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSamford Bulldogs @ East Tennesse
 LOCATION:Freedom Hall (TN)\, Johnson City\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

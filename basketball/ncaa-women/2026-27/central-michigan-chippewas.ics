@@ -18,7 +18,7 @@ LOCATION:McGuirk Arena\, Mount Pleasant\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -34,7 +34,7 @@ LOCATION:Schottenstein Center\, Columbus\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:B1G+ (streaming)
 END:VEVENT
@@ -50,7 +50,7 @@ LOCATION:McGuirk Arena\, Mount Pleasant\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -60,15 +60,14 @@ DTSTART:20261117T010000Z
 DTEND:20261117T040000Z
 SUMMARY:Michigan Wolverines @ Central Michigan Chippewas
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMichigan Wolverines @ Central 
- Michigan Chippewas\nMcGuirk Arena\, Mount Pleasant\, MI\nBroadcast: ESPN+ 
- (streaming)
+ Michigan Chippewas\nMcGuirk Arena\, Mount Pleasant\, MI\nBroadcast: CBSSN
 LOCATION:McGuirk Arena\, Mount Pleasant\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:CBSSN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918911@open-sports-cal
@@ -77,14 +76,15 @@ DTEND:20261122T230000Z
 SUMMARY:Central Michigan Chippewas @ Minnesota Golden Gophers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCentral Michigan Chippewas @ M
  innesota Golden Gophers\nThe Barn by Blue Cross and Blue Shield of Minneso
- ta\, Minneapolis\, MN\nBroadcast: Broadcast not announced
+ ta\, Minneapolis\, MN\nBroadcast: B1G+ (streaming)
 LOCATION:The Barn by Blue Cross and Blue Shield of Minnesota\, Minneapolis\
  , MN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918727@open-sports-cal
@@ -93,41 +93,45 @@ DTEND:20261124T200000Z
 SUMMARY:Central Michigan Chippewas @ St. Thomas Tommies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCentral Michigan Chippewas @ S
  t. Thomas Tommies\nLee & Penny Anderson Arena\, Saint Paul\, MN\nBroadcast
- : Broadcast not announced
+ : Summit League Network (streaming) / Midco Sports Plus (streaming)
 LOCATION:Lee & Penny Anderson Arena\, Saint Paul\, MN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401926029@open-sports-cal
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Central Michigan Chippewas @ Tulsa Golden Hurricane
-DESCRIPTION:NCAA Women's Basketball 2026-27\nCentral Michigan Chippewas @ T
- ulsa Golden Hurricane\nCommunity School of Naples\, Naples\, FL\nNeutral s
- ite\nStart time TBD\nBroadcast: Broadcast not announced
+DTSTART:20261127T181500Z
+DTEND:20261127T211500Z
+SUMMARY:Tulsa Golden Hurricane @ Central Michigan Chippewas
+DESCRIPTION:NCAA Women's Basketball 2026-27\nTulsa Golden Hurricane @ Centr
+ al Michigan Chippewas\nCommunity School of Naples\, Naples\, FL\nNeutral s
+ ite\nBroadcast: Broadcast not announced
 LOCATION:Community School of Naples\, Naples\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919063@open-sports-cal
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Central Michigan Chippewas @ UCF Knights
-DESCRIPTION:NCAA Women's Basketball 2026-27\nCentral Michigan Chippewas @ U
- CF Knights\nCommunity School of Naples\, Naples\, FL\nNeutral site\nStart 
- time TBD\nBroadcast: Broadcast not announced
+DTSTART:20261128T181500Z
+DTEND:20261128T211500Z
+SUMMARY:UCF Knights @ Central Michigan Chippewas
+DESCRIPTION:NCAA Women's Basketball 2026-27\nUCF Knights @ Central Michigan
+  Chippewas\nCommunity School of Naples\, Naples\, FL\nNeutral site\nBroadc
+ ast: Broadcast not announced
 LOCATION:Community School of Naples\, Naples\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401920020@open-sports-cal
@@ -141,7 +145,7 @@ LOCATION:McGuirk Arena\, Mount Pleasant\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -151,14 +155,15 @@ DTSTART:20261210T160000Z
 DTEND:20261210T190000Z
 SUMMARY:Central Michigan Chippewas @ Purdue Boilermakers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCentral Michigan Chippewas @ P
- urdue Boilermakers\nMackey Arena\, West Lafayette\, IN\nBroadcast: Broadca
- st not announced
+ urdue Boilermakers\nMackey Arena\, West Lafayette\, IN\nBroadcast: B1G+ (s
+ treaming)
 LOCATION:Mackey Arena\, West Lafayette\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927954@open-sports-cal
@@ -172,14 +177,14 @@ LOCATION:Hyland Arena\, Saint Charles\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401929168@open-sports-cal
-DTSTART:20261229T233000Z
-DTEND:20261230T023000Z
+DTSTART:20261229T180000Z
+DTEND:20261229T210000Z
 SUMMARY:IU Wesleyan Wildcats @ Central Michigan Chippewas
 DESCRIPTION:NCAA Women's Basketball 2026-27\nIU Wesleyan Wildcats @ Central
   Michigan Chippewas\nMcGuirk Arena\, Mount Pleasant\, MI\nBroadcast: ESPN+
@@ -188,7 +193,7 @@ LOCATION:McGuirk Arena\, Mount Pleasant\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -198,14 +203,15 @@ DTSTART:20270102T180000Z
 DTEND:20270102T210000Z
 SUMMARY:Central Michigan Chippewas @ Ball State Cardinals
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCentral Michigan Chippewas @ B
- all State Cardinals\nWorthen Arena\, Muncie\, IN\nBroadcast: Broadcast not
-  announced
+ all State Cardinals\nWorthen Arena\, Muncie\, IN\nBroadcast: ESPN+ (stream
+ ing)
 LOCATION:Worthen Arena\, Muncie\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401909356@open-sports-cal
@@ -219,7 +225,7 @@ LOCATION:McGuirk Arena\, Mount Pleasant\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -228,14 +234,15 @@ DTSTART:20270109T180000Z
 DTEND:20270109T210000Z
 SUMMARY:Central Michigan Chippewas @ Kent State Golden Flashes
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCentral Michigan Chippewas @ K
- ent State Golden Flashes\nM.A.C. Center\, Kent\, OH\nBroadcast: Broadcast 
- not announced
+ ent State Golden Flashes\nM.A.C. Center\, Kent\, OH\nBroadcast: ESPN+ (str
+ eaming)
 LOCATION:M.A.C. Center\, Kent\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401909370@open-sports-cal
@@ -243,14 +250,15 @@ DTSTART:20270113T233000Z
 DTEND:20270114T023000Z
 SUMMARY:Eastern Michigan Eagles @ Central Michigan Chippewas
 DESCRIPTION:NCAA Women's Basketball 2026-27\nEastern Michigan Eagles @ Cent
- ral Michigan Chippewas\nMcGuirk Arena\, Mount Pleasant\, MI\nBroadcast: Br
- oadcast not announced
+ ral Michigan Chippewas\nMcGuirk Arena\, Mount Pleasant\, MI\nBroadcast: ES
+ PN+ (streaming)
 LOCATION:McGuirk Arena\, Mount Pleasant\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401909376@open-sports-cal
@@ -258,14 +266,15 @@ DTSTART:20270116T180000Z
 DTEND:20270116T210000Z
 SUMMARY:Central Michigan Chippewas @ Miami (OH) RedHawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCentral Michigan Chippewas @ M
- iami (OH) RedHawks\nMillett Hall\, Oxford\, OH\nBroadcast: Broadcast not a
- nnounced
+ iami (OH) RedHawks\nMillett Hall\, Oxford\, OH\nBroadcast: ESPN+ (streamin
+ g)
 LOCATION:Millett Hall\, Oxford\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401909379@open-sports-cal
@@ -273,14 +282,15 @@ DTSTART:20270120T230000Z
 DTEND:20270121T020000Z
 SUMMARY:Central Michigan Chippewas @ Akron Zips
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCentral Michigan Chippewas @ A
- kron Zips\nJames A. Rhodes Arena\, Akron\, OH\nBroadcast: Broadcast not an
- nounced
+ kron Zips\nJames A. Rhodes Arena\, Akron\, OH\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:James A. Rhodes Arena\, Akron\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401909389@open-sports-cal
@@ -294,7 +304,7 @@ LOCATION:McGuirk Arena\, Mount Pleasant\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -303,14 +313,14 @@ DTSTART:20270127T160000Z
 DTEND:20270127T190000Z
 SUMMARY:Central Michigan Chippewas @ Buffalo Bulls
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCentral Michigan Chippewas @ B
- uffalo Bulls\nBroadview Arena\, Buffalo\, NY\nBroadcast: Broadcast not ann
- ounced
+ uffalo Bulls\nBroadview Arena\, Buffalo\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Broadview Arena\, Buffalo\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401909400@open-sports-cal
@@ -318,14 +328,15 @@ DTSTART:20270130T180000Z
 DTEND:20270130T210000Z
 SUMMARY:Western Michigan Broncos @ Central Michigan Chippewas
 DESCRIPTION:NCAA Women's Basketball 2026-27\nWestern Michigan Broncos @ Cen
- tral Michigan Chippewas\nMcGuirk Arena\, Mount Pleasant\, MI\nBroadcast: B
- roadcast not announced
+ tral Michigan Chippewas\nMcGuirk Arena\, Mount Pleasant\, MI\nBroadcast: E
+ SPN+ (streaming)
 LOCATION:McGuirk Arena\, Mount Pleasant\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401909407@open-sports-cal
@@ -339,7 +350,7 @@ LOCATION:McGuirk Arena\, Mount Pleasant\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -354,7 +365,7 @@ LOCATION:Savage Arena\, Toledo\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -369,7 +380,7 @@ LOCATION:McGuirk Arena\, Mount Pleasant\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -384,7 +395,7 @@ LOCATION:McGuirk Arena\, Mount Pleasant\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -399,7 +410,7 @@ LOCATION:University Arena (MI)\, Kalamazoo\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -414,7 +425,7 @@ LOCATION:McGuirk Arena\, Mount Pleasant\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -429,7 +440,7 @@ LOCATION:Gervin GameAbove Center\, Ypsilanti\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -444,7 +455,7 @@ LOCATION:Stroh Center\, Bowling Green\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -459,7 +470,7 @@ LOCATION:McGuirk Arena\, Mount Pleasant\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

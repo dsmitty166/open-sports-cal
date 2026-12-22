@@ -16,7 +16,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCentral College Dutch @ Drake Bu
 LOCATION:Knapp Center\, Des Moines\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -30,7 +30,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouthern Jaguars @ Drake Bulldog
 LOCATION:Knapp Center\, Des Moines\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -44,7 +44,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Dakota Coyotes @ Drake Bul
 LOCATION:Knapp Center\, Des Moines\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -58,7 +58,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTarleton State Texans @ Drake Bu
 LOCATION:Knapp Center\, Des Moines\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -72,7 +72,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCharleston Cougars @ Drake Bulld
 LOCATION:Knapp Center\, Des Moines\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -87,7 +87,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDrake Bulldogs @ Missouri State
 LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -98,12 +98,13 @@ DTEND:20261128T013000Z
 SUMMARY:Drake Bulldogs @ Boise State Broncos
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDrake Bulldogs @ Boise State Bro
  ncos\nMountain America Center\, Idaho Falls\, ID\nNeutral site\nBroadcast:
-  Broadcast not announced
+  YouTube (streaming)
 LOCATION:Mountain America Center\, Idaho Falls\, ID
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927367@open-sports-cal
@@ -112,26 +113,28 @@ DTEND:20261129T020000Z
 SUMMARY:Drake Bulldogs @ North Dakota State Bison
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDrake Bulldogs @ North Dakota St
  ate Bison\nMountain America Center\, Idaho Falls\, ID\nNeutral site\nBroad
- cast: Broadcast not announced
+ cast: YouTube (streaming)
 LOCATION:Mountain America Center\, Idaho Falls\, ID
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925830@open-sports-cal
-DTSTART:20261129T213000Z
-DTEND:20261130T003000Z
-SUMMARY:Drake Bulldogs @ North Texas Mean Green
-DESCRIPTION:NCAA Men's Basketball 2026-27\nDrake Bulldogs @ North Texas Mea
- n Green\nMountain America Center\, Idaho Falls\, ID\nNeutral site\nBroadca
- st: Broadcast not announced
+DTSTART:20261129T233000Z
+DTEND:20261130T023000Z
+SUMMARY:North Texas Mean Green @ Drake Bulldogs
+DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Texas Mean Green @ Drake B
+ ulldogs\nMountain America Center\, Idaho Falls\, ID\nNeutral site\nBroadca
+ st: YouTube (streaming)
 LOCATION:Mountain America Center\, Idaho Falls\, ID
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925758@open-sports-cal
@@ -143,7 +146,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDrake Bulldogs @ Michigan State
 LOCATION:Breslin Center\, East Lansing\, MI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FS1
 END:VEVENT
@@ -158,7 +161,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Carolina Central Eagles @
 LOCATION:Knapp Center\, Des Moines\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -172,7 +175,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDrake Bulldogs @ Evansville Purp
 LOCATION:Ford Center\, Evansville\, IN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -182,13 +185,13 @@ DTSTART:20261219T000000Z
 DTEND:20261219T030000Z
 SUMMARY:Drake Bulldogs @ Davidson Wildcats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDrake Bulldogs @ Davidson Wildca
- ts\nT-Mobile Center\, Kansas City\, MO\nNeutral site\nBroadcast: Broadcast
-  not announced
+ ts\nT-Mobile Center\, Kansas City\, MO\nNeutral site\nBroadcast: CBSSN
 LOCATION:T-Mobile Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:CBSSN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922519@open-sports-cal
@@ -200,7 +203,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouthern Illinois Salukis @ Drak
 LOCATION:Knapp Center\, Des Moines\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -215,20 +218,21 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDrake Bulldogs @ Indiana State S
 LOCATION:Hulman Center\, Terre Haute\, IN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922526@open-sports-cal
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
+DTSTART:20270101T210000Z
+DTEND:20270102T000000Z
 SUMMARY:Drake Bulldogs @ Murray State Racers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDrake Bulldogs @ Murray State Ra
- cers\nCFSB Center\, Murray\, KY\nStart time TBD\nBroadcast: Broadcast not 
- announced
+ cers\nCFSB Center\, Murray\, KY\nBroadcast: ESPN+ (streaming)
 LOCATION:CFSB Center\, Murray\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922532@open-sports-cal
@@ -236,25 +240,27 @@ DTSTART:20270106T003000Z
 DTEND:20270106T033000Z
 SUMMARY:Belmont Bruins @ Drake Bulldogs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBelmont Bruins @ Drake Bulldogs\
- nKnapp Center\, Des Moines\, IA\nBroadcast: Broadcast not announced
+ nKnapp Center\, Des Moines\, IA\nBroadcast: ESPN+ (streaming)
 LOCATION:Knapp Center\, Des Moines\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922542@open-sports-cal
-DTSTART;VALUE=DATE:20270112
-DTEND;VALUE=DATE:20270113
+DTSTART:20270113T003000Z
+DTEND:20270113T033000Z
 SUMMARY:Valparaiso Beacons @ Drake Bulldogs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nValparaiso Beacons @ Drake Bulld
- ogs\nKnapp Center\, Des Moines\, IA\nStart time TBD\nBroadcast: Broadcast 
- not announced
+ ogs\nKnapp Center\, Des Moines\, IA\nBroadcast: ESPN+ (streaming)
 LOCATION:Knapp Center\, Des Moines\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922547@open-sports-cal
@@ -262,12 +268,12 @@ DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Drake Bulldogs @ Bradley Braves
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDrake Bulldogs @ Bradley Braves\
- nCarver Arena\, Peoria\, IL\nStart time TBD\nBroadcast: Broadcast not anno
- unced
+ nCarver Arena\, Peoria\, IL\nStart time TBD\nBroadcast: ESPN+ (streaming)
 LOCATION:Carver Arena\, Peoria\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922552@open-sports-cal
@@ -275,25 +281,27 @@ DTSTART:20270119T010000Z
 DTEND:20270119T040000Z
 SUMMARY:Drake Bulldogs @ Illinois State Redbirds
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDrake Bulldogs @ Illinois State 
- Redbirds\nCEFCU Arena\, Normal\, IL\nBroadcast: Broadcast not announced
+ Redbirds\nCEFCU Arena\, Normal\, IL\nBroadcast: ESPN+ (streaming)
 LOCATION:CEFCU Arena\, Normal\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922557@open-sports-cal
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270122
+DTSTART:20270122T003000Z
+DTEND:20270122T033000Z
 SUMMARY:UIC Flames @ Drake Bulldogs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUIC Flames @ Drake Bulldogs\nKna
- pp Center\, Des Moines\, IA\nStart time TBD\nBroadcast: Broadcast not anno
- unced
+ pp Center\, Des Moines\, IA\nBroadcast: ESPN+ (streaming)
 LOCATION:Knapp Center\, Des Moines\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922563@open-sports-cal
@@ -301,12 +309,13 @@ DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Murray State Racers @ Drake Bulldogs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMurray State Racers @ Drake Bull
- dogs\nKnapp Center\, Des Moines\, IA\nStart time TBD\nBroadcast: Broadcast
-  not announced
+ dogs\nKnapp Center\, Des Moines\, IA\nStart time TBD\nBroadcast: ESPN+ (st
+ reaming)
 LOCATION:Knapp Center\, Des Moines\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922566@open-sports-cal
@@ -314,13 +323,13 @@ DTSTART:20270128T003000Z
 DTEND:20270128T033000Z
 SUMMARY:Drake Bulldogs @ Belmont Bruins
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDrake Bulldogs @ Belmont Bruins\
- nCurb Event Center Arena\, Nashville\, TN\nBroadcast: Broadcast not announ
- ced
+ nCurb Event Center Arena\, Nashville\, TN\nBroadcast: ESPN+ (streaming)
 LOCATION:Curb Event Center Arena\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922575@open-sports-cal
@@ -328,12 +337,13 @@ DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Northern Iowa Panthers @ Drake Bulldogs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthern Iowa Panthers @ Drake B
- ulldogs\nKnapp Center\, Des Moines\, IA\nStart time TBD\nBroadcast: Broadc
- ast not announced
+ ulldogs\nKnapp Center\, Des Moines\, IA\nStart time TBD\nBroadcast: ESPN+ 
+ (streaming)
 LOCATION:Knapp Center\, Des Moines\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922580@open-sports-cal
@@ -346,7 +356,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDrake Bulldogs @ Valparaiso Beac
 LOCATION:Athletics-Recreation Center\, Valparaiso\, IN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922582@open-sports-cal
@@ -359,7 +369,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nEvansville Purple Aces @ Drake B
 LOCATION:Knapp Center\, Des Moines\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922589@open-sports-cal
@@ -372,7 +382,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDrake Bulldogs @ Southern Illino
 LOCATION:Banterra Center\, Carbondale\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922592@open-sports-cal
@@ -385,7 +395,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBradley Braves @ Drake Bulldogs\
 LOCATION:Knapp Center\, Des Moines\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922603@open-sports-cal
@@ -398,7 +408,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIndiana State Sycamores @ Drake
 LOCATION:Knapp Center\, Des Moines\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -412,7 +422,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDrake Bulldogs @ Northern Iowa P
 LOCATION:McLeod Center\, Cedar Falls\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -426,7 +436,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIllinois State Redbirds @ Drake
 LOCATION:Knapp Center\, Des Moines\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -440,6 +450,6 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDrake Bulldogs @ UIC Flames\nCre
 LOCATION:Credit Union 1 Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 END:VCALENDAR

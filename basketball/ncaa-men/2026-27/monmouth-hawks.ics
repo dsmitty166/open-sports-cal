@@ -16,7 +16,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMonmouth Hawks @ St. John's Red
 LOCATION:Carnesecca Arena\, Queens\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -30,7 +30,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMonmouth Hawks @ Rhode Island Ra
 LOCATION:Mohegan Sun Arena\, Uncasville\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:NESN
 END:VEVENT
@@ -44,7 +44,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMonmouth Hawks @ Quinnipiac Bobc
 LOCATION:M&T Bank Arena\, Hamden\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -59,7 +59,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMonmouth Hawks @ Wake Forest Dem
 LOCATION:LJVM Coliseum\, Winston-Salem\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -73,7 +73,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMonmouth Hawks @ Princeton Tiger
 LOCATION:Jadwin Gymnasium\, Princeton\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -87,23 +87,24 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMonmouth Hawks @ North Carolina
 LOCATION:Dean E. Smith Center\, Chapel Hill\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACC Network
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920197@open-sports-cal
-DTSTART:20261128T220000Z
-DTEND:20261129T010000Z
+DTSTART:20261129T000000Z
+DTEND:20261129T030000Z
 SUMMARY:Saint Joseph's Hawks @ Monmouth Hawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSaint Joseph's Hawks @ Monmouth 
  Hawks\nHackensack Meridian Athletic Center\, West Long Branch\, NJ\nBroadc
- ast: Broadcast not announced
+ ast: NBC Sports Phil / FloSports (streaming)
 LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:NBC Sports Phil / FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921749@open-sports-cal
@@ -111,11 +112,12 @@ DTSTART:20261203T000000Z
 DTEND:20261203T030000Z
 SUMMARY:Monmouth Hawks @ Cincinnati Bearcats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMonmouth Hawks @ Cincinnati Bear
- cats\nFifth Third Arena\, Cincinnati\, OH\nBroadcast: ESPN+ (streaming)
-LOCATION:Fifth Third Arena\, Cincinnati\, OH
+ cats\nFifth Third Arena (OH)\, Cincinnati\, OH\nBroadcast: ESPN+ (streamin
+ g)
+LOCATION:Fifth Third Arena (OH)\, Cincinnati\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -129,7 +131,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMonmouth Hawks @ Lehigh Mountain
 LOCATION:Stabler Arena\, Bethlehem\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -140,12 +142,13 @@ DTEND:20261209T030000Z
 SUMMARY:La Salle Explorers @ Monmouth Hawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLa Salle Explorers @ Monmouth Ha
  wks\nHackensack Meridian Athletic Center\, West Long Branch\, NJ\nBroadcas
- t: Broadcast not announced
+ t: FloSports (streaming)
 LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401926832@open-sports-cal
@@ -158,7 +161,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMonmouth Hawks @ Robert Morris C
 LOCATION:UPMC Events Center\, Moon Township\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -168,26 +171,27 @@ DTSTART:20261215T220000Z
 DTEND:20261216T010000Z
 SUMMARY:Siena Saints @ Monmouth Hawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSiena Saints @ Monmouth Hawks\nH
- ackensack Meridian Athletic Center\, West Long Branch\, NJ\nBroadcast: Bro
- adcast not announced
+ ackensack Meridian Athletic Center\, West Long Branch\, NJ\nBroadcast: Flo
+ Sports (streaming)
 LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921189@open-sports-cal
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
+DTSTART:20261219T180000Z
+DTEND:20261219T210000Z
 SUMMARY:Monmouth Hawks @ Pennsylvania Quakers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMonmouth Hawks @ Pennsylvania Qu
- akers\nThe Palestra\, Philadelphia\, PA\nStart time TBD\nBroadcast: ESPN+ 
- (streaming)
+ akers\nThe Palestra\, Philadelphia\, PA\nBroadcast: ESPN+ (streaming)
 LOCATION:The Palestra\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
@@ -197,13 +201,13 @@ DTEND:20261222T030000Z
 SUMMARY:Cornell Big Red @ Monmouth Hawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCornell Big Red @ Monmouth Hawks
  \nHackensack Meridian Athletic Center\, West Long Branch\, NJ\nBroadcast: 
- ESPN+ (streaming)
+ SNY / FloSports (streaming)
 LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:SNY / FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905212@open-sports-cal
@@ -211,13 +215,14 @@ DTSTART:20261231T180000Z
 DTEND:20261231T210000Z
 SUMMARY:Monmouth Hawks @ Stony Brook Seawolves
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMonmouth Hawks @ Stony Brook Sea
- wolves\nStony Brook Arena\, Stony Brook\, NY\nBroadcast: Broadcast not ann
- ounced
+ wolves\nStony Brook Arena\, Stony Brook\, NY\nBroadcast: SNY / FloSports (
+ streaming)
 LOCATION:Stony Brook Arena\, Stony Brook\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:SNY / FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905224@open-sports-cal
@@ -230,7 +235,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHampton Pirates @ Monmouth Hawks
 LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -244,7 +249,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCharleston Cougars @ Monmouth Ha
 LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -257,7 +262,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMonmouth Hawks @ Towson Tigers\n
 LOCATION:SECU Arena\, Towson\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -271,7 +276,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDrexel Dragons @ Monmouth Hawks\
 LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -284,7 +289,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMonmouth Hawks @ Northeastern Hu
 LOCATION:Cabot Center\, Boston\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -298,7 +303,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUNC Wilmington Seahawks @ Monmou
 LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -307,12 +312,12 @@ DTSTART:20270129T000000Z
 DTEND:20270129T030000Z
 SUMMARY:Monmouth Hawks @ North Carolina A&T Aggies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMonmouth Hawks @ North Carolina 
- A&T Aggies\nCorbett Sports Center\, Greensboro\, NC\nBroadcast: Broadcast 
- not announced
-LOCATION:Corbett Sports Center\, Greensboro\, NC
+ A&T Aggies\nEllis Corbett Sports Center\, Greensboro\, NC\nBroadcast: Broa
+ dcast not announced
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -325,7 +330,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMonmouth Hawks @ Elon Phoenix\nS
 LOCATION:Schar Center\, Elon\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -339,7 +344,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCampbell Fighting Camels @ Monmo
 LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -353,7 +358,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMonmouth Hawks @ Drexel Dragons\
 LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -367,7 +372,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTowson Tigers @ Monmouth Hawks\n
 LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -381,7 +386,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHofstra Pride @ Monmouth Hawks\n
 LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -395,7 +400,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMonmouth Hawks @ William & Mary
 LOCATION:Kaplan Arena\, Williamsburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -409,7 +414,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMonmouth Hawks @ Hampton Pirates
 LOCATION:Convocation Center (VA)\, Hampton\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -423,7 +428,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNortheastern Huskies @ Monmouth
 LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -437,7 +442,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStony Brook Seawolves @ Monmouth
 LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -451,7 +456,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMonmouth Hawks @ Hofstra Pride\n
 LOCATION:David S. Mack Sports and Exhibition Complex\, Hempstead\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

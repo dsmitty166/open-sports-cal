@@ -16,7 +16,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMercyhurst Lakers @ Marquette Go
 LOCATION:Fiserv Forum\, Milwaukee\, WI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMercyhurst Lakers @ Notre Dame F
 LOCATION:Purcell Pavilion\, South Bend\, IN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -46,7 +46,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPenn State Shenango Nittany Lion
 LOCATION:Mercyhurst Athletic Center\, Erie\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:NEC Front Row
 END:VEVENT
@@ -61,7 +61,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMercyhurst Lakers @ Penn State N
 LOCATION:Bryce Jordan Center\, University Park\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:B1G+ (streaming)
 END:VEVENT
@@ -76,7 +76,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMercyhurst Lakers @ James Madiso
 LOCATION:Atlantic Union Bank Center\, Harrisonburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -91,7 +91,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMercyhurst Lakers @ Canisius Gol
 LOCATION:Koessler Athletic Center\, Buffalo\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -99,29 +99,31 @@ BEGIN:VEVENT
 UID:ncaa-men-401919828@open-sports-cal
 DTSTART:20261121T183000Z
 DTEND:20261121T213000Z
-SUMMARY:Mercyhurst Lakers @ Western Illinois Leathernecks
-DESCRIPTION:NCAA Men's Basketball 2026-27\nMercyhurst Lakers @ Western Illi
- nois Leathernecks\nKoessler Athletic Center\, Buffalo\, NY\nNeutral site\n
- Broadcast: Broadcast not announced
+SUMMARY:Western Illinois Leathernecks @ Mercyhurst Lakers
+DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Illinois Leathernecks @ 
+ Mercyhurst Lakers\nKoessler Athletic Center\, Buffalo\, NY\nNeutral site\n
+ Broadcast: ESPN+ (streaming)
 LOCATION:Koessler Athletic Center\, Buffalo\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401923323@open-sports-cal
 DTSTART:20261122T203000Z
 DTEND:20261122T233000Z
-SUMMARY:UAlbany Great Danes @ Mercyhurst Lakers
-DESCRIPTION:NCAA Men's Basketball 2026-27\nUAlbany Great Danes @ Mercyhurst
-  Lakers\nKoessler Athletic Center\, Buffalo\, NY\nNeutral site\nBroadcast:
-  Broadcast not announced
+SUMMARY:Mercyhurst Lakers @ UAlbany Great Danes
+DESCRIPTION:NCAA Men's Basketball 2026-27\nMercyhurst Lakers @ UAlbany Grea
+ t Danes\nKoessler Athletic Center\, Buffalo\, NY\nNeutral site\nBroadcast:
+  ESPN+ (streaming)
 LOCATION:Koessler Athletic Center\, Buffalo\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401919829@open-sports-cal
@@ -129,13 +131,14 @@ DTSTART:20261125T000000Z
 DTEND:20261125T030000Z
 SUMMARY:SUNY Fredonia Blue Devils @ Mercyhurst Lakers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSUNY Fredonia Blue Devils @ Merc
- yhurst Lakers\nMercyhurst Athletic Center\, Erie\, PA\nBroadcast: Broadcas
- t not announced
+ yhurst Lakers\nMercyhurst Athletic Center\, Erie\, PA\nBroadcast: NEC Fron
+ t Row
 LOCATION:Mercyhurst Athletic Center\, Erie\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:NEC Front Row
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401919830@open-sports-cal
@@ -148,7 +151,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMercyhurst Lakers @ West Virgini
 LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -163,7 +166,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMercyhurst Lakers @ Morgan State
 LOCATION:Hill Field House\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -172,13 +175,14 @@ DTSTART:20261208T000000Z
 DTEND:20261208T030000Z
 SUMMARY:Mercyhurst Lakers @ Coppin State Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMercyhurst Lakers @ Coppin State
-  Eagles\nPhysical Education Complex\, Baltimore\, MD\nBroadcast: Broadcast
-  not announced
+  Eagles\nPhysical Education Complex\, Baltimore\, MD\nBroadcast: MEAC Netw
+ ork (streaming)
 LOCATION:Physical Education Complex\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:MEAC Network (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401909722@open-sports-cal
@@ -190,7 +194,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMercyhurst Lakers @ Syracuse Ora
 LOCATION:JMA Wireless Dome\, Syracuse\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACC Network
 END:VEVENT
@@ -200,13 +204,14 @@ DTSTART:20261214T170000Z
 DTEND:20261214T200000Z
 SUMMARY:Mount Aloysius Mounties @ Mercyhurst Lakers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMount Aloysius Mounties @ Mercyh
- urst Lakers\nMercyhurst Athletic Center\, Erie\, PA\nBroadcast: Broadcast 
- not announced
+ urst Lakers\nMercyhurst Athletic Center\, Erie\, PA\nBroadcast: NEC Front 
+ Row
 LOCATION:Mercyhurst Athletic Center\, Erie\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:NEC Front Row
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401919834@open-sports-cal
@@ -218,7 +223,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMercyhurst Lakers @ Northwestern
 LOCATION:Welsh-Ryan Arena\, Evanston\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:B1G+ (streaming)
 END:VEVENT
@@ -229,13 +234,13 @@ DTEND:20261219T200000Z
 SUMMARY:Mercyhurst Lakers @ St. Bonaventure Bonnies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMercyhurst Lakers @ St. Bonavent
  ure Bonnies\nReilly Center\, Saint Bonaventure\, NY\nBroadcast: ESPN+ (str
- eaming)
+ eaming) / YES
 LOCATION:Reilly Center\, Saint Bonaventure\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / YES
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401919835@open-sports-cal
@@ -243,13 +248,14 @@ DTSTART:20270102T180000Z
 DTEND:20270102T210000Z
 SUMMARY:Mercyhurst Lakers @ New Haven Chargers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMercyhurst Lakers @ New Haven Ch
- argers\nJeffery P. Hazell Athletics Center\, West Haven\, CT\nBroadcast: B
- roadcast not announced
+ argers\nJeffery P. Hazell Athletics Center\, West Haven\, CT\nBroadcast: N
+ EC Front Row
 LOCATION:Jeffery P. Hazell Athletics Center\, West Haven\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:NEC Front Row
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401919794@open-sports-cal
@@ -257,12 +263,13 @@ DTSTART:20270105T000000Z
 DTEND:20270105T030000Z
 SUMMARY:Mercyhurst Lakers @ Le Moyne Dolphins
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMercyhurst Lakers @ Le Moyne Dol
- phins\nTed Grant Court\, Syracuse\, NY\nBroadcast: Broadcast not announced
+ phins\nTed Grant Court\, Syracuse\, NY\nBroadcast: NEC Front Row
 LOCATION:Ted Grant Court\, Syracuse\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:NEC Front Row
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401919836@open-sports-cal
@@ -275,7 +282,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStonehill Skyhawks @ Mercyhurst
 LOCATION:Mercyhurst Athletic Center\, Erie\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -289,7 +296,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCentral Connecticut Blue Devils
 LOCATION:Mercyhurst Athletic Center\, Erie\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -303,7 +310,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMercyhurst Lakers @ Wagner Seaha
 LOCATION:Spiro Sports Center\, Staten Island\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -317,7 +324,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMercyhurst Lakers @ Fairleigh Di
 LOCATION:Bogota Savings Bank Center\, Hackensack\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -326,13 +333,14 @@ DTSTART:20270122T000000Z
 DTEND:20270122T030000Z
 SUMMARY:Mercyhurst Lakers @ Long Island University Sharks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMercyhurst Lakers @ Long Island 
- University Sharks\nBrooklyn Athletic Center\, Brooklyn\, NY\nBroadcast: Br
- oadcast not announced
+ University Sharks\nBrooklyn Athletic Center\, Brooklyn\, NY\nBroadcast: ES
+ PNU
 LOCATION:Brooklyn Athletic Center\, Brooklyn\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPNU
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401919797@open-sports-cal
@@ -345,7 +353,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLe Moyne Dolphins @ Mercyhurst L
 LOCATION:Mercyhurst Athletic Center\, Erie\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -359,7 +367,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nChicago State Cougars @ Mercyhur
 LOCATION:Mercyhurst Athletic Center\, Erie\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -373,7 +381,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLong Island University Sharks @
 LOCATION:Mercyhurst Athletic Center\, Erie\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -387,7 +395,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMercyhurst Lakers @ Stonehill Sk
 LOCATION:Merkert Gymnasium\, South Easton\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -401,7 +409,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMercyhurst Lakers @ Central Conn
 LOCATION:Detrick Gymnasium\, New Britain\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -415,7 +423,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMercyhurst Lakers @ Chicago Stat
 LOCATION:Jones Convocation Center\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -429,7 +437,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Haven Chargers @ Mercyhurst
 LOCATION:Mercyhurst Athletic Center\, Erie\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -443,7 +451,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFairleigh Dickinson Knights @ Me
 LOCATION:Mercyhurst Athletic Center\, Erie\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -457,7 +465,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWagner Seahawks @ Mercyhurst Lak
 LOCATION:Mercyhurst Athletic Center\, Erie\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

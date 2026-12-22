@@ -16,7 +16,7 @@ DESCRIPTION:NCAA FBS Football 2026\nSam Houston Bearkats @ Troy Trojans\nVe
 LOCATION:Veterans Memorial Stadium (AL)\, Troy\, AL
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -30,7 +30,7 @@ DESCRIPTION:NCAA FBS Football 2026\nAlabama State Hornets @ Troy Trojans\nV
 LOCATION:Veterans Memorial Stadium (AL)\, Troy\, AL
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -44,7 +44,7 @@ DESCRIPTION:NCAA FBS Football 2026\nTroy Trojans @ Missouri Tigers\nMemoria
 LOCATION:Memorial Stadium\, Columbia\, MO
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -58,7 +58,7 @@ DESCRIPTION:NCAA FBS Football 2026\nTroy Trojans @ Utah State Aggies\nMaver
 LOCATION:Maverik Stadium\, Logan\, UT
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:CBSSN
 END:VEVENT
@@ -72,7 +72,7 @@ DESCRIPTION:NCAA FBS Football 2026\nSouthern Miss Golden Eagles @ Troy Troj
 LOCATION:Veterans Memorial Stadium (AL)\, Troy\, AL
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -87,7 +87,7 @@ DESCRIPTION:NCAA FBS Football 2026\nTroy Trojans @ Louisiana Ragin' Cajuns\
 LOCATION:Our Lady of Lourdes Stadium\, Lafayette\, LA
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -101,7 +101,7 @@ DESCRIPTION:NCAA FBS Football 2026\nUL Monroe Warhawks @ Troy Trojans\nVete
 LOCATION:Veterans Memorial Stadium (AL)\, Troy\, AL
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -115,7 +115,7 @@ DESCRIPTION:NCAA FBS Football 2026\nTroy Trojans @ James Madison Dukes\nBri
 LOCATION:Bridgeforth Stadium\, Harrisonburg\, VA
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -129,7 +129,7 @@ DESCRIPTION:NCAA FBS Football 2026\nLouisiana Tech Bulldogs @ Troy Trojans\
 LOCATION:Veterans Memorial Stadium (AL)\, Troy\, AL
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -143,22 +143,23 @@ DESCRIPTION:NCAA FBS Football 2026\nTroy Trojans @ South Alabama Jaguars\nH
 LOCATION:Hancock Whitney Stadium\, Mobile\, AL
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-fbs-401869953@open-sports-cal
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
+DTSTART:20261121T210000Z
+DTEND:20261122T000000Z
 SUMMARY:Georgia Southern Eagles @ Troy Trojans
 DESCRIPTION:NCAA FBS Football 2026\nGeorgia Southern Eagles @ Troy Trojans\
- nVeterans Memorial Stadium (AL)\, Troy\, AL\nStart time TBD\nBroadcast: Br
- oadcast not announced
+ nVeterans Memorial Stadium (AL)\, Troy\, AL\nBroadcast: ESPN+ (streaming)
 LOCATION:Veterans Memorial Stadium (AL)\, Troy\, AL
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-fbs-401869939@open-sports-cal
@@ -166,12 +167,12 @@ DTSTART:20261128T200000Z
 DTEND:20261128T230000Z
 SUMMARY:Troy Trojans @ Arkansas State Red Wolves
 DESCRIPTION:NCAA FBS Football 2026\nTroy Trojans @ Arkansas State Red Wolve
- s\nCentennial Bank Stadium\, Jonesboro\, AR\nBroadcast: Broadcast not anno
- unced
+ s\nCentennial Bank Stadium\, Jonesboro\, AR\nBroadcast: ESPN+ (streaming)
 LOCATION:Centennial Bank Stadium\, Jonesboro\, AR
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 END:VCALENDAR

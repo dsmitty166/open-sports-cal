@@ -18,7 +18,7 @@ LOCATION:Bodford Arena\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -34,7 +34,7 @@ LOCATION:LJVM Coliseum\, Winston-Salem\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -50,7 +50,7 @@ LOCATION:Al McGuire Center\, Milwaukee\, WI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -66,7 +66,7 @@ LOCATION:Templeton Center\, Clinton\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -82,7 +82,7 @@ LOCATION:Templeton Center\, Clinton\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -98,7 +98,7 @@ LOCATION:Jerry Richardson Indoor Stadium\, Spartanburg\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -113,7 +113,7 @@ LOCATION:Templeton Center\, Clinton\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -121,23 +121,22 @@ BEGIN:VEVENT
 UID:ncaa-women-401927040@open-sports-cal
 DTSTART:20261128T213000Z
 DTEND:20261129T003000Z
-SUMMARY:Columbia International COLUMBIA INTERNATIONAL @ Presbyterian Blue H
- ose
-DESCRIPTION:NCAA Women's Basketball 2026-27\nColumbia International COLUMBI
- A INTERNATIONAL @ Presbyterian Blue Hose\nTempleton Center\, Clinton\, SC\
- nBroadcast: ESPN+ (streaming)
+SUMMARY:Columbia International Rams @ Presbyterian Blue Hose
+DESCRIPTION:NCAA Women's Basketball 2026-27\nColumbia International Rams @ 
+ Presbyterian Blue Hose\nTempleton Center\, Clinton\, SC\nBroadcast: ESPN+ 
+ (streaming)
 LOCATION:Templeton Center\, Clinton\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918514@open-sports-cal
-DTSTART:20261202T170000Z
-DTEND:20261202T200000Z
+DTSTART:20261202T160000Z
+DTEND:20261202T190000Z
 SUMMARY:Presbyterian Blue Hose @ Eastern Kentucky Colonels
 DESCRIPTION:NCAA Women's Basketball 2026-27\nPresbyterian Blue Hose @ Easte
  rn Kentucky Colonels\nBaptist Health Arena\, Richmond\, KY\nBroadcast: ESP
@@ -146,7 +145,7 @@ LOCATION:Baptist Health Arena\, Richmond\, KY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -162,7 +161,7 @@ LOCATION:Templeton Center\, Clinton\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -178,7 +177,7 @@ LOCATION:Templeton Center\, Clinton\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -193,7 +192,7 @@ LOCATION:Templeton Center\, Clinton\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -209,7 +208,7 @@ LOCATION:Pete Mathews Coliseum\, Jacksonville\, AL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -225,7 +224,7 @@ LOCATION:Joan Perry Brock Center\, Farmville\, VA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -235,14 +234,15 @@ DTSTART:20270102T190000Z
 DTEND:20270102T220000Z
 SUMMARY:Radford Highlanders @ Presbyterian Blue Hose
 DESCRIPTION:NCAA Women's Basketball 2026-27\nRadford Highlanders @ Presbyte
- rian Blue Hose\nTempleton Center\, Clinton\, SC\nBroadcast: Broadcast not 
- announced
+ rian Blue Hose\nTempleton Center\, Clinton\, SC\nBroadcast: ESPN+ (streami
+ ng)
 LOCATION:Templeton Center\, Clinton\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401923845@open-sports-cal
@@ -250,14 +250,15 @@ DTSTART:20270109T190000Z
 DTEND:20270109T220000Z
 SUMMARY:UNC Asheville Bulldogs @ Presbyterian Blue Hose
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUNC Asheville Bulldogs @ Presb
- yterian Blue Hose\nTempleton Center\, Clinton\, SC\nBroadcast: Broadcast n
- ot announced
+ yterian Blue Hose\nTempleton Center\, Clinton\, SC\nBroadcast: ESPN+ (stre
+ aming)
 LOCATION:Templeton Center\, Clinton\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401923849@open-sports-cal
@@ -265,14 +266,14 @@ DTSTART:20270113T230000Z
 DTEND:20270114T020000Z
 SUMMARY:Winthrop Eagles @ Presbyterian Blue Hose
 DESCRIPTION:NCAA Women's Basketball 2026-27\nWinthrop Eagles @ Presbyterian
-  Blue Hose\nTempleton Center\, Clinton\, SC\nBroadcast: Broadcast not anno
- unced
+  Blue Hose\nTempleton Center\, Clinton\, SC\nBroadcast: ESPN+ (streaming)
 LOCATION:Templeton Center\, Clinton\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401923853@open-sports-cal
@@ -281,13 +282,14 @@ DTEND:20270117T000000Z
 SUMMARY:Presbyterian Blue Hose @ South Carolina Upstate Spartans
 DESCRIPTION:NCAA Women's Basketball 2026-27\nPresbyterian Blue Hose @ South
   Carolina Upstate Spartans\nG.B. Hodge Center\, Spartanburg\, SC\nBroadcas
- t: Broadcast not announced
+ t: ESPN+ (streaming)
 LOCATION:G.B. Hodge Center\, Spartanburg\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401923854@open-sports-cal
@@ -296,13 +298,14 @@ DTEND:20270121T020000Z
 SUMMARY:Presbyterian Blue Hose @ Charleston Southern Buccaneers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nPresbyterian Blue Hose @ Charl
  eston Southern Buccaneers\nBuccaneer Fieldhouse\, Charleston\, SC\nBroadca
- st: Broadcast not announced
+ st: ESPN+ (streaming)
 LOCATION:Buccaneer Fieldhouse\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401923859@open-sports-cal
@@ -310,14 +313,15 @@ DTSTART:20270123T190000Z
 DTEND:20270123T220000Z
 SUMMARY:Gardner-Webb Runnin' Bulldogs @ Presbyterian Blue Hose
 DESCRIPTION:NCAA Women's Basketball 2026-27\nGardner-Webb Runnin' Bulldogs 
- @ Presbyterian Blue Hose\nTempleton Center\, Clinton\, SC\nBroadcast: Broa
- dcast not announced
+ @ Presbyterian Blue Hose\nTempleton Center\, Clinton\, SC\nBroadcast: ESPN
+ + (streaming)
 LOCATION:Templeton Center\, Clinton\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401923863@open-sports-cal
@@ -325,14 +329,15 @@ DTSTART:20270127T230000Z
 DTEND:20270128T020000Z
 SUMMARY:High Point Panthers @ Presbyterian Blue Hose
 DESCRIPTION:NCAA Women's Basketball 2026-27\nHigh Point Panthers @ Presbyte
- rian Blue Hose\nTempleton Center\, Clinton\, SC\nBroadcast: Broadcast not 
- announced
+ rian Blue Hose\nTempleton Center\, Clinton\, SC\nBroadcast: ESPN+ (streami
+ ng)
 LOCATION:Templeton Center\, Clinton\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401923872@open-sports-cal
@@ -346,7 +351,7 @@ LOCATION:Templeton Center\, Clinton\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -361,7 +366,7 @@ LOCATION:The Dedmon Center\, Radford\, VA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -376,7 +381,7 @@ LOCATION:Paul Porter Arena\, Boiling Springs\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -391,7 +396,7 @@ LOCATION:Templeton Center\, Clinton\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -406,7 +411,7 @@ LOCATION:Qubein Center\, High Point\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -421,7 +426,7 @@ LOCATION:Kimmel Arena\, Asheville\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -436,7 +441,7 @@ LOCATION:Templeton Center\, Clinton\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -451,7 +456,7 @@ LOCATION:Winthrop Coliseum\, Rock Hill\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

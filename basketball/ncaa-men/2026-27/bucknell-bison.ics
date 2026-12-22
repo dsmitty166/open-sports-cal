@@ -16,7 +16,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBucknell Bison @ Maryland Terrap
 LOCATION:XFINITY Center\, College Park\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:B1G+ (streaming)
 END:VEVENT
@@ -30,7 +30,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOld Dominion Monarchs @ Bucknell
 LOCATION:Sojka Pavilion\, Lewisburg\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -44,7 +44,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBucknell Bison @ Virginia Cavali
 LOCATION:John Paul Jones Arena\, Charlottesville\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACC Network
 END:VEVENT
@@ -58,7 +58,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nColumbia Lions @ Bucknell Bison\
 LOCATION:Sojka Pavilion\, Lewisburg\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -72,7 +72,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAkron Zips @ Bucknell Bison\nSoj
 LOCATION:Sojka Pavilion\, Lewisburg\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -81,24 +81,25 @@ DTSTART:20261121T160000Z
 DTEND:20261121T190000Z
 SUMMARY:Siena Saints @ Bucknell Bison
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSiena Saints @ Bucknell Bison\nS
- ojka Pavilion\, Lewisburg\, PA\nBroadcast: Broadcast not announced
+ ojka Pavilion\, Lewisburg\, PA\nBroadcast: ESPN+ (streaming)
 LOCATION:Sojka Pavilion\, Lewisburg\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924723@open-sports-cal
-DTSTART:20261125T010000Z
-DTEND:20261125T040000Z
+DTSTART:20261125T013000Z
+DTEND:20261125T043000Z
 SUMMARY:Bucknell Bison @ Cornell Big Red
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBucknell Bison @ Cornell Big Red
  \nNewman Arena\, Ithaca\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Newman Arena\, Ithaca\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -108,13 +109,14 @@ DTSTART:20261127T203000Z
 DTEND:20261127T233000Z
 SUMMARY:La Salle Explorers @ Bucknell Bison
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLa Salle Explorers @ Bucknell Bi
- son\nThe Palestra\, Philadelphia\, PA\nNeutral site\nBroadcast: Broadcast 
- not announced
+ son\nThe Palestra\, Philadelphia\, PA\nNeutral site\nBroadcast: ESPN+ (str
+ eaming)
 LOCATION:The Palestra\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921186@open-sports-cal
@@ -126,7 +128,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBucknell Bison @ Pennsylvania Qu
 LOCATION:The Palestra\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -140,7 +142,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBucknell Bison @ Delaware Blue H
 LOCATION:Bob Carpenter Center\, Newark\, DE
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -154,7 +156,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSt. Thomas Tommies @ Bucknell Bi
 LOCATION:Sojka Pavilion\, Lewisburg\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -169,7 +171,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBucknell Bison @ UMBC Retrievers
 LOCATION:Chesapeake Employers Insurance Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -183,7 +185,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nImmaculata Mighty Macs @ Bucknel
 LOCATION:Sojka Pavilion\, Lewisburg\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -193,13 +195,14 @@ DTSTART:20261222T000000Z
 DTEND:20261222T030000Z
 SUMMARY:Bucknell Bison @ Hofstra Pride
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBucknell Bison @ Hofstra Pride\n
- David S. Mack Sports and Exhibition Complex\, Hempstead\, NY\nBroadcast: B
- roadcast not announced
+ David S. Mack Sports and Exhibition Complex\, Hempstead\, NY\nBroadcast: F
+ loSports (streaming)
 LOCATION:David S. Mack Sports and Exhibition Complex\, Hempstead\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920780@open-sports-cal
@@ -211,7 +214,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nColgate Raiders @ Bucknell Bison
 LOCATION:Sojka Pavilion\, Lewisburg\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -221,12 +224,13 @@ DTSTART:20270102T190000Z
 DTEND:20270102T220000Z
 SUMMARY:Bucknell Bison @ Navy Midshipmen
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBucknell Bison @ Navy Midshipmen
- \nAlumni Hall (Navy)\, Annapolis\, MD\nBroadcast: Broadcast not announced
+ \nAlumni Hall (Navy)\, Annapolis\, MD\nBroadcast: ESPN+ (streaming)
 LOCATION:Alumni Hall (Navy)\, Annapolis\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401923406@open-sports-cal
@@ -234,12 +238,13 @@ DTSTART:20270106T230000Z
 DTEND:20270107T020000Z
 SUMMARY:Bucknell Bison @ Boston University Terriers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBucknell Bison @ Boston Universi
- ty Terriers\nCase Gym\, Boston\, MA\nBroadcast: Broadcast not announced
+ ty Terriers\nCase Gym\, Boston\, MA\nBroadcast: ESPN+ (streaming)
 LOCATION:Case Gym\, Boston\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924944@open-sports-cal
@@ -247,13 +252,13 @@ DTSTART:20270109T190000Z
 DTEND:20270109T220000Z
 SUMMARY:Lehigh Mountain Hawks @ Bucknell Bison
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLehigh Mountain Hawks @ Bucknell
-  Bison\nSojka Pavilion\, Lewisburg\, PA\nBroadcast: Broadcast not announce
- d
+  Bison\nSojka Pavilion\, Lewisburg\, PA\nBroadcast: ESPN+ (streaming)
 LOCATION:Sojka Pavilion\, Lewisburg\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924935@open-sports-cal
@@ -261,12 +266,13 @@ DTSTART:20270113T230000Z
 DTEND:20270114T020000Z
 SUMMARY:Bucknell Bison @ Army Black Knights
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBucknell Bison @ Army Black Knig
- hts\nChristl Arena\, West Point\, NY\nBroadcast: Broadcast not announced
+ hts\nChristl Arena\, West Point\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Christl Arena\, West Point\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921276@open-sports-cal
@@ -274,13 +280,13 @@ DTSTART:20270116T190000Z
 DTEND:20270116T220000Z
 SUMMARY:Loyola Maryland Greyhounds @ Bucknell Bison
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLoyola Maryland Greyhounds @ Buc
- knell Bison\nSojka Pavilion\, Lewisburg\, PA\nBroadcast: Broadcast not ann
- ounced
+ knell Bison\nSojka Pavilion\, Lewisburg\, PA\nBroadcast: ESPN+ (streaming)
 LOCATION:Sojka Pavilion\, Lewisburg\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921294@open-sports-cal
@@ -288,12 +294,13 @@ DTSTART:20270121T000000Z
 DTEND:20270121T030000Z
 SUMMARY:Holy Cross Crusaders @ Bucknell Bison
 DESCRIPTION:NCAA Men's Basketball 2026-27\nHoly Cross Crusaders @ Bucknell 
- Bison\nSojka Pavilion\, Lewisburg\, PA\nBroadcast: Broadcast not announced
+ Bison\nSojka Pavilion\, Lewisburg\, PA\nBroadcast: ESPN+ (streaming)
 LOCATION:Sojka Pavilion\, Lewisburg\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920787@open-sports-cal
@@ -301,12 +308,13 @@ DTSTART:20270123T190000Z
 DTEND:20270123T220000Z
 SUMMARY:Bucknell Bison @ Colgate Raiders
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBucknell Bison @ Colgate Raiders
- \nCotterell Court\, Hamilton\, NY\nBroadcast: Broadcast not announced
+ \nCotterell Court\, Hamilton\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Cotterell Court\, Hamilton\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924929@open-sports-cal
@@ -314,13 +322,13 @@ DTSTART:20270128T000000Z
 DTEND:20270128T030000Z
 SUMMARY:Bucknell Bison @ American University Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBucknell Bison @ American Univer
- sity Eagles\nBender Arena\, Washington\, DC\nBroadcast: Broadcast not anno
- unced
+ sity Eagles\nBender Arena\, Washington\, DC\nBroadcast: ESPN+ (streaming)
 LOCATION:Bender Arena\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924938@open-sports-cal
@@ -328,12 +336,13 @@ DTSTART:20270130T220000Z
 DTEND:20270131T010000Z
 SUMMARY:Army Black Knights @ Bucknell Bison
 DESCRIPTION:NCAA Men's Basketball 2026-27\nArmy Black Knights @ Bucknell Bi
- son\nSojka Pavilion\, Lewisburg\, PA\nBroadcast: Broadcast not announced
+ son\nSojka Pavilion\, Lewisburg\, PA\nBroadcast: ESPN+ (streaming)
 LOCATION:Sojka Pavilion\, Lewisburg\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921256@open-sports-cal
@@ -345,7 +354,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNavy Midshipmen @ Bucknell Bison
 LOCATION:Sojka Pavilion\, Lewisburg\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -358,7 +367,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBucknell Bison @ Lehigh Mountain
 LOCATION:Stabler Arena\, Bethlehem\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -372,7 +381,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBucknell Bison @ Holy Cross Crus
 LOCATION:Hart Center Arena\, Worcester\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -385,7 +394,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLafayette Leopards @ Bucknell Bi
 LOCATION:Sojka Pavilion\, Lewisburg\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -399,7 +408,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBoston University Terriers @ Buc
 LOCATION:Sojka Pavilion\, Lewisburg\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -413,7 +422,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBucknell Bison @ Loyola Maryland
 LOCATION:Reitz Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -427,7 +436,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAmerican University Eagles @ Buc
 LOCATION:Sojka Pavilion\, Lewisburg\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -440,7 +449,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBucknell Bison @ Lafayette Leopa
 LOCATION:Kirby Sports Center\, Easton\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

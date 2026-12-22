@@ -16,7 +16,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDrexel Dragons @ Virginia Cavali
 LOCATION:John Paul Jones Arena\, Charlottesville\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACC Network
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nColgate Raiders @ Drexel Dragons
 LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FloSports (streaming)
 END:VEVENT
@@ -46,7 +46,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAmerican University Eagles @ Dre
 LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FloSports (streaming)
 END:VEVENT
@@ -61,7 +61,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDrexel Dragons @ Maine Black Bea
 LOCATION:Skip Chappelle Court in Memorial Gymnasium\, Orono\, ME
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -71,13 +71,14 @@ DTSTART:20261121T000000Z
 DTEND:20261121T030000Z
 SUMMARY:Saint Joseph's Hawks @ Drexel Dragons
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSaint Joseph's Hawks @ Drexel Dr
- agons\nDaskalakis Athletic Center\, Philadelphia\, PA\nBroadcast: Broadcas
- t not announced
+ agons\nDaskalakis Athletic Center\, Philadelphia\, PA\nBroadcast: FloSport
+ s (streaming)
 LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921184@open-sports-cal
@@ -85,13 +86,14 @@ DTSTART:20261125T010000Z
 DTEND:20261125T040000Z
 SUMMARY:Drexel Dragons @ Pennsylvania Quakers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDrexel Dragons @ Pennsylvania Qu
- akers\nThe Palestra\, Philadelphia\, PA\nBroadcast: ESPN+ (streaming)
+ akers\nThe Palestra\, Philadelphia\, PA\nBroadcast: ESPN+ (streaming) / NB
+ C Sports Phil
 LOCATION:The Palestra\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / NBC Sports Phil
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920924@open-sports-cal
@@ -104,7 +106,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDrexel Dragons @ Mount St. Mary'
 LOCATION:Knott Arena\, Emmitsburg\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -114,12 +116,27 @@ DTSTART:20261202T000000Z
 DTEND:20261202T030000Z
 SUMMARY:Drexel Dragons @ Old Dominion Monarchs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDrexel Dragons @ Old Dominion Mo
- narchs\nChartway Arena\, Norfolk\, VA\nBroadcast: Broadcast not announced
+ narchs\nChartway Arena\, Norfolk\, VA\nBroadcast: ESPN+ (streaming)
 LOCATION:Chartway Arena\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-men-401929278@open-sports-cal
+DTSTART:20261205T190000Z
+DTEND:20261205T220000Z
+SUMMARY:La Salle Explorers @ Drexel Dragons
+DESCRIPTION:NCAA Men's Basketball 2026-27\nLa Salle Explorers @ Drexel Drag
+ ons\nXfinity Mobile Arena\, Philadelphia\, PA\nBroadcast: NBC Sports Phil
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
+X-BROADCAST:NBC Sports Phil
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920873@open-sports-cal
@@ -132,7 +149,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDrexel Dragons @ NJIT Highlander
 LOCATION:Joel & Diane Bloom Wellness and Events Center\, Newark\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -147,7 +164,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDrexel Dragons @ Pittsburgh Pant
 LOCATION:Petersen Events Center\, Pittsburgh\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -157,13 +174,14 @@ DTSTART:20261219T210000Z
 DTEND:20261220T000000Z
 SUMMARY:UAlbany Great Danes @ Drexel Dragons
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUAlbany Great Danes @ Drexel Dra
- gons\nDaskalakis Athletic Center\, Philadelphia\, PA\nBroadcast: Broadcast
-  not announced
+ gons\nDaskalakis Athletic Center\, Philadelphia\, PA\nBroadcast: FloSports
+  (streaming)
 LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925903@open-sports-cal
@@ -171,13 +189,14 @@ DTSTART:20261222T230000Z
 DTEND:20261223T020000Z
 SUMMARY:Norfolk State Spartans @ Drexel Dragons
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorfolk State Spartans @ Drexel 
- Dragons\nDaskalakis Athletic Center\, Philadelphia\, PA\nBroadcast: Broadc
- ast not announced
+ Dragons\nDaskalakis Athletic Center\, Philadelphia\, PA\nBroadcast: FloSpo
+ rts (streaming)
 LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401926823@open-sports-cal
@@ -185,13 +204,14 @@ DTSTART:20261228T170000Z
 DTEND:20261228T200000Z
 SUMMARY:Cairn Highlanders @ Drexel Dragons
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCairn Highlanders @ Drexel Drago
- ns\nDaskalakis Athletic Center\, Philadelphia\, PA\nBroadcast: Broadcast n
- ot announced
+ ns\nDaskalakis Athletic Center\, Philadelphia\, PA\nBroadcast: FloSports (
+ streaming)
 LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905213@open-sports-cal
@@ -199,13 +219,13 @@ DTSTART:20261231T190000Z
 DTEND:20261231T220000Z
 SUMMARY:Drexel Dragons @ William & Mary Tribe
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDrexel Dragons @ William & Mary 
- Tribe\nKaplan Arena\, Williamsburg\, VA\nBroadcast: Broadcast not announce
- d
+ Tribe\nKaplan Arena\, Williamsburg\, VA\nBroadcast: CBSSN
 LOCATION:Kaplan Arena\, Williamsburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:CBSSN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905218@open-sports-cal
@@ -213,13 +233,13 @@ DTSTART:20270102T190000Z
 DTEND:20270102T220000Z
 SUMMARY:Drexel Dragons @ Hampton Pirates
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDrexel Dragons @ Hampton Pirates
- \nConvocation Center (VA)\, Hampton\, VA\nBroadcast: Broadcast not announc
- ed
+ \nConvocation Center (VA)\, Hampton\, VA\nBroadcast: FloSports (streaming)
 LOCATION:Convocation Center (VA)\, Hampton\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905227@open-sports-cal
@@ -232,7 +252,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCharleston Cougars @ Drexel Drag
 LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -246,7 +266,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNortheastern Huskies @ Drexel Dr
 LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -260,7 +280,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDrexel Dragons @ Monmouth Hawks\
 LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -274,7 +294,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDrexel Dragons @ Hofstra Pride\n
 LOCATION:David S. Mack Sports and Exhibition Complex\, Hempstead\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -288,7 +308,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Carolina A&T Aggies @ Drex
 LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -302,7 +322,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTowson Tigers @ Drexel Dragons\n
 LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -316,7 +336,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDrexel Dragons @ Stony Brook Sea
 LOCATION:Stony Brook Arena\, Stony Brook\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -329,7 +349,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDrexel Dragons @ Northeastern Hu
 LOCATION:Cabot Center\, Boston\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -343,7 +363,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMonmouth Hawks @ Drexel Dragons\
 LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -357,7 +377,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDrexel Dragons @ Campbell Fighti
 LOCATION:John W. Pope Jr. Convocation Center\, Buies Creek\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -366,12 +386,12 @@ DTSTART:20270213T190000Z
 DTEND:20270213T220000Z
 SUMMARY:Drexel Dragons @ North Carolina A&T Aggies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDrexel Dragons @ North Carolina 
- A&T Aggies\nCorbett Sports Center\, Greensboro\, NC\nBroadcast: Broadcast 
- not announced
-LOCATION:Corbett Sports Center\, Greensboro\, NC
+ A&T Aggies\nEllis Corbett Sports Center\, Greensboro\, NC\nBroadcast: Broa
+ dcast not announced
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -385,7 +405,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUNC Wilmington Seahawks @ Drexel
 LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -399,7 +419,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nElon Phoenix @ Drexel Dragons\nD
 LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -413,7 +433,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStony Brook Seawolves @ Drexel D
 LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -427,7 +447,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHofstra Pride @ Drexel Dragons\n
 LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -440,7 +460,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDrexel Dragons @ Towson Tigers\n
 LOCATION:SECU Arena\, Towson\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

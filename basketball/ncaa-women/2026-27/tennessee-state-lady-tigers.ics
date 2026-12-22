@@ -18,7 +18,7 @@ LOCATION:Gentry Center\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -34,7 +34,7 @@ LOCATION:Kaplan Arena\, Williamsburg\, VA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FloSports (streaming)
 END:VEVENT
@@ -50,7 +50,7 @@ LOCATION:Chartway Arena\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -66,7 +66,7 @@ LOCATION:Gentry Center\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -82,14 +82,14 @@ LOCATION:KFC Yum! Center\, Louisville\, KY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401923333@open-sports-cal
-DTSTART:20261122T190000Z
-DTEND:20261122T220000Z
+DTSTART:20261122T200000Z
+DTEND:20261122T230000Z
 SUMMARY:UT Arlington Mavericks @ Tennessee State Lady Tigers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUT Arlington Mavericks @ Tenne
  ssee State Lady Tigers\nGentry Center\, Nashville\, TN\nBroadcast: ESPN+ (
@@ -98,14 +98,14 @@ LOCATION:Gentry Center\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927098@open-sports-cal
-DTSTART:20261125T220000Z
-DTEND:20261126T010000Z
+DTSTART:20261125T210000Z
+DTEND:20261126T000000Z
 SUMMARY:Tennessee State Lady Tigers @ South Carolina Upstate Spartans
 DESCRIPTION:NCAA Women's Basketball 2026-27\nTennessee State Lady Tigers @ 
  South Carolina Upstate Spartans\nG.B. Hodge Center\, Spartanburg\, SC\nBro
@@ -114,7 +114,7 @@ LOCATION:G.B. Hodge Center\, Spartanburg\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -130,9 +130,24 @@ LOCATION:Colonial Life Arena\, Columbia\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SECN+ (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-women-401930979@open-sports-cal
+DTSTART:20261129T170000Z
+DTEND:20261129T200000Z
+SUMMARY:North Carolina Central Eagles @ Tennessee State Lady Tigers
+DESCRIPTION:NCAA Women's Basketball 2026-27\nNorth Carolina Central Eagles 
+ @ Tennessee State Lady Tigers\nColonial Life Arena\, Columbia\, SC\nNeutra
+ l site\nBroadcast: Broadcast not announced
+LOCATION:Colonial Life Arena\, Columbia\, SC
+CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
+ 27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401912998@open-sports-cal
@@ -146,7 +161,7 @@ LOCATION:Coleman Coliseum\, Tuscaloosa\, AL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -162,7 +177,7 @@ LOCATION:CB&S Bank Arena at Flowers Hall\, Florence\, AL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -178,7 +193,7 @@ LOCATION:Hooper Eblen Center\, Cookeville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -194,7 +209,7 @@ LOCATION:McKenzie Arena\, Chattanooga\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -210,7 +225,7 @@ LOCATION:Memorial Gymnasium (TN)\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -226,7 +241,7 @@ LOCATION:Liberty Arena (IN)\, Evansville\, IN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -236,14 +251,15 @@ DTSTART:20270102T190000Z
 DTEND:20270102T220000Z
 SUMMARY:Tennessee State Lady Tigers @ Eastern Illinois Panthers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nTennessee State Lady Tigers @ 
- Eastern Illinois Panthers\nGroniger Arena\, Charleston\, IL\nBroadcast: Br
- oadcast not announced
+ Eastern Illinois Panthers\nGroniger Arena\, Charleston\, IL\nBroadcast: ES
+ PN+ (streaming)
 LOCATION:Groniger Arena\, Charleston\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919348@open-sports-cal
@@ -252,13 +268,14 @@ DTEND:20270108T020000Z
 SUMMARY:Western Illinois Leathernecks @ Tennessee State Lady Tigers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nWestern Illinois Leathernecks 
  @ Tennessee State Lady Tigers\nGentry Center\, Nashville\, TN\nBroadcast: 
- Broadcast not announced
+ ESPN+ (streaming)
 LOCATION:Gentry Center\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919350@open-sports-cal
@@ -266,14 +283,15 @@ DTSTART:20270109T190000Z
 DTEND:20270109T220000Z
 SUMMARY:SIU Edwardsville Cougars @ Tennessee State Lady Tigers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSIU Edwardsville Cougars @ Ten
- nessee State Lady Tigers\nGentry Center\, Nashville\, TN\nBroadcast: Broad
- cast not announced
+ nessee State Lady Tigers\nGentry Center\, Nashville\, TN\nBroadcast: ESPN+
+  (streaming)
 LOCATION:Gentry Center\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919358@open-sports-cal
@@ -281,14 +299,15 @@ DTSTART:20270116T200000Z
 DTEND:20270116T230000Z
 SUMMARY:Morehead State Eagles @ Tennessee State Lady Tigers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMorehead State Eagles @ Tennes
- see State Lady Tigers\nGentry Center\, Nashville\, TN\nBroadcast: Broadcas
- t not announced
+ see State Lady Tigers\nGentry Center\, Nashville\, TN\nBroadcast: ESPN+ (s
+ treaming)
 LOCATION:Gentry Center\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919363@open-sports-cal
@@ -296,14 +315,15 @@ DTSTART:20270121T230000Z
 DTEND:20270122T020000Z
 SUMMARY:Tennessee State Lady Tigers @ Lindenwood Lions
 DESCRIPTION:NCAA Women's Basketball 2026-27\nTennessee State Lady Tigers @ 
- Lindenwood Lions\nHyland Arena\, Saint Charles\, MO\nBroadcast: Broadcast 
- not announced
+ Lindenwood Lions\nHyland Arena\, Saint Charles\, MO\nBroadcast: ESPN+ (str
+ eaming)
 LOCATION:Hyland Arena\, Saint Charles\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919366@open-sports-cal
@@ -312,13 +332,14 @@ DTEND:20270123T220000Z
 SUMMARY:Tennessee State Lady Tigers @ Southeast Missouri State Redhawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nTennessee State Lady Tigers @ 
  Southeast Missouri State Redhawks\nShow Me Center\, Cape Girardeau\, MO\nB
- roadcast: Broadcast not announced
+ roadcast: ESPN+ (streaming)
 LOCATION:Show Me Center\, Cape Girardeau\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919372@open-sports-cal
@@ -327,13 +348,14 @@ DTEND:20270128T193000Z
 SUMMARY:Southern Indiana Screaming Eagles @ Tennessee State Lady Tigers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSouthern Indiana Screaming Eag
  les @ Tennessee State Lady Tigers\nGentry Center\, Nashville\, TN\nBroadca
- st: Broadcast not announced
+ st: ESPN+ (streaming)
 LOCATION:Gentry Center\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919375@open-sports-cal
@@ -341,14 +363,15 @@ DTSTART:20270130T190000Z
 DTEND:20270130T220000Z
 SUMMARY:UT Martin Skyhawks @ Tennessee State Lady Tigers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUT Martin Skyhawks @ Tennessee
-  State Lady Tigers\nGentry Center\, Nashville\, TN\nBroadcast: Broadcast n
- ot announced
+  State Lady Tigers\nGentry Center\, Nashville\, TN\nBroadcast: ESPN+ (stre
+ aming)
 LOCATION:Gentry Center\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919377@open-sports-cal
@@ -362,7 +385,7 @@ LOCATION:Gentry Center\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -377,7 +400,7 @@ LOCATION:Ellis T. Johnson Arena\, Morehead\, KY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -392,7 +415,7 @@ LOCATION:Gentry Center\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -407,7 +430,7 @@ LOCATION:First Community Arena\, Edwardsville\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -422,7 +445,7 @@ LOCATION:Western Hall\, Macomb\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -437,7 +460,7 @@ LOCATION:Kathleen and Tom Elam Center\, Martin\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -452,7 +475,7 @@ LOCATION:Gentry Center\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

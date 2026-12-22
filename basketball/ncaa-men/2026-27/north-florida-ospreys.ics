@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Florida Ospreys @ Californ
 LOCATION:Dale E. and Sarah Ann Fowler Events Center\, Riverside\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Florida Ospreys @ UCLA Bru
 LOCATION:Pauley Pavilion\, Los Angeles\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:BTN
 END:VEVENT
@@ -45,7 +45,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Florida Ospreys @ Miami Hu
 LOCATION:Watsco Center\, Coral Gables\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACC Network
 END:VEVENT
@@ -59,14 +59,14 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nThe Citadel Bulldogs @ North Flo
 LOCATION:UNF Arena\, Jacksonville\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401922221@open-sports-cal
-DTSTART:20261118T010000Z
-DTEND:20261118T040000Z
+DTSTART:20261118T000000Z
+DTEND:20261118T030000Z
 SUMMARY:Fort Lauderdale Eagles @ North Florida Ospreys
 DESCRIPTION:NCAA Men's Basketball 2026-27\nFort Lauderdale Eagles @ North F
  lorida Ospreys\nUNF Arena\, Jacksonville\, FL\nBroadcast: ESPN+ (streaming
@@ -74,7 +74,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFort Lauderdale Eagles @ North F
 LOCATION:UNF Arena\, Jacksonville\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -88,7 +88,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLittle Rock Trojans @ North Flor
 LOCATION:UNF Arena\, Jacksonville\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -103,7 +103,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCentral Arkansas Bears @ North F
 LOCATION:UNF Arena\, Jacksonville\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -117,7 +117,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWarner Royals @ North Florida Os
 LOCATION:UNF Arena\, Jacksonville\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -131,7 +131,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Florida Ospreys @ Columbia
 LOCATION:Levien Gymnasium\, New York\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -145,7 +145,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Dakota Coyotes @ North Flo
 LOCATION:UNF Arena\, Jacksonville\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -160,7 +160,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFlorida Polytechnic Phoenix @ No
 LOCATION:UNF Arena\, Jacksonville\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -170,13 +170,15 @@ DTSTART:20261212T190000Z
 DTEND:20261212T220000Z
 SUMMARY:North Florida Ospreys @ South Dakota Coyotes
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Florida Ospreys @ South Da
- kota Coyotes\nSanford Coyote Sports Center\, Vermillion\, SD\nBroadcast: B
- roadcast not announced
+ kota Coyotes\nSanford Coyote Sports Center\, Vermillion\, SD\nBroadcast: S
+ ummit League Network (streaming) / Midco Sports Plus (streaming)
 LOCATION:Sanford Coyote Sports Center\, Vermillion\, SD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911385@open-sports-cal
@@ -189,7 +191,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCharleston Southern Buccaneers @
 LOCATION:UNF Arena\, Jacksonville\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -204,7 +206,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Florida Ospreys @ UT Arlin
 LOCATION:College Park Center\, Arlington\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -214,13 +216,13 @@ DTSTART:20261221T190000Z
 DTEND:20261221T220000Z
 SUMMARY:North Florida Ospreys @ Texas A&M Aggies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Florida Ospreys @ Texas A&
- M Aggies\nReed Arena\, College Station\, TX\nBroadcast: Broadcast not anno
- unced
+ M Aggies\nReed Arena\, College Station\, TX\nBroadcast: SECN+ (streaming)
 LOCATION:Reed Arena\, College Station\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:SECN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401906790@open-sports-cal
@@ -232,7 +234,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Florida Ospreys @ Georgia
 LOCATION:Stegeman Coliseum\, Athens\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -247,7 +249,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Florida Ospreys @ Abilene
 LOCATION:Moody Coliseum (Abilene)\, Abilene\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -257,13 +259,14 @@ DTSTART:20270102T220000Z
 DTEND:20270103T010000Z
 SUMMARY:North Florida Ospreys @ Tarleton State Texans
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Florida Ospreys @ Tarleton
-  State Texans\nEECU Center\, Stephenville\, TX\nBroadcast: Broadcast not a
- nnounced
+  State Texans\nEECU Center\, Stephenville\, TX\nBroadcast: ESPN+ (streamin
+ g)
 LOCATION:EECU Center\, Stephenville\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905401@open-sports-cal
@@ -271,13 +274,13 @@ DTSTART:20270108T000000Z
 DTEND:20270108T030000Z
 SUMMARY:Bellarmine Knights @ North Florida Ospreys
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBellarmine Knights @ North Flori
- da Ospreys\nUNF Arena\, Jacksonville\, FL\nBroadcast: Broadcast not announ
- ced
+ da Ospreys\nUNF Arena\, Jacksonville\, FL\nBroadcast: ESPN+ (streaming)
 LOCATION:UNF Arena\, Jacksonville\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905404@open-sports-cal
@@ -285,12 +288,13 @@ DTSTART:20270109T190000Z
 DTEND:20270109T220000Z
 SUMMARY:Lipscomb Bisons @ North Florida Ospreys
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLipscomb Bisons @ North Florida 
- Ospreys\nUNF Arena\, Jacksonville\, FL\nBroadcast: Broadcast not announced
+ Ospreys\nUNF Arena\, Jacksonville\, FL\nBroadcast: ESPN+ (streaming)
 LOCATION:UNF Arena\, Jacksonville\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905410@open-sports-cal
@@ -298,13 +302,14 @@ DTSTART:20270114T230000Z
 DTEND:20270115T020000Z
 SUMMARY:North Florida Ospreys @ West Florida Argonauts
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Florida Ospreys @ West Flo
- rida Argonauts\nUWF Field House\, Pensacola\, FL\nBroadcast: Broadcast not
-  announced
+ rida Argonauts\nUWF Field House\, Pensacola\, FL\nBroadcast: ESPN+ (stream
+ ing)
 LOCATION:UWF Field House\, Pensacola\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905413@open-sports-cal
@@ -312,26 +317,29 @@ DTSTART:20270116T200000Z
 DTEND:20270116T230000Z
 SUMMARY:North Florida Ospreys @ Queens University Royals
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Florida Ospreys @ Queens U
- niversity Royals\nCurry Arena\, Charlotte\, NC\nBroadcast: Broadcast not a
- nnounced
+ niversity Royals\nCurry Arena\, Charlotte\, NC\nBroadcast: ESPN+ (streamin
+ g)
 LOCATION:Curry Arena\, Charlotte\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905420@open-sports-cal
-DTSTART;VALUE=DATE:20270122
-DTEND;VALUE=DATE:20270123
+DTSTART:20270123T000000Z
+DTEND:20270123T030000Z
 SUMMARY:North Florida Ospreys @ Jacksonville Dolphins
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Florida Ospreys @ Jacksonv
- ille Dolphins\nSwisher Gymnasium\, Jacksonville\, FL\nStart time TBD\nBroa
- dcast: Broadcast not announced
+ ille Dolphins\nSwisher Gymnasium\, Jacksonville\, FL\nBroadcast: ESPN+ (st
+ reaming)
 LOCATION:Swisher Gymnasium\, Jacksonville\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905424@open-sports-cal
@@ -339,12 +347,13 @@ DTSTART:20270129T010000Z
 DTEND:20270129T040000Z
 SUMMARY:Stetson Hatters @ North Florida Ospreys
 DESCRIPTION:NCAA Men's Basketball 2026-27\nStetson Hatters @ North Florida 
- Ospreys\nUNF Arena\, Jacksonville\, FL\nBroadcast: Broadcast not announced
+ Ospreys\nUNF Arena\, Jacksonville\, FL\nBroadcast: ESPN+ (streaming)
 LOCATION:UNF Arena\, Jacksonville\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905428@open-sports-cal
@@ -352,13 +361,14 @@ DTSTART:20270130T220000Z
 DTEND:20270131T010000Z
 SUMMARY:Florida Gulf Coast Eagles @ North Florida Ospreys
 DESCRIPTION:NCAA Men's Basketball 2026-27\nFlorida Gulf Coast Eagles @ Nort
- h Florida Ospreys\nUNF Arena\, Jacksonville\, FL\nBroadcast: Broadcast not
-  announced
+ h Florida Ospreys\nUNF Arena\, Jacksonville\, FL\nBroadcast: ESPN+ (stream
+ ing)
 LOCATION:UNF Arena\, Jacksonville\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905430@open-sports-cal
@@ -370,7 +380,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Florida Ospreys @ Lipscomb
 LOCATION:Allen Arena\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -384,7 +394,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Florida Ospreys @ Bellarmi
 LOCATION:Knights Hall\, Louisville\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -398,7 +408,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nQueens University Royals @ North
 LOCATION:UNF Arena\, Jacksonville\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -412,7 +422,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Florida Argonauts @ North F
 LOCATION:UNF Arena\, Jacksonville\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -426,7 +436,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nJacksonville Dolphins @ North Fl
 LOCATION:UNF Arena\, Jacksonville\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -440,7 +450,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Florida Ospreys @ Florida
 LOCATION:Alico Arena\, Fort Myers\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -454,7 +464,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Florida Ospreys @ Stetson
 LOCATION:Insight Credit Union Arena at Edmunds Center\, DeLand\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

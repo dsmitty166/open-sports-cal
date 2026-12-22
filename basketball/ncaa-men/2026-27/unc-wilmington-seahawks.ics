@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMount Olive Trojans @ UNC Wilmin
 LOCATION:Trask Coliseum\, Wilmington\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUNC Wilmington Seahawks @ East C
 LOCATION:Williams Arena at Minges Coliseum\, Greenville\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -46,9 +46,23 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKent State Golden Flashes @ UNC
 LOCATION:Trask Coliseum\, Wilmington\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FloSports (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-men-401934189@open-sports-cal
+DTSTART:20261114T210000Z
+DTEND:20261115T000000Z
+SUMMARY:Montreat Cavaliers @ UNC Wilmington Seahawks
+DESCRIPTION:NCAA Men's Basketball 2026-27\nMontreat Cavaliers @ UNC Wilming
+ ton Seahawks\nTrask Coliseum\, Wilmington\, NC\nBroadcast: Broadcast not a
+ nnounced
+LOCATION:Trask Coliseum\, Wilmington\, NC
+CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401926864@open-sports-cal
@@ -56,14 +70,13 @@ DTSTART:20261115T000000Z
 DTEND:20261115T030000Z
 SUMMARY:Louisiana Ragin' Cajuns @ UNC Wilmington Seahawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLouisiana Ragin' Cajuns @ UNC Wi
- lmington Seahawks\nTrask Coliseum\, Wilmington\, NC\nBroadcast: FloSports 
- (streaming)
+ lmington Seahawks\nTrask Coliseum\, Wilmington\, NC\nBroadcast: Broadcast 
+ not announced
 LOCATION:Trask Coliseum\, Wilmington\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401919808@open-sports-cal
@@ -72,12 +85,13 @@ DTEND:20261119T030000Z
 SUMMARY:UNC Wilmington Seahawks @ Long Island University Sharks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUNC Wilmington Seahawks @ Long I
  sland University Sharks\nBrooklyn Athletic Center\, Brooklyn\, NY\nBroadca
- st: Broadcast not announced
+ st: NEC Front Row
 LOCATION:Brooklyn Athletic Center\, Brooklyn\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:NEC Front Row
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925897@open-sports-cal
@@ -85,13 +99,14 @@ DTSTART:20261121T230000Z
 DTEND:20261122T020000Z
 SUMMARY:UNC Wilmington Seahawks @ Norfolk State Spartans
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUNC Wilmington Seahawks @ Norfol
- k State Spartans\nJoseph G. Echols Hall\, Norfolk\, VA\nBroadcast: Broadca
- st not announced
+ k State Spartans\nJoseph G. Echols Hall\, Norfolk\, VA\nBroadcast: MEAC Ne
+ twork (streaming)
 LOCATION:Joseph G. Echols Hall\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:MEAC Network (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920847@open-sports-cal
@@ -99,13 +114,14 @@ DTSTART:20261126T000000Z
 DTEND:20261126T030000Z
 SUMMARY:St. Thomas Tommies @ UNC Wilmington Seahawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSt. Thomas Tommies @ UNC Wilming
- ton Seahawks\nTrask Coliseum\, Wilmington\, NC\nBroadcast: Broadcast not a
- nnounced
+ ton Seahawks\nTrask Coliseum\, Wilmington\, NC\nBroadcast: FloSports (stre
+ aming)
 LOCATION:Trask Coliseum\, Wilmington\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924738@open-sports-cal
@@ -113,13 +129,14 @@ DTSTART:20261127T200000Z
 DTEND:20261127T230000Z
 SUMMARY:Princeton Tigers @ UNC Wilmington Seahawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nPrinceton Tigers @ UNC Wilmingto
- n Seahawks\nTrask Coliseum\, Wilmington\, NC\nBroadcast: Broadcast not ann
- ounced
+ n Seahawks\nTrask Coliseum\, Wilmington\, NC\nBroadcast: FloSports (stream
+ ing)
 LOCATION:Trask Coliseum\, Wilmington\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401926796@open-sports-cal
@@ -127,13 +144,14 @@ DTSTART:20261128T200000Z
 DTEND:20261128T230000Z
 SUMMARY:Liberty Flames @ UNC Wilmington Seahawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLiberty Flames @ UNC Wilmington 
- Seahawks\nTrask Coliseum\, Wilmington\, NC\nBroadcast: Broadcast not annou
- nced
+ Seahawks\nTrask Coliseum\, Wilmington\, NC\nBroadcast: FloSports (streamin
+ g)
 LOCATION:Trask Coliseum\, Wilmington\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920860@open-sports-cal
@@ -146,7 +164,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUNC Wilmington Seahawks @ Marsha
 LOCATION:Cam Henderson Center\, Huntington\, WV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -156,13 +174,14 @@ DTSTART:20261206T000000Z
 DTEND:20261206T030000Z
 SUMMARY:Valparaiso Beacons @ UNC Wilmington Seahawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nValparaiso Beacons @ UNC Wilming
- ton Seahawks\nTrask Coliseum\, Wilmington\, NC\nBroadcast: Broadcast not a
- nnounced
+ ton Seahawks\nTrask Coliseum\, Wilmington\, NC\nBroadcast: FloSports (stre
+ aming)
 LOCATION:Trask Coliseum\, Wilmington\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921035@open-sports-cal
@@ -175,7 +194,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUNC Wilmington Seahawks @ Georgi
 LOCATION:Jack and Ruth Ann Hill Convocation Center\, Statesboro\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -185,13 +204,14 @@ DTSTART:20261219T190000Z
 DTEND:20261219T220000Z
 SUMMARY:Radford Highlanders @ UNC Wilmington Seahawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nRadford Highlanders @ UNC Wilmin
- gton Seahawks\nTrask Coliseum\, Wilmington\, NC\nBroadcast: Broadcast not 
- announced
+ gton Seahawks\nTrask Coliseum\, Wilmington\, NC\nBroadcast: FloSports (str
+ eaming)
 LOCATION:Trask Coliseum\, Wilmington\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401926866@open-sports-cal
@@ -199,13 +219,14 @@ DTSTART:20261228T220000Z
 DTEND:20261229T010000Z
 SUMMARY:Columbia (SC) Fighting Koalas @ UNC Wilmington Seahawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nColumbia (SC) Fighting Koalas @ 
- UNC Wilmington Seahawks\nTrask Coliseum\, Wilmington\, NC\nBroadcast: Broa
- dcast not announced
+ UNC Wilmington Seahawks\nTrask Coliseum\, Wilmington\, NC\nBroadcast: FloS
+ ports (streaming)
 LOCATION:Trask Coliseum\, Wilmington\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905215@open-sports-cal
@@ -213,13 +234,14 @@ DTSTART:20261231T190000Z
 DTEND:20261231T220000Z
 SUMMARY:Campbell Fighting Camels @ UNC Wilmington Seahawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCampbell Fighting Camels @ UNC W
- ilmington Seahawks\nTrask Coliseum\, Wilmington\, NC\nBroadcast: Broadcast
-  not announced
+ ilmington Seahawks\nTrask Coliseum\, Wilmington\, NC\nBroadcast: FloSports
+  (streaming)
 LOCATION:Trask Coliseum\, Wilmington\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905216@open-sports-cal
@@ -227,13 +249,14 @@ DTSTART:20270103T000000Z
 DTEND:20270103T030000Z
 SUMMARY:Northeastern Huskies @ UNC Wilmington Seahawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNortheastern Huskies @ UNC Wilmi
- ngton Seahawks\nTrask Coliseum\, Wilmington\, NC\nBroadcast: Broadcast not
-  announced
+ ngton Seahawks\nTrask Coliseum\, Wilmington\, NC\nBroadcast: FloSports (st
+ reaming)
 LOCATION:Trask Coliseum\, Wilmington\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905226@open-sports-cal
@@ -241,12 +264,12 @@ DTSTART:20270108T000000Z
 DTEND:20270108T030000Z
 SUMMARY:UNC Wilmington Seahawks @ North Carolina A&T Aggies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUNC Wilmington Seahawks @ North 
- Carolina A&T Aggies\nCorbett Sports Center\, Greensboro\, NC\nBroadcast: B
- roadcast not announced
-LOCATION:Corbett Sports Center\, Greensboro\, NC
+ Carolina A&T Aggies\nEllis Corbett Sports Center\, Greensboro\, NC\nBroadc
+ ast: Broadcast not announced
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -259,7 +282,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUNC Wilmington Seahawks @ Elon P
 LOCATION:Schar Center\, Elon\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -273,7 +296,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTowson Tigers @ UNC Wilmington S
 LOCATION:Trask Coliseum\, Wilmington\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -287,7 +310,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWilliam & Mary Tribe @ UNC Wilmi
 LOCATION:Trask Coliseum\, Wilmington\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -301,7 +324,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUNC Wilmington Seahawks @ Monmou
 LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -315,7 +338,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUNC Wilmington Seahawks @ Hofstr
 LOCATION:David S. Mack Sports and Exhibition Complex\, Hempstead\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -329,7 +352,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCharleston Cougars @ UNC Wilming
 LOCATION:Trask Coliseum\, Wilmington\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -343,7 +366,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUNC Wilmington Seahawks @ Campbe
 LOCATION:John W. Pope Jr. Convocation Center\, Buies Creek\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -357,7 +380,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUNC Wilmington Seahawks @ Willia
 LOCATION:Kaplan Arena\, Williamsburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -371,7 +394,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHampton Pirates @ UNC Wilmington
 LOCATION:Trask Coliseum\, Wilmington\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -385,7 +408,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStony Brook Seawolves @ UNC Wilm
 LOCATION:Trask Coliseum\, Wilmington\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -399,7 +422,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUNC Wilmington Seahawks @ Drexel
 LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -412,7 +435,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUNC Wilmington Seahawks @ Towson
 LOCATION:SECU Arena\, Towson\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -426,7 +449,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Carolina A&T Aggies @ UNC
 LOCATION:Trask Coliseum\, Wilmington\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -440,7 +463,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUNC Wilmington Seahawks @ Charle
 LOCATION:TD Arena\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -454,7 +477,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nElon Phoenix @ UNC Wilmington Se
 LOCATION:Trask Coliseum\, Wilmington\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

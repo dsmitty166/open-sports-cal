@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCharleston Southern Buccaneers @
 LOCATION:Yuengling Center\, Tampa\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Florida Bulls @ DePaul Blu
 LOCATION:Wintrust Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:truTV
 END:VEVENT
@@ -39,14 +39,14 @@ BEGIN:VEVENT
 UID:ncaa-men-401918992@open-sports-cal
 DTSTART:20261111T200000Z
 DTEND:20261111T230000Z
-SUMMARY:Saint Joseph's Hawks @ South Florida Bulls
-DESCRIPTION:NCAA Men's Basketball 2026-27\nSaint Joseph's Hawks @ South Flo
- rida Bulls\nAlumni Hall (Navy)\, Annapolis\, MD\nNeutral site\nBroadcast: 
+SUMMARY:South Florida Bulls @ Saint Joseph's Hawks
+DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Florida Bulls @ Saint Jose
+ ph's Hawks\nAlumni Hall (Navy)\, Annapolis\, MD\nNeutral site\nBroadcast: 
  CBSSN
 LOCATION:Alumni Hall (Navy)\, Annapolis\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:CBSSN
 END:VEVENT
@@ -60,7 +60,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCoppin State Eagles @ South Flor
 LOCATION:Yuengling Center\, Tampa\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -74,7 +74,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTennessee State Tigers @ South F
 LOCATION:Yuengling Center\, Tampa\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -88,7 +88,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Florida Bulls @ George Mas
 LOCATION:EagleBank Arena\, Fairfax\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -102,14 +102,14 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStetson Hatters @ South Florida
 LOCATION:Yuengling Center\, Tampa\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911255@open-sports-cal
-DTSTART:20261129T203000Z
-DTEND:20261129T233000Z
+DTSTART:20261129T210000Z
+DTEND:20261130T000000Z
 SUMMARY:South Florida Bulls @ Saint Louis Billikens
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Florida Bulls @ Saint Loui
  s Billikens\nNationwide Arena\, Columbus\, OH\nNeutral site\nBroadcast: ES
@@ -117,7 +117,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Florida Bulls @ Saint Loui
 LOCATION:Nationwide Arena\, Columbus\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN
 END:VEVENT
@@ -131,7 +131,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Florida Argonauts @ South F
 LOCATION:Yuengling Center\, Tampa\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -145,7 +145,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nJacksonville Dolphins @ South Fl
 LOCATION:Yuengling Center\, Tampa\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -155,13 +155,14 @@ DTSTART:20261213T000000Z
 DTEND:20261213T030000Z
 SUMMARY:South Florida Bulls @ Dayton Flyers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Florida Bulls @ Dayton Fly
- ers\nUD Arena\, Dayton\, OH\nBroadcast: ESPN+ (streaming)
+ ers\nUD Arena\, Dayton\, OH\nBroadcast: ESPN+ (streaming) / Spectrum News 
+ 1 (streaming)
 LOCATION:UD Arena\, Dayton\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / Spectrum News 1 (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401906766@open-sports-cal
@@ -173,7 +174,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAlabama Crimson Tide @ South Flo
 LOCATION:Yuengling Center\, Tampa\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -187,7 +188,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKennesaw State Owls @ South Flor
 LOCATION:Yuengling Center\, Tampa\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -197,12 +198,13 @@ DTSTART:20261223T000000Z
 DTEND:20261223T030000Z
 SUMMARY:South Florida Bulls @ Charleston Cougars
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Florida Bulls @ Charleston
-  Cougars\nTD Arena\, Charleston\, SC\nBroadcast: Broadcast not announced
+  Cougars\nTD Arena\, Charleston\, SC\nBroadcast: FloSports (streaming)
 LOCATION:TD Arena\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927751@open-sports-cal
@@ -214,7 +216,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Florida Bulls @ Tulsa Gold
 LOCATION:Reynolds Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -224,12 +226,13 @@ DTSTART:20270103T180000Z
 DTEND:20270103T210000Z
 SUMMARY:Memphis Tigers @ South Florida Bulls
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMemphis Tigers @ South Florida B
- ulls\nYuengling Center\, Tampa\, FL\nBroadcast: Broadcast not announced
+ ulls\nYuengling Center\, Tampa\, FL\nBroadcast: ESPN2
 LOCATION:Yuengling Center\, Tampa\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN2
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927646@open-sports-cal
@@ -237,12 +240,13 @@ DTSTART:20270108T000000Z
 DTEND:20270108T030000Z
 SUMMARY:Charlotte 49ers @ South Florida Bulls
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCharlotte 49ers @ South Florida 
- Bulls\nYuengling Center\, Tampa\, FL\nBroadcast: Broadcast not announced
+ Bulls\nYuengling Center\, Tampa\, FL\nBroadcast: ESPN+ (streaming)
 LOCATION:Yuengling Center\, Tampa\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927654@open-sports-cal
@@ -251,13 +255,14 @@ DTEND:20270110T230000Z
 SUMMARY:South Florida Bulls @ Tulane Green Wave
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Florida Bulls @ Tulane Gre
  en Wave\nAvron B. Fogelman Arena in the Devlin Fieldhouse\, New Orleans\, 
- LA\nBroadcast: Broadcast not announced
+ LA\nBroadcast: ESPNU
 LOCATION:Avron B. Fogelman Arena in the Devlin Fieldhouse\, New Orleans\, L
  A
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPNU
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927660@open-sports-cal
@@ -265,13 +270,13 @@ DTSTART:20270114T233000Z
 DTEND:20270115T023000Z
 SUMMARY:South Florida Bulls @ Temple Owls
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Florida Bulls @ Temple Owl
- s\nLiacouras Center\, Philadelphia\, PA\nBroadcast: Broadcast not announce
- d
+ s\nLiacouras Center\, Philadelphia\, PA\nBroadcast: ESPN+ (streaming)
 LOCATION:Liacouras Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927665@open-sports-cal
@@ -279,13 +284,13 @@ DTSTART:20270117T180000Z
 DTEND:20270117T210000Z
 SUMMARY:Tulsa Golden Hurricane @ South Florida Bulls
 DESCRIPTION:NCAA Men's Basketball 2026-27\nTulsa Golden Hurricane @ South F
- lorida Bulls\nYuengling Center\, Tampa\, FL\nBroadcast: Broadcast not anno
- unced
+ lorida Bulls\nYuengling Center\, Tampa\, FL\nBroadcast: ESPN
 LOCATION:Yuengling Center\, Tampa\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927676@open-sports-cal
@@ -293,13 +298,14 @@ DTSTART:20270123T190000Z
 DTEND:20270123T220000Z
 SUMMARY:South Florida Bulls @ UTSA Roadrunners
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Florida Bulls @ UTSA Roadr
- unners\nUTSA Convocation Center\, San Antonio\, TX\nBroadcast: Broadcast n
- ot announced
+ unners\nUTSA Convocation Center\, San Antonio\, TX\nBroadcast: ESPN+ (stre
+ aming)
 LOCATION:UTSA Convocation Center\, San Antonio\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927679@open-sports-cal
@@ -307,12 +313,13 @@ DTSTART:20270127T020000Z
 DTEND:20270127T050000Z
 SUMMARY:Rice Owls @ South Florida Bulls
 DESCRIPTION:NCAA Men's Basketball 2026-27\nRice Owls @ South Florida Bulls\
- nYuengling Center\, Tampa\, FL\nBroadcast: Broadcast not announced
+ nYuengling Center\, Tampa\, FL\nBroadcast: ESPNU
 LOCATION:Yuengling Center\, Tampa\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPNU
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927687@open-sports-cal
@@ -321,12 +328,13 @@ DTEND:20270131T220000Z
 SUMMARY:South Florida Bulls @ Florida Atlantic Owls
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Florida Bulls @ Florida At
  lantic Owls\nAbessinio Court at Eleanor R. Baldwin Arena\, Boca Raton\, FL
- \nBroadcast: Broadcast not announced
+ \nBroadcast: ESPNU
 LOCATION:Abessinio Court at Eleanor R. Baldwin Arena\, Boca Raton\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPNU
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927695@open-sports-cal
@@ -339,7 +347,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWichita State Shockers @ South F
 LOCATION:Yuengling Center\, Tampa\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -352,7 +360,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Florida Bulls @ Charlotte
 LOCATION:Halton Arena\, Charlotte\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -366,7 +374,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Florida Bulls @ East Carol
 LOCATION:Williams Arena at Minges Coliseum\, Greenville\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -379,7 +387,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTemple Owls @ South Florida Bull
 LOCATION:Yuengling Center\, Tampa\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -393,7 +401,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Florida Bulls @ Wichita St
 LOCATION:Charles Koch Arena\, Wichita\, KS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -406,7 +414,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUAB Blazers @ South Florida Bull
 LOCATION:Yuengling Center\, Tampa\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -420,7 +428,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Texas Mean Green @ South F
 LOCATION:Yuengling Center\, Tampa\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -433,7 +441,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Florida Bulls @ Memphis Ti
 LOCATION:FedExForum\, Memphis\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -447,7 +455,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFlorida Atlantic Owls @ South Fl
 LOCATION:Yuengling Center\, Tampa\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

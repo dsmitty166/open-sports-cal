@@ -17,7 +17,7 @@ LOCATION:Fertitta Center\, Houston\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ LOCATION:Fertitta Center\, Houston\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -48,7 +48,7 @@ LOCATION:Fertitta Center\, Houston\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -63,7 +63,7 @@ LOCATION:Dahlberg Arena\, Missoula\, MT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -78,7 +78,7 @@ LOCATION:Fertitta Center\, Houston\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -94,7 +94,7 @@ LOCATION:Fertitta Center\, Houston\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -110,7 +110,7 @@ LOCATION:Fertitta Center\, Houston\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -118,15 +118,31 @@ BEGIN:VEVENT
 UID:ncaa-women-401929189@open-sports-cal
 DTSTART:20261127T210000Z
 DTEND:20261128T000000Z
-SUMMARY:Creighton Bluejays @ Houston Cougars
-DESCRIPTION:NCAA Women's Basketball 2026-27\nCreighton Bluejays @ Houston C
- ougars\nAlico Arena\, Fort Myers\, FL\nNeutral site\nBroadcast: Broadcast 
- not announced
+SUMMARY:Houston Cougars @ Creighton Bluejays
+DESCRIPTION:NCAA Women's Basketball 2026-27\nHouston Cougars @ Creighton Bl
+ uejays\nAlico Arena\, Fort Myers\, FL\nNeutral site\nBroadcast: BDG Sports
+  Live (streaming)
 LOCATION:Alico Arena\, Fort Myers\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
+X-BROADCAST:BDG Sports Live (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-women-401929191@open-sports-cal
+DTSTART:20261129T233000Z
+DTEND:20261130T023000Z
+SUMMARY:Houston Cougars @ Tennessee Lady Volunteers
+DESCRIPTION:NCAA Women's Basketball 2026-27\nHouston Cougars @ Tennessee La
+ dy Volunteers\nAlico Arena\, Fort Myers\, FL\nNeutral site\nBroadcast: Bro
+ adcast not announced
+LOCATION:Alico Arena\, Fort Myers\, FL
+CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
+ 27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -140,7 +156,7 @@ LOCATION:Fertitta Center\, Houston\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -155,7 +171,7 @@ LOCATION:Fertitta Center\, Houston\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -170,7 +186,7 @@ LOCATION:Tudor Fieldhouse\, Houston\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -185,7 +201,7 @@ LOCATION:Toyota Center (Houston)\, Houston\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN
 END:VEVENT
@@ -200,14 +216,14 @@ LOCATION:Fertitta Center\, Houston\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922867@open-sports-cal
-DTSTART:20261231T020000Z
-DTEND:20261231T050000Z
+DTSTART:20261230T210000Z
+DTEND:20261231T000000Z
 SUMMARY:Houston Cougars @ Utah Utes
 DESCRIPTION:NCAA Women's Basketball 2026-27\nHouston Cougars @ Utah Utes\nJ
  on M. Huntsman Center\, Salt Lake City\, UT\nBroadcast: ESPN+ (streaming)
@@ -215,7 +231,7 @@ LOCATION:Jon M. Huntsman Center\, Salt Lake City\, UT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -225,13 +241,14 @@ DTSTART:20270102T210000Z
 DTEND:20270103T000000Z
 SUMMARY:Houston Cougars @ BYU Cougars
 DESCRIPTION:NCAA Women's Basketball 2026-27\nHouston Cougars @ BYU Cougars\
- nMarriott Center\, Provo\, UT\nBroadcast: Broadcast not announced
+ nMarriott Center\, Provo\, UT\nBroadcast: ESPN+ (streaming)
 LOCATION:Marriott Center\, Provo\, UT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922887@open-sports-cal
@@ -239,14 +256,15 @@ DTSTART:20270107T010000Z
 DTEND:20270107T040000Z
 SUMMARY:West Virginia Mountaineers @ Houston Cougars
 DESCRIPTION:NCAA Women's Basketball 2026-27\nWest Virginia Mountaineers @ H
- ouston Cougars\nFertitta Center\, Houston\, TX\nBroadcast: Broadcast not a
- nnounced
+ ouston Cougars\nFertitta Center\, Houston\, TX\nBroadcast: ESPN+ (streamin
+ g)
 LOCATION:Fertitta Center\, Houston\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922892@open-sports-cal
@@ -254,14 +272,15 @@ DTSTART:20270109T190000Z
 DTEND:20270109T220000Z
 SUMMARY:Houston Cougars @ Cincinnati Bearcats
 DESCRIPTION:NCAA Women's Basketball 2026-27\nHouston Cougars @ Cincinnati B
- earcats\nFifth Third Arena\, Cincinnati\, OH\nBroadcast: Broadcast not ann
- ounced
-LOCATION:Fifth Third Arena\, Cincinnati\, OH
+ earcats\nFifth Third Arena (OH)\, Cincinnati\, OH\nBroadcast: ESPN+ (strea
+ ming)
+LOCATION:Fifth Third Arena (OH)\, Cincinnati\, OH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922902@open-sports-cal
@@ -269,13 +288,14 @@ DTSTART:20270116T190000Z
 DTEND:20270116T220000Z
 SUMMARY:UCF Knights @ Houston Cougars
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUCF Knights @ Houston Cougars\
- nFertitta Center\, Houston\, TX\nBroadcast: Broadcast not announced
+ nFertitta Center\, Houston\, TX\nBroadcast: ESPN+ (streaming)
 LOCATION:Fertitta Center\, Houston\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922914@open-sports-cal
@@ -283,14 +303,15 @@ DTSTART:20270121T003000Z
 DTEND:20270121T033000Z
 SUMMARY:Houston Cougars @ Kansas State Wildcats
 DESCRIPTION:NCAA Women's Basketball 2026-27\nHouston Cougars @ Kansas State
-  Wildcats\nBramlage Coliseum\, Manhattan\, KS\nBroadcast: Broadcast not an
- nounced
+  Wildcats\nBramlage Coliseum\, Manhattan\, KS\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:Bramlage Coliseum\, Manhattan\, KS
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922917@open-sports-cal
@@ -298,13 +319,14 @@ DTSTART:20270123T190000Z
 DTEND:20270123T220000Z
 SUMMARY:Arizona Wildcats @ Houston Cougars
 DESCRIPTION:NCAA Women's Basketball 2026-27\nArizona Wildcats @ Houston Cou
- gars\nFertitta Center\, Houston\, TX\nBroadcast: Broadcast not announced
+ gars\nFertitta Center\, Houston\, TX\nBroadcast: ESPN+ (streaming)
 LOCATION:Fertitta Center\, Houston\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922927@open-sports-cal
@@ -312,13 +334,14 @@ DTSTART:20270128T003000Z
 DTEND:20270128T033000Z
 SUMMARY:Houston Cougars @ Iowa State Cyclones
 DESCRIPTION:NCAA Women's Basketball 2026-27\nHouston Cougars @ Iowa State C
- yclones\nHilton Coliseum\, Ames\, IA\nBroadcast: Broadcast not announced
+ yclones\nHilton Coliseum\, Ames\, IA\nBroadcast: ESPN+ (streaming)
 LOCATION:Hilton Coliseum\, Ames\, IA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922939@open-sports-cal
@@ -326,14 +349,14 @@ DTSTART:20270131T200000Z
 DTEND:20270131T230000Z
 SUMMARY:Oklahoma State Cowgirls @ Houston Cougars
 DESCRIPTION:NCAA Women's Basketball 2026-27\nOklahoma State Cowgirls @ Hous
- ton Cougars\nFertitta Center\, Houston\, TX\nBroadcast: Broadcast not anno
- unced
+ ton Cougars\nFertitta Center\, Houston\, TX\nBroadcast: ESPN+ (streaming)
 LOCATION:Fertitta Center\, Houston\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922942@open-sports-cal
@@ -347,7 +370,7 @@ LOCATION:CU Events Center\, Boulder\, CO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -362,7 +385,7 @@ LOCATION:Schollmaier Arena\, Fort Worth\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -377,7 +400,7 @@ LOCATION:Fertitta Center\, Houston\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -391,7 +414,7 @@ LOCATION:Fertitta Center\, Houston\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -406,7 +429,7 @@ LOCATION:United Supermarkets Arena\, Lubbock\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -420,7 +443,7 @@ LOCATION:Fertitta Center\, Houston\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -435,7 +458,7 @@ LOCATION:Fertitta Center\, Houston\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -450,7 +473,7 @@ LOCATION:Addition Financial Arena\, Orlando\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

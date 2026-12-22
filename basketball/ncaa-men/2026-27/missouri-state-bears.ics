@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLincoln (MO) Blue Tigers @ Misso
 LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTruman State Bulldogs @ Missouri
 LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -47,7 +47,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNewman Jets @ Missouri State Bea
 LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -62,7 +62,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAbilene Christian Wildcats @ Mis
 LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -77,7 +77,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDrake Bulldogs @ Missouri State
 LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -87,13 +87,15 @@ DTSTART:20261128T010000Z
 DTEND:20261128T040000Z
 SUMMARY:Missouri State Bears @ Oral Roberts Golden Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMissouri State Bears @ Oral Robe
- rts Golden Eagles\nMabee Center\, Tulsa\, OK\nBroadcast: Broadcast not ann
- ounced
+ rts Golden Eagles\nMabee Center\, Tulsa\, OK\nBroadcast: Summit League Net
+ work (streaming) / Midco Sports Plus (streaming)
 LOCATION:Mabee Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401928625@open-sports-cal
@@ -106,7 +108,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLindenwood Lions @ Missouri Stat
 LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -121,7 +123,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMissouri State Bears @ Arkansas
 LOCATION:First National Bank Arena\, Jonesboro\, AR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -136,14 +138,14 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTulsa Golden Hurricane @ Missour
 LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401928627@open-sports-cal
-DTSTART:20261212T220000Z
-DTEND:20261213T010000Z
+DTSTART:20261212T180000Z
+DTEND:20261212T210000Z
 SUMMARY:Missouri State Bears @ Tarleton State Texans
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMissouri State Bears @ Tarleton 
  State Texans\nEECU Center\, Stephenville\, TX\nBroadcast: ESPN+ (streaming
@@ -151,7 +153,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMissouri State Bears @ Tarleton
 LOCATION:EECU Center\, Stephenville\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -159,14 +161,14 @@ BEGIN:VEVENT
 UID:ncaa-men-401909780@open-sports-cal
 DTSTART:20261219T023000Z
 DTEND:20261219T053000Z
-SUMMARY:Iowa State Cyclones @ Missouri State Bears
-DESCRIPTION:NCAA Men's Basketball 2026-27\nIowa State Cyclones @ Missouri S
- tate Bears\nT-Mobile Center\, Kansas City\, MO\nNeutral site\nBroadcast: C
+SUMMARY:Missouri State Bears @ Iowa State Cyclones
+DESCRIPTION:NCAA Men's Basketball 2026-27\nMissouri State Bears @ Iowa Stat
+ e Cyclones\nT-Mobile Center\, Kansas City\, MO\nNeutral site\nBroadcast: C
  BSSN
 LOCATION:T-Mobile Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:CBSSN
 END:VEVENT
@@ -181,7 +183,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUIC Flames @ Missouri State Bear
 LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -196,7 +198,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMissouri State Bears @ Sam Houst
 LOCATION:Bernard G. Johnson Coliseum\, Huntsville\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -206,13 +208,14 @@ DTSTART:20270102T210000Z
 DTEND:20270103T000000Z
 SUMMARY:Missouri State Bears @ New Mexico State Aggies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMissouri State Bears @ New Mexic
- o State Aggies\nPan American Center\, Las Cruces\, NM\nBroadcast: Broadcas
- t not announced
+ o State Aggies\nPan American Center\, Las Cruces\, NM\nBroadcast: ESPN+ (s
+ treaming)
 LOCATION:Pan American Center\, Las Cruces\, NM
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905612@open-sports-cal
@@ -220,13 +223,14 @@ DTSTART:20270108T010000Z
 DTEND:20270108T040000Z
 SUMMARY:Delaware Blue Hens @ Missouri State Bears
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDelaware Blue Hens @ Missouri St
- ate Bears\nGreat Southern Bank Arena\, Springfield\, MO\nBroadcast: Broadc
- ast not announced
+ ate Bears\nGreat Southern Bank Arena\, Springfield\, MO\nBroadcast: ESPN+ 
+ (streaming)
 LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905618@open-sports-cal
@@ -234,13 +238,14 @@ DTSTART:20270109T200000Z
 DTEND:20270109T230000Z
 SUMMARY:Liberty Flames @ Missouri State Bears
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLiberty Flames @ Missouri State 
- Bears\nGreat Southern Bank Arena\, Springfield\, MO\nBroadcast: Broadcast 
- not announced
+ Bears\nGreat Southern Bank Arena\, Springfield\, MO\nBroadcast: ESPN+ (str
+ eaming)
 LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905626@open-sports-cal
@@ -249,12 +254,13 @@ DTEND:20270116T220000Z
 SUMMARY:Missouri State Bears @ Florida International Panthers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMissouri State Bears @ Florida I
  nternational Panthers\nOcean Bank Convocation Center\, Miami\, FL\nBroadca
- st: Broadcast not announced
+ st: ESPN+ (streaming)
 LOCATION:Ocean Bank Convocation Center\, Miami\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905633@open-sports-cal
@@ -267,7 +273,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMissouri State Bears @ Western K
 LOCATION:E.A. Diddle Arena\, Bowling Green\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -276,13 +282,14 @@ DTSTART:20270123T230000Z
 DTEND:20270124T020000Z
 SUMMARY:Missouri State Bears @ Middle Tennessee Blue Raiders
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMissouri State Bears @ Middle Te
- nnessee Blue Raiders\nMurphy Center\, Murfreesboro\, TN\nBroadcast: Broadc
- ast not announced
+ nnessee Blue Raiders\nMurphy Center\, Murfreesboro\, TN\nBroadcast: ESPN+ 
+ (streaming)
 LOCATION:Murphy Center\, Murfreesboro\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905641@open-sports-cal
@@ -290,13 +297,14 @@ DTSTART:20270129T010000Z
 DTEND:20270129T040000Z
 SUMMARY:Kennesaw State Owls @ Missouri State Bears
 DESCRIPTION:NCAA Men's Basketball 2026-27\nKennesaw State Owls @ Missouri S
- tate Bears\nGreat Southern Bank Arena\, Springfield\, MO\nBroadcast: Broad
- cast not announced
+ tate Bears\nGreat Southern Bank Arena\, Springfield\, MO\nBroadcast: ESPN+
+  (streaming)
 LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905645@open-sports-cal
@@ -305,12 +313,13 @@ DTEND:20270130T230000Z
 SUMMARY:Jacksonville State Gamecocks @ Missouri State Bears
 DESCRIPTION:NCAA Men's Basketball 2026-27\nJacksonville State Gamecocks @ M
  issouri State Bears\nGreat Southern Bank Arena\, Springfield\, MO\nBroadca
- st: Broadcast not announced
+ st: ESPN+ (streaming)
 LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905649@open-sports-cal
@@ -323,7 +332,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMissouri State Bears @ Liberty F
 LOCATION:Liberty Arena (VA)\, Lynchburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -337,7 +346,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMissouri State Bears @ Delaware
 LOCATION:Bob Carpenter Center\, Newark\, DE
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -351,7 +360,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFlorida International Panthers @
 LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -365,7 +374,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMiddle Tennessee Blue Raiders @
 LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -379,7 +388,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Kentucky Hilltoppers @ M
 LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -393,7 +402,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMissouri State Bears @ Kennesaw
 LOCATION:VyStar Arena\, Kennesaw\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -407,7 +416,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMissouri State Bears @ Jacksonvi
 LOCATION:Pete Mathews Coliseum\, Jacksonville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -421,7 +430,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Mexico State Aggies @ Missou
 LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -435,7 +444,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSam Houston Bearkats @ Missouri
 LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

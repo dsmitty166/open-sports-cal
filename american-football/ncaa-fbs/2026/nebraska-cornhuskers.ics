@@ -16,7 +16,7 @@ DESCRIPTION:NCAA FBS Football 2026\nOhio Bobcats @ Nebraska Cornhuskers\nMe
 LOCATION:Memorial Stadium (Lincoln\, NE)\, Lincoln\, NE
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:FS1
 END:VEVENT
@@ -30,7 +30,7 @@ DESCRIPTION:NCAA FBS Football 2026\nBowling Green Falcons @ Nebraska Cornhu
 LOCATION:Memorial Stadium (Lincoln\, NE)\, Lincoln\, NE
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:FS1
 END:VEVENT
@@ -45,7 +45,7 @@ DESCRIPTION:NCAA FBS Football 2026\nNorth Dakota Fighting Hawks @ Nebraska
 LOCATION:Memorial Stadium (Lincoln\, NE)\, Lincoln\, NE
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:BTN
 END:VEVENT
@@ -59,7 +59,7 @@ DESCRIPTION:NCAA FBS Football 2026\nNebraska Cornhuskers @ Michigan State S
 LOCATION:Spartan Stadium\, East Lansing\, MI
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:BTN
 END:VEVENT
@@ -73,7 +73,7 @@ DESCRIPTION:NCAA FBS Football 2026\nMaryland Terrapins @ Nebraska Cornhuske
 LOCATION:Memorial Stadium (Lincoln\, NE)\, Lincoln\, NE
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:FS1
 END:VEVENT
@@ -87,7 +87,7 @@ DESCRIPTION:NCAA FBS Football 2026\nIndiana Hoosiers @ Nebraska Cornhuskers
 LOCATION:Memorial Stadium (Lincoln\, NE)\, Lincoln\, NE
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:Fox
 END:VEVENT
@@ -101,7 +101,7 @@ DESCRIPTION:NCAA FBS Football 2026\nNebraska Cornhuskers @ Oregon Ducks\nAu
 LOCATION:Autzen Stadium\, Eugene\, OR
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:Fox
 END:VEVENT
@@ -115,7 +115,7 @@ DESCRIPTION:NCAA FBS Football 2026\nWashington Huskies @ Nebraska Cornhuske
 LOCATION:Memorial Stadium (Lincoln\, NE)\, Lincoln\, NE
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:BTN
 END:VEVENT
@@ -129,7 +129,7 @@ DESCRIPTION:NCAA FBS Football 2026\nNebraska Cornhuskers @ Illinois Fightin
 LOCATION:Gies Memorial Stadium\, Champaign\, IL
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:Fox
 END:VEVENT
@@ -143,34 +143,35 @@ DESCRIPTION:NCAA FBS Football 2026\nNebraska Cornhuskers @ Rutgers Scarlet
 LOCATION:SHI Stadium\, Piscataway\, NJ
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:BTN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-fbs-401858531@open-sports-cal
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
+DTSTART:20261121T170000Z
+DTEND:20261121T200000Z
 SUMMARY:Ohio State Buckeyes @ Nebraska Cornhuskers
 DESCRIPTION:NCAA FBS Football 2026\nOhio State Buckeyes @ Nebraska Cornhusk
- ers\nMemorial Stadium (Lincoln\, NE)\, Lincoln\, NE\nStart time TBD\nBroad
- cast: Broadcast not announced
+ ers\nMemorial Stadium (Lincoln\, NE)\, Lincoln\, NE\nBroadcast: Fox
 LOCATION:Memorial Stadium (Lincoln\, NE)\, Lincoln\, NE
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Chicago
+X-BROADCAST:Fox
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-fbs-401858536@open-sports-cal
-DTSTART:20261127T170000Z
-DTEND:20261127T200000Z
+DTSTART:20261127T170800Z
+DTEND:20261127T200800Z
 SUMMARY:Nebraska Cornhuskers @ Iowa Hawkeyes
 DESCRIPTION:NCAA FBS Football 2026\nNebraska Cornhuskers @ Iowa Hawkeyes\nK
  innick Stadium\, Iowa City\, IA\nBroadcast: CBS
 LOCATION:Kinnick Stadium\, Iowa City\, IA
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:CBS
 END:VEVENT

@@ -18,7 +18,7 @@ LOCATION:Jon M. Huntsman Center\, Salt Lake City\, UT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -33,7 +33,7 @@ LOCATION:Reese Court\, Cheney\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -49,7 +49,7 @@ LOCATION:Gill Coliseum\, Corvallis\, OR
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -63,24 +63,24 @@ LOCATION:Reese Court\, Cheney\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401921615@open-sports-cal
-DTSTART:20261115T220000Z
-DTEND:20261116T010000Z
+DTSTART:20261117T020000Z
+DTEND:20261117T050000Z
 SUMMARY:UC Irvine Anteaters @ Eastern Washington Eagles
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUC Irvine Anteaters @ Eastern 
- Washington Eagles\nReese Court\, Cheney\, WA\nBroadcast: ESPN+ (streaming)
+ Washington Eagles\nReese Court\, Cheney\, WA\nBroadcast: Broadcast not ann
+ ounced
 LOCATION:Reese Court\, Cheney\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
-X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401926953@open-sports-cal
@@ -94,7 +94,7 @@ LOCATION:America First Event Center\, Cedar City\, UT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -109,7 +109,7 @@ LOCATION:Reese Court\, Cheney\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -124,7 +124,7 @@ LOCATION:Reese Court\, Cheney\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -140,7 +140,7 @@ LOCATION:Reese Court\, Cheney\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -150,14 +150,15 @@ DTSTART:20261205T220000Z
 DTEND:20261206T010000Z
 SUMMARY:Northern Colorado Bears @ Eastern Washington Eagles
 DESCRIPTION:NCAA Women's Basketball 2026-27\nNorthern Colorado Bears @ East
- ern Washington Eagles\nReese Court\, Cheney\, WA\nBroadcast: Broadcast not
-  announced
+ ern Washington Eagles\nReese Court\, Cheney\, WA\nBroadcast: ESPN+ (stream
+ ing)
 LOCATION:Reese Court\, Cheney\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401903562@open-sports-cal
@@ -165,14 +166,15 @@ DTSTART:20261209T020000Z
 DTEND:20261209T050000Z
 SUMMARY:Eastern Washington Eagles @ Washington State Cougars
 DESCRIPTION:NCAA Women's Basketball 2026-27\nEastern Washington Eagles @ Wa
- shington State Cougars\nBeasley Coliseum\, Pullman\, WA\nBroadcast: Broadc
- ast not announced
+ shington State Cougars\nBeasley Coliseum\, Pullman\, WA\nBroadcast: YouTub
+ e (streaming)
 LOCATION:Beasley Coliseum\, Pullman\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401921468@open-sports-cal
@@ -186,23 +188,23 @@ LOCATION:Mott Athletics Center\, San Luis Obispo\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919880@open-sports-cal
-DTSTART:20261218T150000Z
-DTEND:20261218T180000Z
+DTSTART:20261218T140000Z
+DTEND:20261218T170000Z
 SUMMARY:Eastern Washington Eagles @ Chicago State Cougars
 DESCRIPTION:NCAA Women's Basketball 2026-27\nEastern Washington Eagles @ Ch
- icago State Cougars\nRuben Rodriguez Coliseum\, Bayamon\, Puerto Rico\nNeu
- tral site\nBroadcast: Broadcast not announced
-LOCATION:Ruben Rodriguez Coliseum\, Bayamon\, Puerto Rico
+ icago State Cougars\nColiseo Guillermo Angulo\, Carolina\, Puerto Rico\nNe
+ utral site\nBroadcast: Broadcast not announced
+LOCATION:Coliseo Guillermo Angulo\, Carolina\, Puerto Rico
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Puerto_Rico
 END:VEVENT
 BEGIN:VEVENT
@@ -211,13 +213,13 @@ DTSTART:20261220T140000Z
 DTEND:20261220T170000Z
 SUMMARY:Cleveland State Vikings @ Eastern Washington Eagles
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCleveland State Vikings @ East
- ern Washington Eagles\nRuben Rodriguez Coliseum\, Bayamon\, Puerto Rico\nN
- eutral site\nBroadcast: Broadcast not announced
-LOCATION:Ruben Rodriguez Coliseum\, Bayamon\, Puerto Rico
+ ern Washington Eagles\nColiseo Guillermo Angulo\, Carolina\, Puerto Rico\n
+ Neutral site\nBroadcast: Broadcast not announced
+LOCATION:Coliseo Guillermo Angulo\, Carolina\, Puerto Rico
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Puerto_Rico
 END:VEVENT
 BEGIN:VEVENT
@@ -232,7 +234,7 @@ LOCATION:America First Event Center\, Cedar City\, UT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -242,14 +244,15 @@ DTSTART:20270102T200000Z
 DTEND:20270102T230000Z
 SUMMARY:Eastern Washington Eagles @ Utah Tech Trailblazers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nEastern Washington Eagles @ Ut
- ah Tech Trailblazers\nBurns Arena\, St. George\, UT\nBroadcast: Broadcast 
- not announced
+ ah Tech Trailblazers\nBurns Arena\, St. George\, UT\nBroadcast: ESPN+ (str
+ eaming)
 LOCATION:Burns Arena\, St. George\, UT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401914369@open-sports-cal
@@ -257,13 +260,13 @@ DTSTART:20270108T010000Z
 DTEND:20270108T040000Z
 SUMMARY:Eastern Washington Eagles @ Northern Arizona Lumberjacks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nEastern Washington Eagles @ No
- rthern Arizona Lumberjacks\nJ. Lawrence Walkup Skydome\, Flagstaff\, AZ\nB
- roadcast: Broadcast not announced
-LOCATION:J. Lawrence Walkup Skydome\, Flagstaff\, AZ
+ rthern Arizona Lumberjacks\nRolle Activity Center\, Flagstaff\, AZ\nBroadc
+ ast: Broadcast not announced
+LOCATION:Rolle Activity Center\, Flagstaff\, AZ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Phoenix
 END:VEVENT
 BEGIN:VEVENT
@@ -272,14 +275,15 @@ DTSTART:20270115T020000Z
 DTEND:20270115T050000Z
 SUMMARY:Montana State Bobcats @ Eastern Washington Eagles
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMontana State Bobcats @ Easter
- n Washington Eagles\nReese Court\, Cheney\, WA\nBroadcast: Broadcast not a
- nnounced
+ n Washington Eagles\nReese Court\, Cheney\, WA\nBroadcast: ESPN+ (streamin
+ g)
 LOCATION:Reese Court\, Cheney\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401914384@open-sports-cal
@@ -287,14 +291,14 @@ DTSTART:20270116T220000Z
 DTEND:20270117T010000Z
 SUMMARY:Montana Lady Griz @ Eastern Washington Eagles
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMontana Lady Griz @ Eastern Wa
- shington Eagles\nReese Court\, Cheney\, WA\nBroadcast: Broadcast not annou
- nced
+ shington Eagles\nReese Court\, Cheney\, WA\nBroadcast: ESPN+ (streaming)
 LOCATION:Reese Court\, Cheney\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401914389@open-sports-cal
@@ -302,14 +306,14 @@ DTSTART:20270119T020000Z
 DTEND:20270119T050000Z
 SUMMARY:Eastern Washington Eagles @ Idaho State Bengals
 DESCRIPTION:NCAA Women's Basketball 2026-27\nEastern Washington Eagles @ Id
- aho State Bengals\nReed Gym\, Pocatello\, ID\nBroadcast: Broadcast not ann
- ounced
+ aho State Bengals\nReed Gym\, Pocatello\, ID\nBroadcast: ESPN+ (streaming)
 LOCATION:Reed Gym\, Pocatello\, ID
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401914394@open-sports-cal
@@ -317,13 +321,14 @@ DTSTART:20270123T220000Z
 DTEND:20270124T010000Z
 SUMMARY:Idaho Vandals @ Eastern Washington Eagles
 DESCRIPTION:NCAA Women's Basketball 2026-27\nIdaho Vandals @ Eastern Washin
- gton Eagles\nReese Court\, Cheney\, WA\nBroadcast: Broadcast not announced
+ gton Eagles\nReese Court\, Cheney\, WA\nBroadcast: ESPN+ (streaming)
 LOCATION:Reese Court\, Cheney\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401914398@open-sports-cal
@@ -331,14 +336,15 @@ DTSTART:20270126T010000Z
 DTEND:20270126T040000Z
 SUMMARY:Eastern Washington Eagles @ Weber State Wildcats
 DESCRIPTION:NCAA Women's Basketball 2026-27\nEastern Washington Eagles @ We
- ber State Wildcats\nDee Events Center\, Ogden\, UT\nBroadcast: Broadcast n
- ot announced
+ ber State Wildcats\nDee Events Center\, Ogden\, UT\nBroadcast: ESPN+ (stre
+ aming)
 LOCATION:Dee Events Center\, Ogden\, UT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401914403@open-sports-cal
@@ -352,7 +358,7 @@ LOCATION:Bank of Colorado Arena\, Greeley\, CO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -361,14 +367,15 @@ DTSTART:20270130T220000Z
 DTEND:20270131T010000Z
 SUMMARY:Eastern Washington Eagles @ Portland State Vikings
 DESCRIPTION:NCAA Women's Basketball 2026-27\nEastern Washington Eagles @ Po
- rtland State Vikings\nViking Pavilion\, Portland\, OR\nBroadcast: Broadcas
- t not announced
+ rtland State Vikings\nViking Pavilion\, Portland\, OR\nBroadcast: ESPN+ (s
+ treaming)
 LOCATION:Viking Pavilion\, Portland\, OR
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401914413@open-sports-cal
@@ -382,7 +389,7 @@ LOCATION:Reese Court\, Cheney\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -397,7 +404,7 @@ LOCATION:Reese Court\, Cheney\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -412,7 +419,7 @@ LOCATION:Dahlberg Arena\, Missoula\, MT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -427,7 +434,7 @@ LOCATION:Worthington Arena\, Bozeman\, MT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -442,7 +449,7 @@ LOCATION:Reese Court\, Cheney\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -457,7 +464,7 @@ LOCATION:Reese Court\, Cheney\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -471,7 +478,7 @@ LOCATION:ICCU Arena\, Moscow\, ID
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -486,7 +493,7 @@ LOCATION:Reese Court\, Cheney\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 END:VCALENDAR

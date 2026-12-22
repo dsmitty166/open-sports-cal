@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMontana State Bobcats @ Colorado
 LOCATION:Moby Arena\, Fort Collins\, CO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -30,7 +30,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIdaho Vandals @ Colorado State R
 LOCATION:Moby Arena\, Fort Collins\, CO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:YouTube (streaming)
 END:VEVENT
@@ -45,7 +45,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nPortland State Vikings @ Colorad
 LOCATION:Moby Arena\, Fort Collins\, CO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:YouTube (streaming)
 END:VEVENT
@@ -59,7 +59,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLoyola Chicago Ramblers @ Colora
 LOCATION:Moby Arena\, Fort Collins\, CO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:USA Net
 END:VEVENT
@@ -69,25 +69,54 @@ DTSTART:20261119T020000Z
 DTEND:20261119T050000Z
 SUMMARY:North Dakota State Bison @ Colorado State Rams
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Dakota State Bison @ Color
- ado State Rams\nMoby Arena\, Fort Collins\, CO\nBroadcast: Broadcast not a
- nnounced
+ ado State Rams\nMoby Arena\, Fort Collins\, CO\nBroadcast: YouTube (stream
+ ing)
 LOCATION:Moby Arena\, Fort Collins\, CO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401909743@open-sports-cal
-DTSTART:20261124T043000Z
-DTEND:20261124T073000Z
+DTSTART:20261124T045500Z
+DTEND:20261124T075500Z
 SUMMARY:Colorado State Rams @ Arizona Wildcats
 DESCRIPTION:NCAA Men's Basketball 2026-27\nColorado State Rams @ Arizona Wi
  ldcats\nLahaina Civic Center\, Maui\, HI\nNeutral site\nBroadcast: ESPN2
 LOCATION:Lahaina Civic Center\, Maui\, HI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:Pacific/Honolulu
+X-BROADCAST:ESPN2
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-men-401921712@open-sports-cal
+DTSTART:20261125T033000Z
+DTEND:20261125T063000Z
+SUMMARY:VCU Rams @ Colorado State Rams
+DESCRIPTION:NCAA Men's Basketball 2026-27\nVCU Rams @ Colorado State Rams\n
+ Lahaina Civic Center\, Maui\, HI\nNeutral site\nBroadcast: ESPNU
+LOCATION:Lahaina Civic Center\, Maui\, HI
+CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:Pacific/Honolulu
+X-BROADCAST:ESPNU
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-men-401921714@open-sports-cal
+DTSTART:20261126T053000Z
+DTEND:20261126T083000Z
+SUMMARY:Clemson Tigers @ Colorado State Rams
+DESCRIPTION:NCAA Men's Basketball 2026-27\nClemson Tigers @ Colorado State 
+ Rams\nLahaina Civic Center\, Maui\, HI\nNeutral site\nBroadcast: ESPN2
+LOCATION:Lahaina Civic Center\, Maui\, HI
+CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:Pacific/Honolulu
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -97,13 +126,14 @@ DTSTART:20261202T020000Z
 DTEND:20261202T050000Z
 SUMMARY:UT Arlington Mavericks @ Colorado State Rams
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUT Arlington Mavericks @ Colorad
- o State Rams\nMoby Arena\, Fort Collins\, CO\nBroadcast: Broadcast not ann
- ounced
+ o State Rams\nMoby Arena\, Fort Collins\, CO\nBroadcast: YouTube (streamin
+ g)
 LOCATION:Moby Arena\, Fort Collins\, CO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401909765@open-sports-cal
@@ -115,7 +145,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nColorado State Rams @ Colorado B
 LOCATION:CU Events Center\, Boulder\, CO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:TNT
 END:VEVENT
@@ -125,13 +155,14 @@ DTSTART:20261209T020000Z
 DTEND:20261209T050000Z
 SUMMARY:Queens University Royals @ Colorado State Rams
 DESCRIPTION:NCAA Men's Basketball 2026-27\nQueens University Royals @ Color
- ado State Rams\nMoby Arena\, Fort Collins\, CO\nBroadcast: Broadcast not a
- nnounced
+ ado State Rams\nMoby Arena\, Fort Collins\, CO\nBroadcast: YouTube (stream
+ ing)
 LOCATION:Moby Arena\, Fort Collins\, CO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924923@open-sports-cal
@@ -143,7 +174,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWyoming Cowboys @ Colorado State
 LOCATION:Moby Arena\, Fort Collins\, CO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:CW
 END:VEVENT
@@ -153,27 +184,29 @@ DTSTART:20261218T213000Z
 DTEND:20261219T003000Z
 SUMMARY:Colorado State Rams @ Nevada Wolf Pack
 DESCRIPTION:NCAA Men's Basketball 2026-27\nColorado State Rams @ Nevada Wol
- f Pack\nComerica Center\, Frisco\, TX\nNeutral site\nBroadcast: Broadcast 
- not announced
-LOCATION:Comerica Center\, Frisco\, TX
+ f Pack\nFifth Third Arena (TX)\, Frisco\, TX\nNeutral site\nBroadcast: CBS
+ SN
+LOCATION:Fifth Third Arena (TX)\, Frisco\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:CBSSN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401923266@open-sports-cal
 DTSTART:20261220T230000Z
 DTEND:20261221T020000Z
-SUMMARY:Colorado State Rams @ Florida Atlantic Owls
-DESCRIPTION:NCAA Men's Basketball 2026-27\nColorado State Rams @ Florida At
- lantic Owls\nComerica Center\, Frisco\, TX\nNeutral site\nBroadcast: Broad
- cast not announced
-LOCATION:Comerica Center\, Frisco\, TX
+SUMMARY:Florida Atlantic Owls @ Colorado State Rams
+DESCRIPTION:NCAA Men's Basketball 2026-27\nFlorida Atlantic Owls @ Colorado
+  State Rams\nFifth Third Arena (TX)\, Frisco\, TX\nNeutral site\nBroadcast
+ : CBSSN
+LOCATION:Fifth Third Arena (TX)\, Frisco\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:CBSSN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920899@open-sports-cal
@@ -185,7 +218,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nColorado State Rams @ Wisconsin
 LOCATION:Kohl Center\, Madison\, WI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:BTN
 END:VEVENT
@@ -195,26 +228,28 @@ DTSTART:20270102T233000Z
 DTEND:20270103T023000Z
 SUMMARY:CSU Pueblo Thunderwolves @ Colorado State Rams
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCSU Pueblo Thunderwolves @ Color
- ado State Rams\nMoby Arena\, Fort Collins\, CO\nBroadcast: Broadcast not a
- nnounced
+ ado State Rams\nMoby Arena\, Fort Collins\, CO\nBroadcast: USA Net
 LOCATION:Moby Arena\, Fort Collins\, CO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:USA Net
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927756@open-sports-cal
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270107
+DTSTART:20270107T010000Z
+DTEND:20270107T040000Z
 SUMMARY:Texas State Bobcats @ Colorado State Rams
 DESCRIPTION:NCAA Men's Basketball 2026-27\nTexas State Bobcats @ Colorado S
- tate Rams\nMoby Arena\, Fort Collins\, CO\nStart time TBD\nBroadcast: Broa
- dcast not announced
+ tate Rams\nMoby Arena\, Fort Collins\, CO\nBroadcast: ESPN Unlmtd (streami
+ ng)
 LOCATION:Moby Arena\, Fort Collins\, CO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Denver
+X-BROADCAST:ESPN Unlmtd (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927760@open-sports-cal
@@ -227,7 +262,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nColorado State Rams @ Gonzaga Bu
 LOCATION:McCarthey Athletic Center\, Spokane\, WA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -241,7 +276,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nColorado State Rams @ San Diego
 LOCATION:Viejas Arena\, San Diego\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -255,7 +290,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFresno State Bulldogs @ Colorado
 LOCATION:Moby Arena\, Fort Collins\, CO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -269,7 +304,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWashington State Cougars @ Color
 LOCATION:Moby Arena\, Fort Collins\, CO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -283,7 +318,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nColorado State Rams @ Texas Stat
 LOCATION:Strahan Arena at the University Events Center\, San Marcos\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -297,7 +332,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSan Diego State Aztecs @ Colorad
 LOCATION:Moby Arena\, Fort Collins\, CO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -311,7 +346,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nColorado State Rams @ Fresno Sta
 LOCATION:Save Mart Center\, Fresno\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927791@open-sports-cal
@@ -324,7 +359,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nOregon State Beavers @ Colorado
 LOCATION:Moby Arena\, Fort Collins\, CO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -338,7 +373,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nColorado State Rams @ Utah State
 LOCATION:Dee Glen Smith Spectrum\, Logan\, UT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927801@open-sports-cal
@@ -351,7 +386,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nColorado State Rams @ Washington
 LOCATION:Beasley Coliseum\, Pullman\, WA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -365,7 +400,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBoise State Broncos @ Colorado S
 LOCATION:Moby Arena\, Fort Collins\, CO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -379,7 +414,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUtah State Aggies @ Colorado Sta
 LOCATION:Moby Arena\, Fort Collins\, CO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -393,7 +428,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nColorado State Rams @ Oregon Sta
 LOCATION:Gill Coliseum\, Corvallis\, OR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -407,7 +442,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nColorado State Rams @ Boise Stat
 LOCATION:ExtraMile Arena\, Boise\, ID
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -420,7 +455,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nGonzaga Bulldogs @ Colorado Stat
 LOCATION:Moby Arena\, Fort Collins\, CO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 END:VCALENDAR

@@ -18,7 +18,7 @@ LOCATION:Leede Arena\, Hanover\, NH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -34,7 +34,7 @@ LOCATION:Case Gym\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
@@ -50,7 +50,7 @@ LOCATION:Case Gym\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
@@ -66,7 +66,7 @@ LOCATION:M&T Bank Arena\, Hamden\, CT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -76,14 +76,15 @@ DTSTART:20261118T220000Z
 DTEND:20261119T010000Z
 SUMMARY:Boston University Terriers @ Stonehill Skyhawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nBoston University Terriers @ S
- tonehill Skyhawks\nMerkert Gymnasium\, South Easton\, MA\nBroadcast: Broad
- cast not announced
+ tonehill Skyhawks\nMerkert Gymnasium\, South Easton\, MA\nBroadcast: NEC F
+ ront Row
 LOCATION:Merkert Gymnasium\, South Easton\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:NEC Front Row
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913778@open-sports-cal
@@ -92,14 +93,14 @@ DTEND:20261122T220000Z
 SUMMARY:New Hampshire Wildcats @ Boston University Terriers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nNew Hampshire Wildcats @ Bosto
  n University Terriers\nCase Gym\, Boston\, MA\nBroadcast: ESPN+ (streaming
- )
+ ) / NESN / Patriot League TV (streaming)
 LOCATION:Case Gym\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / NESN / Patriot League TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401909688@open-sports-cal
@@ -107,14 +108,15 @@ DTSTART:20261125T170000Z
 DTEND:20261125T200000Z
 SUMMARY:Brown Bears @ Boston University Terriers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nBrown Bears @ Boston Universit
- y Terriers\nCase Gym\, Boston\, MA\nBroadcast: ESPN+ (streaming)
+ y Terriers\nCase Gym\, Boston\, MA\nBroadcast: ESPN+ (streaming) / Patriot
+  League TV (streaming)
 LOCATION:Case Gym\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913760@open-sports-cal
@@ -128,7 +130,7 @@ LOCATION:Chace Athletic Center\, Smithfield\, RI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -139,14 +141,14 @@ DTEND:20261203T020000Z
 SUMMARY:Boston University Terriers @ UMass Lowell River Hawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nBoston University Terriers @ U
  Mass Lowell River Hawks\nKennedy Family Athletic Complex\, Lowell\, MA\nBr
- oadcast: ESPN+ (streaming)
+ oadcast: ESPN+ (streaming) / Patriot League TV (streaming)
 LOCATION:Kennedy Family Athletic Complex\, Lowell\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919518@open-sports-cal
@@ -154,14 +156,15 @@ DTSTART:20261205T180000Z
 DTEND:20261205T210000Z
 SUMMARY:UNLV Lady Rebels @ Boston University Terriers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUNLV Lady Rebels @ Boston Univ
- ersity Terriers\nCase Gym\, Boston\, MA\nBroadcast: ESPN+ (streaming)
+ ersity Terriers\nCase Gym\, Boston\, MA\nBroadcast: ESPN+ (streaming) / Pa
+ triot League TV (streaming)
 LOCATION:Case Gym\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919519@open-sports-cal
@@ -169,14 +172,15 @@ DTSTART:20261209T230000Z
 DTEND:20261210T020000Z
 SUMMARY:New Haven Chargers @ Boston University Terriers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nNew Haven Chargers @ Boston Un
- iversity Terriers\nCase Gym\, Boston\, MA\nBroadcast: Broadcast not announ
- ced
+ iversity Terriers\nCase Gym\, Boston\, MA\nBroadcast: ESPN+ (streaming) / 
+ Patriot League TV (streaming)
 LOCATION:Case Gym\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401916103@open-sports-cal
@@ -184,14 +188,15 @@ DTSTART:20261212T170000Z
 DTEND:20261212T200000Z
 SUMMARY:Marist Red Foxes @ Boston University Terriers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMarist Red Foxes @ Boston Univ
- ersity Terriers\nCase Gym\, Boston\, MA\nBroadcast: Broadcast not announce
- d
+ ersity Terriers\nCase Gym\, Boston\, MA\nBroadcast: ESPN+ (streaming) / Pa
+ triot League TV (streaming)
 LOCATION:Case Gym\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919520@open-sports-cal
@@ -199,14 +204,15 @@ DTSTART:20261219T180000Z
 DTEND:20261219T210000Z
 SUMMARY:Vermont Catamounts @ Boston University Terriers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nVermont Catamounts @ Boston Un
- iversity Terriers\nCase Gym\, Boston\, MA\nBroadcast: Broadcast not announ
- ced
+ iversity Terriers\nCase Gym\, Boston\, MA\nBroadcast: ESPN+ (streaming) / 
+ Patriot League TV (streaming)
 LOCATION:Case Gym\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919521@open-sports-cal
@@ -215,14 +221,14 @@ DTEND:20261231T020000Z
 SUMMARY:Loyola Maryland Greyhounds @ Boston University Terriers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLoyola Maryland Greyhounds @ B
  oston University Terriers\nCase Gym\, Boston\, MA\nBroadcast: ESPN+ (strea
- ming)
+ ming) / Patriot League TV (streaming)
 LOCATION:Case Gym\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919522@open-sports-cal
@@ -230,14 +236,14 @@ DTSTART:20270102T190000Z
 DTEND:20270102T220000Z
 SUMMARY:Lehigh Mountain Hawks @ Boston University Terriers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLehigh Mountain Hawks @ Boston
-  University Terriers\nCase Gym\, Boston\, MA\nBroadcast: Broadcast not ann
- ounced
+  University Terriers\nCase Gym\, Boston\, MA\nBroadcast: ESPN+ (streaming)
 LOCATION:Case Gym\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919523@open-sports-cal
@@ -245,14 +251,15 @@ DTSTART:20270106T230000Z
 DTEND:20270107T020000Z
 SUMMARY:Boston University Terriers @ Bucknell Bison
 DESCRIPTION:NCAA Women's Basketball 2026-27\nBoston University Terriers @ B
- ucknell Bison\nSojka Pavilion\, Lewisburg\, PA\nBroadcast: Broadcast not a
- nnounced
+ ucknell Bison\nSojka Pavilion\, Lewisburg\, PA\nBroadcast: ESPN+ (streamin
+ g)
 LOCATION:Sojka Pavilion\, Lewisburg\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919524@open-sports-cal
@@ -266,7 +273,7 @@ LOCATION:Alumni Hall (Navy)\, Annapolis\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -275,14 +282,14 @@ DTSTART:20270113T163000Z
 DTEND:20270113T193000Z
 SUMMARY:Lafayette Leopards @ Boston University Terriers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLafayette Leopards @ Boston Un
- iversity Terriers\nCase Gym\, Boston\, MA\nBroadcast: Broadcast not announ
- ced
+ iversity Terriers\nCase Gym\, Boston\, MA\nBroadcast: ESPN+ (streaming)
 LOCATION:Case Gym\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919476@open-sports-cal
@@ -290,14 +297,15 @@ DTSTART:20270116T180000Z
 DTEND:20270116T210000Z
 SUMMARY:Boston University Terriers @ American University Eagles
 DESCRIPTION:NCAA Women's Basketball 2026-27\nBoston University Terriers @ A
- merican University Eagles\nBender Arena\, Washington\, DC\nBroadcast: Broa
- dcast not announced
+ merican University Eagles\nBender Arena\, Washington\, DC\nBroadcast: ESPN
+ + (streaming)
 LOCATION:Bender Arena\, Washington\, DC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919526@open-sports-cal
@@ -310,7 +318,7 @@ LOCATION:Case Gym\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -319,14 +327,14 @@ DTSTART:20270123T190000Z
 DTEND:20270123T220000Z
 SUMMARY:Holy Cross Crusaders @ Boston University Terriers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nHoly Cross Crusaders @ Boston 
- University Terriers\nCase Gym\, Boston\, MA\nBroadcast: Broadcast not anno
- unced
+ University Terriers\nCase Gym\, Boston\, MA\nBroadcast: ESPN+ (streaming)
 LOCATION:Case Gym\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919528@open-sports-cal
@@ -334,14 +342,15 @@ DTSTART:20270127T230000Z
 DTEND:20270128T020000Z
 SUMMARY:Boston University Terriers @ Lafayette Leopards
 DESCRIPTION:NCAA Women's Basketball 2026-27\nBoston University Terriers @ L
- afayette Leopards\nKirby Sports Center\, Easton\, PA\nBroadcast: Broadcast
-  not announced
+ afayette Leopards\nKirby Sports Center\, Easton\, PA\nBroadcast: ESPN+ (st
+ reaming)
 LOCATION:Kirby Sports Center\, Easton\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919480@open-sports-cal
@@ -349,14 +358,15 @@ DTSTART:20270130T190000Z
 DTEND:20270130T220000Z
 SUMMARY:American University Eagles @ Boston University Terriers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nAmerican University Eagles @ B
- oston University Terriers\nCase Gym\, Boston\, MA\nBroadcast: Broadcast no
- t announced
+ oston University Terriers\nCase Gym\, Boston\, MA\nBroadcast: ESPN+ (strea
+ ming)
 LOCATION:Case Gym\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919529@open-sports-cal
@@ -370,7 +380,7 @@ LOCATION:Stabler Arena\, Bethlehem\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -385,7 +395,7 @@ LOCATION:Case Gym\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -400,7 +410,7 @@ LOCATION:Cotterell Court\, Hamilton\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -415,7 +425,7 @@ LOCATION:Reitz Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -429,7 +439,7 @@ LOCATION:Case Gym\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -444,7 +454,7 @@ LOCATION:Hart Center Arena\, Worcester\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -458,7 +468,7 @@ LOCATION:Case Gym\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -473,7 +483,7 @@ LOCATION:Christl Arena\, West Point\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

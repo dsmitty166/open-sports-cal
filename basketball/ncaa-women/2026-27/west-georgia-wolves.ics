@@ -18,7 +18,7 @@ LOCATION:Stegeman Coliseum\, Athens\, GA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -34,7 +34,7 @@ LOCATION:The Coliseum\, Carrollton\, GA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -50,7 +50,7 @@ LOCATION:The Coliseum\, Carrollton\, GA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -66,7 +66,7 @@ LOCATION:Merkert Gymnasium\, South Easton\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:NEC Front Row
 END:VEVENT
@@ -82,7 +82,7 @@ LOCATION:Kennedy Family Athletic Complex\, Lowell\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -93,13 +93,14 @@ DTEND:20261120T210000Z
 SUMMARY:West Georgia Wolves @ Mississippi Valley State Devilettes
 DESCRIPTION:NCAA Women's Basketball 2026-27\nWest Georgia Wolves @ Mississi
  ppi Valley State Devilettes\nR.W. Harrison HPER Complex\, Itta Bena\, MS\n
- Broadcast: Broadcast not announced
+ Broadcast: SWAC TV (streaming)
 LOCATION:R.W. Harrison HPER Complex\, Itta Bena\, MS
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:SWAC TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918427@open-sports-cal
@@ -107,15 +108,14 @@ DTSTART:20261124T190000Z
 DTEND:20261124T220000Z
 SUMMARY:Agnes Scott AGNES SCOTT @ West Georgia Wolves
 DESCRIPTION:NCAA Women's Basketball 2026-27\nAgnes Scott AGNES SCOTT @ West
-  Georgia Wolves\nThe Coliseum\, Carrollton\, GA\nBroadcast: ESPN+ (streami
- ng)
+  Georgia Wolves\nThe Coliseum\, Carrollton\, GA\nBroadcast: Broadcast not 
+ announced
 LOCATION:The Coliseum\, Carrollton\, GA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918428@open-sports-cal
@@ -128,7 +128,7 @@ LOCATION:The Coliseum\, Carrollton\, GA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -144,7 +144,7 @@ LOCATION:The Coliseum\, Carrollton\, GA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -160,7 +160,7 @@ LOCATION:Curry Arena\, Charlotte\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -176,9 +176,24 @@ LOCATION:Coleman Coliseum\, Tuscaloosa\, AL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-women-401938019@open-sports-cal
+DTSTART:20261216T190000Z
+DTEND:20261216T220000Z
+SUMMARY:LaGrange Panthers @ West Georgia Wolves
+DESCRIPTION:NCAA Women's Basketball 2026-27\nLaGrange Panthers @ West Georg
+ ia Wolves\nThe Coliseum\, Carrollton\, GA\nBroadcast: ESPN+ (streaming)
+LOCATION:The Coliseum\, Carrollton\, GA
+CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
+ 27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913908@open-sports-cal
@@ -192,7 +207,7 @@ LOCATION:UWF Field House\, Pensacola\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -208,7 +223,7 @@ LOCATION:McCamish Pavilion\, Atlanta\, GA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -224,7 +239,7 @@ LOCATION:The Coliseum\, Carrollton\, GA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -239,7 +254,7 @@ LOCATION:The Coliseum\, Carrollton\, GA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -249,14 +264,14 @@ DTSTART:20270102T190000Z
 DTEND:20270102T220000Z
 SUMMARY:Bellarmine Knights @ West Georgia Wolves
 DESCRIPTION:NCAA Women's Basketball 2026-27\nBellarmine Knights @ West Geor
- gia Wolves\nThe Coliseum\, Carrollton\, GA\nBroadcast: Broadcast not annou
- nced
+ gia Wolves\nThe Coliseum\, Carrollton\, GA\nBroadcast: ESPN+ (streaming)
 LOCATION:The Coliseum\, Carrollton\, GA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401905883@open-sports-cal
@@ -264,14 +279,15 @@ DTSTART:20270107T003000Z
 DTEND:20270107T033000Z
 SUMMARY:West Georgia Wolves @ Central Arkansas Sugar Bears
 DESCRIPTION:NCAA Women's Basketball 2026-27\nWest Georgia Wolves @ Central 
- Arkansas Sugar Bears\nFarris Center\, Conway\, AR\nBroadcast: Broadcast no
- t announced
+ Arkansas Sugar Bears\nFarris Center\, Conway\, AR\nBroadcast: ESPN+ (strea
+ ming)
 LOCATION:Farris Center\, Conway\, AR
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401905888@open-sports-cal
@@ -279,14 +295,15 @@ DTSTART:20270109T190000Z
 DTEND:20270109T220000Z
 SUMMARY:West Georgia Wolves @ Little Rock Trojans
 DESCRIPTION:NCAA Women's Basketball 2026-27\nWest Georgia Wolves @ Little R
- ock Trojans\nJack Stephens Center\, Little Rock\, AR\nBroadcast: Broadcast
-  not announced
+ ock Trojans\nJack Stephens Center\, Little Rock\, AR\nBroadcast: ESPN+ (st
+ reaming)
 LOCATION:Jack Stephens Center\, Little Rock\, AR
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401905891@open-sports-cal
@@ -294,14 +311,15 @@ DTSTART:20270114T000000Z
 DTEND:20270114T030000Z
 SUMMARY:Tarleton State Texans @ West Georgia Wolves
 DESCRIPTION:NCAA Women's Basketball 2026-27\nTarleton State Texans @ West G
- eorgia Wolves\nThe Coliseum\, Carrollton\, GA\nBroadcast: Broadcast not an
- nounced
+ eorgia Wolves\nThe Coliseum\, Carrollton\, GA\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:The Coliseum\, Carrollton\, GA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401905897@open-sports-cal
@@ -309,14 +327,15 @@ DTSTART:20270116T200000Z
 DTEND:20270116T230000Z
 SUMMARY:West Georgia Wolves @ Austin Peay Governors
 DESCRIPTION:NCAA Women's Basketball 2026-27\nWest Georgia Wolves @ Austin P
- eay Governors\nF&M Bank Arena\, Clarksville\, TN\nBroadcast: Broadcast not
-  announced
+ eay Governors\nF&M Bank Arena\, Clarksville\, TN\nBroadcast: ESPN+ (stream
+ ing)
 LOCATION:F&M Bank Arena\, Clarksville\, TN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401905901@open-sports-cal
@@ -324,14 +343,15 @@ DTSTART:20270120T223000Z
 DTEND:20270121T013000Z
 SUMMARY:Eastern Kentucky Colonels @ West Georgia Wolves
 DESCRIPTION:NCAA Women's Basketball 2026-27\nEastern Kentucky Colonels @ We
- st Georgia Wolves\nThe Coliseum\, Carrollton\, GA\nBroadcast: Broadcast no
- t announced
+ st Georgia Wolves\nThe Coliseum\, Carrollton\, GA\nBroadcast: ESPN+ (strea
+ ming)
 LOCATION:The Coliseum\, Carrollton\, GA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401905905@open-sports-cal
@@ -339,14 +359,15 @@ DTSTART:20270123T190000Z
 DTEND:20270123T220000Z
 SUMMARY:Central Arkansas Sugar Bears @ West Georgia Wolves
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCentral Arkansas Sugar Bears @
-  West Georgia Wolves\nThe Coliseum\, Carrollton\, GA\nBroadcast: Broadcast
-  not announced
+  West Georgia Wolves\nThe Coliseum\, Carrollton\, GA\nBroadcast: ESPN+ (st
+ reaming)
 LOCATION:The Coliseum\, Carrollton\, GA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401905907@open-sports-cal
@@ -354,14 +375,15 @@ DTSTART:20270127T220000Z
 DTEND:20270128T010000Z
 SUMMARY:West Georgia Wolves @ UT Arlington Mavericks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nWest Georgia Wolves @ UT Arlin
- gton Mavericks\nCollege Park Center\, Arlington\, TX\nBroadcast: Broadcast
-  not announced
+ gton Mavericks\nCollege Park Center\, Arlington\, TX\nBroadcast: ESPN+ (st
+ reaming)
 LOCATION:College Park Center\, Arlington\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401905914@open-sports-cal
@@ -375,7 +397,7 @@ LOCATION:The Coliseum\, Carrollton\, GA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -390,7 +412,7 @@ LOCATION:The Coliseum\, Carrollton\, GA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -405,7 +427,7 @@ LOCATION:CB&S Bank Arena at Flowers Hall\, Florence\, AL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -420,7 +442,7 @@ LOCATION:Moody Coliseum (Abilene)\, Abilene\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -435,7 +457,7 @@ LOCATION:EECU Center\, Stephenville\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -450,7 +472,7 @@ LOCATION:The Coliseum\, Carrollton\, GA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -465,7 +487,7 @@ LOCATION:Baptist Health Arena\, Richmond\, KY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -480,7 +502,7 @@ LOCATION:The Coliseum\, Carrollton\, GA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -495,7 +517,7 @@ LOCATION:The Coliseum\, Carrollton\, GA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLiberty Flames @ High Point Pant
 LOCATION:Rock Hill Sports & Event Center\, Rock Hill\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:YouTube (streaming)
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBoyce Bulldogs @ Liberty Flames\
 LOCATION:Liberty Arena (VA)\, Lynchburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -46,7 +46,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Carolina Central Eagles @
 LOCATION:Liberty Arena (VA)\, Lynchburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -61,7 +61,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLiberty Flames @ Southern Illino
 LOCATION:Curry Arena\, Charlotte\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -71,13 +71,14 @@ DTSTART:20261120T213000Z
 DTEND:20261121T003000Z
 SUMMARY:Rhode Island Rams @ Liberty Flames
 DESCRIPTION:NCAA Men's Basketball 2026-27\nRhode Island Rams @ Liberty Flam
- es\nColonial Hall\, White Sulphur Springs\, WV\nNeutral site\nBroadcast: B
- roadcast not announced
+ es\nColonial Hall\, White Sulphur Springs\, WV\nNeutral site\nBroadcast: C
+ BSSN
 LOCATION:Colonial Hall\, White Sulphur Springs\, WV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:CBSSN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401926795@open-sports-cal
@@ -85,40 +86,41 @@ DTSTART:20261122T213000Z
 DTEND:20261123T003000Z
 SUMMARY:Richmond Spiders @ Liberty Flames
 DESCRIPTION:NCAA Men's Basketball 2026-27\nRichmond Spiders @ Liberty Flame
- s\nColonial Hall\, White Sulphur Springs\, WV\nNeutral site\nBroadcast: Br
- oadcast not announced
+ s\nColonial Hall\, White Sulphur Springs\, WV\nNeutral site\nBroadcast: CB
+ SSN
 LOCATION:Colonial Hall\, White Sulphur Springs\, WV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:CBSSN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924737@open-sports-cal
 DTSTART:20261125T210000Z
 DTEND:20261126T000000Z
-SUMMARY:Liberty Flames @ Princeton Tigers
-DESCRIPTION:NCAA Men's Basketball 2026-27\nLiberty Flames @ Princeton Tiger
+SUMMARY:Princeton Tigers @ Liberty Flames
+DESCRIPTION:NCAA Men's Basketball 2026-27\nPrinceton Tigers @ Liberty Flame
  s\nTrask Coliseum\, Wilmington\, NC\nNeutral site\nBroadcast: Broadcast no
  t announced
 LOCATION:Trask Coliseum\, Wilmington\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920848@open-sports-cal
 DTSTART:20261127T170000Z
 DTEND:20261127T200000Z
-SUMMARY:Liberty Flames @ St. Thomas Tommies
-DESCRIPTION:NCAA Men's Basketball 2026-27\nLiberty Flames @ St. Thomas Tomm
- ies\nTrask Coliseum\, Wilmington\, NC\nNeutral site\nBroadcast: Broadcast 
+SUMMARY:St. Thomas Tommies @ Liberty Flames
+DESCRIPTION:NCAA Men's Basketball 2026-27\nSt. Thomas Tommies @ Liberty Fla
+ mes\nTrask Coliseum\, Wilmington\, NC\nNeutral site\nBroadcast: Broadcast 
  not announced
 LOCATION:Trask Coliseum\, Wilmington\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -127,13 +129,14 @@ DTSTART:20261128T200000Z
 DTEND:20261128T230000Z
 SUMMARY:Liberty Flames @ UNC Wilmington Seahawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLiberty Flames @ UNC Wilmington 
- Seahawks\nTrask Coliseum\, Wilmington\, NC\nBroadcast: Broadcast not annou
- nced
+ Seahawks\nTrask Coliseum\, Wilmington\, NC\nBroadcast: FloSports (streamin
+ g)
 LOCATION:Trask Coliseum\, Wilmington\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401926797@open-sports-cal
@@ -145,7 +148,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nChristendom Crusaders @ Liberty
 LOCATION:Liberty Arena (VA)\, Lynchburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -160,7 +163,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKentucky Christian Knights @ Lib
 LOCATION:Liberty Arena (VA)\, Lynchburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -174,7 +177,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCoppin State Eagles @ Liberty Fl
 LOCATION:Liberty Arena (VA)\, Lynchburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -188,7 +191,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDayton Flyers @ Liberty Flames\n
 LOCATION:Liberty Arena (VA)\, Lynchburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -203,7 +206,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMaryland Eastern Shore Hawks @ L
 LOCATION:Liberty Arena (VA)\, Lynchburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -213,13 +216,13 @@ DTSTART:20270102T230000Z
 DTEND:20270103T020000Z
 SUMMARY:Delaware Blue Hens @ Liberty Flames
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDelaware Blue Hens @ Liberty Fla
- mes\nLiberty Arena (VA)\, Lynchburg\, VA\nBroadcast: Broadcast not announc
- ed
+ mes\nLiberty Arena (VA)\, Lynchburg\, VA\nBroadcast: ESPNU
 LOCATION:Liberty Arena (VA)\, Lynchburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPNU
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905613@open-sports-cal
@@ -227,13 +230,14 @@ DTSTART:20270108T020000Z
 DTEND:20270108T050000Z
 SUMMARY:Liberty Flames @ Florida International Panthers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLiberty Flames @ Florida Interna
- tional Panthers\nOcean Bank Convocation Center\, Miami\, FL\nBroadcast: Br
- oadcast not announced
+ tional Panthers\nOcean Bank Convocation Center\, Miami\, FL\nBroadcast: ES
+ PN2
 LOCATION:Ocean Bank Convocation Center\, Miami\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN2
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905618@open-sports-cal
@@ -241,13 +245,14 @@ DTSTART:20270109T200000Z
 DTEND:20270109T230000Z
 SUMMARY:Liberty Flames @ Missouri State Bears
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLiberty Flames @ Missouri State 
- Bears\nGreat Southern Bank Arena\, Springfield\, MO\nBroadcast: Broadcast 
- not announced
+ Bears\nGreat Southern Bank Arena\, Springfield\, MO\nBroadcast: ESPN+ (str
+ eaming)
 LOCATION:Great Southern Bank Arena\, Springfield\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905624@open-sports-cal
@@ -260,7 +265,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMiddle Tennessee Blue Raiders @
 LOCATION:Liberty Arena (VA)\, Lynchburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -274,7 +279,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWestern Kentucky Hilltoppers @ L
 LOCATION:Liberty Arena (VA)\, Lynchburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -283,13 +288,14 @@ DTSTART:20270122T000000Z
 DTEND:20270122T030000Z
 SUMMARY:Liberty Flames @ Jacksonville State Gamecocks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLiberty Flames @ Jacksonville St
- ate Gamecocks\nPete Mathews Coliseum\, Jacksonville\, AL\nBroadcast: Broad
- cast not announced
+ ate Gamecocks\nPete Mathews Coliseum\, Jacksonville\, AL\nBroadcast: ESPN+
+  (streaming)
 LOCATION:Pete Mathews Coliseum\, Jacksonville\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905636@open-sports-cal
@@ -297,12 +303,13 @@ DTSTART:20270123T230000Z
 DTEND:20270124T020000Z
 SUMMARY:Liberty Flames @ Kennesaw State Owls
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLiberty Flames @ Kennesaw State 
- Owls\nVyStar Arena\, Kennesaw\, GA\nBroadcast: Broadcast not announced
+ Owls\nVyStar Arena\, Kennesaw\, GA\nBroadcast: ESPN+ (streaming)
 LOCATION:VyStar Arena\, Kennesaw\, GA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905642@open-sports-cal
@@ -315,7 +322,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSam Houston Bearkats @ Liberty F
 LOCATION:Liberty Arena (VA)\, Lynchburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -324,13 +331,14 @@ DTSTART:20270130T210000Z
 DTEND:20270131T000000Z
 SUMMARY:New Mexico State Aggies @ Liberty Flames
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Mexico State Aggies @ Libert
- y Flames\nLiberty Arena (VA)\, Lynchburg\, VA\nBroadcast: Broadcast not an
- nounced
+ y Flames\nLiberty Arena (VA)\, Lynchburg\, VA\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:Liberty Arena (VA)\, Lynchburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905649@open-sports-cal
@@ -343,7 +351,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMissouri State Bears @ Liberty F
 LOCATION:Liberty Arena (VA)\, Lynchburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -357,7 +365,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFlorida International Panthers @
 LOCATION:Liberty Arena (VA)\, Lynchburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -371,7 +379,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLiberty Flames @ Western Kentuck
 LOCATION:E.A. Diddle Arena\, Bowling Green\, KY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -385,7 +393,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLiberty Flames @ Middle Tennesse
 LOCATION:Murphy Center\, Murfreesboro\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -399,7 +407,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nKennesaw State Owls @ Liberty Fl
 LOCATION:Liberty Arena (VA)\, Lynchburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -413,7 +421,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nJacksonville State Gamecocks @ L
 LOCATION:Liberty Arena (VA)\, Lynchburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -427,7 +435,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLiberty Flames @ New Mexico Stat
 LOCATION:Pan American Center\, Las Cruces\, NM
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -441,7 +449,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLiberty Flames @ Sam Houston Bea
 LOCATION:Bernard G. Johnson Coliseum\, Huntsville\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -455,7 +463,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLiberty Flames @ Delaware Blue H
 LOCATION:Bob Carpenter Center\, Newark\, DE
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

@@ -16,7 +16,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nThe Citadel Bulldogs @ Loyola Ch
 LOCATION:Gentile Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -30,7 +30,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWest Georgia Wolves @ Loyola Chi
 LOCATION:Gentile Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -45,7 +45,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLoyola Chicago Ramblers @ Air Fo
 LOCATION:Clune Arena\, Colorado Springs\, CO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:MW+ (streaming)
 END:VEVENT
@@ -59,7 +59,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLoyola Chicago Ramblers @ Colora
 LOCATION:Moby Arena\, Fort Collins\, CO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:USA Net
 END:VEVENT
@@ -74,7 +74,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWichita State Shockers @ Loyola
 LOCATION:Gentile Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -82,14 +82,29 @@ BEGIN:VEVENT
 UID:ncaa-men-401911233@open-sports-cal
 DTSTART:20261123T045900Z
 DTEND:20261123T075900Z
-SUMMARY:San José State Spartans @ Loyola Chicago Ramblers
-DESCRIPTION:NCAA Men's Basketball 2026-27\nSan José State Spartans @ Loyol
- a Chicago Ramblers\nAcrisure Arena\, Palm Springs\, CA\nNeutral site\nBroa
- dcast: Broadcast not announced
+SUMMARY:Loyola Chicago Ramblers @ San José State Spartans
+DESCRIPTION:NCAA Men's Basketball 2026-27\nLoyola Chicago Ramblers @ San Jo
+ sé State Spartans\nAcrisure Arena\, Palm Springs\, CA\nNeutral site\nBroa
+ dcast: FloSports (streaming)
 LOCATION:Acrisure Arena\, Palm Springs\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:FloSports (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-men-401921663@open-sports-cal
+DTSTART:20261124T023000Z
+DTEND:20261124T053000Z
+SUMMARY:Loyola Chicago Ramblers @ Seattle U Redhawks
+DESCRIPTION:NCAA Men's Basketball 2026-27\nLoyola Chicago Ramblers @ Seattl
+ e U Redhawks\nAcrisure Arena\, Palm Springs\, CA\nNeutral site\nBroadcast:
+  Broadcast not announced
+LOCATION:Acrisure Arena\, Palm Springs\, CA
+CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -103,7 +118,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLoyola Chicago Ramblers @ Massac
 LOCATION:Mullins Center\, Amherst\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -118,7 +133,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAugustana (IL) Vikings @ Loyola
 LOCATION:Gentile Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -128,13 +143,13 @@ DTSTART:20261211T010000Z
 DTEND:20261211T040000Z
 SUMMARY:Loyola Chicago Ramblers @ Howard Bison
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLoyola Chicago Ramblers @ Howard
-  Bison\nBurr Gymnasium\, Washington\, DC\nBroadcast: Broadcast not announc
- ed
+  Bison\nBurr Gymnasium\, Washington\, DC\nBroadcast: BET
 LOCATION:Burr Gymnasium\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:BET
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921178@open-sports-cal
@@ -147,7 +162,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIU Indianapolis Jaguars @ Loyola
 LOCATION:Gentile Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -157,13 +172,14 @@ DTSTART:20261218T190000Z
 DTEND:20261218T220000Z
 SUMMARY:Florida Atlantic Owls @ Loyola Chicago Ramblers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nFlorida Atlantic Owls @ Loyola C
- hicago Ramblers\nComerica Center\, Frisco\, TX\nNeutral site\nBroadcast: B
- roadcast not announced
-LOCATION:Comerica Center\, Frisco\, TX
+ hicago Ramblers\nFifth Third Arena (TX)\, Frisco\, TX\nNeutral site\nBroad
+ cast: CBSSN
+LOCATION:Fifth Third Arena (TX)\, Frisco\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:CBSSN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911236@open-sports-cal
@@ -171,13 +187,14 @@ DTSTART:20261221T013000Z
 DTEND:20261221T043000Z
 SUMMARY:Nevada Wolf Pack @ Loyola Chicago Ramblers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNevada Wolf Pack @ Loyola Chicag
- o Ramblers\nComerica Center\, Frisco\, TX\nNeutral site\nBroadcast: Broadc
- ast not announced
-LOCATION:Comerica Center\, Frisco\, TX
+ o Ramblers\nFifth Third Arena (TX)\, Frisco\, TX\nNeutral site\nBroadcast:
+  CBSSN
+LOCATION:Fifth Third Arena (TX)\, Frisco\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:CBSSN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927335@open-sports-cal
@@ -190,7 +207,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nGeorge Washington Revolutionarie
 LOCATION:Gentile Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -200,13 +217,13 @@ DTSTART:20270102T230000Z
 DTEND:20270103T020000Z
 SUMMARY:Loyola Chicago Ramblers @ Richmond Spiders
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLoyola Chicago Ramblers @ Richmo
- nd Spiders\nRobins Center\, Richmond\, VA\nBroadcast: Broadcast not announ
- ced
+ nd Spiders\nRobins Center\, Richmond\, VA\nBroadcast: ESPN+ (streaming)
 LOCATION:Robins Center\, Richmond\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927226@open-sports-cal
@@ -214,12 +231,13 @@ DTSTART:20270107T000000Z
 DTEND:20270107T030000Z
 SUMMARY:Loyola Chicago Ramblers @ Dayton Flyers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLoyola Chicago Ramblers @ Dayton
-  Flyers\nUD Arena\, Dayton\, OH\nBroadcast: Broadcast not announced
+  Flyers\nUD Arena\, Dayton\, OH\nBroadcast: ESPN+ (streaming)
 LOCATION:UD Arena\, Dayton\, OH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927231@open-sports-cal
@@ -227,12 +245,13 @@ DTSTART:20270109T190000Z
 DTEND:20270109T220000Z
 SUMMARY:Duquesne Dukes @ Loyola Chicago Ramblers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDuquesne Dukes @ Loyola Chicago 
- Ramblers\nGentile Arena\, Chicago\, IL\nBroadcast: Broadcast not announced
+ Ramblers\nGentile Arena\, Chicago\, IL\nBroadcast: ESPN+ (streaming)
 LOCATION:Gentile Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927239@open-sports-cal
@@ -245,7 +264,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLoyola Chicago Ramblers @ Saint
 LOCATION:Chaifetz Arena\, St. Louis\, MO
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -259,7 +278,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDavidson Wildcats @ Loyola Chica
 LOCATION:Gentile Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -273,7 +292,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLoyola Chicago Ramblers @ George
 LOCATION:EagleBank Arena\, Fairfax\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -282,13 +301,14 @@ DTSTART:20270128T010000Z
 DTEND:20270128T040000Z
 SUMMARY:St. Bonaventure Bonnies @ Loyola Chicago Ramblers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSt. Bonaventure Bonnies @ Loyola
-  Chicago Ramblers\nGentile Arena\, Chicago\, IL\nBroadcast: Broadcast not 
- announced
+  Chicago Ramblers\nGentile Arena\, Chicago\, IL\nBroadcast: ESPN+ (streami
+ ng)
 LOCATION:Gentile Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401927267@open-sports-cal
@@ -301,7 +321,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLoyola Chicago Ramblers @ Davids
 LOCATION:John M. Belk Arena\, Davidson\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -314,7 +334,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nDayton Flyers @ Loyola Chicago R
 LOCATION:Gentile Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -328,7 +348,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLoyola Chicago Ramblers @ Duques
 LOCATION:UPMC Cooper Fieldhouse\, Pittsburgh\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -342,7 +362,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSaint Louis Billikens @ Loyola C
 LOCATION:Gentile Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -356,7 +376,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nRhode Island Rams @ Loyola Chica
 LOCATION:Gentile Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -370,7 +390,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLoyola Chicago Ramblers @ Saint
 LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -384,7 +404,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLoyola Chicago Ramblers @ La Sal
 LOCATION:John Glaser Arena\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -397,7 +417,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFordham Rams @ Loyola Chicago Ra
 LOCATION:Gentile Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -410,7 +430,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nVCU Rams @ Loyola Chicago Ramble
 LOCATION:Gentile Arena\, Chicago\, IL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -424,7 +444,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLoyola Chicago Ramblers @ George
 LOCATION:Charles E. Smith Center\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

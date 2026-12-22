@@ -17,7 +17,7 @@ LOCATION:T-Mobile Arena\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:CBSSN
 END:VEVENT
@@ -32,7 +32,7 @@ LOCATION:The Pavilion\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:MW+ (streaming)
 END:VEVENT
@@ -47,7 +47,7 @@ LOCATION:The Pavilion\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:MW+ (streaming)
 END:VEVENT
@@ -57,14 +57,14 @@ DTSTART:20261115T210000Z
 DTEND:20261116T000000Z
 SUMMARY:Montana State Bobcats @ UNLV Lady Rebels
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMontana State Bobcats @ UNLV L
- ady Rebels\nThe Pavilion\, Las Vegas\, NV\nBroadcast: MW+ (streaming)
+ ady Rebels\nThe Pavilion\, Las Vegas\, NV\nBroadcast: Broadcast not announ
+ ced
 LOCATION:The Pavilion\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
-X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913833@open-sports-cal
@@ -77,7 +77,7 @@ LOCATION:The Pavilion\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:MW+ (streaming)
 END:VEVENT
@@ -87,14 +87,15 @@ DTSTART:20261121T220000Z
 DTEND:20261122T010000Z
 SUMMARY:Cincinnati Bearcats @ UNLV Lady Rebels
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCincinnati Bearcats @ UNLV Lad
- y Rebels\nThe Pavilion\, Las Vegas\, NV\nBroadcast: CW
+ y Rebels\nThe Pavilion\, Las Vegas\, NV\nBroadcast: ESPN Unlmtd (streaming
+ )
 LOCATION:The Pavilion\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
-X-BROADCAST:CW
+X-BROADCAST:ESPN Unlmtd (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401917723@open-sports-cal
@@ -102,14 +103,15 @@ DTSTART:20261125T200000Z
 DTEND:20261125T230000Z
 SUMMARY:Loyola Marymount Lions @ UNLV Lady Rebels
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLoyola Marymount Lions @ UNLV 
- Lady Rebels\nThomas & Mack Center\, Las Vegas\, NV\nBroadcast: Broadcast n
- ot announced
+ Lady Rebels\nThomas & Mack Center\, Las Vegas\, NV\nBroadcast: MW+ (stream
+ ing)
 LOCATION:Thomas & Mack Center\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401920255@open-sports-cal
@@ -117,14 +119,14 @@ DTSTART:20261127T223000Z
 DTEND:20261128T013000Z
 SUMMARY:Butler Bulldogs @ UNLV Lady Rebels
 DESCRIPTION:NCAA Women's Basketball 2026-27\nButler Bulldogs @ UNLV Lady Re
- bels\nThomas & Mack Center\, Las Vegas\, NV\nBroadcast: Broadcast not anno
- unced
+ bels\nThomas & Mack Center\, Las Vegas\, NV\nBroadcast: MW+ (streaming)
 LOCATION:Thomas & Mack Center\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401911742@open-sports-cal
@@ -132,14 +134,14 @@ DTSTART:20261202T233000Z
 DTEND:20261203T023000Z
 SUMMARY:UNLV Lady Rebels @ UConn Huskies
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUNLV Lady Rebels @ UConn Huski
- es\nM&T Bank Center at Gampel Pavilion\, Storrs\, CT\nBroadcast: Broadcast
-  not announced
+ es\nM&T Bank Center at Gampel Pavilion\, Storrs\, CT\nBroadcast: FS1
 LOCATION:M&T Bank Center at Gampel Pavilion\, Storrs\, CT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FS1
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919518@open-sports-cal
@@ -147,14 +149,15 @@ DTSTART:20261205T180000Z
 DTEND:20261205T210000Z
 SUMMARY:UNLV Lady Rebels @ Boston University Terriers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUNLV Lady Rebels @ Boston Univ
- ersity Terriers\nCase Gym\, Boston\, MA\nBroadcast: ESPN+ (streaming)
+ ersity Terriers\nCase Gym\, Boston\, MA\nBroadcast: ESPN+ (streaming) / Pa
+ triot League TV (streaming)
 LOCATION:Case Gym\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401920494@open-sports-cal
@@ -163,13 +166,14 @@ DTEND:20261214T000000Z
 SUMMARY:UC Santa Barbara Gauchos @ UNLV Lady Rebels
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUC Santa Barbara Gauchos @ UNL
  V Lady Rebels\nLee's Family Forum\, Henderson\, NV\nNeutral site\nBroadcas
- t: Broadcast not announced
+ t: BallerTV (streaming)
 LOCATION:Lee's Family Forum\, Henderson\, NV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:BallerTV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401903565@open-sports-cal
@@ -177,14 +181,15 @@ DTSTART:20261217T020000Z
 DTEND:20261217T050000Z
 SUMMARY:UNLV Lady Rebels @ Washington State Cougars
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUNLV Lady Rebels @ Washington 
- State Cougars\nBeasley Coliseum\, Pullman\, WA\nBroadcast: Broadcast not a
- nnounced
+ State Cougars\nBeasley Coliseum\, Pullman\, WA\nBroadcast: YouTube (stream
+ ing)
 LOCATION:Beasley Coliseum\, Pullman\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401920495@open-sports-cal
@@ -192,13 +197,14 @@ DTSTART:20261220T210000Z
 DTEND:20261221T000000Z
 SUMMARY:Vanguard Lions @ UNLV Lady Rebels
 DESCRIPTION:NCAA Women's Basketball 2026-27\nVanguard Lions @ UNLV Lady Reb
- els\nThe Pavilion\, Las Vegas\, NV\nBroadcast: Broadcast not announced
+ els\nThe Pavilion\, Las Vegas\, NV\nBroadcast: MW+ (streaming)
 LOCATION:The Pavilion\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401920473@open-sports-cal
@@ -206,13 +212,14 @@ DTSTART:20261231T023000Z
 DTEND:20261231T053000Z
 SUMMARY:UC Davis Aggies @ UNLV Lady Rebels
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUC Davis Aggies @ UNLV Lady Re
- bels\nThe Pavilion\, Las Vegas\, NV\nBroadcast: Broadcast not announced
+ bels\nThe Pavilion\, Las Vegas\, NV\nBroadcast: MW+ (streaming)
 LOCATION:The Pavilion\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401928092@open-sports-cal
@@ -225,7 +232,7 @@ LOCATION:The Pavilion\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -240,7 +247,7 @@ LOCATION:Provident Credit Union Event Center\, San Jose\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -249,13 +256,14 @@ DTSTART:20270109T210000Z
 DTEND:20270110T000000Z
 SUMMARY:UNLV Lady Rebels @ Wyoming Cowgirls
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUNLV Lady Rebels @ Wyoming Cow
- girls\nArena-Auditorium\, Laramie\, WY\nBroadcast: Broadcast not announced
+ girls\nArena-Auditorium\, Laramie\, WY\nBroadcast: ESPN Unlmtd (streaming)
 LOCATION:Arena-Auditorium\, Laramie\, WY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:ESPN Unlmtd (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401930341@open-sports-cal
@@ -268,7 +276,7 @@ LOCATION:The Pavilion\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -277,13 +285,14 @@ DTSTART:20270117T010000Z
 DTEND:20270117T040000Z
 SUMMARY:UNLV Lady Rebels @ New Mexico Lobos
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUNLV Lady Rebels @ New Mexico 
- Lobos\nThe Pit\, Albuquerque\, NM\nBroadcast: Broadcast not announced
+ Lobos\nThe Pit\, Albuquerque\, NM\nBroadcast: ESPN Unlmtd (streaming)
 LOCATION:The Pit\, Albuquerque\, NM
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:ESPN Unlmtd (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401928074@open-sports-cal
@@ -297,7 +306,7 @@ LOCATION:The Pavilion\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -306,14 +315,14 @@ DTSTART:20270124T210000Z
 DTEND:20270125T000000Z
 SUMMARY:UNLV Lady Rebels @ Nevada Wolf Pack
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUNLV Lady Rebels @ Nevada Wolf
-  Pack\nLawlor Events Center\, Reno\, NV\nBroadcast: Broadcast not announce
- d
+  Pack\nLawlor Events Center\, Reno\, NV\nBroadcast: CW
 LOCATION:Lawlor Events Center\, Reno\, NV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:CW
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401928097@open-sports-cal
@@ -326,7 +335,7 @@ LOCATION:Don Haskins Center\, El Paso\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -340,7 +349,7 @@ LOCATION:The Pavilion\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -354,7 +363,7 @@ LOCATION:The Pavilion\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -369,7 +378,7 @@ LOCATION:Clune Arena\, Colorado Springs\, CO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -383,7 +392,7 @@ LOCATION:The Pavilion\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -398,7 +407,7 @@ LOCATION:University Credit Union Center\, Davis\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -413,7 +422,7 @@ LOCATION:Global Credit Union Arena\, Phoenix\, AZ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Phoenix
 END:VEVENT
 BEGIN:VEVENT
@@ -428,7 +437,7 @@ LOCATION:The Pavilion\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -442,7 +451,7 @@ LOCATION:The Pavilion\, Las Vegas\, NV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -457,7 +466,7 @@ LOCATION:Stan Sheriff Center\, Honolulu\, HI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:Pacific/Honolulu
 END:VEVENT
 END:VCALENDAR

@@ -20,7 +20,7 @@ LOCATION:Smith-Hammond-Middleton Memorial Center\, Orangeburg\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -35,7 +35,7 @@ LOCATION:Smith-Hammond-Middleton Memorial Center\, Orangeburg\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -51,7 +51,7 @@ LOCATION:Smith-Hammond-Middleton Memorial Center\, Orangeburg\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -66,7 +66,7 @@ LOCATION:Qubein Center\, High Point\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -82,14 +82,14 @@ LOCATION:Winthrop Coliseum\, Rock Hill\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401925981@open-sports-cal
-DTSTART:20261122T220000Z
-DTEND:20261123T010000Z
+DTSTART:20261122T210000Z
+DTEND:20261123T000000Z
 SUMMARY:Charleston Southern Buccaneers @ South Carolina State Lady Bulldogs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCharleston Southern Buccaneers
   @ South Carolina State Lady Bulldogs\nSmith-Hammond-Middleton Memorial Ce
@@ -98,13 +98,28 @@ LOCATION:Smith-Hammond-Middleton Memorial Center\, Orangeburg\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
+UID:ncaa-women-401936135@open-sports-cal
+DTSTART:20261128T173000Z
+DTEND:20261128T203000Z
+SUMMARY:South Carolina State Lady Bulldogs @ Charleston Southern Buccaneers
+DESCRIPTION:NCAA Women's Basketball 2026-27\nSouth Carolina State Lady Bull
+ dogs @ Charleston Southern Buccaneers\nMitchell Center\, Mobile\, AL\nNeut
+ ral site\nBroadcast: Broadcast not announced
+LOCATION:Mitchell Center\, Mobile\, AL
+CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
+ 27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Chicago
+END:VEVENT
+BEGIN:VEVENT
 UID:ncaa-women-401925982@open-sports-cal
-DTSTART:20261129T190000Z
-DTEND:20261129T220000Z
+DTSTART:20261129T193000Z
+DTEND:20261129T223000Z
 SUMMARY:South Carolina State Lady Bulldogs @ South Alabama Jaguars
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSouth Carolina State Lady Bull
  dogs @ South Alabama Jaguars\nMitchell Center\, Mobile\, AL\nBroadcast: ES
@@ -113,7 +128,7 @@ LOCATION:Mitchell Center\, Mobile\, AL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -129,7 +144,7 @@ LOCATION:Chiles Center\, Portland\, OR
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -145,7 +160,7 @@ LOCATION:Smith-Hammond-Middleton Memorial Center\, Orangeburg\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -154,30 +169,32 @@ DTSTART:20261210T013000Z
 DTEND:20261210T043000Z
 SUMMARY:South Carolina State Lady Bulldogs @ Colorado State Rams
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSouth Carolina State Lady Bull
- dogs @ Colorado State Rams\nMoby Arena\, Fort Collins\, CO\nBroadcast: Bro
- adcast not announced
+ dogs @ Colorado State Rams\nMoby Arena\, Fort Collins\, CO\nBroadcast: You
+ Tube (streaming)
 LOCATION:Moby Arena\, Fort Collins\, CO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401923420@open-sports-cal
-DTSTART:20261211T233000Z
-DTEND:20261212T023000Z
+DTSTART:20261211T180000Z
+DTEND:20261211T210000Z
 SUMMARY:South Carolina State Lady Bulldogs @ Mississippi Valley State Devil
  ettes
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSouth Carolina State Lady Bull
  dogs @ Mississippi Valley State Devilettes\nR.W. Harrison HPER Complex\, I
- tta Bena\, MS\nBroadcast: Broadcast not announced
+ tta Bena\, MS\nBroadcast: SWAC TV (streaming)
 LOCATION:R.W. Harrison HPER Complex\, Itta Bena\, MS
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:SWAC TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401924636@open-sports-cal
@@ -191,7 +208,7 @@ LOCATION:The Sandy and John Black Pavilion at Ole Miss\, Oxford\, MS
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -207,23 +224,24 @@ LOCATION:Stegeman Coliseum\, Athens\, GA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918616@open-sports-cal
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
+DTSTART:20261217T230000Z
+DTEND:20261218T020000Z
 SUMMARY:Alabama State Lady Hornets @ South Carolina State Lady Bulldogs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nAlabama State Lady Hornets @ S
  outh Carolina State Lady Bulldogs\nSmith-Hammond-Middleton Memorial Center
- \, Orangeburg\, SC\nStart time TBD\nBroadcast: Broadcast not announced
+ \, Orangeburg\, SC\nBroadcast: Broadcast not announced
 LOCATION:Smith-Hammond-Middleton Memorial Center\, Orangeburg\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401925985@open-sports-cal
@@ -232,13 +250,14 @@ DTEND:20261220T000000Z
 SUMMARY:South Carolina State Lady Bulldogs @ Florida A&M Rattlers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSouth Carolina State Lady Bull
  dogs @ Florida A&M Rattlers\nAl Lawson Center\, Tallahassee\, FL\nBroadcas
- t: Broadcast not announced
+ t: SWAC TV (streaming)
 LOCATION:Al Lawson Center\, Tallahassee\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:SWAC TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401925986@open-sports-cal
@@ -252,13 +271,13 @@ LOCATION:Burr Gymnasium\, Washington\, DC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919432@open-sports-cal
-DTSTART:20270108T000000Z
-DTEND:20270108T030000Z
+DTSTART:20270107T230000Z
+DTEND:20270108T020000Z
 SUMMARY:Coppin State Eagles @ South Carolina State Lady Bulldogs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCoppin State Eagles @ South Ca
  rolina State Lady Bulldogs\nSmith-Hammond-Middleton Memorial Center\, Oran
@@ -267,22 +286,23 @@ LOCATION:Smith-Hammond-Middleton Memorial Center\, Orangeburg\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919616@open-sports-cal
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
+DTSTART:20270109T190000Z
+DTEND:20270109T220000Z
 SUMMARY:Morgan State Lady Bears @ South Carolina State Lady Bulldogs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMorgan State Lady Bears @ Sout
  h Carolina State Lady Bulldogs\nSmith-Hammond-Middleton Memorial Center\, 
- Orangeburg\, SC\nStart time TBD\nBroadcast: Broadcast not announced
+ Orangeburg\, SC\nBroadcast: Broadcast not announced
 LOCATION:Smith-Hammond-Middleton Memorial Center\, Orangeburg\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913897@open-sports-cal
@@ -291,13 +311,14 @@ DTEND:20270112T020000Z
 SUMMARY:South Carolina State Lady Bulldogs @ Queens University Royals
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSouth Carolina State Lady Bull
  dogs @ Queens University Royals\nCurry Arena\, Charlotte\, NC\nBroadcast: 
- Broadcast not announced
+ ESPN+ (streaming)
 LOCATION:Curry Arena\, Charlotte\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919656@open-sports-cal
@@ -311,13 +332,13 @@ LOCATION:Joseph G. Echols Hall\, Norfolk\, VA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401925987@open-sports-cal
-DTSTART:20270121T230000Z
-DTEND:20270122T020000Z
+DTSTART:20270122T000000Z
+DTEND:20270122T030000Z
 SUMMARY:South Carolina State Lady Bulldogs @ Delaware State Hornets
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSouth Carolina State Lady Bull
  dogs @ Delaware State Hornets\nMemorial Hall (DE)\, Dover\, DE\nBroadcast:
@@ -326,13 +347,13 @@ LOCATION:Memorial Hall (DE)\, Dover\, DE
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919636@open-sports-cal
-DTSTART:20270123T180000Z
-DTEND:20270123T210000Z
+DTSTART:20270123T190000Z
+DTEND:20270123T220000Z
 SUMMARY:South Carolina State Lady Bulldogs @ Maryland Eastern Shore Hawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSouth Carolina State Lady Bull
  dogs @ Maryland Eastern Shore Hawks\nHytche Center\, Princess Anne\, MD\nB
@@ -341,7 +362,7 @@ LOCATION:Hytche Center\, Princess Anne\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -356,36 +377,38 @@ LOCATION:McDougald-McLendon Arena\, Durham\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401925989@open-sports-cal
-DTSTART;VALUE=DATE:20270202
-DTEND;VALUE=DATE:20270203
+DTSTART:20270202T230000Z
+DTEND:20270203T020000Z
 SUMMARY:Morris MORRIS @ South Carolina State Lady Bulldogs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMorris MORRIS @ South Carolina
   State Lady Bulldogs\nSmith-Hammond-Middleton Memorial Center\, Orangeburg
- \, SC\nStart time TBD\nBroadcast: Broadcast not announced
+ \, SC\nBroadcast: Broadcast not announced
 LOCATION:Smith-Hammond-Middleton Memorial Center\, Orangeburg\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401925990@open-sports-cal
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
+DTSTART:20270206T190000Z
+DTEND:20270206T220000Z
 SUMMARY:Howard Bison @ South Carolina State Lady Bulldogs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nHoward Bison @ South Carolina 
  State Lady Bulldogs\nSmith-Hammond-Middleton Memorial Center\, Orangeburg\
- , SC\nStart time TBD\nBroadcast: Broadcast not announced
+ , SC\nBroadcast: Broadcast not announced
 LOCATION:Smith-Hammond-Middleton Memorial Center\, Orangeburg\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919608@open-sports-cal
@@ -399,7 +422,7 @@ LOCATION:Physical Education Complex\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -414,7 +437,7 @@ LOCATION:Hill Field House\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -429,7 +452,7 @@ LOCATION:Smith-Hammond-Middleton Memorial Center\, Orangeburg\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -444,27 +467,28 @@ LOCATION:Smith-Hammond-Middleton Memorial Center\, Orangeburg\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919641@open-sports-cal
-DTSTART;VALUE=DATE:20270227
-DTEND;VALUE=DATE:20270228
+DTSTART:20270227T190000Z
+DTEND:20270227T220000Z
 SUMMARY:Maryland Eastern Shore Hawks @ South Carolina State Lady Bulldogs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMaryland Eastern Shore Hawks @
   South Carolina State Lady Bulldogs\nSmith-Hammond-Middleton Memorial Cent
- er\, Orangeburg\, SC\nStart time TBD\nBroadcast: Broadcast not announced
+ er\, Orangeburg\, SC\nBroadcast: Broadcast not announced
 LOCATION:Smith-Hammond-Middleton Memorial Center\, Orangeburg\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401925992@open-sports-cal
-DTSTART:20270304T233000Z
-DTEND:20270305T023000Z
+DTSTART:20270304T223000Z
+DTEND:20270305T013000Z
 SUMMARY:North Carolina Central Eagles @ South Carolina State Lady Bulldogs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nNorth Carolina Central Eagles 
  @ South Carolina State Lady Bulldogs\nSmith-Hammond-Middleton Memorial Cen
@@ -473,7 +497,7 @@ LOCATION:Smith-Hammond-Middleton Memorial Center\, Orangeburg\, SC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

@@ -16,7 +16,7 @@ DESCRIPTION:NCAA FBS Football 2026\nNC State Wolfpack @ Virginia Cavaliers\
 LOCATION:Scott Stadium\, Charlottesville\, VA
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN
 END:VEVENT
@@ -30,7 +30,7 @@ DESCRIPTION:NCAA FBS Football 2026\nRichmond Spiders @ NC State Wolfpack\nC
 LOCATION:Carter-Finley Stadium\, Raleigh\, NC
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPNU
 END:VEVENT
@@ -44,7 +44,7 @@ DESCRIPTION:NCAA FBS Football 2026\nNC State Wolfpack @ Vanderbilt Commodor
 LOCATION:FirstBank Stadium\, Nashville\, TN
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -58,7 +58,7 @@ DESCRIPTION:NCAA FBS Football 2026\nApp State Mountaineers @ NC State Wolfp
 LOCATION:Carter-Finley Stadium\, Raleigh\, NC
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPNU
 END:VEVENT
@@ -72,7 +72,7 @@ DESCRIPTION:NCAA FBS Football 2026\nLouisville Cardinals @ NC State Wolfpac
 LOCATION:Carter-Finley Stadium\, Raleigh\, NC
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACC Network
 END:VEVENT
@@ -87,7 +87,7 @@ DESCRIPTION:NCAA FBS Football 2026\nWake Forest Demon Deacons @ NC State Wo
 LOCATION:Carter-Finley Stadium\, Raleigh\, NC
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:CW / ESPN Unlmtd (streaming)
 END:VEVENT
@@ -101,7 +101,7 @@ DESCRIPTION:NCAA FBS Football 2026\nNC State Wolfpack @ Stanford Cardinal\n
 LOCATION:Stanford Stadium\, Stanford\, CA
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN
 END:VEVENT
@@ -115,7 +115,7 @@ DESCRIPTION:NCAA FBS Football 2026\nCalifornia Golden Bears @ NC State Wolf
 LOCATION:Carter-Finley Stadium\, Raleigh\, NC
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACC Network
 END:VEVENT
@@ -129,7 +129,7 @@ DESCRIPTION:NCAA FBS Football 2026\nDuke Blue Devils @ NC State Wolfpack\nC
 LOCATION:Carter-Finley Stadium\, Raleigh\, NC
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:CW
 END:VEVENT
@@ -143,34 +143,36 @@ DESCRIPTION:NCAA FBS Football 2026\nSyracuse Orange @ NC State Wolfpack\nCa
 LOCATION:Carter-Finley Stadium\, Raleigh\, NC
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACC Network
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-fbs-401858304@open-sports-cal
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
+DTSTART:20261121T203000Z
+DTEND:20261121T233000Z
 SUMMARY:NC State Wolfpack @ Florida State Seminoles
 DESCRIPTION:NCAA FBS Football 2026\nNC State Wolfpack @ Florida State Semin
- oles\nDoak Campbell Stadium\, Tallahassee\, FL\nStart time TBD\nBroadcast:
-  Broadcast not announced
+ oles\nDoak Campbell Stadium\, Tallahassee\, FL\nBroadcast: ACC Network
 LOCATION:Doak Campbell Stadium\, Tallahassee\, FL
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
+X-BROADCAST:ACC Network
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-fbs-401858313@open-sports-cal
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTART:20261128T170000Z
+DTEND:20261128T200000Z
 SUMMARY:NC State Wolfpack @ North Carolina Tar Heels
 DESCRIPTION:NCAA FBS Football 2026\nNC State Wolfpack @ North Carolina Tar 
- Heels\nKenan Stadium\, Chapel Hill\, NC\nStart time TBD\nBroadcast: Broadc
- ast not announced
+ Heels\nKenan Stadium\, Chapel Hill\, NC\nBroadcast: ACC Network
 LOCATION:Kenan Stadium\, Chapel Hill\, NC
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/New_York
+X-BROADCAST:ACC Network
 END:VEVENT
 END:VCALENDAR

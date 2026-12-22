@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nArmy Black Knights @ Duke Blue D
 LOCATION:Cameron Indoor Stadium\, Durham\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPNU / Patriot League TV (streaming)
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMount St Mary Knights @ Army Bla
 LOCATION:Christl Arena\, West Point\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -46,7 +46,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nArmy Black Knights @ New Haven C
 LOCATION:Jeffery P. Hazell Athletics Center\, West Haven\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:NEC Front Row
 END:VEVENT
@@ -60,7 +60,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSt. Thomas Tommies @ Army Black
 LOCATION:Christl Arena\, West Point\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -74,7 +74,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMarist Red Foxes @ Army Black Kn
 LOCATION:Christl Arena\, West Point\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -89,23 +89,24 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nArmy Black Knights @ Binghamton
 LOCATION:Events Center (Binghamton)\, Binghamton\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911338@open-sports-cal
-DTSTART:20261124T210000Z
-DTEND:20261125T000000Z
-SUMMARY:Air Force Falcons @ Army Black Knights
-DESCRIPTION:NCAA Men's Basketball 2026-27\nAir Force Falcons @ Army Black K
- nights\nUTSA Convocation Center\, San Antonio\, TX\nNeutral site\nBroadcas
- t: Broadcast not announced
+DTSTART:20261125T010000Z
+DTEND:20261125T040000Z
+SUMMARY:Army Black Knights @ Air Force Falcons
+DESCRIPTION:NCAA Men's Basketball 2026-27\nArmy Black Knights @ Air Force F
+ alcons\nUTSA Convocation Center\, San Antonio\, TX\nNeutral site\nBroadcas
+ t: ESPN+ (streaming)
 LOCATION:UTSA Convocation Center\, San Antonio\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401912231@open-sports-cal
@@ -118,21 +119,21 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nArmy Black Knights @ UTSA Roadru
 LOCATION:UTSA Convocation Center\, San Antonio\, TX
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401912232@open-sports-cal
-DTSTART:20261128T180000Z
-DTEND:20261128T210000Z
+DTSTART:20261129T000000Z
+DTEND:20261129T030000Z
 SUMMARY:Rider Broncs @ Army Black Knights
 DESCRIPTION:NCAA Men's Basketball 2026-27\nRider Broncs @ Army Black Knight
  s\nChristl Arena\, West Point\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Christl Arena\, West Point\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -146,7 +147,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUMBC Retrievers @ Army Black Kni
 LOCATION:Christl Arena\, West Point\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -156,13 +157,13 @@ DTSTART:20261206T000000Z
 DTEND:20261206T030000Z
 SUMMARY:Army Black Knights @ UAlbany Great Danes
 DESCRIPTION:NCAA Men's Basketball 2026-27\nArmy Black Knights @ UAlbany Gre
- at Danes\nBroadview Center\, Albany\, NY\nBroadcast: Broadcast not announc
- ed
+ at Danes\nBroadview Center\, Albany\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Broadview Center\, Albany\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401912235@open-sports-cal
@@ -170,13 +171,13 @@ DTSTART:20261207T230000Z
 DTEND:20261208T020000Z
 SUMMARY:York (NY) Cardinals @ Army Black Knights
 DESCRIPTION:NCAA Men's Basketball 2026-27\nYork (NY) Cardinals @ Army Black
-  Knights\nChristl Arena\, West Point\, NY\nBroadcast: Broadcast not announ
- ced
+  Knights\nChristl Arena\, West Point\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Christl Arena\, West Point\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401912236@open-sports-cal
@@ -184,12 +185,13 @@ DTSTART:20261212T000000Z
 DTEND:20261212T030000Z
 SUMMARY:Army Black Knights @ Columbia Lions
 DESCRIPTION:NCAA Men's Basketball 2026-27\nArmy Black Knights @ Columbia Li
- ons\nLevien Gymnasium\, New York\, NY\nBroadcast: Broadcast not announced
+ ons\nLevien Gymnasium\, New York\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Levien Gymnasium\, New York\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401912237@open-sports-cal
@@ -201,7 +203,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nArmy Black Knights @ Rutgers Sca
 LOCATION:Jersey Mike’s Arena\, Piscataway\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:BTN
 END:VEVENT
@@ -216,7 +218,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nArmy Black Knights @ Holy Cross
 LOCATION:Hart Center Arena\, Worcester\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -226,13 +228,14 @@ DTSTART:20270102T220000Z
 DTEND:20270103T010000Z
 SUMMARY:Army Black Knights @ Loyola Maryland Greyhounds
 DESCRIPTION:NCAA Men's Basketball 2026-27\nArmy Black Knights @ Loyola Mary
- land Greyhounds\nReitz Arena\, Baltimore\, MD\nBroadcast: Broadcast not an
- nounced
+ land Greyhounds\nReitz Arena\, Baltimore\, MD\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:Reitz Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924934@open-sports-cal
@@ -240,13 +243,13 @@ DTSTART:20270106T230000Z
 DTEND:20270107T020000Z
 SUMMARY:Lehigh Mountain Hawks @ Army Black Knights
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLehigh Mountain Hawks @ Army Bla
- ck Knights\nChristl Arena\, West Point\, NY\nBroadcast: Broadcast not anno
- unced
+ ck Knights\nChristl Arena\, West Point\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Christl Arena\, West Point\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920783@open-sports-cal
@@ -258,7 +261,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nArmy Black Knights @ Colgate Rai
 LOCATION:Cotterell Court\, Hamilton\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -267,12 +270,13 @@ DTSTART:20270113T230000Z
 DTEND:20270114T020000Z
 SUMMARY:Bucknell Bison @ Army Black Knights
 DESCRIPTION:NCAA Men's Basketball 2026-27\nBucknell Bison @ Army Black Knig
- hts\nChristl Arena\, West Point\, NY\nBroadcast: Broadcast not announced
+ hts\nChristl Arena\, West Point\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Christl Arena\, West Point\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924936@open-sports-cal
@@ -280,13 +284,13 @@ DTSTART:20270117T190000Z
 DTEND:20270117T220000Z
 SUMMARY:Lafayette Leopards @ Army Black Knights
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLafayette Leopards @ Army Black 
- Knights\nChristl Arena\, West Point\, NY\nBroadcast: Broadcast not announc
- ed
+ Knights\nChristl Arena\, West Point\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Christl Arena\, West Point\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924937@open-sports-cal
@@ -294,13 +298,13 @@ DTSTART:20270121T000000Z
 DTEND:20270121T030000Z
 SUMMARY:Army Black Knights @ Lehigh Mountain Hawks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nArmy Black Knights @ Lehigh Moun
- tain Hawks\nStabler Arena\, Bethlehem\, PA\nBroadcast: Broadcast not annou
- nced
+ tain Hawks\nStabler Arena\, Bethlehem\, PA\nBroadcast: ESPN+ (streaming)
 LOCATION:Stabler Arena\, Bethlehem\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921254@open-sports-cal
@@ -312,7 +316,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNavy Midshipmen @ Army Black Kni
 LOCATION:Christl Arena\, West Point\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -321,13 +325,13 @@ DTSTART:20270127T230000Z
 DTEND:20270128T020000Z
 SUMMARY:Holy Cross Crusaders @ Army Black Knights
 DESCRIPTION:NCAA Men's Basketball 2026-27\nHoly Cross Crusaders @ Army Blac
- k Knights\nChristl Arena\, West Point\, NY\nBroadcast: Broadcast not annou
- nced
+ k Knights\nChristl Arena\, West Point\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Christl Arena\, West Point\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924938@open-sports-cal
@@ -335,12 +339,13 @@ DTSTART:20270130T220000Z
 DTEND:20270131T010000Z
 SUMMARY:Army Black Knights @ Bucknell Bison
 DESCRIPTION:NCAA Men's Basketball 2026-27\nArmy Black Knights @ Bucknell Bi
- son\nSojka Pavilion\, Lewisburg\, PA\nBroadcast: Broadcast not announced
+ son\nSojka Pavilion\, Lewisburg\, PA\nBroadcast: ESPN+ (streaming)
 LOCATION:Sojka Pavilion\, Lewisburg\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924930@open-sports-cal
@@ -353,7 +358,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nAmerican University Eagles @ Arm
 LOCATION:Christl Arena\, West Point\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -367,7 +372,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nBoston University Terriers @ Arm
 LOCATION:Christl Arena\, West Point\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -381,7 +386,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nArmy Black Knights @ Lafayette L
 LOCATION:Kirby Sports Center\, Easton\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -394,7 +399,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nColgate Raiders @ Army Black Kni
 LOCATION:Christl Arena\, West Point\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -408,7 +413,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nArmy Black Knights @ American Un
 LOCATION:Bender Arena\, Washington\, DC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -422,7 +427,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nArmy Black Knights @ Navy Midshi
 LOCATION:Alumni Hall (Navy)\, Annapolis\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -436,7 +441,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLoyola Maryland Greyhounds @ Arm
 LOCATION:Christl Arena\, West Point\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -450,7 +455,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nArmy Black Knights @ Boston Univ
 LOCATION:Case Gym\, Boston\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

@@ -16,7 +16,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMassachusetts Minutemen @ Troy T
 LOCATION:Trojan Arena\, Troy\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -26,11 +26,12 @@ DTSTART:20261107T000000Z
 DTEND:20261107T030000Z
 SUMMARY:Troy Trojans @ Florida State Seminoles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nTroy Trojans @ Florida State Sem
- inoles\nTucker Center\, Tallahassee\, FL\nBroadcast: ACCNX (streaming)
-LOCATION:Tucker Center\, Tallahassee\, FL
+ inoles\nDonald L. Tucker Center\, Tallahassee\, FL\nBroadcast: ACCNX (stre
+ aming)
+LOCATION:Donald L. Tucker Center\, Tallahassee\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -44,7 +45,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLoyola Marymount Lions @ Troy Tr
 LOCATION:Trojan Arena\, Troy\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -58,7 +59,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTroy Trojans @ NC State Wolfpack
 LOCATION:Lenovo Center\, Raleigh\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACC Network
 END:VEVENT
@@ -72,7 +73,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCal State Northridge Matadors @
 LOCATION:Trojan Arena\, Troy\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -80,15 +81,16 @@ BEGIN:VEVENT
 UID:ncaa-men-401928998@open-sports-cal
 DTSTART:20261122T010000Z
 DTEND:20261122T040000Z
-SUMMARY:Troy Trojans @ Valparaiso Beacons
-DESCRIPTION:NCAA Men's Basketball 2026-27\nTroy Trojans @ Valparaiso Beacon
- s\nPensacola Bay Center\, Pensacola\, FL\nNeutral site\nBroadcast: Broadca
- st not announced
+SUMMARY:Valparaiso Beacons @ Troy Trojans
+DESCRIPTION:NCAA Men's Basketball 2026-27\nValparaiso Beacons @ Troy Trojan
+ s\nPensacola Bay Center\, Pensacola\, FL\nNeutral site\nBroadcast: YouTube
+  (streaming)
 LOCATION:Pensacola Bay Center\, Pensacola\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925066@open-sports-cal
@@ -96,13 +98,14 @@ DTSTART:20261122T200000Z
 DTEND:20261122T230000Z
 SUMMARY:Troy Trojans @ Nicholls Colonels
 DESCRIPTION:NCAA Men's Basketball 2026-27\nTroy Trojans @ Nicholls Colonels
- \nPensacola Bay Center\, Pensacola\, FL\nNeutral site\nBroadcast: Broadcas
- t not announced
+ \nPensacola Bay Center\, Pensacola\, FL\nNeutral site\nBroadcast: YouTube 
+ (streaming)
 LOCATION:Pensacola Bay Center\, Pensacola\, FL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920977@open-sports-cal
@@ -114,7 +117,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTroy Trojans @ Chattanooga Mocs\
 LOCATION:McKenzie Arena\, Chattanooga\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -127,21 +130,21 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFurman Paladins @ Troy Trojans\n
 LOCATION:Trojan Arena\, Troy\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401919023@open-sports-cal
-DTSTART:20261205T221500Z
-DTEND:20261206T011500Z
+DTSTART:20261205T224700Z
+DTEND:20261206T014700Z
 SUMMARY:UAB Blazers @ Troy Trojans
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUAB Blazers @ Troy Trojans\nTroj
  an Arena\, Troy\, AL\nBroadcast: ESPN+ (streaming)
 LOCATION:Trojan Arena\, Troy\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -151,24 +154,26 @@ DTSTART:20261212T213000Z
 DTEND:20261213T003000Z
 SUMMARY:Mississippi U for Women Owls @ Troy Trojans
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMississippi U for Women Owls @ T
- roy Trojans\nTrojan Arena\, Troy\, AL\nBroadcast: Broadcast not announced
+ roy Trojans\nTrojan Arena\, Troy\, AL\nBroadcast: ESPN+ (streaming) / Ball
+ erTV (streaming)
 LOCATION:Trojan Arena\, Troy\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming) / BallerTV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911950@open-sports-cal
-DTSTART:20261217T013000Z
-DTEND:20261217T043000Z
+DTSTART:20261217T020000Z
+DTEND:20261217T050000Z
 SUMMARY:Louisiana Tech Bulldogs @ Troy Trojans
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLouisiana Tech Bulldogs @ Troy T
  rojans\nTrojan Arena\, Troy\, AL\nBroadcast: ESPN+ (streaming)
 LOCATION:Trojan Arena\, Troy\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -182,7 +187,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCoastal Carolina Chanticleers @
 LOCATION:Trojan Arena\, Troy\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -196,7 +201,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nWilliam Carey Crusaders @ Troy T
 LOCATION:Trojan Arena\, Troy\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -211,7 +216,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTroy Trojans @ App State Mountai
 LOCATION:Holmes Convocation Center\, Boone\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -221,25 +226,26 @@ DTSTART:20270102T190000Z
 DTEND:20270102T220000Z
 SUMMARY:Troy Trojans @ James Madison Dukes
 DESCRIPTION:NCAA Men's Basketball 2026-27\nTroy Trojans @ James Madison Duk
- es\nAtlantic Union Bank Center\, Harrisonburg\, VA\nBroadcast: Broadcast n
- ot announced
+ es\nAtlantic Union Bank Center\, Harrisonburg\, VA\nBroadcast: ESPN+ (stre
+ aming)
 LOCATION:Atlantic Union Bank Center\, Harrisonburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911971@open-sports-cal
-DTSTART:20270106T230000Z
-DTEND:20270107T020000Z
+DTSTART:20270107T000000Z
+DTEND:20270107T030000Z
 SUMMARY:Georgia State Panthers @ Troy Trojans
 DESCRIPTION:NCAA Men's Basketball 2026-27\nGeorgia State Panthers @ Troy Tr
  ojans\nTrojan Arena\, Troy\, AL\nBroadcast: Broadcast not announced
 LOCATION:Trojan Arena\, Troy\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -248,12 +254,13 @@ DTSTART:20270109T213000Z
 DTEND:20270110T003000Z
 SUMMARY:Georgia Southern Eagles @ Troy Trojans
 DESCRIPTION:NCAA Men's Basketball 2026-27\nGeorgia Southern Eagles @ Troy T
- rojans\nTrojan Arena\, Troy\, AL\nBroadcast: Broadcast not announced
+ rojans\nTrojan Arena\, Troy\, AL\nBroadcast: ESPN+ (streaming)
 LOCATION:Trojan Arena\, Troy\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911987@open-sports-cal
@@ -261,13 +268,14 @@ DTSTART:20270114T013000Z
 DTEND:20270114T043000Z
 SUMMARY:Troy Trojans @ Southern Miss Golden Eagles
 DESCRIPTION:NCAA Men's Basketball 2026-27\nTroy Trojans @ Southern Miss Gol
- den Eagles\nReed Green Coliseum\, Hattiesburg\, MS\nBroadcast: Broadcast n
- ot announced
+ den Eagles\nReed Green Coliseum\, Hattiesburg\, MS\nBroadcast: ESPN+ (stre
+ aming)
 LOCATION:Reed Green Coliseum\, Hattiesburg\, MS
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911997@open-sports-cal
@@ -275,12 +283,13 @@ DTSTART:20270116T213000Z
 DTEND:20270117T003000Z
 SUMMARY:UL Monroe Warhawks @ Troy Trojans
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUL Monroe Warhawks @ Troy Trojan
- s\nTrojan Arena\, Troy\, AL\nBroadcast: Broadcast not announced
+ s\nTrojan Arena\, Troy\, AL\nBroadcast: ESPN+ (streaming)
 LOCATION:Trojan Arena\, Troy\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401912003@open-sports-cal
@@ -288,13 +297,13 @@ DTSTART:20270122T003000Z
 DTEND:20270122T033000Z
 SUMMARY:Troy Trojans @ Louisiana Tech Bulldogs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nTroy Trojans @ Louisiana Tech Bu
- lldogs\nThomas Assembly Center\, Ruston\, LA\nBroadcast: Broadcast not ann
- ounced
+ lldogs\nThomas Assembly Center\, Ruston\, LA\nBroadcast: ESPN+ (streaming)
 LOCATION:Thomas Assembly Center\, Ruston\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401912009@open-sports-cal
@@ -302,12 +311,13 @@ DTSTART:20270123T220000Z
 DTEND:20270124T010000Z
 SUMMARY:Troy Trojans @ Louisiana Ragin' Cajuns
 DESCRIPTION:NCAA Men's Basketball 2026-27\nTroy Trojans @ Louisiana Ragin' 
- Cajuns\nCajundome\, Lafayette\, LA\nBroadcast: Broadcast not announced
+ Cajuns\nCajundome\, Lafayette\, LA\nBroadcast: ESPN+ (streaming)
 LOCATION:Cajundome\, Lafayette\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401912014@open-sports-cal
@@ -315,12 +325,13 @@ DTSTART:20270128T000000Z
 DTEND:20270128T030000Z
 SUMMARY:South Alabama Jaguars @ Troy Trojans
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Alabama Jaguars @ Troy Tro
- jans\nTrojan Arena\, Troy\, AL\nBroadcast: Broadcast not announced
+ jans\nTrojan Arena\, Troy\, AL\nBroadcast: ESPN+ (streaming)
 LOCATION:Trojan Arena\, Troy\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401912023@open-sports-cal
@@ -328,12 +339,13 @@ DTSTART:20270130T213000Z
 DTEND:20270131T003000Z
 SUMMARY:Arkansas State Red Wolves @ Troy Trojans
 DESCRIPTION:NCAA Men's Basketball 2026-27\nArkansas State Red Wolves @ Troy
-  Trojans\nTrojan Arena\, Troy\, AL\nBroadcast: Broadcast not announced
+  Trojans\nTrojan Arena\, Troy\, AL\nBroadcast: ESPN+ (streaming)
 LOCATION:Trojan Arena\, Troy\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401912028@open-sports-cal
@@ -345,7 +357,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTroy Trojans @ UL Monroe Warhawk
 LOCATION:b1Bank Fant Coliseum\, Monroe\, LA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -358,7 +370,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLouisiana Ragin' Cajuns @ Troy T
 LOCATION:Trojan Arena\, Troy\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -372,7 +384,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTroy Trojans @ Arkansas State Re
 LOCATION:First National Bank Arena\, Jonesboro\, AR
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -385,7 +397,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTroy Trojans @ South Alabama Jag
 LOCATION:Mitchell Center\, Mobile\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -398,7 +410,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouthern Miss Golden Eagles @ Tr
 LOCATION:Trojan Arena\, Troy\, AL
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -412,7 +424,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTroy Trojans @ Marshall Thunderi
 LOCATION:Cam Henderson Center\, Huntington\, WV
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

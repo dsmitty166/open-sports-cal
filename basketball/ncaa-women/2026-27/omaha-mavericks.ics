@@ -17,7 +17,7 @@ LOCATION:Allen Fieldhouse\, Lawrence\, KS
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -32,7 +32,7 @@ LOCATION:Sapp Fieldhouse\, Omaha\, NE
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:Midco Sports Plus (streaming)
 END:VEVENT
@@ -48,7 +48,7 @@ LOCATION:Baxter Arena\, Omaha\, NE
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:Midco Sports Plus (streaming)
 END:VEVENT
@@ -58,14 +58,16 @@ DTSTART:20261113T233000Z
 DTEND:20261114T023000Z
 SUMMARY:Drake Bulldogs @ Omaha Mavericks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nDrake Bulldogs @ Omaha Maveric
- ks\nBaxter Arena\, Omaha\, NE\nBroadcast: Midco Sports Plus (streaming)
-LOCATION:Baxter Arena\, Omaha\, NE
+ ks\nSapp Fieldhouse\, Omaha\, NE\nBroadcast: Summit League Network (stream
+ ing) / Midco Sports Plus (streaming)
+LOCATION:Sapp Fieldhouse\, Omaha\, NE
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
-X-BROADCAST:Midco Sports Plus (streaming)
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401911794@open-sports-cal
@@ -78,7 +80,7 @@ LOCATION:D.J. Sokol Arena\, Omaha\, NE
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -88,43 +90,46 @@ DTSTART:20261122T180000Z
 DTEND:20261122T210000Z
 SUMMARY:Air Force Falcons @ Omaha Mavericks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nAir Force Falcons @ Omaha Mave
- ricks\nBaxter Arena\, Omaha\, NE\nBroadcast: Broadcast not announced
+ ricks\nBaxter Arena\, Omaha\, NE\nBroadcast: Midco Sports Plus (streaming)
 LOCATION:Baxter Arena\, Omaha\, NE
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Midco Sports Plus (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918785@open-sports-cal
 DTSTART:20261127T230000Z
 DTEND:20261128T020000Z
-SUMMARY:Detroit Mercy Titans @ Omaha Mavericks
-DESCRIPTION:NCAA Women's Basketball 2026-27\nDetroit Mercy Titans @ Omaha M
- avericks\nKnapp Center\, Des Moines\, IA\nNeutral site\nBroadcast: Broadca
- st not announced
+SUMMARY:Omaha Mavericks @ Detroit Mercy Titans
+DESCRIPTION:NCAA Women's Basketball 2026-27\nOmaha Mavericks @ Detroit Merc
+ y Titans\nKnapp Center\, Des Moines\, IA\nNeutral site\nBroadcast: ESPN+ (
+ streaming)
 LOCATION:Knapp Center\, Des Moines\, IA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918786@open-sports-cal
 DTSTART:20261128T230000Z
 DTEND:20261129T020000Z
-SUMMARY:Saint Louis Billikens @ Omaha Mavericks
-DESCRIPTION:NCAA Women's Basketball 2026-27\nSaint Louis Billikens @ Omaha 
- Mavericks\nKnapp Center\, Des Moines\, IA\nNeutral site\nBroadcast: Broadc
- ast not announced
+SUMMARY:Omaha Mavericks @ Saint Louis Billikens
+DESCRIPTION:NCAA Women's Basketball 2026-27\nOmaha Mavericks @ Saint Louis 
+ Billikens\nKnapp Center\, Des Moines\, IA\nNeutral site\nBroadcast: ESPN+ 
+ (streaming)
 LOCATION:Knapp Center\, Des Moines\, IA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918787@open-sports-cal
@@ -132,14 +137,14 @@ DTSTART:20261202T010000Z
 DTEND:20261202T040000Z
 SUMMARY:Omaha Mavericks @ Nebraska Cornhuskers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nOmaha Mavericks @ Nebraska Cor
- nhuskers\nPinnacle Bank Arena\, Lincoln\, NE\nBroadcast: Broadcast not ann
- ounced
+ nhuskers\nPinnacle Bank Arena\, Lincoln\, NE\nBroadcast: B1G+ (streaming)
 LOCATION:Pinnacle Bank Arena\, Lincoln\, NE
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918788@open-sports-cal
@@ -147,14 +152,16 @@ DTSTART:20261205T003000Z
 DTEND:20261205T033000Z
 SUMMARY:Stephen F. Austin Ladyjacks @ Omaha Mavericks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nStephen F. Austin Ladyjacks @ 
- Omaha Mavericks\nBaxter Arena\, Omaha\, NE\nBroadcast: Broadcast not annou
- nced
+ Omaha Mavericks\nBaxter Arena\, Omaha\, NE\nBroadcast: Summit League Netwo
+ rk (streaming) / Midco Sports Plus (streaming)
 LOCATION:Baxter Arena\, Omaha\, NE
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918789@open-sports-cal
@@ -168,7 +175,7 @@ LOCATION:Icardo Center\, Bakersfield\, CA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -184,7 +191,7 @@ LOCATION:Charles Koch Arena\, Wichita\, KS
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -194,13 +201,16 @@ DTSTART:20261215T233000Z
 DTEND:20261216T023000Z
 SUMMARY:Northern Colorado Bears @ Omaha Mavericks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nNorthern Colorado Bears @ Omah
- a Mavericks\nBaxter Arena\, Omaha\, NE\nBroadcast: Broadcast not announced
+ a Mavericks\nBaxter Arena\, Omaha\, NE\nBroadcast: Summit League Network (
+ streaming) / Midco Sports Plus (streaming)
 LOCATION:Baxter Arena\, Omaha\, NE
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918791@open-sports-cal
@@ -214,7 +224,7 @@ LOCATION:NIU Convocation Center\, Dekalb\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -224,13 +234,14 @@ DTSTART:20261220T170000Z
 DTEND:20261220T200000Z
 SUMMARY:Omaha Mavericks @ Wisconsin Badgers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nOmaha Mavericks @ Wisconsin Ba
- dgers\nKohl Center\, Madison\, WI\nBroadcast: Broadcast not announced
+ dgers\nKohl Center\, Madison\, WI\nBroadcast: B1G+ (streaming)
 LOCATION:Kohl Center\, Madison\, WI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918793@open-sports-cal
@@ -238,13 +249,16 @@ DTSTART:20261231T003000Z
 DTEND:20261231T033000Z
 SUMMARY:Mount Marty Lancers @ Omaha Mavericks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMount Marty Lancers @ Omaha Ma
- vericks\nBaxter Arena\, Omaha\, NE\nBroadcast: Broadcast not announced
+ vericks\nBaxter Arena\, Omaha\, NE\nBroadcast: Summit League Network (stre
+ aming) / Midco Sports Plus (streaming)
 LOCATION:Baxter Arena\, Omaha\, NE
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401905753@open-sports-cal
@@ -258,7 +272,7 @@ LOCATION:Betty Engelstad Sioux Center\, Grand Forks\, ND
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -273,7 +287,7 @@ LOCATION:Scheels Center\, Fargo\, ND
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -287,7 +301,7 @@ LOCATION:Baxter Arena\, Omaha\, NE
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -301,7 +315,7 @@ LOCATION:Baxter Arena\, Omaha\, NE
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -316,7 +330,7 @@ LOCATION:Baxter Arena\, Omaha\, NE
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -331,7 +345,7 @@ LOCATION:Sanford Coyote Sports Center\, Vermillion\, SD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -346,7 +360,7 @@ LOCATION:First Bank & Trust Arena\, Brookings\, SD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -361,7 +375,7 @@ LOCATION:Baxter Arena\, Omaha\, NE
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -376,7 +390,7 @@ LOCATION:Baxter Arena\, Omaha\, NE
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -391,7 +405,7 @@ LOCATION:Lee & Penny Anderson Arena\, Saint Paul\, MN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -406,7 +420,7 @@ LOCATION:Mabee Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -421,7 +435,7 @@ LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -436,7 +450,7 @@ LOCATION:Baxter Arena\, Omaha\, NE
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -450,7 +464,7 @@ LOCATION:Baxter Arena\, Omaha\, NE
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

@@ -19,7 +19,7 @@ LOCATION:First Bank & Trust Arena\, Brookings\, SD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
  g)
@@ -36,7 +36,7 @@ LOCATION:First Bank & Trust Arena\, Brookings\, SD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
  g)
@@ -52,7 +52,7 @@ LOCATION:Moody Center\, Austin\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SEC Network
 END:VEVENT
@@ -68,7 +68,7 @@ LOCATION:First Bank & Trust Arena\, Brookings\, SD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:CBSSN
 END:VEVENT
@@ -79,18 +79,20 @@ DTEND:20261119T040000Z
 SUMMARY:Wyoming Cowgirls @ South Dakota State Jackrabbits
 DESCRIPTION:NCAA Women's Basketball 2026-27\nWyoming Cowgirls @ South Dakot
  a State Jackrabbits\nFirst Bank & Trust Arena\, Brookings\, SD\nBroadcast:
-  Broadcast not announced
+  Summit League Network (streaming) / Midco Sports Plus (streaming)
 LOCATION:First Bank & Trust Arena\, Brookings\, SD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401906967@open-sports-cal
-DTSTART:20261122T193000Z
-DTEND:20261122T223000Z
+DTSTART:20261122T200000Z
+DTEND:20261122T230000Z
 SUMMARY:Kansas Jayhawks @ South Dakota State Jackrabbits
 DESCRIPTION:NCAA Women's Basketball 2026-27\nKansas Jayhawks @ South Dakota
   State Jackrabbits\nT-Mobile Center\, Kansas City\, MO\nNeutral site\nBroa
@@ -99,7 +101,7 @@ LOCATION:T-Mobile Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -107,16 +109,17 @@ BEGIN:VEVENT
 UID:ncaa-women-401915878@open-sports-cal
 DTSTART:20261128T000000Z
 DTEND:20261128T030000Z
-SUMMARY:South Dakota State Jackrabbits @ Rutgers Scarlet Knights
-DESCRIPTION:NCAA Women's Basketball 2026-27\nSouth Dakota State Jackrabbits
-  @ Rutgers Scarlet Knights\nOcean Center\, Daytona Beach\, FL\nNeutral sit
- e\nBroadcast: Broadcast not announced
+SUMMARY:Rutgers Scarlet Knights @ South Dakota State Jackrabbits
+DESCRIPTION:NCAA Women's Basketball 2026-27\nRutgers Scarlet Knights @ Sout
+ h Dakota State Jackrabbits\nOcean Center\, Daytona Beach\, FL\nNeutral sit
+ e\nBroadcast: BallerTV (streaming)
 LOCATION:Ocean Center\, Daytona Beach\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:BallerTV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401915881@open-sports-cal
@@ -125,13 +128,14 @@ DTEND:20261128T233000Z
 SUMMARY:South Dakota State Jackrabbits @ Kentucky Wildcats
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSouth Dakota State Jackrabbits
   @ Kentucky Wildcats\nOcean Center\, Daytona Beach\, FL\nNeutral site\nBro
- adcast: Broadcast not announced
+ adcast: BallerTV (streaming)
 LOCATION:Ocean Center\, Daytona Beach\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:BallerTV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401929331@open-sports-cal
@@ -140,13 +144,15 @@ DTEND:20261203T040000Z
 SUMMARY:Dakota Wesleyan Tigers @ South Dakota State Jackrabbits
 DESCRIPTION:NCAA Women's Basketball 2026-27\nDakota Wesleyan Tigers @ South
   Dakota State Jackrabbits\nFirst Bank & Trust Arena\, Brookings\, SD\nBroa
- dcast: Broadcast not announced
+ dcast: Summit League Network (streaming) / Midco Sports Plus (streaming)
 LOCATION:First Bank & Trust Arena\, Brookings\, SD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919697@open-sports-cal
@@ -154,14 +160,15 @@ DTSTART:20261206T200000Z
 DTEND:20261206T230000Z
 SUMMARY:South Dakota State Jackrabbits @ Illinois State Redbirds
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSouth Dakota State Jackrabbits
-  @ Illinois State Redbirds\nCEFCU Arena\, Normal\, IL\nBroadcast: Broadcas
- t not announced
+  @ Illinois State Redbirds\nCEFCU Arena\, Normal\, IL\nBroadcast: ESPN+ (s
+ treaming)
 LOCATION:CEFCU Arena\, Normal\, IL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401929332@open-sports-cal
@@ -170,13 +177,15 @@ DTEND:20261210T040000Z
 SUMMARY:Dakota State Trojans @ South Dakota State Jackrabbits
 DESCRIPTION:NCAA Women's Basketball 2026-27\nDakota State Trojans @ South D
  akota State Jackrabbits\nFirst Bank & Trust Arena\, Brookings\, SD\nBroadc
- ast: Broadcast not announced
+ ast: Summit League Network (streaming) / Midco Sports Plus (streaming)
 LOCATION:First Bank & Trust Arena\, Brookings\, SD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming) / Midco Sports Plus (streamin
+ g)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401926992@open-sports-cal
@@ -190,7 +199,7 @@ LOCATION:Worthington Arena\, Bozeman\, MT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -198,31 +207,33 @@ BEGIN:VEVENT
 UID:ncaa-women-401915894@open-sports-cal
 DTSTART:20261219T160000Z
 DTEND:20261219T190000Z
-SUMMARY:South Dakota State Jackrabbits @ IU Indianapolis Jaguars
-DESCRIPTION:NCAA Women's Basketball 2026-27\nSouth Dakota State Jackrabbits
-  @ IU Indianapolis Jaguars\nRubin Arena\, Palm Beach\, FL\nNeutral site\nB
- roadcast: Broadcast not announced
+SUMMARY:IU Indianapolis Jaguars @ South Dakota State Jackrabbits
+DESCRIPTION:NCAA Women's Basketball 2026-27\nIU Indianapolis Jaguars @ Sout
+ h Dakota State Jackrabbits\nRubin Arena\, Palm Beach\, FL\nNeutral site\nB
+ roadcast: BallerTV (streaming)
 LOCATION:Rubin Arena\, Palm Beach\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:BallerTV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401929335@open-sports-cal
 DTSTART:20261221T181500Z
 DTEND:20261221T211500Z
-SUMMARY:Ole Miss Rebels @ South Dakota State Jackrabbits
-DESCRIPTION:NCAA Women's Basketball 2026-27\nOle Miss Rebels @ South Dakota
-  State Jackrabbits\nRubin Arena\, Palm Beach\, FL\nNeutral site\nBroadcast
- : Broadcast not announced
+SUMMARY:South Dakota State Jackrabbits @ Ole Miss Rebels
+DESCRIPTION:NCAA Women's Basketball 2026-27\nSouth Dakota State Jackrabbits
+  @ Ole Miss Rebels\nRubin Arena\, Palm Beach\, FL\nNeutral site\nBroadcast
+ : BallerTV (streaming)
 LOCATION:Rubin Arena\, Palm Beach\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:BallerTV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401928300@open-sports-cal
@@ -231,13 +242,14 @@ DTEND:20261231T050000Z
 SUMMARY:South Dakota State Jackrabbits @ Gonzaga Bulldogs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nSouth Dakota State Jackrabbits
   @ Gonzaga Bulldogs\nMcCarthey Athletic Center\, Spokane\, WA\nBroadcast: 
- Broadcast not announced
+ YouTube (streaming)
 LOCATION:McCarthey Athletic Center\, Spokane\, WA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:YouTube (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401929336@open-sports-cal
@@ -246,13 +258,14 @@ DTEND:20270102T230000Z
 SUMMARY:Black Hills State Yellow Jackets @ South Dakota State Jackrabbits
 DESCRIPTION:NCAA Women's Basketball 2026-27\nBlack Hills State Yellow Jacke
  ts @ South Dakota State Jackrabbits\nFirst Bank & Trust Arena\, Brookings\
- , SD\nBroadcast: Broadcast not announced
+ , SD\nBroadcast: Summit League Network (streaming)
 LOCATION:First Bank & Trust Arena\, Brookings\, SD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:Summit League Network (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401905756@open-sports-cal
@@ -266,7 +279,7 @@ LOCATION:First Bank & Trust Arena\, Brookings\, SD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -281,7 +294,7 @@ LOCATION:First Bank & Trust Arena\, Brookings\, SD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -296,7 +309,7 @@ LOCATION:First Bank & Trust Arena\, Brookings\, SD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -311,7 +324,7 @@ LOCATION:Scheels Center\, Fargo\, ND
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -326,7 +339,7 @@ LOCATION:Betty Engelstad Sioux Center\, Grand Forks\, ND
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -341,7 +354,7 @@ LOCATION:First Bank & Trust Arena\, Brookings\, SD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -356,7 +369,7 @@ LOCATION:First Bank & Trust Arena\, Brookings\, SD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -371,7 +384,7 @@ LOCATION:Mabee Center\, Tulsa\, OK
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -386,7 +399,7 @@ LOCATION:Swinney Center\, Kansas City\, MO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -401,7 +414,7 @@ LOCATION:Sanford Coyote Sports Center\, Vermillion\, SD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -416,7 +429,7 @@ LOCATION:First Bank & Trust Arena\, Brookings\, SD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -431,7 +444,7 @@ LOCATION:First Bank & Trust Arena\, Brookings\, SD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -446,7 +459,7 @@ LOCATION:Baxter Arena\, Omaha\, NE
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -461,7 +474,7 @@ LOCATION:Lee & Penny Anderson Arena\, Saint Paul\, MN
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

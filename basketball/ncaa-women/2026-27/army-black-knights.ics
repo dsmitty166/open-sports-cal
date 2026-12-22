@@ -18,7 +18,7 @@ LOCATION:Christl Arena\, West Point\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
@@ -34,7 +34,7 @@ LOCATION:Pizzitola Sports Center\, Providence\, RI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
@@ -50,7 +50,7 @@ LOCATION:Christl Arena\, West Point\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
@@ -66,7 +66,7 @@ LOCATION:Christl Arena\, West Point\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
@@ -82,7 +82,7 @@ LOCATION:Mullins Center\, Amherst\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
@@ -92,14 +92,15 @@ DTSTART:20261119T230000Z
 DTEND:20261120T020000Z
 SUMMARY:Army Black Knights @ Siena Saints
 DESCRIPTION:NCAA Women's Basketball 2026-27\nArmy Black Knights @ Siena Sai
- nts\nUHY Center\, Loudonville\, NY\nBroadcast: ESPN+ (streaming)
+ nts\nUHY Center\, Loudonville\, NY\nBroadcast: ESPN+ (streaming) / Patriot
+  League TV (streaming)
 LOCATION:UHY Center\, Loudonville\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401906095@open-sports-cal
@@ -113,7 +114,7 @@ LOCATION:Carmichael Arena\, Chapel Hill\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -123,14 +124,15 @@ DTSTART:20261129T190000Z
 DTEND:20261129T220000Z
 SUMMARY:Army Black Knights @ High Point Panthers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nArmy Black Knights @ High Poin
- t Panthers\nQubein Center\, High Point\, NC\nBroadcast: ESPN+ (streaming)
+ t Panthers\nQubein Center\, High Point\, NC\nBroadcast: ESPN+ (streaming) 
+ / Patriot League TV (streaming)
 LOCATION:Qubein Center\, High Point\, NC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919495@open-sports-cal
@@ -138,14 +140,15 @@ DTSTART:20261202T200000Z
 DTEND:20261202T230000Z
 SUMMARY:Binghamton Bearcats @ Army Black Knights
 DESCRIPTION:NCAA Women's Basketball 2026-27\nBinghamton Bearcats @ Army Bla
- ck Knights\nChristl Arena\, West Point\, NY\nBroadcast: Broadcast not anno
- unced
+ ck Knights\nChristl Arena\, West Point\, NY\nBroadcast: ESPN+ (streaming) 
+ / Patriot League TV (streaming)
 LOCATION:Christl Arena\, West Point\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919496@open-sports-cal
@@ -153,14 +156,14 @@ DTSTART:20261205T200000Z
 DTEND:20261205T230000Z
 SUMMARY:Army Black Knights @ Air Force Falcons
 DESCRIPTION:NCAA Women's Basketball 2026-27\nArmy Black Knights @ Air Force
-  Falcons\nClune Arena\, Colorado Springs\, CO\nBroadcast: Broadcast not an
- nounced
+  Falcons\nClune Arena\, Colorado Springs\, CO\nBroadcast: MW+ (streaming)
 LOCATION:Clune Arena\, Colorado Springs\, CO
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919497@open-sports-cal
@@ -168,14 +171,14 @@ DTSTART:20261210T230000Z
 DTEND:20261211T020000Z
 SUMMARY:Army Black Knights @ Penn State Lady Lions
 DESCRIPTION:NCAA Women's Basketball 2026-27\nArmy Black Knights @ Penn Stat
- e Lady Lions\nRec Hall\, University Park\, PA\nBroadcast: Broadcast not an
- nounced
+ e Lady Lions\nRec Hall\, University Park\, PA\nBroadcast: B1G+ (streaming)
 LOCATION:Rec Hall\, University Park\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919498@open-sports-cal
@@ -184,13 +187,14 @@ DTEND:20261231T020000Z
 SUMMARY:Holy Cross Crusaders @ Army Black Knights
 DESCRIPTION:NCAA Women's Basketball 2026-27\nHoly Cross Crusaders @ Army Bl
  ack Knights\nChristl Arena\, West Point\, NY\nBroadcast: ESPN+ (streaming)
+  / Patriot League TV (streaming)
 LOCATION:Christl Arena\, West Point\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919499@open-sports-cal
@@ -198,14 +202,15 @@ DTSTART:20270102T180000Z
 DTEND:20270102T210000Z
 SUMMARY:Loyola Maryland Greyhounds @ Army Black Knights
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLoyola Maryland Greyhounds @ A
- rmy Black Knights\nChristl Arena\, West Point\, NY\nBroadcast: Broadcast n
- ot announced
+ rmy Black Knights\nChristl Arena\, West Point\, NY\nBroadcast: ESPN+ (stre
+ aming)
 LOCATION:Christl Arena\, West Point\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919500@open-sports-cal
@@ -213,14 +218,14 @@ DTSTART:20270106T230000Z
 DTEND:20270107T020000Z
 SUMMARY:Army Black Knights @ Lehigh Mountain Hawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nArmy Black Knights @ Lehigh Mo
- untain Hawks\nStabler Arena\, Bethlehem\, PA\nBroadcast: Broadcast not ann
- ounced
+ untain Hawks\nStabler Arena\, Bethlehem\, PA\nBroadcast: ESPN+ (streaming)
 LOCATION:Stabler Arena\, Bethlehem\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919501@open-sports-cal
@@ -234,7 +239,7 @@ LOCATION:Christl Arena\, West Point\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -243,13 +248,14 @@ DTSTART:20270113T230000Z
 DTEND:20270114T020000Z
 SUMMARY:Army Black Knights @ Bucknell Bison
 DESCRIPTION:NCAA Women's Basketball 2026-27\nArmy Black Knights @ Bucknell 
- Bison\nSojka Pavilion\, Lewisburg\, PA\nBroadcast: Broadcast not announced
+ Bison\nSojka Pavilion\, Lewisburg\, PA\nBroadcast: ESPN+ (streaming)
 LOCATION:Sojka Pavilion\, Lewisburg\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919503@open-sports-cal
@@ -257,14 +263,14 @@ DTSTART:20270116T180000Z
 DTEND:20270116T210000Z
 SUMMARY:Army Black Knights @ Lafayette Leopards
 DESCRIPTION:NCAA Women's Basketball 2026-27\nArmy Black Knights @ Lafayette
-  Leopards\nKirby Sports Center\, Easton\, PA\nBroadcast: Broadcast not ann
- ounced
+  Leopards\nKirby Sports Center\, Easton\, PA\nBroadcast: ESPN+ (streaming)
 LOCATION:Kirby Sports Center\, Easton\, PA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401925872@open-sports-cal
@@ -272,14 +278,15 @@ DTSTART:20270120T230000Z
 DTEND:20270121T020000Z
 SUMMARY:Lehigh Mountain Hawks @ Army Black Knights
 DESCRIPTION:NCAA Women's Basketball 2026-27\nLehigh Mountain Hawks @ Army B
- lack Knights\nChristl Arena\, West Point\, NY\nBroadcast: Broadcast not an
- nounced
+ lack Knights\nChristl Arena\, West Point\, NY\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:Christl Arena\, West Point\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919505@open-sports-cal
@@ -293,7 +300,7 @@ LOCATION:Christl Arena\, West Point\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919506@open-sports-cal
@@ -301,14 +308,15 @@ DTSTART:20270127T230000Z
 DTEND:20270128T020000Z
 SUMMARY:Army Black Knights @ Holy Cross Crusaders
 DESCRIPTION:NCAA Women's Basketball 2026-27\nArmy Black Knights @ Holy Cros
- s Crusaders\nHart Center Arena\, Worcester\, MA\nBroadcast: Broadcast not 
- announced
+ s Crusaders\nHart Center Arena\, Worcester\, MA\nBroadcast: ESPN+ (streami
+ ng)
 LOCATION:Hart Center Arena\, Worcester\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919507@open-sports-cal
@@ -316,13 +324,14 @@ DTSTART:20270130T180000Z
 DTEND:20270130T210000Z
 SUMMARY:Bucknell Bison @ Army Black Knights
 DESCRIPTION:NCAA Women's Basketball 2026-27\nBucknell Bison @ Army Black Kn
- ights\nChristl Arena\, West Point\, NY\nBroadcast: Broadcast not announced
+ ights\nChristl Arena\, West Point\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Christl Arena\, West Point\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919481@open-sports-cal
@@ -336,7 +345,7 @@ LOCATION:Bender Arena\, Washington\, DC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -351,7 +360,7 @@ LOCATION:Case Gym\, Boston\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -366,7 +375,7 @@ LOCATION:Christl Arena\, West Point\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -381,7 +390,7 @@ LOCATION:Cotterell Court\, Hamilton\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -396,7 +405,7 @@ LOCATION:Christl Arena\, West Point\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -411,7 +420,7 @@ LOCATION:Alumni Hall (Navy)\, Annapolis\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401919512@open-sports-cal
@@ -425,7 +434,7 @@ LOCATION:Reitz Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -440,7 +449,7 @@ LOCATION:Christl Arena\, West Point\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

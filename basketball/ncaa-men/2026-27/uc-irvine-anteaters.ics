@@ -16,7 +16,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nChapman Panthers @ UC Irvine Ant
 LOCATION:Bren Events Center\, Irvine\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSan José State Spartans @ UC Ir
 LOCATION:Bren Events Center\, Irvine\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -46,7 +46,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nLincoln (CA) Oaklanders @ UC Irv
 LOCATION:Bren Events Center\, Irvine\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -60,7 +60,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Irvine Anteaters @ Stanford C
 LOCATION:Maples Pavilion\, Stanford\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ACCNX (streaming)
 END:VEVENT
@@ -68,29 +68,31 @@ BEGIN:VEVENT
 UID:ncaa-men-401917538@open-sports-cal
 DTSTART:20261121T213000Z
 DTEND:20261122T003000Z
-SUMMARY:UC Irvine Anteaters @ San Diego Toreros
-DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Irvine Anteaters @ San Diego 
- Toreros\nAcrisure Arena\, Palm Springs\, CA\nNeutral site\nBroadcast: Broa
- dcast not announced
+SUMMARY:San Diego Toreros @ UC Irvine Anteaters
+DESCRIPTION:NCAA Men's Basketball 2026-27\nSan Diego Toreros @ UC Irvine An
+ teaters\nAcrisure Arena\, Palm Springs\, CA\nNeutral site\nBroadcast: FloS
+ ports (streaming)
 LOCATION:Acrisure Arena\, Palm Springs\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917540@open-sports-cal
 DTSTART:20261122T213000Z
 DTEND:20261123T003000Z
-SUMMARY:UC Irvine Anteaters @ Loyola Marymount Lions
-DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Irvine Anteaters @ Loyola Mar
- ymount Lions\nAcrisure Arena\, Palm Springs\, CA\nNeutral site\nBroadcast:
-  Broadcast not announced
+SUMMARY:Loyola Marymount Lions @ UC Irvine Anteaters
+DESCRIPTION:NCAA Men's Basketball 2026-27\nLoyola Marymount Lions @ UC Irvi
+ ne Anteaters\nAcrisure Arena\, Palm Springs\, CA\nNeutral site\nBroadcast:
+  FloSports (streaming)
 LOCATION:Acrisure Arena\, Palm Springs\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917548@open-sports-cal
@@ -102,7 +104,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Irvine Anteaters @ Seattle U
 LOCATION:Redhawk Center\, Seattle\, WA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -117,7 +119,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Riverside Highlanders @ UC Ir
 LOCATION:Bren Events Center\, Irvine\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -131,7 +133,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC San Diego Tritons @ UC Irvine
 LOCATION:Bren Events Center\, Irvine\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -146,7 +148,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthern Iowa Panthers @ UC Irvi
 LOCATION:Bren Events Center\, Irvine\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -160,7 +162,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNew Mexico Lobos @ UC Irvine Ant
 LOCATION:Bren Events Center\, Irvine\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -170,18 +172,19 @@ DTSTART:20261221T030000Z
 DTEND:20261221T060000Z
 SUMMARY:UC Irvine Anteaters @ Hawai'i Rainbow Warriors
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Irvine Anteaters @ Hawai'i Ra
- inbow Warriors\nStan Sheriff Center\, Honolulu\, HI\nBroadcast: Broadcast 
- not announced
+ inbow Warriors\nStan Sheriff Center\, Honolulu\, HI\nBroadcast: MW+ (strea
+ ming)
 LOCATION:Stan Sheriff Center\, Honolulu\, HI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:Pacific/Honolulu
+X-BROADCAST:MW+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401929183@open-sports-cal
-DTSTART:20261230T030000Z
-DTEND:20261230T060000Z
+DTSTART:20261230T020000Z
+DTEND:20261230T050000Z
 SUMMARY:Fresno State Bulldogs @ UC Irvine Anteaters
 DESCRIPTION:NCAA Men's Basketball 2026-27\nFresno State Bulldogs @ UC Irvin
  e Anteaters\nBren Events Center\, Irvine\, CA\nBroadcast: ESPN+ (streaming
@@ -189,7 +192,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFresno State Bulldogs @ UC Irvin
 LOCATION:Bren Events Center\, Irvine\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -204,7 +207,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Irvine Anteaters @ Long Beach
 LOCATION:LBS Financial Credit Union Pyramid\, Long Beach\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -214,13 +217,13 @@ DTSTART:20270103T000000Z
 DTEND:20270103T030000Z
 SUMMARY:UC Irvine Anteaters @ Cal State Fullerton Titans
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Irvine Anteaters @ Cal State 
- Fullerton Titans\nTitan Gym\, Fullerton\, CA\nBroadcast: Broadcast not ann
- ounced
+ Fullerton Titans\nTitan Gym\, Fullerton\, CA\nBroadcast: ESPN+ (streaming)
 LOCATION:Titan Gym\, Fullerton\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917399@open-sports-cal
@@ -228,13 +231,14 @@ DTSTART:20270108T030000Z
 DTEND:20270108T060000Z
 SUMMARY:Sacramento State Hornets @ UC Irvine Anteaters
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSacramento State Hornets @ UC Ir
- vine Anteaters\nBren Events Center\, Irvine\, CA\nBroadcast: Broadcast not
-  announced
+ vine Anteaters\nBren Events Center\, Irvine\, CA\nBroadcast: ESPN+ (stream
+ ing)
 LOCATION:Bren Events Center\, Irvine\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917405@open-sports-cal
@@ -242,13 +246,14 @@ DTSTART:20270110T030000Z
 DTEND:20270110T060000Z
 SUMMARY:Utah Valley Wolverines @ UC Irvine Anteaters
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUtah Valley Wolverines @ UC Irvi
- ne Anteaters\nBren Events Center\, Irvine\, CA\nBroadcast: Broadcast not a
- nnounced
+ ne Anteaters\nBren Events Center\, Irvine\, CA\nBroadcast: ESPN+ (streamin
+ g)
 LOCATION:Bren Events Center\, Irvine\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917412@open-sports-cal
@@ -257,12 +262,13 @@ DTEND:20270115T060000Z
 SUMMARY:UC Irvine Anteaters @ California Baptist Lancers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Irvine Anteaters @ California
   Baptist Lancers\nDale E. and Sarah Ann Fowler Events Center\, Riverside\,
-  CA\nBroadcast: Broadcast not announced
+  CA\nBroadcast: ESPN+ (streaming)
 LOCATION:Dale E. and Sarah Ann Fowler Events Center\, Riverside\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917419@open-sports-cal
@@ -270,13 +276,13 @@ DTSTART:20270117T010000Z
 DTEND:20270117T040000Z
 SUMMARY:UC Irvine Anteaters @ UC Riverside Highlanders
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Irvine Anteaters @ UC Riversi
- de Highlanders\nSRC Arena\, Riverside\, CA\nBroadcast: Broadcast not annou
- nced
+ de Highlanders\nSRC Arena\, Riverside\, CA\nBroadcast: ESPN+ (streaming)
 LOCATION:SRC Arena\, Riverside\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917425@open-sports-cal
@@ -284,13 +290,14 @@ DTSTART:20270122T030000Z
 DTEND:20270122T060000Z
 SUMMARY:Cal State Fullerton Titans @ UC Irvine Anteaters
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCal State Fullerton Titans @ UC 
- Irvine Anteaters\nBren Events Center\, Irvine\, CA\nBroadcast: Broadcast n
- ot announced
+ Irvine Anteaters\nBren Events Center\, Irvine\, CA\nBroadcast: ESPN+ (stre
+ aming)
 LOCATION:Bren Events Center\, Irvine\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917428@open-sports-cal
@@ -298,27 +305,29 @@ DTSTART:20270124T030000Z
 DTEND:20270124T060000Z
 SUMMARY:Long Beach State Beach @ UC Irvine Anteaters
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLong Beach State Beach @ UC Irvi
- ne Anteaters\nBren Events Center\, Irvine\, CA\nBroadcast: Broadcast not a
- nnounced
+ ne Anteaters\nBren Events Center\, Irvine\, CA\nBroadcast: ESPN+ (streamin
+ g)
 LOCATION:Bren Events Center\, Irvine\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917437@open-sports-cal
-DTSTART:20270129T030000Z
-DTEND:20270129T060000Z
+DTSTART:20270129T020000Z
+DTEND:20270129T050000Z
 SUMMARY:UC Irvine Anteaters @ Cal Poly Mustangs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Irvine Anteaters @ Cal Poly M
- ustangs\nMott Athletics Center\, San Luis Obispo\, CA\nBroadcast: Broadcas
- t not announced
+ ustangs\nMott Athletics Center\, San Luis Obispo\, CA\nBroadcast: ESPN+ (s
+ treaming)
 LOCATION:Mott Athletics Center\, San Luis Obispo\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917442@open-sports-cal
@@ -326,13 +335,14 @@ DTSTART:20270131T020000Z
 DTEND:20270131T050000Z
 SUMMARY:UC Irvine Anteaters @ UC Santa Barbara Gauchos
 DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Irvine Anteaters @ UC Santa B
- arbara Gauchos\nThe Thunderdome\, Santa Barbara\, CA\nBroadcast: Broadcast
-  not announced
+ arbara Gauchos\nThe Thunderdome\, Santa Barbara\, CA\nBroadcast: ESPN+ (st
+ reaming)
 LOCATION:The Thunderdome\, Santa Barbara\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401917447@open-sports-cal
@@ -345,7 +355,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCal State Bakersfield Roadrunner
 LOCATION:Bren Events Center\, Irvine\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -359,7 +369,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCal State Northridge Matadors @
 LOCATION:Bren Events Center\, Irvine\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -372,7 +382,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Irvine Anteaters @ Utah Valle
 LOCATION:UCCU Center\, Orem\, UT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Denver
 END:VEVENT
 BEGIN:VEVENT
@@ -386,7 +396,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Irvine Anteaters @ Sacramento
 LOCATION:Hornet Pavilion\, Sacramento\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -400,7 +410,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCalifornia Baptist Lancers @ UC
 LOCATION:Bren Events Center\, Irvine\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -414,7 +424,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Irvine Anteaters @ UC San Die
 LOCATION:LionTree Arena\, San Diego\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -428,7 +438,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Santa Barbara Gauchos @ UC Ir
 LOCATION:Bren Events Center\, Irvine\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -442,7 +452,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCal Poly Mustangs @ UC Irvine An
 LOCATION:Bren Events Center\, Irvine\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -456,7 +466,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Irvine Anteaters @ Cal State
 LOCATION:Premier America Credit Union Arena\, Northridge\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 BEGIN:VEVENT
@@ -470,7 +480,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUC Irvine Anteaters @ Cal State
 LOCATION:Icardo Center\, Bakersfield\, CA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Los_Angeles
 END:VEVENT
 END:VCALENDAR

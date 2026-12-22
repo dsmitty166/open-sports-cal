@@ -17,7 +17,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouthern Wesleyan Warriors @ Cha
 LOCATION:TD Arena\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -30,7 +30,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNewberry Wolves @ Charleston Cou
 LOCATION:TD Arena\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FloSports (streaming)
 END:VEVENT
@@ -44,7 +44,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCharleston Cougars @ Temple Owls
 LOCATION:Liacouras Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -59,7 +59,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Carolina State Bulldogs @
 LOCATION:TD Arena\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:FloSports (streaming)
 END:VEVENT
@@ -73,23 +73,39 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCharleston Cougars @ Drake Bulld
 LOCATION:Knapp Center\, Des Moines\, IA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401911535@open-sports-cal
-DTSTART:20261125T013000Z
-DTEND:20261125T043000Z
-SUMMARY:Charleston Cougars @ UTEP Miners
-DESCRIPTION:NCAA Men's Basketball 2026-27\nCharleston Cougars @ UTEP Miners
+DTSTART:20261125T020000Z
+DTEND:20261125T050000Z
+SUMMARY:UTEP Miners @ Charleston Cougars
+DESCRIPTION:NCAA Men's Basketball 2026-27\nUTEP Miners @ Charleston Cougars
  \nHard Rock Hotel Riviera Maya\, Cancun\, Mexico\nNeutral site\nBroadcast:
-  Broadcast not announced
+  FloSports (streaming)
 LOCATION:Hard Rock Hotel Riviera Maya\, Cancun\, Mexico
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Cancun
+X-BROADCAST:FloSports (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-men-401920549@open-sports-cal
+DTSTART:20261125T230000Z
+DTEND:20261126T020000Z
+SUMMARY:Kennesaw State Owls @ Charleston Cougars
+DESCRIPTION:NCAA Men's Basketball 2026-27\nKennesaw State Owls @ Charleston
+  Cougars\nHard Rock Hotel Riviera Maya\, Cancun\, Mexico\nNeutral site\nBr
+ oadcast: FloHoops (streaming)
+LOCATION:Hard Rock Hotel Riviera Maya\, Cancun\, Mexico
+CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/Cancun
+X-BROADCAST:FloHoops (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401926815@open-sports-cal
@@ -97,12 +113,13 @@ DTSTART:20261129T190000Z
 DTEND:20261129T220000Z
 SUMMARY:Howard Bison @ Charleston Cougars
 DESCRIPTION:NCAA Men's Basketball 2026-27\nHoward Bison @ Charleston Cougar
- s\nTD Arena\, Charleston\, SC\nBroadcast: Broadcast not announced
+ s\nTD Arena\, Charleston\, SC\nBroadcast: FloSports (streaming)
 LOCATION:TD Arena\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401925822@open-sports-cal
@@ -114,7 +131,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCharleston Cougars @ Charlotte 4
 LOCATION:Halton Arena\, Charlotte\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -124,12 +141,13 @@ DTSTART:20261206T190000Z
 DTEND:20261206T220000Z
 SUMMARY:Davidson Wildcats @ Charleston Cougars
 DESCRIPTION:NCAA Men's Basketball 2026-27\nDavidson Wildcats @ Charleston C
- ougars\nTD Arena\, Charleston\, SC\nBroadcast: Broadcast not announced
+ ougars\nTD Arena\, Charleston\, SC\nBroadcast: FloSports (streaming)
 LOCATION:TD Arena\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401931656@open-sports-cal
@@ -137,12 +155,13 @@ DTSTART:20261210T000000Z
 DTEND:20261210T030000Z
 SUMMARY:Voorhees Tigers @ Charleston Cougars
 DESCRIPTION:NCAA Men's Basketball 2026-27\nVoorhees Tigers @ Charleston Cou
- gars\nTD Arena\, Charleston\, SC\nBroadcast: Broadcast not announced
+ gars\nTD Arena\, Charleston\, SC\nBroadcast: FloSports (streaming)
 LOCATION:TD Arena\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920764@open-sports-cal
@@ -155,7 +174,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCharleston Cougars @ Belmont Bru
 LOCATION:Curb Event Center Arena\, Nashville\, TN
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -165,13 +184,13 @@ DTSTART:20261219T000000Z
 DTEND:20261219T030000Z
 SUMMARY:Northern Colorado Bears @ Charleston Cougars
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorthern Colorado Bears @ Charle
- ston Cougars\nTD Arena\, Charleston\, SC\nBroadcast: Broadcast not announc
- ed
+ ston Cougars\nTD Arena\, Charleston\, SC\nBroadcast: FloSports (streaming)
 LOCATION:TD Arena\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401919000@open-sports-cal
@@ -179,12 +198,13 @@ DTSTART:20261223T000000Z
 DTEND:20261223T030000Z
 SUMMARY:South Florida Bulls @ Charleston Cougars
 DESCRIPTION:NCAA Men's Basketball 2026-27\nSouth Florida Bulls @ Charleston
-  Cougars\nTD Arena\, Charleston\, SC\nBroadcast: Broadcast not announced
+  Cougars\nTD Arena\, Charleston\, SC\nBroadcast: FloSports (streaming)
 LOCATION:TD Arena\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905211@open-sports-cal
@@ -192,12 +212,13 @@ DTSTART:20261231T210000Z
 DTEND:20270101T000000Z
 SUMMARY:Northeastern Huskies @ Charleston Cougars
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNortheastern Huskies @ Charlesto
- n Cougars\nTD Arena\, Charleston\, SC\nBroadcast: Broadcast not announced
+ n Cougars\nTD Arena\, Charleston\, SC\nBroadcast: CBSSN
 LOCATION:TD Arena\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:CBSSN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905220@open-sports-cal
@@ -205,13 +226,14 @@ DTSTART:20270102T210000Z
 DTEND:20270103T000000Z
 SUMMARY:North Carolina A&T Aggies @ Charleston Cougars
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNorth Carolina A&T Aggies @ Char
- leston Cougars\nTD Arena\, Charleston\, SC\nBroadcast: Broadcast not annou
- nced
+ leston Cougars\nTD Arena\, Charleston\, SC\nBroadcast: FloSports (streamin
+ g)
 LOCATION:TD Arena\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:FloSports (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401905227@open-sports-cal
@@ -224,7 +246,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCharleston Cougars @ Drexel Drag
 LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -238,7 +260,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCharleston Cougars @ Monmouth Ha
 LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -252,7 +274,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCampbell Fighting Camels @ Charl
 LOCATION:TD Arena\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -261,12 +283,12 @@ DTSTART:20270116T190000Z
 DTEND:20270116T220000Z
 SUMMARY:Charleston Cougars @ North Carolina A&T Aggies
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCharleston Cougars @ North Carol
- ina A&T Aggies\nCorbett Sports Center\, Greensboro\, NC\nBroadcast: Broadc
- ast not announced
-LOCATION:Corbett Sports Center\, Greensboro\, NC
+ ina A&T Aggies\nEllis Corbett Sports Center\, Greensboro\, NC\nBroadcast: 
+ Broadcast not announced
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -279,7 +301,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nTowson Tigers @ Charleston Couga
 LOCATION:TD Arena\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -292,7 +314,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nElon Phoenix @ Charleston Cougar
 LOCATION:TD Arena\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -306,7 +328,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCharleston Cougars @ UNC Wilming
 LOCATION:Trask Coliseum\, Wilmington\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -319,7 +341,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHofstra Pride @ Charleston Couga
 LOCATION:TD Arena\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -333,7 +355,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCharleston Cougars @ Hampton Pir
 LOCATION:Convocation Center (VA)\, Hampton\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -347,7 +369,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCharleston Cougars @ William & M
 LOCATION:Kaplan Arena\, Williamsburg\, VA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -360,7 +382,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nStony Brook Seawolves @ Charlest
 LOCATION:TD Arena\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -374,7 +396,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCharleston Cougars @ Hofstra Pri
 LOCATION:David S. Mack Sports and Exhibition Complex\, Hempstead\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -387,7 +409,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCharleston Cougars @ Northeaster
 LOCATION:Cabot Center\, Boston\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -400,7 +422,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nHampton Pirates @ Charleston Cou
 LOCATION:TD Arena\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -414,7 +436,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nUNC Wilmington Seahawks @ Charle
 LOCATION:TD Arena\, Charleston\, SC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -428,7 +450,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCharleston Cougars @ Campbell Fi
 LOCATION:John W. Pope Jr. Convocation Center\, Buies Creek\, NC
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

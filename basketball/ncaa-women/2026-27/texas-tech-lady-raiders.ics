@@ -18,7 +18,7 @@ LOCATION:United Supermarkets Arena\, Lubbock\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -34,7 +34,7 @@ LOCATION:United Supermarkets Arena\, Lubbock\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -50,7 +50,7 @@ LOCATION:United Supermarkets Arena\, Lubbock\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -66,7 +66,7 @@ LOCATION:United Supermarkets Arena\, Lubbock\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -82,7 +82,7 @@ LOCATION:State Farm Field House\, Kissimmee\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -98,7 +98,7 @@ LOCATION:State Farm Field House\, Kissimmee\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -114,7 +114,7 @@ LOCATION:State Farm Field House\, Kissimmee\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -125,14 +125,32 @@ DTEND:20261127T013000Z
 SUMMARY:Air Force Falcons @ Texas Tech Lady Raiders
 DESCRIPTION:NCAA Women's Basketball 2026-27\nAir Force Falcons @ Texas Tech
   Lady Raiders\nElridge Blake Sports and Fitness Center\, Charlotte Amalie\
- , Virgin Islands\nNeutral site\nBroadcast: Broadcast not announced
+ , Virgin Islands\nNeutral site\nBroadcast: ESPN+ (streaming)
 LOCATION:Elridge Blake Sports and Fitness Center\, Charlotte Amalie\, Virgi
  n Islands
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/St_Thomas
+X-BROADCAST:ESPN+ (streaming)
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-women-401921215@open-sports-cal
+DTSTART:20261128T200000Z
+DTEND:20261128T230000Z
+SUMMARY:Texas Tech Lady Raiders @ Santa Clara Broncos
+DESCRIPTION:NCAA Women's Basketball 2026-27\nTexas Tech Lady Raiders @ Sant
+ a Clara Broncos\nElridge Blake Sports and Fitness Center\, Charlotte Amali
+ e\, Virgin Islands\nNeutral site\nBroadcast: ESPN+ (streaming)
+LOCATION:Elridge Blake Sports and Fitness Center\, Charlotte Amalie\, Virgi
+ n Islands
+CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
+ 27
+STATUS:CONFIRMED
+DTSTAMP:20261222T183549Z
+X-TIMEZONE:America/St_Thomas
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401918945@open-sports-cal
@@ -146,7 +164,7 @@ LOCATION:United Supermarkets Arena\, Lubbock\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -162,7 +180,7 @@ LOCATION:Humphrey Coliseum\, Starkville\, MS
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:SECN+ (streaming)
 END:VEVENT
@@ -178,7 +196,7 @@ LOCATION:United Supermarkets Arena\, Lubbock\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -194,7 +212,7 @@ LOCATION:United Supermarkets Arena\, Lubbock\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -209,7 +227,7 @@ LOCATION:Foster Pavilion\, Waco\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -219,14 +237,15 @@ DTSTART:20270103T000000Z
 DTEND:20270103T030000Z
 SUMMARY:Texas Tech Lady Raiders @ TCU Horned Frogs
 DESCRIPTION:NCAA Women's Basketball 2026-27\nTexas Tech Lady Raiders @ TCU 
- Horned Frogs\nSchollmaier Arena\, Fort Worth\, TX\nBroadcast: Broadcast no
- t announced
+ Horned Frogs\nSchollmaier Arena\, Fort Worth\, TX\nBroadcast: ESPN+ (strea
+ ming)
 LOCATION:Schollmaier Arena\, Fort Worth\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922880@open-sports-cal
@@ -234,14 +253,15 @@ DTSTART:20270106T000000Z
 DTEND:20270106T030000Z
 SUMMARY:Cincinnati Bearcats @ Texas Tech Lady Raiders
 DESCRIPTION:NCAA Women's Basketball 2026-27\nCincinnati Bearcats @ Texas Te
- ch Lady Raiders\nUnited Supermarkets Arena\, Lubbock\, TX\nBroadcast: Broa
- dcast not announced
+ ch Lady Raiders\nUnited Supermarkets Arena\, Lubbock\, TX\nBroadcast: ESPN
+ + (streaming)
 LOCATION:United Supermarkets Arena\, Lubbock\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922894@open-sports-cal
@@ -249,14 +269,15 @@ DTSTART:20270109T200000Z
 DTEND:20270109T230000Z
 SUMMARY:Utah Utes @ Texas Tech Lady Raiders
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUtah Utes @ Texas Tech Lady Ra
- iders\nUnited Supermarkets Arena\, Lubbock\, TX\nBroadcast: Broadcast not 
- announced
+ iders\nUnited Supermarkets Arena\, Lubbock\, TX\nBroadcast: ESPN+ (streami
+ ng)
 LOCATION:United Supermarkets Arena\, Lubbock\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922900@open-sports-cal
@@ -264,14 +285,15 @@ DTSTART:20270114T010000Z
 DTEND:20270114T040000Z
 SUMMARY:Texas Tech Lady Raiders @ Arizona Wildcats
 DESCRIPTION:NCAA Women's Basketball 2026-27\nTexas Tech Lady Raiders @ Ariz
- ona Wildcats\nMcKale Center at ALKEME Arena\, Tucson\, AZ\nBroadcast: Broa
- dcast not announced
+ ona Wildcats\nMcKale Center at ALKEME Arena\, Tucson\, AZ\nBroadcast: ESPN
+ + (streaming)
 LOCATION:McKale Center at ALKEME Arena\, Tucson\, AZ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Phoenix
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922906@open-sports-cal
@@ -279,14 +301,15 @@ DTSTART:20270116T210000Z
 DTEND:20270117T000000Z
 SUMMARY:Texas Tech Lady Raiders @ Arizona State Sun Devils
 DESCRIPTION:NCAA Women's Basketball 2026-27\nTexas Tech Lady Raiders @ Ariz
- ona State Sun Devils\nDesert Financial Arena\, Tempe\, AZ\nBroadcast: Broa
- dcast not announced
+ ona State Sun Devils\nDesert Financial Arena\, Tempe\, AZ\nBroadcast: ESPN
+ + (streaming)
 LOCATION:Desert Financial Arena\, Tempe\, AZ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Phoenix
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922912@open-sports-cal
@@ -294,14 +317,15 @@ DTSTART:20270121T000000Z
 DTEND:20270121T030000Z
 SUMMARY:Baylor Bears @ Texas Tech Lady Raiders
 DESCRIPTION:NCAA Women's Basketball 2026-27\nBaylor Bears @ Texas Tech Lady
-  Raiders\nUnited Supermarkets Arena\, Lubbock\, TX\nBroadcast: Broadcast n
- ot announced
+  Raiders\nUnited Supermarkets Arena\, Lubbock\, TX\nBroadcast: ESPN+ (stre
+ aming)
 LOCATION:United Supermarkets Arena\, Lubbock\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922921@open-sports-cal
@@ -309,14 +333,15 @@ DTSTART:20270123T230000Z
 DTEND:20270124T020000Z
 SUMMARY:Texas Tech Lady Raiders @ UCF Knights
 DESCRIPTION:NCAA Women's Basketball 2026-27\nTexas Tech Lady Raiders @ UCF 
- Knights\nAddition Financial Arena\, Orlando\, FL\nBroadcast: Broadcast not
-  announced
+ Knights\nAddition Financial Arena\, Orlando\, FL\nBroadcast: ESPN+ (stream
+ ing)
 LOCATION:Addition Financial Arena\, Orlando\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922930@open-sports-cal
@@ -325,13 +350,14 @@ DTEND:20270128T030000Z
 SUMMARY:West Virginia Mountaineers @ Texas Tech Lady Raiders
 DESCRIPTION:NCAA Women's Basketball 2026-27\nWest Virginia Mountaineers @ T
  exas Tech Lady Raiders\nUnited Supermarkets Arena\, Lubbock\, TX\nBroadcas
- t: Broadcast not announced
+ t: ESPN+ (streaming)
 LOCATION:United Supermarkets Arena\, Lubbock\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922933@open-sports-cal
@@ -339,14 +365,15 @@ DTSTART:20270131T013000Z
 DTEND:20270131T043000Z
 SUMMARY:BYU Cougars @ Texas Tech Lady Raiders
 DESCRIPTION:NCAA Women's Basketball 2026-27\nBYU Cougars @ Texas Tech Lady 
- Raiders\nUnited Supermarkets Arena\, Lubbock\, TX\nBroadcast: Broadcast no
- t announced
+ Raiders\nUnited Supermarkets Arena\, Lubbock\, TX\nBroadcast: ESPN+ (strea
+ ming)
 LOCATION:United Supermarkets Arena\, Lubbock\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401922943@open-sports-cal
@@ -360,7 +387,7 @@ LOCATION:Hilton Coliseum\, Ames\, IA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -375,7 +402,7 @@ LOCATION:Bramlage Coliseum\, Manhattan\, KS
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -390,7 +417,7 @@ LOCATION:United Supermarkets Arena\, Lubbock\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -405,7 +432,7 @@ LOCATION:United Supermarkets Arena\, Lubbock\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 BEGIN:VEVENT
@@ -420,7 +447,7 @@ LOCATION:Hope Coliseum\, Morgantown\, WV
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -435,7 +462,7 @@ LOCATION:United Supermarkets Arena\, Lubbock\, TX
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:CBSSN
 END:VEVENT
@@ -451,7 +478,7 @@ LOCATION:Allen Fieldhouse\, Lawrence\, KS
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 END:VEVENT
 END:VCALENDAR

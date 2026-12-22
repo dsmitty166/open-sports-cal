@@ -16,7 +16,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nVermont Catamounts @ Fairfield S
 LOCATION:Leo D. Mahoney Arena\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -30,7 +30,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFairfield Stags @ Bryant Bulldog
 LOCATION:Chace Athletic Center\, Smithfield\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -44,7 +44,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFairfield Stags @ Wisconsin Badg
 LOCATION:Kohl Center\, Madison\, WI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/Chicago
 X-BROADCAST:BTN
 END:VEVENT
@@ -58,7 +58,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nNJIT Highlanders @ Fairfield Sta
 LOCATION:Leo D. Mahoney Arena\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -73,7 +73,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSt. Joseph's Brooklyn Bears @ Fa
 LOCATION:Leo D. Mahoney Arena\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -83,13 +83,14 @@ DTSTART:20261122T180000Z
 DTEND:20261122T210000Z
 SUMMARY:Fairfield Stags @ Long Island University Sharks
 DESCRIPTION:NCAA Men's Basketball 2026-27\nFairfield Stags @ Long Island Un
- iversity Sharks\nBrooklyn Athletic Center\, Brooklyn\, NY\nBroadcast: Broa
- dcast not announced
+ iversity Sharks\nBrooklyn Athletic Center\, Brooklyn\, NY\nBroadcast: NEC 
+ Front Row
 LOCATION:Brooklyn Athletic Center\, Brooklyn\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:NEC Front Row
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921224@open-sports-cal
@@ -97,13 +98,14 @@ DTSTART:20261127T190000Z
 DTEND:20261127T220000Z
 SUMMARY:Navy Midshipmen @ Fairfield Stags
 DESCRIPTION:NCAA Men's Basketball 2026-27\nNavy Midshipmen @ Fairfield Stag
- s\nLeo D. Mahoney Arena\, Fairfield\, CT\nBroadcast: ESPN+ (streaming)
+ s\nLeo D. Mahoney Arena\, Fairfield\, CT\nBroadcast: ESPN+ (streaming) / P
+ atriot League TV (streaming)
 LOCATION:Leo D. Mahoney Arena\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / Patriot League TV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924764@open-sports-cal
@@ -116,7 +118,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nCentral Connecticut Blue Devils
 LOCATION:Leo D. Mahoney Arena\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -130,7 +132,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nManhattan Jaspers @ Fairfield St
 LOCATION:Leo D. Mahoney Arena\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -140,13 +142,13 @@ DTSTART:20261206T180000Z
 DTEND:20261206T210000Z
 SUMMARY:Fairfield Stags @ Merrimack Warriors
 DESCRIPTION:NCAA Men's Basketball 2026-27\nFairfield Stags @ Merrimack Warr
- iors\nLawler Arena\, North Andover\, MA\nBroadcast: Broadcast not announce
- d
+ iors\nLawler Arena\, North Andover\, MA\nBroadcast: ESPN+ (streaming)
 LOCATION:Lawler Arena\, North Andover\, MA
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401909539@open-sports-cal
@@ -158,7 +160,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFairfield Stags @ Providence Fri
 LOCATION:Amica Mutual Pavilion\, Providence\, RI
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -168,13 +170,13 @@ DTSTART:20261213T220000Z
 DTEND:20261214T010000Z
 SUMMARY:Le Moyne Dolphins @ Fairfield Stags
 DESCRIPTION:NCAA Men's Basketball 2026-27\nLe Moyne Dolphins @ Fairfield St
- ags\nLeo D. Mahoney Arena\, Fairfield\, CT\nBroadcast: Broadcast not annou
- nced
+ ags\nLeo D. Mahoney Arena\, Fairfield\, CT\nBroadcast: ESPN+ (streaming)
 LOCATION:Leo D. Mahoney Arena\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401923314@open-sports-cal
@@ -186,7 +188,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFairfield Stags @ New Hampshire
 LOCATION:Lundholm Gymnasium\, Durham\, NH
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -200,7 +202,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSiena Saints @ Fairfield Stags\n
 LOCATION:Leo D. Mahoney Arena\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -210,13 +212,13 @@ DTSTART:20270102T000000Z
 DTEND:20270102T030000Z
 SUMMARY:Fairfield Stags @ Rider Broncs
 DESCRIPTION:NCAA Men's Basketball 2026-27\nFairfield Stags @ Rider Broncs\n
- Alumni Gymnasium (Rider)\, Lawrenceville\, NJ\nBroadcast: Broadcast not an
- nounced
-LOCATION:Alumni Gymnasium (Rider)\, Lawrenceville\, NJ
+ Canastra Hammer Arena\, Lawrenceville\, NJ\nBroadcast: ESPN+ (streaming)
+LOCATION:Canastra Hammer Arena\, Lawrenceville\, NJ
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401921198@open-sports-cal
@@ -224,13 +226,13 @@ DTSTART:20270103T180000Z
 DTEND:20270103T210000Z
 SUMMARY:Fairfield Stags @ Iona Gaels
 DESCRIPTION:NCAA Men's Basketball 2026-27\nFairfield Stags @ Iona Gaels\nHy
- nes Athletics Center\, New Rochelle\, NY\nBroadcast: Broadcast not announc
- ed
+ nes Athletics Center\, New Rochelle\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:Hynes Athletics Center\, New Rochelle\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924769@open-sports-cal
@@ -243,7 +245,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nMerrimack Warriors @ Fairfield S
 LOCATION:Leo D. Mahoney Arena\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -252,12 +254,13 @@ DTSTART:20270114T000000Z
 DTEND:20270114T030000Z
 SUMMARY:Fairfield Stags @ Siena Saints
 DESCRIPTION:NCAA Men's Basketball 2026-27\nFairfield Stags @ Siena Saints\n
- MVP Arena\, Albany\, NY\nBroadcast: Broadcast not announced
+ MVP Arena\, Albany\, NY\nBroadcast: ESPN+ (streaming)
 LOCATION:MVP Arena\, Albany\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920934@open-sports-cal
@@ -265,13 +268,14 @@ DTSTART:20270116T210000Z
 DTEND:20270117T000000Z
 SUMMARY:Fairfield Stags @ Mount St. Mary's Mountaineers
 DESCRIPTION:NCAA Men's Basketball 2026-27\nFairfield Stags @ Mount St. Mary
- 's Mountaineers\nKnott Arena\, Emmitsburg\, MD\nBroadcast: Broadcast not a
- nnounced
+ 's Mountaineers\nKnott Arena\, Emmitsburg\, MD\nBroadcast: ESPN+ (streamin
+ g)
 LOCATION:Knott Arena\, Emmitsburg\, MD
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401920389@open-sports-cal
@@ -279,13 +283,14 @@ DTSTART:20270118T190000Z
 DTEND:20270118T220000Z
 SUMMARY:Canisius Golden Griffins @ Fairfield Stags
 DESCRIPTION:NCAA Men's Basketball 2026-27\nCanisius Golden Griffins @ Fairf
- ield Stags\nLeo D. Mahoney Arena\, Fairfield\, CT\nBroadcast: Broadcast no
- t announced
+ ield Stags\nLeo D. Mahoney Arena\, Fairfield\, CT\nBroadcast: ESPN+ (strea
+ ming)
 LOCATION:Leo D. Mahoney Arena\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924771@open-sports-cal
@@ -293,12 +298,13 @@ DTSTART:20270123T000000Z
 DTEND:20270123T030000Z
 SUMMARY:Rider Broncs @ Fairfield Stags
 DESCRIPTION:NCAA Men's Basketball 2026-27\nRider Broncs @ Fairfield Stags\n
- Leo D. Mahoney Arena\, Fairfield\, CT\nBroadcast: Broadcast not announced
+ Leo D. Mahoney Arena\, Fairfield\, CT\nBroadcast: ESPN+ (streaming)
 LOCATION:Leo D. Mahoney Arena\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924772@open-sports-cal
@@ -310,7 +316,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFairfield Stags @ Quinnipiac Bob
 LOCATION:M&T Bank Arena\, Hamden\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -319,13 +325,14 @@ DTSTART:20270131T190000Z
 DTEND:20270131T220000Z
 SUMMARY:Mount St. Mary's Mountaineers @ Fairfield Stags
 DESCRIPTION:NCAA Men's Basketball 2026-27\nMount St. Mary's Mountaineers @ 
- Fairfield Stags\nLeo D. Mahoney Arena\, Fairfield\, CT\nBroadcast: Broadca
- st not announced
+ Fairfield Stags\nLeo D. Mahoney Arena\, Fairfield\, CT\nBroadcast: ESPN+ (
+ streaming)
 LOCATION:Leo D. Mahoney Arena\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-men-401924773@open-sports-cal
@@ -338,7 +345,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFairfield Stags @ Sacred Heart P
 LOCATION:William H. Pitt Center\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -352,7 +359,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSaint Peter's Peacocks @ Fairfie
 LOCATION:Leo D. Mahoney Arena\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -365,7 +372,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFairfield Stags @ Marist Red Fox
 LOCATION:McCann Arena\, Poughkeepsie\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -379,7 +386,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nQuinnipiac Bobcats @ Fairfield S
 LOCATION:Leo D. Mahoney Arena\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -393,7 +400,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFairfield Stags @ Canisius Golde
 LOCATION:Koessler Athletic Center\, Buffalo\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -407,7 +414,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nFairfield Stags @ Niagara Purple
 LOCATION:Gallagher Center\, Niagara Falls\, NY
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -420,7 +427,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nIona Gaels @ Fairfield Stags\nLe
 LOCATION:Leo D. Mahoney Arena\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -434,7 +441,7 @@ DESCRIPTION:NCAA Men's Basketball 2026-27\nSacred Heart Pioneers @ Fairfiel
 LOCATION:Leo D. Mahoney Arena\, Fairfield\, CT
 CATEGORIES:Basketball,NCAA Men's Basketball,NCAA Men's Basketball 2026-27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR

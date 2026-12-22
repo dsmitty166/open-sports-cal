@@ -18,7 +18,7 @@ LOCATION:Skip Chappelle Court in Memorial Gymnasium\, Orono\, ME
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -33,7 +33,7 @@ LOCATION:Lawler Arena\, North Andover\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -49,7 +49,7 @@ LOCATION:Skip Chappelle Court in Memorial Gymnasium\, Orono\, ME
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -65,7 +65,7 @@ LOCATION:Skip Chappelle Court in Memorial Gymnasium\, Orono\, ME
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -81,7 +81,7 @@ LOCATION:Skip Chappelle Court in Memorial Gymnasium\, Orono\, ME
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -92,14 +92,14 @@ DTEND:20261122T193000Z
 SUMMARY:Pennsylvania Quakers @ Maine Black Bears
 DESCRIPTION:NCAA Women's Basketball 2026-27\nPennsylvania Quakers @ Maine B
  lack Bears\nSkip Chappelle Court in Memorial Gymnasium\, Orono\, ME\nBroad
- cast: ESPN+ (streaming)
+ cast: ESPN+ (streaming) / NESN
 LOCATION:Skip Chappelle Court in Memorial Gymnasium\, Orono\, ME
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / NESN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401915877@open-sports-cal
@@ -107,29 +107,31 @@ DTSTART:20261127T214500Z
 DTEND:20261128T004500Z
 SUMMARY:Maine Black Bears @ Kentucky Wildcats
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMaine Black Bears @ Kentucky W
- ildcats\nOcean Center\, Daytona Beach\, FL\nNeutral site\nBroadcast: Broad
- cast not announced
+ ildcats\nOcean Center\, Daytona Beach\, FL\nNeutral site\nBroadcast: Balle
+ rTV (streaming)
 LOCATION:Ocean Center\, Daytona Beach\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:BallerTV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401915879@open-sports-cal
 DTSTART:20261128T160000Z
 DTEND:20261128T190000Z
-SUMMARY:Tulane Green Wave @ Maine Black Bears
-DESCRIPTION:NCAA Women's Basketball 2026-27\nTulane Green Wave @ Maine Blac
- k Bears\nOcean Center\, Daytona Beach\, FL\nNeutral site\nBroadcast: Broad
- cast not announced
+SUMMARY:Maine Black Bears @ Tulane Green Wave
+DESCRIPTION:NCAA Women's Basketball 2026-27\nMaine Black Bears @ Tulane Gre
+ en Wave\nOcean Center\, Daytona Beach\, FL\nNeutral site\nBroadcast: Balle
+ rTV (streaming)
 LOCATION:Ocean Center\, Daytona Beach\, FL
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:BallerTV (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401927078@open-sports-cal
@@ -137,14 +139,15 @@ DTSTART:20261203T233000Z
 DTEND:20261204T023000Z
 SUMMARY:Maine Black Bears @ Michigan State Spartans
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMaine Black Bears @ Michigan S
- tate Spartans\nBreslin Center\, East Lansing\, MI\nBroadcast: Broadcast no
- t announced
+ tate Spartans\nBreslin Center\, East Lansing\, MI\nBroadcast: B1G+ (stream
+ ing)
 LOCATION:Breslin Center\, East Lansing\, MI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:B1G+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913769@open-sports-cal
@@ -158,7 +161,7 @@ LOCATION:Skip Chappelle Court in Memorial Gymnasium\, Orono\, ME
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -174,7 +177,7 @@ LOCATION:Portland Expo Center (ME)\, Portland\, ME
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -184,14 +187,15 @@ DTSTART:20261213T180000Z
 DTEND:20261213T210000Z
 SUMMARY:Maine Black Bears @ Rhode Island Rams
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMaine Black Bears @ Rhode Isla
- nd Rams\nThomas M. Ryan Center\, Kingston\, RI\nBroadcast: ESPN
+ nd Rams\nThomas M. Ryan Center\, Kingston\, RI\nBroadcast: ESPN+ (streamin
+ g)
 LOCATION:Thomas M. Ryan Center\, Kingston\, RI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913674@open-sports-cal
@@ -205,7 +209,7 @@ LOCATION:Charles E. Smith Center\, Washington\, DC
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -216,14 +220,14 @@ DTEND:20261231T210000Z
 SUMMARY:Vermont Catamounts @ Maine Black Bears
 DESCRIPTION:NCAA Women's Basketball 2026-27\nVermont Catamounts @ Maine Bla
  ck Bears\nSkip Chappelle Court in Memorial Gymnasium\, Orono\, ME\nBroadca
- st: ESPN+ (streaming)
+ st: ESPN+ (streaming) / NESN
 LOCATION:Skip Chappelle Court in Memorial Gymnasium\, Orono\, ME
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
-X-BROADCAST:ESPN+ (streaming)
+X-BROADCAST:ESPN+ (streaming) / NESN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913347@open-sports-cal
@@ -232,13 +236,14 @@ DTEND:20270102T210000Z
 SUMMARY:Bryant Bulldogs @ Maine Black Bears
 DESCRIPTION:NCAA Women's Basketball 2026-27\nBryant Bulldogs @ Maine Black 
  Bears\nSkip Chappelle Court in Memorial Gymnasium\, Orono\, ME\nBroadcast:
-  Broadcast not announced
+  ESPN+ (streaming)
 LOCATION:Skip Chappelle Court in Memorial Gymnasium\, Orono\, ME
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913354@open-sports-cal
@@ -246,14 +251,15 @@ DTSTART:20270107T230000Z
 DTEND:20270108T020000Z
 SUMMARY:Maine Black Bears @ UMBC Retrievers
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMaine Black Bears @ UMBC Retri
- evers\nChesapeake Employers Insurance Arena\, Baltimore\, MD\nBroadcast: B
- roadcast not announced
+ evers\nChesapeake Employers Insurance Arena\, Baltimore\, MD\nBroadcast: E
+ SPN+ (streaming)
 LOCATION:Chesapeake Employers Insurance Arena\, Baltimore\, MD
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913356@open-sports-cal
@@ -262,13 +268,14 @@ DTEND:20270109T220000Z
 SUMMARY:Maine Black Bears @ NJIT Highlanders
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMaine Black Bears @ NJIT Highl
  anders\nJoel & Diane Bloom Wellness and Events Center\, Newark\, NJ\nBroad
- cast: Broadcast not announced
+ cast: ESPN+ (streaming)
 LOCATION:Joel & Diane Bloom Wellness and Events Center\, Newark\, NJ
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913363@open-sports-cal
@@ -277,13 +284,14 @@ DTEND:20270116T220000Z
 SUMMARY:Maine Black Bears @ UMass Lowell River Hawks
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMaine Black Bears @ UMass Lowe
  ll River Hawks\nKennedy Family Athletic Complex\, Lowell\, MA\nBroadcast: 
- Broadcast not announced
+ ESPN+ (streaming)
 LOCATION:Kennedy Family Athletic Complex\, Lowell\, MA
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913367@open-sports-cal
@@ -292,13 +300,14 @@ DTEND:20270122T020000Z
 SUMMARY:Binghamton Bearcats @ Maine Black Bears
 DESCRIPTION:NCAA Women's Basketball 2026-27\nBinghamton Bearcats @ Maine Bl
  ack Bears\nSkip Chappelle Court in Memorial Gymnasium\, Orono\, ME\nBroadc
- ast: Broadcast not announced
+ ast: ESPN+ (streaming)
 LOCATION:Skip Chappelle Court in Memorial Gymnasium\, Orono\, ME
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913371@open-sports-cal
@@ -307,13 +316,14 @@ DTEND:20270123T210000Z
 SUMMARY:UAlbany Great Danes @ Maine Black Bears
 DESCRIPTION:NCAA Women's Basketball 2026-27\nUAlbany Great Danes @ Maine Bl
  ack Bears\nSkip Chappelle Court in Memorial Gymnasium\, Orono\, ME\nBroadc
- ast: Broadcast not announced
+ ast: ESPN+ (streaming)
 LOCATION:Skip Chappelle Court in Memorial Gymnasium\, Orono\, ME
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913378@open-sports-cal
@@ -321,14 +331,15 @@ DTSTART:20270128T230000Z
 DTEND:20270129T020000Z
 SUMMARY:Maine Black Bears @ Vermont Catamounts
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMaine Black Bears @ Vermont Ca
- tamounts\nPatrick Gymnasium\, Burlington\, VT\nBroadcast: Broadcast not an
- nounced
+ tamounts\nPatrick Gymnasium\, Burlington\, VT\nBroadcast: ESPN+ (streaming
+ )
 LOCATION:Patrick Gymnasium\, Burlington\, VT
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913379@open-sports-cal
@@ -336,14 +347,15 @@ DTSTART:20270130T180000Z
 DTEND:20270130T210000Z
 SUMMARY:Maine Black Bears @ New Hampshire Wildcats
 DESCRIPTION:NCAA Women's Basketball 2026-27\nMaine Black Bears @ New Hampsh
- ire Wildcats\nLundholm Gymnasium\, Durham\, NH\nBroadcast: Broadcast not a
- nnounced
+ ire Wildcats\nLundholm Gymnasium\, Durham\, NH\nBroadcast: ESPN+ (streamin
+ g)
 LOCATION:Lundholm Gymnasium\, Durham\, NH
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
+X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-women-401913384@open-sports-cal
@@ -357,7 +369,7 @@ LOCATION:Skip Chappelle Court in Memorial Gymnasium\, Orono\, ME
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -372,7 +384,7 @@ LOCATION:Skip Chappelle Court in Memorial Gymnasium\, Orono\, ME
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -387,7 +399,7 @@ LOCATION:Skip Chappelle Court in Memorial Gymnasium\, Orono\, ME
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -402,7 +414,7 @@ LOCATION:Chace Athletic Center\, Smithfield\, RI
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -417,7 +429,7 @@ LOCATION:Skip Chappelle Court in Memorial Gymnasium\, Orono\, ME
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -432,7 +444,7 @@ LOCATION:Events Center (Binghamton)\, Binghamton\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 BEGIN:VEVENT
@@ -447,7 +459,7 @@ LOCATION:Broadview Center\, Albany\, NY
 CATEGORIES:Basketball,NCAA Women's Basketball,NCAA Women's Basketball 2026-
  27
 STATUS:CONFIRMED
-DTSTAMP:20261109T144937Z
+DTSTAMP:20261222T183549Z
 X-TIMEZONE:America/New_York
 END:VEVENT
 END:VCALENDAR
