@@ -1,6 +1,6 @@
 # NCAA FBS Football 2026 Calendars
 
-**138 teams, 902 regular-season games, plus the College Football Playoff.** Regular-season dates: 2026-08-29 through 2026-12-12. The playoff runs 2026-12-18 through 2027-01-25.
+**138 teams, 902 regular-season games, plus 36 bowl games and the College Football Playoff.** Regular-season dates: 2026-08-29 through 2026-12-12. The postseason runs 2026-12-15 through 2027-01-25.
 
 Times are in **UTC**; your calendar app automatically converts them to your local timezone. Games with a confirmed date but no announced start time are all-day events marked **Start time TBD**. Timed events include the venue's IANA timezone, including neutral sites.
 
@@ -12,7 +12,7 @@ Times are in **UTC**; your calendar app automatically converts them to your loca
 https://raw.githubusercontent.com/<username>/open-sports-cal/main/american-football/ncaa-fbs/2026/all-teams.ics
 ```
 
-The aggregate includes every published regular-season matchup involving a team in this division, including opponents from other divisions, and every College Football Playoff game whose teams are set. Individual calendars are provided for this division's teams only. A game shared by FBS and FCS appears in both division aggregates.
+The aggregate includes every published regular-season matchup involving a team in this division, including opponents from other divisions, and every bowl and College Football Playoff game whose teams are set. Individual calendars are provided for this division's teams only. A game shared by FBS and FCS appears in both division aggregates.
 
 ## Team Calendars
 
@@ -171,22 +171,23 @@ Replace `all-teams.ics` in the subscription URL with the team's filename below.
 
 Subscribe for schedule changes; importing a downloaded file creates a one-time copy.
 
-## College Football Playoff
+## Bowl Games and College Football Playoff
 
-| Round | Dates (US Eastern) |
+| Event | Dates (US Eastern) |
 |-------|--------------------|
-| First Round | December 18–19, 2026 |
-| Quarterfinals | December 30, 2026 – January 1, 2027 |
-| Semifinals | January 14–15, 2027 |
-| National Championship | January 25, 2027 |
+| Bowl Games | December 15, 2026 – January 2, 2027 |
+| CFP First Round | December 18–19, 2026 |
+| CFP Quarterfinals | December 30, 2026 – January 1, 2027 |
+| CFP Semifinals | January 14–15, 2027 |
+| CFP National Championship | January 25, 2027 |
 
-Playoff games appear in `all-teams.ics` and in both teams' calendars, with the round in the title, such as **(CFP Quarterfinal)**. Semifinal and championship games are added automatically once both teams are known.
+Postseason games appear in `all-teams.ics` and in both teams' calendars, with the bowl or playoff round in the title, such as **(Pop-Tarts Bowl)** or **(CFP Quarterfinal)**. Semifinal and championship games are added automatically once both teams are known.
 
 ## Schedule Updates and Scope
 
 Schedules refresh daily via `scripts/update_ncaa.py`. Your calendar provider controls how quickly subscription changes appear. Event UIDs use ESPN event IDs, so dates and start times can change without creating a new event.
 
-Only published regular-season and College Football Playoff matchups with identified teams are included. No estimated schedules, undecided bracket matchups, or bowl games outside the playoff are generated.
+Only published regular-season, bowl, and College Football Playoff matchups with identified teams are included. No estimated schedules or undecided matchups are generated.
 
 ## Data Source
 

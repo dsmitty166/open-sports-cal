@@ -120,18 +120,22 @@ def venue_timezone(venue):
     raise ValueError(f"Unknown venue timezone: {venue}")
 
 
-def cfp_headline(comp):
-    headlines = (note.get("headline") or "" for note in comp.get("notes") or [])
-    return next((h for h in headlines if h.startswith(CFP)), "")
+def postseason_name(event):
+    """Bowl or playoff game name; empty for regular-season games."""
+    # Only the scoreboard feed puts the season type here, and only postseason
+    # games are requested from it. Regular-season notes name other things.
+    if event["season"].get("type") != 3:
+        return ""
+    notes = event["competitions"][0].get("notes") or []
+    return next((note["headline"] for note in notes if note.get("headline")), "Bowl Game")
 
 
-def load_cfp(sport, league, year, group):
-    """Playoff games, including bracket slots whose teams are not decided yet."""
+def load_postseason(sport, league, year, group):
+    """Bowl and playoff games, including slots whose teams are not decided yet."""
     data = fetch_json(f"{SITE}/{sport}/{league}/scoreboard?seasontype=3&dates={year}&groups={group}&limit=500")
     # The dates filter also matches calendar years, so January games of the
-    # previous season come back too. Other bowls carry their own headlines.
-    return [e for e in data.get("events", [])
-            if e.get("season", {}).get("year") == year and cfp_headline(e["competitions"][0])]
+    # previous season come back too.
+    return [e for e in data.get("events", []) if (e["season"]["year"], e["season"]["type"]) == (year, 3)]
 
 
 def build_event(event, key, label, season):
@@ -157,12 +161,16 @@ def build_event(event, key, label, season):
     else:
         start, end = fmt_utc(dt), fmt_utc(dt + timedelta(hours=3))
     summary = f"{away} @ {home}"
-    headline = cfp_headline(comp)
-    category = f"CFP {season}" if headline else f"{label} {season}"
-    description = "\n".join(filter(None, [f"{label} {season}", headline, summary, location]))
-    if headline:
-        cfp_round = next((f"CFP {r}" for r in CFP_ROUNDS if r in headline), "CFP")
-        summary += f" ({cfp_round})"
+    name = postseason_name(event)
+    category = f"{label} {season}"
+    description = "\n".join(filter(None, [category, name, summary, location]))
+    if name.startswith(CFP):
+        category = f"CFP {season}"
+        name = next((f"CFP {r}" for r in CFP_ROUNDS if r in name), "CFP")
+    elif name:
+        category = f"Bowl Games {season}"
+    if name:
+        summary += f" ({name})"
     if comp.get("neutralSite"):
         description += "\nNeutral site"
     if all_day:
@@ -248,7 +256,7 @@ def load_league(config):
     if len(slugs) != len(set(slugs)):
         raise ValueError(f"Duplicate team filenames in {label}")
     if key == "ncaa-fbs":
-        events.update((e["id"], e) for e in load_cfp(sport, league, year, group))
+        events.update((e["id"], e) for e in load_postseason(sport, league, year, group))
     built = []
     errors = []
     for event in sorted(events.values(), key=lambda e: (e["date"], e["id"])):
@@ -263,9 +271,11 @@ def load_league(config):
     represented = {team["id"] for _, competitors, _ in built for team in competitors.values()}
     if teams.keys() - represented:
         raise ValueError(f"Teams without confirmed matchups in {label}: {teams.keys() - represented}")
-    cfp_count = sum(f"CFP {season}" in event for event, _, _ in built)
+    # Postseason categories, e.g. "CFP 2026", and how many games each one has.
+    postseason = {name: sum(f",{name}\r\n" in event for event, _, _ in built)
+                  for name in (f"Bowl Games {season}", f"CFP {season}")}
     print(f"{label}: {len(teams)} teams, {len(built)} games"
-          + (f" ({cfp_count} CFP)" if cfp_count else ""), flush=True)
+          + "".join(f", {count} {name}" for name, count in postseason.items() if count), flush=True)
     folder = "american-football" if sport == "football" else sport
     path = Path(folder) / key / season
     previous = {p.stem for p in path.glob("*.ics") if not p.name.startswith("all-")}
@@ -273,8 +283,10 @@ def load_league(config):
     if missing:
         raise ValueError(f"Existing {label} teams missing from source: {sorted(missing)}")
     published = path / "all-teams.ics"
-    if not cfp_count and published.exists() and f"CFP {season}" in published.read_text(encoding="utf-8"):
-        raise ValueError(f"Published CFP games missing from source for {label}")
+    text = published.read_text(encoding="utf-8") if published.exists() else ""
+    for name, count in postseason.items():
+        if not count and f",{name}\n" in text:
+            raise ValueError(f"Published {name} missing from source for {label}")
     return path, label, season, teams, built
 
 

@@ -62,10 +62,13 @@ IOWA, IRISH = ("2294", "Iowa Hawkeyes"), ("87", "Notre Dame Fighting Irish")
 COTTON_BOWL = "College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic"
 
 
-def ncaa_event(event_id, date, away, home, headline=None, year=2026, season_type=3):
-    return {"id": event_id, "date": date, "season": {"year": year}, "seasonType": {"type": season_type},
+def ncaa_event(event_id, date, away, home, headline=None, year=2026, postseason=True):
+    # Team schedules and the postseason scoreboard keep the season type in different places.
+    season = ({"season": {"year": year, "type": 3}} if postseason
+              else {"season": {"year": year}, "seasonType": {"type": 2}})
+    return {"id": event_id, "date": date, **season,
             "competitions": [{
-                "date": date, "timeValid": True, "neutralSite": bool(headline),
+                "date": date, "timeValid": True, "neutralSite": postseason,
                 "competitors": [{"homeAway": side, "team": {"id": tid, "displayName": name}}
                                 for side, (tid, name) in (("away", away), ("home", home))],
                 "venue": {"fullName": "AT&T Stadium", "address": {"city": "Arlington", "state": "TX"}},
@@ -73,7 +76,7 @@ def ncaa_event(event_id, date, away, home, headline=None, year=2026, season_type
                 "broadcasts": [{"names": ["TNT"]}]}]}
 
 
-class NcaaPlayoffTests(unittest.TestCase):
+class NcaaPostseasonTests(unittest.TestCase):
     config = next(c for c in update_ncaa.CONFIGS if c[4] == "ncaa-fbs")
 
     def setUp(self):
@@ -82,8 +85,9 @@ class NcaaPlayoffTests(unittest.TestCase):
         self.addCleanup(os.chdir, os.getcwd())  # Runs first: Windows cannot delete the current folder.
         os.chdir(tmp.name)
         self.out = Path("american-football/ncaa-fbs/2026")
-        self.regular = ncaa_event("1", "2026-09-05T20:15Z", IRISH, IOWA, season_type=2)
+        self.regular = ncaa_event("1", "2026-09-05T20:15Z", IRISH, IOWA, "Shamrock Series", postseason=False)
         self.quarterfinal = ncaa_event("2", "2027-01-01T17:00Z", IOWA, IRISH, COTTON_BOWL)
+        self.bowl = ncaa_event("8", "2026-12-16T02:00Z", IRISH, IOWA, "Frisco Football Classic")
 
     def update(self, scoreboard):
         def fetch(url):
@@ -111,24 +115,34 @@ class NcaaPlayoffTests(unittest.TestCase):
             self.assertIn("SUMMARY:Notre Dame Fighting Irish @ Iowa Hawkeyes\r\n", text)
             self.assertIn("CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026\r\n", text)
 
-    def test_undecided_slots_other_bowls_and_previous_seasons_are_left_out(self):
+    def test_bowl_game_is_titled_with_its_name(self):
+        self.update([self.bowl])
+        for name in ("all-teams", "iowa-hawkeyes", "notre-dame-fighting-irish"):
+            text = (self.out / f"{name}.ics").read_bytes().decode("utf-8").replace("\r\n ", "")
+            self.assertEqual(text.count("BEGIN:VEVENT"), 2, name)
+            self.assertIn("UID:ncaa-fbs-8@open-sports-cal", text)
+            self.assertIn("SUMMARY:Notre Dame Fighting Irish @ Iowa Hawkeyes (Frisco Football Classic)\r\n", text)
+            self.assertIn("CATEGORIES:American Football,NCAA FBS Football,Bowl Games 2026\r\n", text)
+
+    def test_undecided_slots_and_previous_seasons_are_left_out(self):
         tbd = ("-1", "TBD"), ("-2", "TBD")
         self.update([
             self.quarterfinal,
             ncaa_event("3", "2027-01-15T00:30Z", *tbd, "College Football Playoff Semifinal at the Orange Bowl"),
             ncaa_event("4", "2027-01-15T00:30Z", IOWA, tbd[1], "College Football Playoff Semifinal at the Sugar Bowl"),
-            ncaa_event("5", "2026-12-31T17:00Z", IOWA, IRISH, "ReliaQuest Bowl"),
+            ncaa_event("5", "2026-12-31T17:00Z", *tbd, "ReliaQuest Bowl"),
             ncaa_event("6", "2026-01-01T21:00Z", IOWA, IRISH, COTTON_BOWL, year=2025),
         ])
         text = (self.out / "all-teams.ics").read_text(encoding="utf-8")
         self.assertEqual([f"ncaa-fbs-{i}@" in text for i in range(1, 7)], [True, True, False, False, False, False])
 
-    def test_published_playoff_games_are_not_dropped_when_the_source_loses_them(self):
-        self.update([])  # Before the bracket is announced.
-        self.update([self.quarterfinal])
+    def test_published_postseason_games_are_not_dropped_when_the_source_loses_them(self):
+        self.update([])  # Before matchups are announced.
+        self.update([self.bowl, self.quarterfinal])
         published = (self.out / "all-teams.ics").read_bytes()
-        with self.assertRaisesRegex(ValueError, "CFP games missing"):
-            self.update([])
+        for remaining, lost in (([self.bowl], "CFP 2026"), ([self.quarterfinal], "Bowl Games 2026")):
+            with self.assertRaisesRegex(ValueError, f"Published {lost} missing"):
+                self.update(remaining)
         self.assertEqual((self.out / "all-teams.ics").read_bytes(), published)
 
     def test_every_round_is_labelled(self):

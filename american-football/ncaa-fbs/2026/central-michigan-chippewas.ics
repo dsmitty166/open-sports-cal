@@ -16,7 +16,7 @@ DESCRIPTION:NCAA FBS Football 2026\nCentral Michigan Chippewas @ New Mexico
 LOCATION:University Stadium (NM)\, Albuquerque\, NM
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261226T211613Z
+DTSTAMP:20261226T213120Z
 X-TIMEZONE:America/Denver
 X-BROADCAST:FS1
 END:VEVENT
@@ -31,7 +31,7 @@ DESCRIPTION:NCAA FBS Football 2026\nColgate Raiders @ Central Michigan Chip
 LOCATION:Kelly/Shorts Stadium\, Mount Pleasant\, MI
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261226T211613Z
+DTSTAMP:20261226T213120Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -46,7 +46,7 @@ DESCRIPTION:NCAA FBS Football 2026\nWyoming Cowboys @ Central Michigan Chip
 LOCATION:Kelly/Shorts Stadium\, Mount Pleasant\, MI
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261226T211613Z
+DTSTAMP:20261226T213120Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -60,7 +60,7 @@ DESCRIPTION:NCAA FBS Football 2026\nCentral Michigan Chippewas @ Miami Hurr
 LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261226T211613Z
+DTSTAMP:20261226T213120Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:CW
 END:VEVENT
@@ -74,7 +74,7 @@ DESCRIPTION:NCAA FBS Football 2026\nAkron Zips @ Central Michigan Chippewas
 LOCATION:Kelly/Shorts Stadium\, Mount Pleasant\, MI
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261226T211613Z
+DTSTAMP:20261226T213120Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -88,7 +88,7 @@ DESCRIPTION:NCAA FBS Football 2026\nCentral Michigan Chippewas @ Ohio Bobca
 LOCATION:Peden Stadium\, Athens\, OH
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261226T211613Z
+DTSTAMP:20261226T213120Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -103,7 +103,7 @@ DESCRIPTION:NCAA FBS Football 2026\nWestern Michigan Broncos @ Central Mich
 LOCATION:Kelly/Shorts Stadium\, Mount Pleasant\, MI
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261226T211613Z
+DTSTAMP:20261226T213120Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -118,7 +118,7 @@ DESCRIPTION:NCAA FBS Football 2026\nMiami (OH) RedHawks @ Central Michigan
 LOCATION:Kelly/Shorts Stadium\, Mount Pleasant\, MI
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261226T211613Z
+DTSTAMP:20261226T213120Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN+ (streaming)
 END:VEVENT
@@ -132,7 +132,7 @@ DESCRIPTION:NCAA FBS Football 2026\nCentral Michigan Chippewas @ Eastern Mi
 LOCATION:Ford Field\, Detroit\, MI
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261226T211613Z
+DTSTAMP:20261226T213120Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPN2
 END:VEVENT
@@ -147,7 +147,7 @@ DESCRIPTION:NCAA FBS Football 2026\nSacramento State Hornets @ Central Mich
 LOCATION:Kelly/Shorts Stadium\, Mount Pleasant\, MI
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261226T211613Z
+DTSTAMP:20261226T213120Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPNU
 END:VEVENT
@@ -161,7 +161,7 @@ DESCRIPTION:NCAA FBS Football 2026\nCentral Michigan Chippewas @ Buffalo Bu
 LOCATION:Broadview Stadium\, Buffalo\, NY
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261226T211613Z
+DTSTAMP:20261226T213120Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:ESPNU
 END:VEVENT
@@ -175,8 +175,24 @@ DESCRIPTION:NCAA FBS Football 2026\nCentral Michigan Chippewas @ Ball State
 LOCATION:Scheumann Stadium\, Muncie\, IN
 CATEGORIES:American Football,NCAA FBS Football,NCAA FBS Football 2026
 STATUS:CONFIRMED
-DTSTAMP:20261226T211613Z
+DTSTAMP:20261226T213120Z
 X-TIMEZONE:America/New_York
 X-BROADCAST:CBSSN
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-fbs-401874420@open-sports-cal
+DTSTART:20261226T223000Z
+DTEND:20261227T013000Z
+SUMMARY:Marshall Thundering Herd @ Central Michigan Chippewas (68 Ventures 
+ Bowl)
+DESCRIPTION:NCAA FBS Football 2026\n68 Ventures Bowl\nMarshall Thundering H
+ erd @ Central Michigan Chippewas\nHancock Whitney Stadium\, Mobile\, AL\nN
+ eutral site\nBroadcast: ESPN
+LOCATION:Hancock Whitney Stadium\, Mobile\, AL
+CATEGORIES:American Football,NCAA FBS Football,Bowl Games 2026
+STATUS:CONFIRMED
+DTSTAMP:20261226T213120Z
+X-TIMEZONE:America/Chicago
+X-BROADCAST:ESPN
 END:VEVENT
 END:VCALENDAR
