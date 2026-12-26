@@ -527,7 +527,7 @@ The root `README.md` maintains:
 |--------|--------|--------------|
 | NCAA Men's Basketball | ESPN public JSON API | Per-team schedules, season=2027 for 2026-27; Division I group 50 |
 | NCAA Women's Basketball | ESPN public JSON API | Per-team schedules, season=2027 for 2026-27; Division I group 50 |
-| NCAA FBS Football | ESPN public JSON API | Per-team schedules, season=2026; division group 80 |
+| NCAA FBS Football | ESPN public JSON API | Per-team schedules, season=2026; division group 80; College Football Playoff from the scoreboard (season type 3) |
 | NCAA FCS Football | ESPN public JSON API | Per-team schedules, season=2026; division group 81 |
 
 `python scripts/update_ncaa.py` updates all four calendars daily via the existing auto-update workflow. ESPN is a broadcaster source, used as for NFL; it is not an official NCAA API.
@@ -536,7 +536,9 @@ Roster: `https://sports.core.api.espn.com/v2/sports/{sport}/leagues/{league}/sea
 Schedule: `https://site.api.espn.com/apis/site/v2/sports/{sport}/{league}/teams/{id}/schedule?season={year}&seasontype=2`.
 Basketball league codes: `mens-college-basketball`, `womens-college-basketball`; football: `college-football`. Sport is `basketball` or `football` (output folder `american-football` for football).
 
-Follow the group hierarchy through every level: Sun Belt and SWAC teams have an extra conference-division level. Exclude historical entries outside the requested division and unresolved bracket teams. Include only season type 2 (regular season). Division aggregates include interdivision games; only member teams receive individual files. Iowa (ESPN team ID 2294) must be present in FBS and both basketball outputs.
+Follow the group hierarchy through every level: Sun Belt and SWAC teams have an extra conference-division level. Exclude historical entries outside the requested division and unresolved bracket teams. Include only season type 2 (regular season), plus College Football Playoff games in FBS. Division aggregates include interdivision games; only member teams receive individual files. Iowa (ESPN team ID 2294) must be present in FBS and both basketball outputs.
+
+College Football Playoff: `https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?seasontype=3&dates={year}&groups=80&limit=500` returns the whole postseason in one request. Keep events whose note headline starts with `College Football Playoff`; other bowls and the FCS playoffs are not included. Check `season.year` as well, because `dates` also matches January games of the previous season. Undecided teams have negative IDs (`-1`, `-2`); skip those games until both teams are known, and the daily update then adds them. Append the round to SUMMARY, e.g. `Iowa Hawkeyes @ Notre Dame Fighting Irish (CFP Quarterfinal)`, put ESPN's full headline in DESCRIPTION, and use `American Football,NCAA FBS Football,CFP 2026` as CATEGORIES. If playoff games were already published and the feed returns none, the update aborts instead of removing them.
 
 NCAA UID format: `<league-key>-<ESPN-event-id>@open-sports-cal` (for example `ncaa-fbs-401858426@open-sports-cal`). Never include the date in these UIDs: it can change. Team filenames normalize punctuation/diacritics to lowercase ASCII letters, numbers, and hyphens; collisions abort generation.
 

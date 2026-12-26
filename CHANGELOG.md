@@ -4,6 +4,9 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+### Added
+- **College Football Playoff 2026** — first-round and quarterfinal games in the NCAA FBS `all-teams.ics` and each participating team's calendar. Semifinals and the championship are added automatically once their teams are known. Categories: `CFP 2026`.
+
 ## 2026-04-27
 
 ### Added
